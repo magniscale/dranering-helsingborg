@@ -1,0 +1,6 @@
+---
+import { imgInfo } from "../lib/site";
+const { id, caption = true, eager = false } = Astro.props;
+const i = imgInfo(id);
+---
+{i && <figure style="margin:20px 0"><img src={`/${i.file}`} alt={i.alt} width="800" height="500" loading={eager ? "eager" : "lazy"} decoding="async" fetchpriority={eager ? "high" : "auto"} />{caption && <figcaption class="meta">Principbild, inte byggritning. {i.title}.</figcaption>}</figure>}

@@ -1,0 +1,604 @@
+ DRÄNERING HELSINGBORG / CLAUDE BYGGPAKET 03
+
+
+
+
+ Design, bilder och illustrationer
+ Visuellt sammanhållen lokal dräneringssajt med lättladdade bilder och egna tekniska illustrationer.
+
+
+
+  Referensdesign
+
+  https://vast-bygg-anlaggning.vexxa.chatgpt.site/ • kunde inte öppnas här trots ny kontroll. Claude ska
+  återanvända layout och komponenter när sidan går att nå; färgpaletten ersätts alltid med rött, vitt och
+  blått.
+
+
+  16 egna SVG-filer
+
+  13 tekniska principskisser och 3 tydligt fiktiva före/efter-exempel. Källfiler ingår i ZIP.
+
+
+  Prestanda först
+
+  Ingen parallax, scrollanimation, videohero, karusell eller tung bildvisare.
+
+
+
+ Så används dokumentet
+ Färgprofilen är obligatorisk och inspirerad av Helsingborgs IF, inte klubbens officiella färgkoder. Layouten
+ ska följa referenssajten när den kan läsas; den är ännu inte verifierad här. Ingen koppling till eller sponsring
+ från HIF får antydas. Återanvänd inte företagslogotyper, foto, copy eller kontaktuppgifter från Väst Bygg &
+ Anläggning utan tillstånd.
+ Version 2.0 | 4 december 2026 | Arbetsunderlag, ej färdiggranskad webbplats
+
+
+
+
+DRÄNERING HELSINGBORG / 03 DESIGN OCH BILDER                                                                        01
+ DRÄNERING HELSINGBORG
+
+
+
+ Designsystem och komponenter
+ Designreferens: obligatorisk första uppgift för Claude
+ Öppna referenssajten på desktop och mobil. Inventera typografi, knappform, header, logotypplacering, kort,
+ bildproportioner, radavstånd, grid, footer och CTA. Spara skärmbilder och layout-tokens. Byt alltid ut
+ referensens färger mot den nya röd-vita-blå profilen. Om sajten inte går att nå, använd sidmallarna nedan
+ och markera att layouten är preliminär. Utforma ny logotyp/ordmärke för Dränering Helsingborg; kopiera
+ inte källsajtens varumärke.
+
+  Token (obligatorisk profil)        Värde / funktion
+
+  Primär                             #B91C2B • primära bokningsknappar, vita etiketter
+
+  Text                               #162A44 • rubriker och brödtext
+
+  Bakgrund                           #FFFFFF / #F5F7FA • neutral och luftig
+
+  Sektion                            #EDF3FA • ljusblå informationssektion
+
+  Sekundär                           #174A93 • länkar, sekundärknappar och fokusram
+
+  Footer / mörk yta                  #162A44 • vit text
+
+  Hover primär                       #991625 • utan animation
+
+  Linjer                             #D7DFEB • kort och avdelare
+
+  Typografi                          Systemfont eller en egenhostad WOFF2, 400/700; H1 36–52 px desktop, 30–36 mobil
+
+  Rytm                               8 px grund, sektion 56–80 px desktop, 32–48 mobil
+
+  Container                          max 1200 px, 20–28 px sidmarginal mobil
+
+  Kort                               Diskreta linjer, 8–12 px rundning, ingen tung skugga
+
+
+
+ Tillgänglighet
+ Kontrast minst WCAG AA, synlig fokusram, 44 px riktvärde för tryckytor, tydliga formuläretiketter, logisk
+ tabbordning. Använd ingen automatiskt spelad video. Respektera reducerad rörelse, använd ingen
+ scrollbaserad animation.
+
+ Färgfördelning och identitet
+ Använd cirka 75 % vitt/ljusa neutrala ytor, 20 % blått och 5 % rött. Rött är reserverat för primära CTA och
+ viktiga markeringar. Blått används för informationsytor, länkar, sekundära CTA och navigering. Skapa ett
+ eget ordmärke utan HIF:s klubbemblem, klubbnamn eller matchtröjedesign. Färgerna är egna val inspirerade
+ av klubbens färger, inte officiella varumärkeskoder. Källa till inspiration: https://www.hif.se/press/. Behåll
+ tekniska färgskillnader för vatten, jord och material.
+
+
+
+
+DRÄNERING HELSINGBORG / 03 DESIGN OCH BILDER                                                                       02
+ DRÄNERING HELSINGBORG
+
+
+
+ Sidmallar och layout
+ Startsida
+ Header med kontakt och CTA. Hero i två kolumner: H1, ingress, primär knapp och en relevant komprimerad
+ bild. Därefter symptomkort, grundsektion, process, pris, tjänster, lokala områden, verifierade referenser,
+ FAQ och bokning.
+
+ Tjänst
+ Breadcrumb, tjänste-H1, sammanfattning, CTA, saklig bild, snabbnavigation. Problem, metod, jämförelse,
+ process, pris, lokala fakta, FAQ, relaterade guider och offert.
+
+ Guide
+ Läsbar spalt max cirka 720 px, redaktionell metadata, ingress med direkt svar, innehållslista, illustrationer i
+ texten, termförklaringar och CTA efter lösning.
+
+ Guideindex
+ Kategorifilter och sökning, serverrenderad länklista/kort. Ladda sökindex vid behov. Inga tomma
+ kategori-URL:er.
+
+ Ordbok
+ Sökfält, alfabetisk navigation, kategorifilter, varje term har text, illustration och länkar. Sök utan
+ nätverksanrop efter första laddning.
+
+ Område
+ H1, lokala fakta, relevanta tjänster, källor, lokala guider och förifyllt hembesök. Endast aktiva orter.
+
+ Bokning
+ Två steg eller ett kort formulär. Tjänst/ort, problem, fastighetstyp, önskad kontakt, namn, telefon eller
+ e-post. Bekräfta förfrågan först efter backend-svar.
+
+ Exempel och referenser
+ Sida för pedagogiska kalkyler med tydlig exempelmarkering. Verkliga referenser får egen datamall efter
+ verifiering.
+
+
+
+
+DRÄNERING HELSINGBORG / 03 DESIGN OCH BILDER                                                                       03
+ DRÄNERING HELSINGBORG
+
+
+
+ Bildstrategi och rättigheter
+ Fotografier ska vara relevanta och kompletteras med egna illustrationer. Föredra verkliga egna foton för
+ hero och referenser; stockbilder får inte påstås visa det egna teamet, en faktisk kund eller ett arbete i
+ Helsingborg om de inte gör det. Inga AI-genererade foton som falska bevis.
+ EX01 | Anna Kharkivska, grävmaskin i ledningsschakt • Unsplash License
+ https://unsplash.com/photos/excavator-digging-a-trench-in-the-road-ODhDwtSE75k
+ Alt: Grävmaskin som öppnar ett ledningsschakt i en väg. Användning: Markarbete, VA. Bildbanksexempel, inte eget projekt.
+ EX02 | insung yoon, grävmaskin på byggplats • Unsplash License
+ https://unsplash.com/photos/an-excavator-digs-in-a-construction-site-klmA2e0dUoo
+ Alt: Grävmaskin arbetar med jordmassor på en byggplats. Användning: Schaktning. Bildbanksexempel, inte eget projekt.
+ EX03 | Defrino Maasy, grävmaskin i jord • Unsplash License
+ https://unsplash.com/photos/a-yellow-excavator-digging-in-dirt-at-a-construction-site-jPsmNCgLghU
+ Alt: Gul grävmaskin gräver i mark på byggplats. Användning: Markarbete. Bildbanksexempel, inte eget projekt.
+ EX04 | John Kakuk, schakt med skydd • Unsplash License
+ https://unsplash.com/photos/a-construction-vehicle-in-a-dirt-field-GK3GYxaFc-8
+ Alt: Grävmaskin vid ett schakt med skyddsutrustning. Användning: Säkerhet, schakt. Bildbanksexempel, inte eget projekt.
+ EX05 | Pexels, kompakt grävmaskin • Pexels License
+ https://www.pexels.com/photo/compact-excavator-at-construction-site-20609454/
+ Alt: Kompakt grävmaskin på en byggplats intill byggnad. Användning: Tjänsteöversikt. Bildbanksexempel, inte eget projekt.
+ EX06 | Pexels, grävmaskin nära bostäder • Pexels License
+ https://www.pexels.com/photo/construction-site-with-excavator-in-suburban-area-35974200/
+ Alt: Grävmaskin vid avgränsad byggarbetsplats i bostadsområde. Användning: Markarbete. Bildbanksexempel, inte eget projekt.
+ EX07 | Pexels, grävskopa i jord • Pexels License
+ https://www.pexels.com/photo/industrial-excavator-digging-at-construction-site-34422183/
+ Alt: Närbild av grävskopa och jordmassor. Användning: Masshantering. Bildbanksexempel, inte eget projekt.
+ EX08 | Pexels, maskin vid nybyggnad • Pexels License
+ https://www.pexels.com/photo/construction-site-with-excavator-18214889/
+ Alt: Grävmaskin på byggplats med träkonstruktioner. Användning: Grundläggning. Bildbanksexempel, inte eget projekt.
+
+
+ Verifiering före användning
+ Bildsidorna identifierades som fria stockbilder med respektive licens. Hämta original lokalt, bekräfta
+ fotograf/URL/licens på filnivå, spara licensbevis och kontrollera eventuella identifierbara människor,
+ varumärken och egendom. Unsplash+ eller betalbilder ingår inte. Licens betyder inte automatiskt att alla
+ motivrättigheter är säkrade. De externa fotografierna har inte laddats ned i detta paket.
+ Källor / kontrollera vid publicering: UNS, PEX
+
+
+
+
+DRÄNERING HELSINGBORG / 03 DESIGN OCH BILDER                                                                                   04
+ DRÄNERING HELSINGBORG
+
+
+
+ Bildplan och optimering
+  Plats                         Bild / filbudget
+
+  Startsida hero                Eget foto eller verifierad stock, 1280/960/640 px, AVIF/WebP, mål 100–180 kB
+
+  Tjänst hero                   Unik bild eller principskiss, 960/640 px, mål 70–140 kB
+
+  Guideillustration             Egen SVG; 5–30 kB ungefär, utan externa resurser
+
+  Guidekort                     480 px AVIF/WebP, mål 20–50 kB, återanvänd relevant diagram
+
+  Ordbokspopup                  Samma SVG-familj, max 200 px visning, laddas vid behov
+
+  Projektbilder                 800/1200 px AVIF/WebP, mål 80–150 kB per bild; verkliga före/efter med rättigheter
+
+  Social delning                1200×630, komprimerad JPG/WebP enligt plattformskrav
+
+
+
+ Bildpipeline
+ Claude ska ladda ned godkända original från filens sida, aldrig hotlinka, och generera AVIF + WebP via Sharp.
+ Använd srcset och sizes, width/height eller aspect-ratio; hero eager/fetchpriority=high, övriga
+ lazy/decoding=async. Undvik CSS-background för LCP-bilden. Strip EXIF när inte nödvändigt. Alt beskriver
+ motivet, inte SEO-stuffing; rent dekorativa bilder har tom alt.
+
+ Bildregister
+ assets-manifest med id, filnamn, original-URL, upphovsperson, licens, licensdatum, alt, kontext,
+ modifieringar, property/model release vid behov och godkännandestatus. Byggtest stoppar saknad alt eller
+ olicensierad extern bild. Använd egna SVG i väntan på riktiga projektbilder.
+
+
+
+
+DRÄNERING HELSINGBORG / 03 DESIGN OCH BILDER                                                                         05
+ EGEN SVG / GRUNDSEKTION
+
+
+
+ Husgrund och dränering
+
+
+
+
+ Alt-text: Tvärsnitt av källarvägg med utvändigt fuktskydd, dränerande material och perforerat rör som leder
+ vatten till ett projekterat utlopp.
+ Fil: assets/illustrations/grundsektion.svg
+ Användning: Ordbok, relevanta tjänster och guidebriefar. Märk som principbild och inte som byggritning.
+ SVG-text och färger får anpassas till den verifierade designreferensen.
+
+
+
+
+DRÄNERING HELSINGBORG / 03 DESIGN OCH BILDER                                                                   06
+ EGEN SVG / DAGVATTEN
+
+
+
+ Tre vattenflöden vid ett hus
+
+
+
+
+ Alt-text: Principbild som skiljer tak- och dagvattenledning, dräneringsledning och spillvatten. Anslutning och
+ eventuell pumpning måste fastställas med VA-huvudmannen.
+ Fil: assets/illustrations/dagvatten.svg
+ Användning: Ordbok, relevanta tjänster och guidebriefar. Märk som principbild och inte som byggritning.
+ SVG-text och färger får anpassas till den verifierade designreferensen.
+
+
+
+
+DRÄNERING HELSINGBORG / 03 DESIGN OCH BILDER                                                                  07
+ EGEN SVG / FUKT
+
+
+
+ Markfukt eller kondens?
+
+
+
+
+ Alt-text: Två principskisser som visar fukt från mark genom en mur och kondens när fuktig luft möter en kall
+ yta.
+ Fil: assets/illustrations/fukt.svg
+ Användning: Ordbok, relevanta tjänster och guidebriefar. Märk som principbild och inte som byggritning.
+ SVG-text och färger får anpassas till den verifierade designreferensen.
+
+
+
+
+DRÄNERING HELSINGBORG / 03 DESIGN OCH BILDER                                                                08
+ EGEN SVG / SKIVOR
+
+
+
+ Olika principer för fuktskydd
+
+
+
+
+ Alt-text: Principiell jämförelse mellan dränerande isolerskiva och ett system med profilerad matta och
+ separat isolering. Ej produkt- eller monteringsritning.
+ Fil: assets/illustrations/skivor.svg
+ Användning: Ordbok, relevanta tjänster och guidebriefar. Märk som principbild och inte som byggritning.
+ SVG-text och färger får anpassas till den verifierade designreferensen.
+
+
+
+
+DRÄNERING HELSINGBORG / 03 DESIGN OCH BILDER                                                               09
+ EGEN SVG / LAGER
+
+
+
+ Marklager och separering
+
+
+
+
+ Alt-text: Principsnitt med ytskikt, avjämning, krossmaterial, eventuell geotextil och befintlig jord.
+ Lagerföljden anpassas till anläggningen.
+ Fil: assets/illustrations/lager.svg
+ Användning: Ordbok, relevanta tjänster och guidebriefar. Märk som principbild och inte som byggritning.
+ SVG-text och färger får anpassas till den verifierade designreferensen.
+
+
+
+
+DRÄNERING HELSINGBORG / 03 DESIGN OCH BILDER                                                               10
+ EGEN SVG / PLATTA
+
+
+
+ Platta på mark
+
+
+
+
+ Alt-text: Schematisk platta med betong, isolering, kapillärbrytande lager och underlag. Dimensionering och
+ placering bestäms för byggnaden.
+ Fil: assets/illustrations/platta.svg
+ Användning: Ordbok, relevanta tjänster och guidebriefar. Märk som principbild och inte som byggritning.
+ SVG-text och färger får anpassas till den verifierade designreferensen.
+
+
+
+
+DRÄNERING HELSINGBORG / 03 DESIGN OCH BILDER                                                                  11
+ EGEN SVG / TOMTLUTNING
+
+
+
+ Marklutning och vattenvägar
+
+
+
+
+ Alt-text: Hus med mark som lutar bort från grunden mot en planerad vattenväg och lågpunkt. Vattnet får
+ inte orsaka skada på andra fastigheter.
+ Fil: assets/illustrations/tomtlutning.svg
+ Användning: Ordbok, relevanta tjänster och guidebriefar. Märk som principbild och inte som byggritning.
+ SVG-text och färger får anpassas till den verifierade designreferensen.
+
+
+
+
+DRÄNERING HELSINGBORG / 03 DESIGN OCH BILDER                                                               12
+ EGEN SVG / MAGASIN
+
+
+
+ Stenkista eller dagvattenkassetter
+
+
+
+
+ Alt-text: Två principiella magasin med olika fyllning. Infiltration är en möjlig funktion endast där platsen är
+ lämplig.
+ Fil: assets/illustrations/magasin.svg
+ Användning: Ordbok, relevanta tjänster och guidebriefar. Märk som principbild och inte som byggritning.
+ SVG-text och färger får anpassas till den verifierade designreferensen.
+
+
+
+
+DRÄNERING HELSINGBORG / 03 DESIGN OCH BILDER                                                                       13
+ EGEN SVG / SKYFALL
+
+
+
+ Skyfall och lågpunkter
+
+
+
+
+ Alt-text: Schematisk tomt med vatten som rinner mot en lågpunkt och en barriär som kan skydda entré om
+ den projekteras rätt.
+ Fil: assets/illustrations/skyfall.svg
+ Användning: Ordbok, relevanta tjänster och guidebriefar. Märk som principbild och inte som byggritning.
+ SVG-text och färger får anpassas till den verifierade designreferensen.
+
+
+
+
+DRÄNERING HELSINGBORG / 03 DESIGN OCH BILDER                                                               14
+ EGEN SVG / SCHAKT
+
+
+
+ Säkert planerat schakt
+
+
+
+
+ Alt-text: Principbild av en utgrävning med slänt, markerad arbetszon och maskin utanför schaktet. Ingen
+ dimensionerings- eller säkerhetsanvisning.
+ Fil: assets/illustrations/schakt.svg
+ Användning: Ordbok, relevanta tjänster och guidebriefar. Märk som principbild och inte som byggritning.
+ SVG-text och färger får anpassas till den verifierade designreferensen.
+
+
+
+
+DRÄNERING HELSINGBORG / 03 DESIGN OCH BILDER                                                               15
+ EGEN SVG / MARKSTEN
+
+
+
+ Underbyggnad för marksten
+
+
+
+
+ Alt-text: Marksten med fog, kantstöd, sättlager, bärande lager och befintlig undergrund. Tjocklekar styrs av
+ jord och belastning.
+ Fil: assets/illustrations/marksten.svg
+ Användning: Ordbok, relevanta tjänster och guidebriefar. Märk som principbild och inte som byggritning.
+ SVG-text och färger får anpassas till den verifierade designreferensen.
+
+
+
+
+DRÄNERING HELSINGBORG / 03 DESIGN OCH BILDER                                                                    16
+ EGEN SVG / STODMUR
+
+
+
+ Stödmur och vatten bakom muren
+
+
+
+
+ Alt-text: Principbild av stödmur med jordtryck, grund, dränerande lager och avledning. Konstruktören
+ bedömer stabilitet och dimensioner.
+ Fil: assets/illustrations/stodmur.svg
+ Användning: Ordbok, relevanta tjänster och guidebriefar. Märk som principbild och inte som byggritning.
+ SVG-text och färger får anpassas till den verifierade designreferensen.
+
+
+
+
+DRÄNERING HELSINGBORG / 03 DESIGN OCH BILDER                                                               17
+ EGEN SVG / PROCESS
+
+
+
+ Dränering från start till mål
+
+
+
+
+ Alt-text: Sex steg: hembesök, planering, schakt, installation, kontroll och återställning.
+ Fil: assets/illustrations/process.svg
+ Användning: Ordbok, relevanta tjänster och guidebriefar. Märk som principbild och inte som byggritning.
+ SVG-text och färger får anpassas till den verifierade designreferensen.
+
+
+
+
+DRÄNERING HELSINGBORG / 03 DESIGN OCH BILDER                                                               18
+ EGEN SVG / CASE-1
+
+
+
+ Källarvägg och ny dränering
+
+
+
+
+ Alt-text: Fiktivt före- och efterexempel i två principskisser, inte fotografi av ett utfört projekt.
+ Fil: assets/illustrations/case-1.svg
+ Användning: Ordbok, relevanta tjänster och guidebriefar. Märk som principbild och inte som byggritning.
+ SVG-text och färger får anpassas till den verifierade designreferensen.
+
+  FIKTIVT EXEMPEL
+
+  Denna före/efter-illustration visar en tänkbar situation, inte en fotograferad kund eller utförd
+  entreprenad. Använd endast tillsammans med tydlig märkning på själva kortet och intill kalkylen. Inga
+  påhittade kundnamn, citat, stjärnbetyg eller adresser.
+
+
+
+
+DRÄNERING HELSINGBORG / 03 DESIGN OCH BILDER                                                               19
+ EGEN SVG / CASE-2
+
+
+
+ Vatten på tomten
+
+
+
+
+ Alt-text: Fiktivt före- och efterexempel i två principskisser, inte fotografi av ett utfört projekt.
+ Fil: assets/illustrations/case-2.svg
+ Användning: Ordbok, relevanta tjänster och guidebriefar. Märk som principbild och inte som byggritning.
+ SVG-text och färger får anpassas till den verifierade designreferensen.
+
+  FIKTIVT EXEMPEL
+
+  Denna före/efter-illustration visar en tänkbar situation, inte en fotograferad kund eller utförd
+  entreprenad. Använd endast tillsammans med tydlig märkning på själva kortet och intill kalkylen. Inga
+  påhittade kundnamn, citat, stjärnbetyg eller adresser.
+
+
+
+
+DRÄNERING HELSINGBORG / 03 DESIGN OCH BILDER                                                               20
+ EGEN SVG / CASE-3
+
+
+
+ Garageinfart och dagvatten
+
+
+
+
+ Alt-text: Fiktivt före- och efterexempel i två principskisser, inte fotografi av ett utfört projekt.
+ Fil: assets/illustrations/case-3.svg
+ Användning: Ordbok, relevanta tjänster och guidebriefar. Märk som principbild och inte som byggritning.
+ SVG-text och färger får anpassas till den verifierade designreferensen.
+
+  FIKTIVT EXEMPEL
+
+  Denna före/efter-illustration visar en tänkbar situation, inte en fotograferad kund eller utförd
+  entreprenad. Använd endast tillsammans med tydlig märkning på själva kortet och intill kalkylen. Inga
+  påhittade kundnamn, citat, stjärnbetyg eller adresser.
+
+
+
+
+DRÄNERING HELSINGBORG / 03 DESIGN OCH BILDER                                                               21
+ DRÄNERING HELSINGBORG
+
+
+
+ Exempelcase och riktig referensmall
+ Illustrativt exempel A: källarvägg
+ Husägaren beskriver fuktfläckar efter regn. I detta hypotetiska scenario undersöks grundmuren, gamla rör
+ ersätts, utvändigt fuktskydd anpassas och mark återställs. Efterbilden visar lösningens princip, inte uppmätt
+ torrhet.
+ Kalkyl (inte verkligt pris): 200 000 kr före ev. ROT; 171 500 kr i illustrativ kalkyl om 28 500 kr avdrag är
+ berättigat.
+ Före/efter: case-1.svg. Länk till relevant tjänst och Boka hembesök.
+
+ Illustrativt exempel B: vatten på tomten
+ Vatten samlas vid en lågpunkt. En möjlig åtgärd är höjdsättning och projekterad avledning, efter kontroll av
+ jord och utlopp.
+ Kalkyl (inte verkligt pris): 90 000 kr i konstruerat exempel, ROT ej antaget.
+ Före/efter: case-2.svg. Länk till relevant tjänst och Boka hembesök.
+
+ Illustrativt exempel C: garageinfart
+ Regn rinner mot garage. En möjlig lösning är ny vattenväg, ränna och kontrollerad avledning med eventuell
+ pumpning vid behov.
+ Kalkyl (inte verkligt pris): 70 000 kr i konstruerat exempel, ROT ej antaget.
+ Före/efter: case-3.svg. Länk till relevant tjänst och Boka hembesök.
+
+ Verkliga projekt: datamall
+ projectId, verifierad ort, godkänd publicering, fastighetstyp, problembeskrivning, undersökning, utförda
+ moment, material, tider, före/under/efter med bildrättigheter, kostnad (med moms, ROT separerat), faktisk
+ avvikelse och verifierat resultat. Kundcitat endast med samtycke. Ingen review- eller AggregateRating-data
+ på fiktiva case.
+
+
+
+
+DRÄNERING HELSINGBORG / 03 DESIGN OCH BILDER                                                                     22
+ FAKTA OCH VERIFIERING
+
+
+
+ Källregister
+ Källor kontrollerade eller identifierade 4 december 2026. Länkarna används som redaktionella startpunkter.
+ Hämta senaste uppgifter före publicering, ange granskare, datum och exakt källa vid tekniska, lokala,
+ juridiska eller ekonomiska påståenden. Källor märkta kontrollera är vägledande ingångar, inte verifiering av
+ en specifik regel.
+ UNS • Unsplash: License
+ https://unsplash.com/license
+ PEX • Pexels: License
+ https://www.pexels.com/license/
+ BOV • Boverket: Fuktrisker med källare
+ https://www.boverket.se/sv/byggande/forebygg-fel-brister-skador/risker-byggande/risker-fuktskador/fuktrisker-for-grund/fuktriske
+ r-med-kallare/
+ PORD • Pordrän: Källare, monteringsanvisning
+ https://www.pordran.se/anvisningar-och-fakta/kallare/
+ ISOD • Isodrän: Arbetsinstruktion källare
+ https://www.isodran.se/arbetsinstruktioner/kallarvagg
+ NSVAP • NSVA: Förebygg översvämningar
+ https://nsva.se/mitt-vatten/oversvamning/sa-forebygger-du-oversvamningar/
+ SGU • SGU: Kartvisare jordarter
+ https://www.sgu.se/produkter-och-tjanster/kartor/kartvisaren/jordkartvisare/
+ KOV • Konsumentverket: Anlita hantverkare
+ https://www.konsumentverket.se/varor-och-tjanster/anlita-hantverkare/
+
+
+
+
+DRÄNERING HELSINGBORG / 03 DESIGN OCH BILDER                                                                                    23
+

@@ -1,0 +1,43 @@
+---
+import { getCollection } from "astro:content";
+import Base from "../layouts/Base.astro";
+import CTA from "../components/CTA.astro";
+import Illustration from "../components/Illustration.astro";
+import { isLive } from "../lib/site";
+import examples from "../data/examples.json";
+const services = (await getCollection("services")).filter((s) => isLive(s.data.status) && s.data.core);
+const guides = (await getCollection("guides")).filter((g) => isLive(g.data.status) && g.data.category === "Problem");
+const faq = [
+ ["Vad är skillnaden mellan fuktskydd och dränering?", "Dränering avleder vatten. Fuktskydd begränsar fuktbelastningen på konstruktionen. Båda behöver fungera tillsammans."],
+ ["Vad betyder vit beläggning på en källarvägg?", "Salt kan kristallisera när vatten transporteras genom materialet. Det visar inte ensamt var fukten kommer från."],
+ ["Behöver jag ny dränering om golvet är fuktigt?", "Inte nödvändigtvis. Fukt från under plattan, installationer och kondens behöver undersökas."],
+ ["Går det att dränera på vintern?", "Det beror på väder, tjäle, säkra arbetsförhållanden och systemets anvisningar."],
+ ["Kan jag göra det själv?", "Schakt nära grund kan orsaka ras, skador och ledningsavbrott. Låt sakkunnig bedöma och planera arbetet."],
+ ["Hur ofta ska dränering bytas?", "Funktion och skick är avgörande. Ålder kan vara en anledning till undersökning, inte ett automatiskt bytesintervall."],
+];
+const ex = examples[0];
+---
+<Base title="Dränering Helsingborg – dränering av hus och tomt | Boka hembesök" description="Dränering i Helsingborg: förstå fuktproblemet, jämför lösningar och boka hembesök. Tydlig prisstruktur, ROT när villkoren uppfylls och skriftliga garantivillkor." status="approved"
+ schema={[{ "@context": "https://schema.org", "@type": "WebSite", name: "Dränering Helsingborg", url: Astro.site!.origin + "/", inLanguage: "sv-SE" }]}>
+<div class="wrap hero"><div><h1>Dränering i Helsingborg</h1>
+<p style="font-size:19px">Vi hjälper dig att förstå fuktproblemen och planera rätt dräneringslösning för ditt hus. Tydlig prisbild, garanti enligt villkor och hjälp hela vägen från hembesök till återställning och ROT.</p>
+<p><CTA service="dranering" /> <a class="btn sec" href="/pris/">Pris och ROT</a></p>
+<p class="meta">Förfrågan är inte en bindande tidsbokning. Tid avtalas separat.</p></div><Illustration id="grundsektion" eager caption={false} /></div>
+<section class="band info"><div class="wrap"><h2 style="margin-top:0">Känner du igen något av detta?</h2>
+<p>Unken lukt, färg som släpper, fuktiga källarväggar, saltutfällningar eller vatten efter regn? Det kan bero på dränering, dagvatten, kondens eller andra fuktkällor.</p>
+<div class="grid">{guides.map((g) => <div class="card"><a class="stretch" href={`/guider/${g.data.slug}/`}><h3>{g.data.title}</h3><p>{g.data.intent}</p></a></div>)}</div></div></section>
+<section class="band"><div class="wrap"><h2 style="margin-top:0">Så fungerar en dränering</h2>
+<p>En dränering leder bort vatten från marken längs grundmuren till ett projekterat utlopp, så att väggen belastas mindre av vatten. Utvändigt fuktskydd, dränerande material och ett perforerat rör arbetar ihop. Läs mer om <a href="/tjanster/dranering/">metod och kontroll vid dränering av husgrund</a>.</p><Illustration id="process" /></div></section>
+<section class="band info"><div class="wrap"><h2 style="margin-top:0">Vad kostar dränering i Helsingborg?</h2>
+<p>Djup, omkrets, jord, åtkomst, material, massor och återställning avgör. Vi skiljer på arbete, maskin, material, transport och återställning, och på vad som kan vara berättigat till ROT. Individuell offert lämnas efter hembesök.</p>
+<p><a class="btn sec" href="/pris/">Så räknas priset</a> <a href="/exempel/">Se fiktivt räkneexempel</a></p>
+<div class="note warn"><span class="badge">FIKTIVT EXEMPEL</span> <a href="/exempel/">Räkneexemplet</a> är en konstruerad kalkyl, inte ett utfört arbete och inte ett marknadspris ({ex.label}).</div></div></section>
+<section class="band"><div class="wrap"><h2 style="margin-top:0">Dränering, dagvatten och markarbeten</h2>
+<div class="grid">{services.map((s) => <div class="card"><a class="stretch" href={`/tjanster/${s.data.slug}/`}><h3>{s.data.title}</h3><p>{s.data.intro}</p></a></div>)}</div></div></section>
+<section class="band info"><div class="wrap"><h2 style="margin-top:0">Vatten och markförhållanden i Helsingborg</h2>
+<p>Marken varierar från fastighet till fastighet. Helsingborgs stad har en digital modell för översvämningsrisk och SGU har kartor över jordarter och grundvatten. Kartorna är underlag, inte en diagnos för din tomt. Läs <a href="/guider/markforhallanden-helsingborg/">markförhållanden i Helsingborg</a> och <a href="/omraden/">se orter</a>.</p></div></section>
+<section class="band"><div class="wrap"><h2 style="margin-top:0">Referenser och exempel</h2>
+<p>Verifierade referensprojekt visas på <a href="/referenser/">referenser</a> först när vi har dokumentation och kundens godkännande. Illustrativa exempel märks alltid som fiktiva.</p></div></section>
+<section class="band info"><div class="wrap"><h2 style="margin-top:0">Vanliga frågor om dränering</h2>{faq.map(([q, a]) => <details><summary><strong>{q}</strong></summary><p>{a}</p></details>)}</div></section>
+<section class="band"><div class="wrap"><h2 style="margin-top:0">Boka hembesök</h2><p>Vid hembesöket går vi igenom husets förutsättningar och vilken omfattning som är lämplig. Du får svar från oss om tid; en förfrågan är inte en bekräftad bokning.</p><CTA /></div></section>
+</Base>

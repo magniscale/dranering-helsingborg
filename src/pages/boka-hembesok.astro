@@ -1,0 +1,27 @@
+---
+import Base from "../layouts/Base.astro"; import { company } from "../lib/site"; import services from "../data/services.json";
+const core = services.filter((s: any) => ["dranering","kallardranering","fuktskydd","tomtdranering","dagvatten","stenkista","oversvamningsskydd","va-arbeten","markarbeten","husgrunder"].includes(s.slug));
+const siteKey = import.meta.env.PUBLIC_TURNSTILE_SITE_KEY ?? "1x00000000000000000000AA"; // Cloudflares publika testnyckel
+---
+<Base title="Boka hembesök – dränering i Helsingborg" description="Skicka en förfrågan om hembesök för dränering, fukt eller dagvatten i Helsingborg. Förfrågan är inte en bindande tidsbokning." status="approved" noindex crumbs={[{name:"Start",href:"/"},{name:"Boka hembesök"}]}>
+<div class="wrap"><article class="prose"><h1>Boka hembesök</h1>
+<p class="answer">Skicka en förfrågan så kontaktar vi dig för att avtala tid. Förfrågan är inte en bindande tidsbokning; en tid gäller först när vi bekräftat den.</p>
+<form id="lead" method="post" action="/api/lead" novalidate>
+<label for="service">Tjänst</label><select id="service" name="service" required>{core.map((s: any) => <option value={s.slug}>{s.name}</option>)}</select>
+<label for="area">Ort eller postnummer</label><input id="area" name="area" autocomplete="postal-code" required>
+<label for="propertyType">Fastighetstyp</label><select id="propertyType" name="propertyType" required><option value="villa">Villa</option><option value="radhus">Radhus</option><option value="fritidshus">Fritidshus</option><option value="brf">Bostadsrättsförening</option><option value="foretag">Företag</option><option value="annat">Annat</option></select>
+<label for="description">Beskriv problemet</label><textarea id="description" name="description" required maxlength="2000"></textarea><p class="meta">Skriv inte personnummer. Ladda inte upp filer; vi ber om bilder senare vid behov.</p>
+<label for="name">Namn</label><input id="name" name="name" autocomplete="name" required>
+<label for="phone">Telefon</label><input id="phone" name="phone" type="tel" autocomplete="tel"><label for="email">E-post</label><input id="email" name="email" type="email" autocomplete="email"><p class="meta">Ange minst ett av telefon och e-post.</p>
+<label for="contactPref">Önskad kontakt</label><select id="contactPref" name="contactPref"><option value="valfritt">Valfritt</option><option value="telefon">Telefon</option><option value="epost">E-post</option></select>
+<label for="preferredTime">Önskad tid (frivilligt)</label><input id="preferredTime" name="preferredTime" maxlength="200">
+<div class="hp" aria-hidden="true"><label for="website">Lämna tomt</label><input id="website" name="website" tabindex="-1" autocomplete="off"></div>
+<p><label style="display:flex;gap:10px;font-weight:400"><input type="checkbox" name="consent" id="consent" style="width:24px;min-height:24px" required> <span>Jag har läst <a href="/integritet/">hur mina uppgifter används</a> och godkänner att ni kontaktar mig om förfrågan.</span></label></p>
+<div class="cf-turnstile" data-sitekey={siteKey}></div>
+<p id="status" role="alert" tabindex="-1"></p>
+<p><button class="btn" type="submit" id="send">Skicka förfrågan</button></p>
+{company.phone ? <p>Hellre telefon? Ring <a href={`tel:${company.phone}`}>{company.phone}</a>.</p> : <p class="meta">Telefonnummer publiceras när det är verifierat.</p>}
+</form></article></div>
+<script src="../scripts/form.ts"></script>
+<script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
+</Base>

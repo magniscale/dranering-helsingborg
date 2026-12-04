@@ -1,0 +1,29 @@
+---
+import { getCollection, render } from "astro:content";
+import Base from "../../layouts/Base.astro"; import CTA from "../../components/CTA.astro"; import Illustration from "../../components/Illustration.astro";
+import { isLive, srcMap, indexable } from "../../lib/site";
+export async function getStaticPaths() {
+  const all = await getCollection("guides"); const services = await getCollection("services");
+  return all.filter((g) => isLive(g.data.status)).map((g) => ({ params: { slug: g.data.slug }, props: { g, all, services } }));
+}
+const { g, all, services } = Astro.props; const d = g.data; const { Content, headings } = await render(g);
+const h2 = headings.filter((h: any) => h.depth === 2);
+const svc = services.filter((s: any) => d.serviceIds.includes(s.data.slug) && isLive(s.data.status));
+const rel = all.filter((x: any) => d.relatedGuides.includes(x.data.slug) && isLive(x.data.status));
+const url = `/guider/${d.slug}/`; const main = svc[0]?.data.slug ?? "dranering";
+const schema = [
+ ...(indexable(d.status) && d.publishedAt ? [{ "@context": "https://schema.org", "@type": "Article", headline: d.title, description: d.description, datePublished: d.publishedAt, author: { "@type": "Organization", name: "Dränering Helsingborg" }, mainEntityOfPage: Astro.site!.origin + url }] : []),
+ ...(d.faq.length ? [{ "@context": "https://schema.org", "@type": "FAQPage", mainEntity: d.faq.map((f: any) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })) }] : [])];
+---
+<Base title={d.seoTitle} description={d.description} status={d.status} path={url} schema={schema} glossary crumbs={[{name:"Start",href:"/"},{name:"Guider",href:"/guider/"},{name:d.title}]}>
+<div class="wrap"><article class="prose"><p class="meta"><a href="/guider/">{d.category}</a> · Redaktör: {d.author} · Fackgranskare: {d.reviewer ?? "ej granskad (utkast)"} · {d.publishedAt ? `Publicerad ${d.publishedAt}` : `Utkast ${d.draftedAt}`}</p>
+<h1>{d.title}</h1><p class="answer">{d.shortAnswer}</p>
+<nav class="toc" aria-label="Innehåll"><strong>Innehåll</strong><ul>{h2.map((h: any) => <li><a href={`#${h.slug}`}>{h.text}</a></li>)}</ul></nav>
+<Illustration id={d.image} eager />
+<Content />
+{d.checklist.length > 0 && <><h2>Checklista</h2><ul>{d.checklist.map((c: string) => <li>{c}</li>)}</ul></>}
+<div class="note"><strong>Nästa steg.</strong> Vill du ha en bedömning på plats? Beskriv vad som behöver undersökas; vi lovar ingen diagnos på distans. <CTA service={main} /></div>
+<h2>Vanliga frågor</h2>{d.faq.map((f: any) => <details><summary><strong>{f.q}</strong></summary><p>{f.a}</p></details>)}
+<h2>Relaterade tjänster och guider</h2><ul>{svc.map((s: any) => <li><a href={`/tjanster/${s.data.slug}/`}>{s.data.title}</a></li>)}{rel.map((r: any) => <li><a href={`/guider/${r.data.slug}/`}>{r.data.title}</a></li>)}</ul>
+<p class="meta">Källor: {d.sources.map((id: string, i: number) => <>{i ? ", " : ""}{srcMap.get(id) ? <a href={srcMap.get(id)!.url} rel="noopener">{srcMap.get(id)!.name}</a> : id}</>)}. Källor är startpunkter och ska kontrolleras mot aktuell version.</p></article></div>
+</Base>

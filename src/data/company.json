@@ -1,0 +1,6 @@
+{ "brand": "Dränering Helsingborg",
+  "legalName": null, "orgNumber": null, "fSkatt": null, "insurance": null,
+  "phone": null, "email": null, "address": null, "openingHours": null,
+  "visitFee": null, "warranty": null, "priceRanges": null, "reviewer": null,
+  "verifiedCoverage": [],
+  "note": "Allt null = ej bekräftat av ägaren. Produktionsbygget stoppar tills fälten är ifyllda (scripts/validate.ts --launch)." }

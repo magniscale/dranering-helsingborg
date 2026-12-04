@@ -1,0 +1,177 @@
+[
+ {
+  "name": "Popover öppnas vid hovring (mus)",
+  "pass": true,
+  "info": "term=aterstromning rubrik=\"Återströmning\" bild laddad=true"
+ },
+ {
+  "name": "Popover visar SVG-illustration",
+  "pass": true,
+  "info": ""
+ },
+ {
+  "name": "Popover stängs när musen lämnar",
+  "pass": true,
+  "info": ""
+ },
+ {
+  "name": "Popover öppnas med Enter och fokus flyttas in",
+  "pass": true,
+  "info": ""
+ },
+ {
+  "name": "Escape stänger och återställer fokus till termen",
+  "pass": true,
+  "info": ""
+ },
+ {
+  "name": "Inga JS-fel på guidesidan (desktop)",
+  "pass": true,
+  "info": ""
+ },
+ {
+  "name": "Popover öppnas vid tryck (touch) utan att navigera",
+  "pass": true,
+  "info": "panel x=8 w=304"
+ },
+ {
+  "name": "Popover ryms inom 320 px",
+  "pass": true,
+  "info": "högerkant=312"
+ },
+ {
+  "name": "Stängknappen fungerar vid tryck",
+  "pass": true,
+  "info": ""
+ },
+ {
+  "name": "Tryck utanför stänger popover",
+  "pass": true,
+  "info": ""
+ },
+ {
+  "name": "320 px utan horisontell scroll: /",
+  "pass": true,
+  "info": "scrollWidth=320  (små tryckytor utanför löptext: 1)"
+ },
+ {
+  "name": "320 px utan horisontell scroll: /tjanster/dranering/",
+  "pass": true,
+  "info": "scrollWidth=320 "
+ },
+ {
+  "name": "320 px utan horisontell scroll: /guider/backventil-aterstromning/",
+  "pass": true,
+  "info": "scrollWidth=320 "
+ },
+ {
+  "name": "320 px utan horisontell scroll: /ordbok/",
+  "pass": true,
+  "info": "scrollWidth=320  (små tryckytor utanför löptext: 235)"
+ },
+ {
+  "name": "320 px utan horisontell scroll: /boka-hembesok/",
+  "pass": true,
+  "info": "scrollWidth=320 "
+ },
+ {
+  "name": "320 px utan horisontell scroll: /omraden/ramlosa/",
+  "pass": true,
+  "info": "scrollWidth=320 "
+ },
+ {
+  "name": "320 px utan horisontell scroll: /guider/",
+  "pass": true,
+  "info": "scrollWidth=320 "
+ },
+ {
+  "name": "Ordboken serverrenderar 235 begrepp",
+  "pass": true,
+  "info": "235"
+ },
+ {
+  "name": "Sök \"dranror\"",
+  "pass": true,
+  "info": "1 begrepp, första: Dräneringsrör"
+ },
+ {
+  "name": "Sök \"markduk\"",
+  "pass": true,
+  "info": "1 begrepp, första: Geotextil"
+ },
+ {
+  "name": "Sök \"RF\"",
+  "pass": true,
+  "info": "5 begrepp, första: Relativ luftfuktighet"
+ },
+ {
+  "name": "Sök \"salpeter\"",
+  "pass": true,
+  "info": "1 begrepp, första: Saltutfällning"
+ },
+ {
+  "name": "Sök \"ROT\"",
+  "pass": true,
+  "info": "3 begrepp, första: ROT-avdrag"
+ },
+ {
+  "name": "Nollresultat visar meddelande",
+  "pass": true,
+  "info": ""
+ },
+ {
+  "name": "Tom sökning återställer A–Ö",
+  "pass": true,
+  "info": "25 bokstavssektioner"
+ },
+ {
+  "name": "Kategorifilter",
+  "pass": true,
+  "info": "37 begrepp"
+ },
+ {
+  "name": "Inga JS-fel i ordboken",
+  "pass": true,
+  "info": ""
+ },
+ {
+  "name": "Ordbok fungerar utan JS (alla poster i HTML)",
+  "pass": true,
+  "info": ""
+ },
+ {
+  "name": "Termlänk utan JS leder till ordbokens ankare",
+  "pass": true,
+  "info": "/ordbok/#aterstromning"
+ },
+ {
+  "name": "Förifyllning via URL (allowlist)",
+  "pass": true,
+  "info": ""
+ },
+ {
+  "name": "Ogiltiga URL-parametrar ignoreras",
+  "pass": true,
+  "info": ""
+ },
+ {
+  "name": "HTML-validering stoppar tomt formulär",
+  "pass": true,
+  "info": ""
+ },
+ {
+  "name": "Turnstile-widgeten laddas och ger token (testnyckel)",
+  "pass": true,
+  "info": "XXXX.DUMMY.T…"
+ },
+ {
+  "name": "Formulär skickas och leder till /tack/",
+  "pass": true,
+  "info": "status=201 url=/tack/ msg="
+ },
+ {
+  "name": "Inga JS-fel på bokningssidan",
+  "pass": true,
+  "info": ""
+ }
+]

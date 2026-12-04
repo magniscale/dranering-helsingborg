@@ -1,0 +1,4974 @@
+[
+  {
+    "id": "dranering",
+    "term": "Dränering",
+    "definition": "System som leder bort vatten från marken runt en byggnad eller en yta.",
+    "aliases": [
+      "dränera",
+      "omdränering"
+    ],
+    "category": "Dränering och grund",
+    "image": "grundsektion",
+    "services": [
+      "dranering",
+      "kallardranering"
+    ],
+    "sources": [
+      "BOV",
+      "PORD",
+      "ISOD"
+    ],
+    "reviewStatus": "draft",
+    "reviewedAt": null,
+    "reviewer": null
+  },
+  {
+    "id": "draneringssystem",
+    "term": "Dräneringssystem",
+    "definition": "Samverkande rör, material och utlopp som avleder vatten från marken.",
+    "aliases": [],
+    "category": "Dränering och grund",
+    "image": "grundsektion",
+    "services": [
+      "dranering",
+      "kallardranering"
+    ],
+    "sources": [
+      "BOV",
+      "PORD",
+      "ISOD"
+    ],
+    "reviewStatus": "draft",
+    "reviewedAt": null,
+    "reviewer": null
+  },
+  {
+    "id": "draneringsledning",
+    "term": "Dräneringsledning",
+    "definition": "Ledning som samlar upp och transporterar dräneringsvatten.",
+    "aliases": [
+      "dräneringsrör"
+    ],
+    "category": "Dränering och grund",
+    "image": "grundsektion",
+    "services": [
+      "dranering",
+      "kallardranering"
+    ],
+    "sources": [
+      "BOV",
+      "PORD",
+      "ISOD"
+    ],
+    "reviewStatus": "draft",
+    "reviewedAt": null,
+    "reviewer": null
+  },
+  {
+    "id": "draneringsror",
+    "term": "Dräneringsrör",
+    "definition": "Rör med öppningar avsedda att ta emot vatten från omgivande dräneringsmaterial.",
+    "aliases": [
+      "dränrör"
+    ],
+    "category": "Dränering och grund",
+    "image": "grundsektion",
+    "services": [
+      "dranering",
+      "kallardranering"
+    ],
+    "sources": [
+      "BOV",
+      "PORD",
+      "ISOD"
+    ],
+    "reviewStatus": "draft",
+    "reviewedAt": null,
+    "reviewer": null
+  },
+  {
+    "id": "draneringsvatten",
+    "term": "Dräneringsvatten",
+    "definition": "Vatten som avleds från mark kring en konstruktion.",
+    "aliases": [],
+    "category": "Dränering och grund",
+    "image": "grundsektion",
+    "services": [
+      "dranering",
+      "kallardranering"
+    ],
+    "sources": [
+      "BOV",
+      "PORD",
+      "ISOD"
+    ],
+    "reviewStatus": "draft",
+    "reviewedAt": null,
+    "reviewer": null
+  },
+  {
+    "id": "draneringsniva",
+    "term": "Dräneringsnivå",
+    "definition": "Nivån där systemet är avsett att avleda vatten, vald efter grundens konstruktion.",
+    "aliases": [],
+    "category": "Dränering och grund",
+    "image": "grundsektion",
+    "services": [
+      "dranering",
+      "kallardranering"
+    ],
+    "sources": [
+      "BOV",
+      "PORD",
+      "ISOD"
+    ],
+    "reviewStatus": "draft",
+    "reviewedAt": null,
+    "reviewer": null
+  },
+  {
+    "id": "draneringsskikt",
+    "term": "Dräneringsskikt",
+    "definition": "Genomsläppligt material som ger vatten en väg mot dräneringsledningen.",
+    "aliases": [],
+    "category": "Dränering och grund",
+    "image": "grundsektion",
+    "services": [
+      "dranering",
+      "kallardranering"
+    ],
+    "sources": [
+      "BOV",
+      "PORD",
+      "ISOD"
+    ],
+    "reviewStatus": "draft",
+    "reviewedAt": null,
+    "reviewer": null
+  },
+  {
+    "id": "grundmur",
+    "term": "Grundmur",
+    "definition": "Vägg i grundkonstruktionen som för ner laster och ofta står mot mark.",
+    "aliases": [
+      "källarmur"
+    ],
+    "category": "Dränering och grund",
+    "image": "grundsektion",
+    "services": [
+      "dranering",
+      "kallardranering"
+    ],
+    "sources": [
+      "BOV",
+      "PORD",
+      "ISOD"
+    ],
+    "reviewStatus": "draft",
+    "reviewedAt": null,
+    "reviewer": null
+  },
+  {
+    "id": "grundsula",
+    "term": "Grundsula",
+    "definition": "Breddad bärande del under en mur som fördelar lasten mot marken.",
+    "aliases": [
+      "sula"
+    ],
+    "category": "Dränering och grund",
+    "image": "grundsektion",
+    "services": [
+      "dranering",
+      "kallardranering"
+    ],
+    "sources": [
+      "BOV",
+      "PORD",
+      "ISOD"
+    ],
+    "reviewStatus": "draft",
+    "reviewedAt": null,
+    "reviewer": null
+  },
+  {
+    "id": "kallarvagg",
+    "term": "Källarvägg",
+    "definition": "Vägg i ett källarutrymme, ofta delvis eller helt under markytan.",
+    "aliases": [],
+    "category": "Dränering och grund",
+    "image": "grundsektion",
+    "services": [
+      "dranering",
+      "kallardranering"
+    ],
+    "sources": [
+      "BOV",
+      "PORD",
+      "ISOD"
+    ],
+    "reviewStatus": "draft",
+    "reviewedAt": null,
+    "reviewer": null
+  },
+  {
+    "id": "sockel",
+    "term": "Sockel",
+    "definition": "Den synliga nedersta delen av byggnadens yttervägg eller grund.",
+    "aliases": [],
+    "category": "Dränering och grund",
+    "image": "grundsektion",
+    "services": [
+      "dranering",
+      "kallardranering"
+    ],
+    "sources": [
+      "BOV",
+      "PORD",
+      "ISOD"
+    ],
+    "reviewStatus": "draft",
+    "reviewedAt": null,
+    "reviewer": null
+  },
+  {
+    "id": "kallare",
+    "term": "Källare",
+    "definition": "Våningsplan helt eller delvis under omgivande marknivå.",
+    "aliases": [],
+    "category": "Dränering och grund",
+    "image": "grundsektion",
+    "services": [
+      "dranering",
+      "kallardranering"
+    ],
+    "sources": [
+      "BOV",
+      "PORD",
+      "ISOD"
+    ],
+    "reviewStatus": "draft",
+    "reviewedAt": null,
+    "reviewer": null
+  },
+  {
+    "id": "krypgrund",
+    "term": "Krypgrund",
+    "definition": "Grund med ett luftutrymme mellan mark och bjälklag.",
+    "aliases": [],
+    "category": "Dränering och grund",
+    "image": "grundsektion",
+    "services": [
+      "dranering",
+      "kallardranering"
+    ],
+    "sources": [
+      "BOV",
+      "PORD",
+      "ISOD"
+    ],
+    "reviewStatus": "draft",
+    "reviewedAt": null,
+    "reviewer": null
+  },
+  {
+    "id": "platta-pa-mark",
+    "term": "Platta på mark",
+    "definition": "Betongplatta som bärs av ett förberett underlag på marken.",
+    "aliases": [],
+    "category": "Dränering och grund",
+    "image": "platta",
+    "services": [
+      "dranering",
+      "kallardranering"
+    ],
+    "sources": [
+      "BOV",
+      "PORD",
+      "ISOD"
+    ],
+    "reviewStatus": "draft",
+    "reviewedAt": null,
+    "reviewer": null
+  },
+  {
+    "id": "kantbalk",
+    "term": "Kantbalk",
+    "definition": "Förstärkt kant på en platta som kan bära väggarnas laster.",
+    "aliases": [],
+    "category": "Dränering och grund",
+    "image": "platta",
+    "services": [
+      "dranering",
+      "kallardranering"
+    ],
+    "sources": [
+      "BOV",
+      "PORD",
+      "ISOD"
+    ],
+    "reviewStatus": "draft",
+    "reviewedAt": null,
+    "reviewer": null
+  },
+  {
+    "id": "betongplatta",
+    "term": "Betongplatta",
+    "definition": "Horisontell konstruktion av betong, exempelvis ett grundgolv.",
+    "aliases": [],
+    "category": "Dränering och grund",
+    "image": "platta",
+    "services": [
+      "dranering",
+      "kallardranering"
+    ],
+    "sources": [
+      "BOV",
+      "PORD",
+      "ISOD"
+    ],
+    "reviewStatus": "draft",
+    "reviewedAt": null,
+    "reviewer": null
+  },
+  {
+    "id": "bjalklag",
+    "term": "Bjälklag",
+    "definition": "Bärande konstruktion mellan våningar eller mellan grund och bostad.",
+    "aliases": [],
+    "category": "Dränering och grund",
+    "image": "platta",
+    "services": [
+      "dranering",
+      "kallardranering"
+    ],
+    "sources": [
+      "BOV",
+      "PORD",
+      "ISOD"
+    ],
+    "reviewStatus": "draft",
+    "reviewedAt": null,
+    "reviewer": null
+  },
+  {
+    "id": "kallartrappa",
+    "term": "Källartrappa",
+    "definition": "Trappa till källaringång som kan samla regnvatten om avledningen brister.",
+    "aliases": [],
+    "category": "Dränering och grund",
+    "image": "grundsektion",
+    "services": [
+      "dranering",
+      "kallardranering"
+    ],
+    "sources": [
+      "BOV",
+      "PORD",
+      "ISOD"
+    ],
+    "reviewStatus": "draft",
+    "reviewedAt": null,
+    "reviewer": null
+  },
+  {
+    "id": "grundlaggning",
+    "term": "Grundläggning",
+    "definition": "Arbetet och konstruktionen som överför byggnadens last till mark eller berg.",
+    "aliases": [],
+    "category": "Dränering och grund",
+    "image": "platta",
+    "services": [
+      "dranering",
+      "kallardranering"
+    ],
+    "sources": [
+      "BOV",
+      "PORD",
+      "ISOD"
+    ],
+    "reviewStatus": "draft",
+    "reviewedAt": null,
+    "reviewer": null
+  },
+  {
+    "id": "kapillarbrytande-lager",
+    "term": "Kapillärbrytande lager",
+    "definition": "Materiallager som begränsar uppsugning av vatten genom små porer.",
+    "aliases": [],
+    "category": "Dränering och grund",
+    "image": "platta",
+    "services": [
+      "dranering",
+      "kallardranering"
+    ],
+    "sources": [
+      "BOV",
+      "PORD",
+      "ISOD"
+    ],
+    "reviewStatus": "draft",
+    "reviewedAt": null,
+    "reviewer": null
+  },
+  {
+    "id": "tacklist",
+    "term": "Täcklist",
+    "definition": "Systemkomponent vid överkant som avslutar och skyddar monterade skivor.",
+    "aliases": [],
+    "category": "Dränering och grund",
+    "image": "grundsektion",
+    "services": [
+      "dranering",
+      "kallardranering"
+    ],
+    "sources": [
+      "BOV",
+      "PORD",
+      "ISOD"
+    ],
+    "reviewStatus": "draft",
+    "reviewedAt": null,
+    "reviewer": null
+  },
+  {
+    "id": "anslutningsdetalj",
+    "term": "Anslutningsdetalj",
+    "definition": "Utformning där olika material eller konstruktionsdelar möts.",
+    "aliases": [],
+    "category": "Dränering och grund",
+    "image": "grundsektion",
+    "services": [
+      "dranering",
+      "kallardranering"
+    ],
+    "sources": [
+      "BOV",
+      "PORD",
+      "ISOD"
+    ],
+    "reviewStatus": "draft",
+    "reviewedAt": null,
+    "reviewer": null
+  },
+  {
+    "id": "genomforing",
+    "term": "Genomföring",
+    "definition": "Öppning i grund eller vägg där exempelvis rör passerar.",
+    "aliases": [],
+    "category": "Dränering och grund",
+    "image": "grundsektion",
+    "services": [
+      "dranering",
+      "kallardranering"
+    ],
+    "sources": [
+      "BOV",
+      "PORD",
+      "ISOD"
+    ],
+    "reviewStatus": "draft",
+    "reviewedAt": null,
+    "reviewer": null
+  },
+  {
+    "id": "draneringsbrunn",
+    "term": "Dräneringsbrunn",
+    "definition": "Brunn i dräneringssystemet för uppsamling, kontroll eller avledning.",
+    "aliases": [],
+    "category": "Dränering och grund",
+    "image": "grundsektion",
+    "services": [
+      "dranering",
+      "kallardranering"
+    ],
+    "sources": [
+      "BOV",
+      "PORD",
+      "ISOD"
+    ],
+    "reviewStatus": "draft",
+    "reviewedAt": null,
+    "reviewer": null
+  },
+  {
+    "id": "spolbrunn",
+    "term": "Spolbrunn",
+    "definition": "Åtkomstpunkt där en ledning kan kontrolleras eller spolas av fackman.",
+    "aliases": [
+      "rensbrunn"
+    ],
+    "category": "Dränering och grund",
+    "image": "grundsektion",
+    "services": [
+      "dranering",
+      "kallardranering"
+    ],
+    "sources": [
+      "BOV",
+      "PORD",
+      "ISOD"
+    ],
+    "reviewStatus": "draft",
+    "reviewedAt": null,
+    "reviewer": null
+  },
+  {
+    "id": "fall",
+    "term": "Fall",
+    "definition": "Lutning som hjälper vatten att rinna mot en avsedd mottagare.",
+    "aliases": [],
+    "category": "Dränering och grund",
+    "image": "grundsektion",
+    "services": [
+      "dranering",
+      "kallardranering"
+    ],
+    "sources": [
+      "BOV",
+      "PORD",
+      "ISOD"
+    ],
+    "reviewStatus": "draft",
+    "reviewedAt": null,
+    "reviewer": null
+  },
+  {
+    "id": "sjalvfall",
+    "term": "Självfall",
+    "definition": "Avledning där vatten rinner med hjälp av tyngdkraften, utan pump.",
+    "aliases": [],
+    "category": "Dränering och grund",
+    "image": "grundsektion",
+    "services": [
+      "dranering",
+      "kallardranering"
+    ],
+    "sources": [
+      "BOV",
+      "PORD",
+      "ISOD"
+    ],
+    "reviewStatus": "draft",
+    "reviewedAt": null,
+    "reviewer": null
+  },
+  {
+    "id": "utlopp",
+    "term": "Utlopp",
+    "definition": "Punkt där vatten lämnar en ledning eller anläggning till godkänd mottagare.",
+    "aliases": [],
+    "category": "Dränering och grund",
+    "image": "grundsektion",
+    "services": [
+      "dranering",
+      "kallardranering"
+    ],
+    "sources": [
+      "BOV",
+      "PORD",
+      "ISOD"
+    ],
+    "reviewStatus": "draft",
+    "reviewedAt": null,
+    "reviewer": null
+  },
+  {
+    "id": "rorskarv",
+    "term": "Rörskarv",
+    "definition": "Förbindning mellan två rördelar.",
+    "aliases": [],
+    "category": "Dränering och grund",
+    "image": "grundsektion",
+    "services": [
+      "dranering",
+      "kallardranering"
+    ],
+    "sources": [
+      "BOV",
+      "PORD",
+      "ISOD"
+    ],
+    "reviewStatus": "draft",
+    "reviewedAt": null,
+    "reviewer": null
+  },
+  {
+    "id": "rorbadd",
+    "term": "Rörbädd",
+    "definition": "Material som stöder ett rör och skyddar det mot ojämn belastning.",
+    "aliases": [],
+    "category": "Dränering och grund",
+    "image": "grundsektion",
+    "services": [
+      "dranering",
+      "kallardranering"
+    ],
+    "sources": [
+      "BOV",
+      "PORD",
+      "ISOD"
+    ],
+    "reviewStatus": "draft",
+    "reviewedAt": null,
+    "reviewer": null
+  },
+  {
+    "id": "markfukt",
+    "term": "Markfukt",
+    "definition": "Fukt i jorden kring eller under en byggnad.",
+    "aliases": [],
+    "category": "Fukt och byggfysik",
+    "image": "fukt",
+    "services": [
+      "kallardranering",
+      "fuktskydd",
+      "dranering"
+    ],
+    "sources": [
+      "BOV"
+    ],
+    "reviewStatus": "draft",
+    "reviewedAt": null,
+    "reviewer": null
+  },
+  {
+    "id": "fuktbelastning",
+    "term": "Fuktbelastning",
+    "definition": "Mängden fukt som en konstruktion utsätts för över tid.",
+    "aliases": [],
+    "category": "Fukt och byggfysik",
+    "image": "fukt",
+    "services": [
+      "kallardranering",
+      "fuktskydd",
+      "dranering"
+    ],
+    "sources": [
+      "BOV"
+    ],
+    "reviewStatus": "draft",
+    "reviewedAt": null,
+    "reviewer": null
+  },
+  {
+    "id": "fuktskada",
+    "term": "Fuktskada",
+    "definition": "Skada på material eller byggnad som uppstått genom olämplig fuktpåverkan.",
+    "aliases": [],
+    "category": "Fukt och byggfysik",
+    "image": "fukt",
+    "services": [
+      "kallardranering",
+      "fuktskydd",
+      "dranering"
+    ],
+    "sources": [
+      "BOV"
+    ],
+    "reviewStatus": "draft",
+    "reviewedAt": null,
+    "reviewer": null
+  },
+  {
+    "id": "fuktmatning",
+    "term": "Fuktmätning",
+    "definition": "Undersökning av fukt i luft eller material med en metod som passar frågan.",
+    "aliases": [],
+    "category": "Fukt och byggfysik",
+    "image": "fukt",
+    "services": [
+      "kallardranering",
+      "fuktskydd",
+      "dranering"
+    ],
+    "sources": [
+      "BOV"
+    ],
+    "reviewStatus": "draft",
+    "reviewedAt": null,
+    "reviewer": null
+  },
+  {
+    "id": "fuktutredning",
+    "term": "Fuktutredning",
+    "definition": "Systematisk undersökning av fuktkällor, omfattning och möjliga åtgärder.",
+    "aliases": [],
+    "category": "Fukt och byggfysik",
+    "image": "fukt",
+    "services": [
+      "kallardranering",
+      "fuktskydd",
+      "dranering"
+    ],
+    "sources": [
+      "BOV"
+    ],
+    "reviewStatus": "draft",
+    "reviewedAt": null,
+    "reviewer": null
+  },
+  {
+    "id": "fuktsakkunnig",
+    "term": "Fuktsakkunnig",
+    "definition": "Person med särskild kompetens inom fukt och byggnadsfysik.",
+    "aliases": [],
+    "category": "Fukt och byggfysik",
+    "image": "fukt",
+    "services": [
+      "kallardranering",
+      "fuktskydd",
+      "dranering"
+    ],
+    "sources": [
+      "BOV"
+    ],
+    "reviewStatus": "draft",
+    "reviewedAt": null,
+    "reviewer": null
+  },
+  {
+    "id": "relativ-luftfuktighet",
+    "term": "Relativ luftfuktighet",
+    "definition": "Andel av luftens möjliga vattenånginnehåll vid en viss temperatur, i procent.",
+    "aliases": [
+      "RF",
+      "luftfuktighet"
+    ],
+    "category": "Fukt och byggfysik",
+    "image": "fukt",
+    "services": [
+      "kallardranering",
+      "fuktskydd",
+      "dranering"
+    ],
+    "sources": [
+      "BOV"
+    ],
+    "reviewStatus": "draft",
+    "reviewedAt": null,
+    "reviewer": null
+  },
+  {
+    "id": "fuktkvot",
+    "term": "Fuktkvot",
+    "definition": "Vattenmassans förhållande till ett materials torra massa.",
+    "aliases": [],
+    "category": "Fukt och byggfysik",
+    "image": "fukt",
+    "services": [
+      "kallardranering",
+      "fuktskydd",
+      "dranering"
+    ],
+    "sources": [
+      "BOV"
+    ],
+    "reviewStatus": "draft",
+    "reviewedAt": null,
+    "reviewer": null
+  },
+  {
+    "id": "anghalt",
+    "term": "Ånghalt",
+    "definition": "Mängden vattenånga per volym luft.",
+    "aliases": [],
+    "category": "Fukt och byggfysik",
+    "image": "fukt",
+    "services": [
+      "kallardranering",
+      "fuktskydd",
+      "dranering"
+    ],
+    "sources": [
+      "BOV"
+    ],
+    "reviewStatus": "draft",
+    "reviewedAt": null,
+    "reviewer": null
+  },
+  {
+    "id": "hygrometer",
+    "term": "Hygrometer",
+    "definition": "Instrument som mäter luftens fuktighet.",
+    "aliases": [],
+    "category": "Fukt och byggfysik",
+    "image": "fukt",
+    "services": [
+      "kallardranering",
+      "fuktskydd",
+      "dranering"
+    ],
+    "sources": [
+      "BOV"
+    ],
+    "reviewStatus": "draft",
+    "reviewedAt": null,
+    "reviewer": null
+  },
+  {
+    "id": "daggpunkt",
+    "term": "Daggpunkt",
+    "definition": "Temperatur där luft med ett visst vattenånginnehåll når mättnad.",
+    "aliases": [],
+    "category": "Fukt och byggfysik",
+    "image": "fukt",
+    "services": [
+      "kallardranering",
+      "fuktskydd",
+      "dranering"
+    ],
+    "sources": [
+      "BOV"
+    ],
+    "reviewStatus": "draft",
+    "reviewedAt": null,
+    "reviewer": null
+  },
+  {
+    "id": "kondens",
+    "term": "Kondens",
+    "definition": "Vattenånga som övergår till flytande vatten på tillräckligt kalla ytor.",
+    "aliases": [],
+    "category": "Fukt och byggfysik",
+    "image": "fukt",
+    "services": [
+      "kallardranering",
+      "fuktskydd",
+      "dranering"
+    ],
+    "sources": [
+      "BOV"
+    ],
+    "reviewStatus": "draft",
+    "reviewedAt": null,
+    "reviewer": null
+  },
+  {
+    "id": "kapillarsugning",
+    "term": "Kapillärsugning",
+    "definition": "Vattnets rörelse genom små porer i exempelvis jord eller murverk.",
+    "aliases": [
+      "kapillär fukttransport"
+    ],
+    "category": "Fukt och byggfysik",
+    "image": "fukt",
+    "services": [
+      "kallardranering",
+      "fuktskydd",
+      "dranering"
+    ],
+    "sources": [
+      "BOV"
+    ],
+    "reviewStatus": "draft",
+    "reviewedAt": null,
+    "reviewer": null
+  },
+  {
+    "id": "diffusion",
+    "term": "Diffusion",
+    "definition": "Transport av ämnen, exempelvis vattenånga, driven av skillnader i koncentration eller ångtryck.",
+    "aliases": [],
+    "category": "Fukt och byggfysik",
+    "image": "fukt",
+    "services": [
+      "kallardranering",
+      "fuktskydd",
+      "dranering"
+    ],
+    "sources": [
+      "BOV"
+    ],
+    "reviewStatus": "draft",
+    "reviewedAt": null,
+    "reviewer": null
+  },
+  {
+    "id": "anggenomslapplighet",
+    "term": "Ånggenomsläpplighet",
+    "definition": "Ett materials förmåga att släppa igenom vattenånga.",
+    "aliases": [],
+    "category": "Fukt och byggfysik",
+    "image": "fukt",
+    "services": [
+      "kallardranering",
+      "fuktskydd",
+      "dranering"
+    ],
+    "sources": [
+      "BOV"
+    ],
+    "reviewStatus": "draft",
+    "reviewedAt": null,
+    "reviewer": null
+  },
+  {
+    "id": "angsparr",
+    "term": "Ångspärr",
+    "definition": "Skikt med stort motstånd mot transport av vattenånga.",
+    "aliases": [],
+    "category": "Fukt och byggfysik",
+    "image": "fukt",
+    "services": [
+      "kallardranering",
+      "fuktskydd",
+      "dranering"
+    ],
+    "sources": [
+      "BOV"
+    ],
+    "reviewStatus": "draft",
+    "reviewedAt": null,
+    "reviewer": null
+  },
+  {
+    "id": "fuktsparr",
+    "term": "Fuktspärr",
+    "definition": "Skikt avsett att begränsa fukttransport, med egenskaper beroende på produkt.",
+    "aliases": [],
+    "category": "Fukt och byggfysik",
+    "image": "fukt",
+    "services": [
+      "kallardranering",
+      "fuktskydd",
+      "dranering"
+    ],
+    "sources": [
+      "BOV"
+    ],
+    "reviewStatus": "draft",
+    "reviewedAt": null,
+    "reviewer": null
+  },
+  {
+    "id": "fuktskydd",
+    "term": "Fuktskydd",
+    "definition": "Åtgärder eller material som begränsar skadlig fukt i en konstruktion.",
+    "aliases": [],
+    "category": "Fukt och byggfysik",
+    "image": "fukt",
+    "services": [
+      "kallardranering",
+      "fuktskydd",
+      "dranering"
+    ],
+    "sources": [
+      "BOV"
+    ],
+    "reviewStatus": "draft",
+    "reviewedAt": null,
+    "reviewer": null
+  },
+  {
+    "id": "mikrobiell-pavaxt",
+    "term": "Mikrobiell påväxt",
+    "definition": "Tillväxt av mikroorganismer på material under gynnsamma förhållanden.",
+    "aliases": [
+      "mögel",
+      "svartmögel"
+    ],
+    "category": "Fukt och byggfysik",
+    "image": "fukt",
+    "services": [
+      "kallardranering",
+      "fuktskydd",
+      "dranering"
+    ],
+    "sources": [
+      "BOV"
+    ],
+    "reviewStatus": "draft",
+    "reviewedAt": null,
+    "reviewer": null
+  },
+  {
+    "id": "kallarlukt",
+    "term": "Källarlukt",
+    "definition": "Unken eller jordig lukt som kan ha flera orsaker, inte bara bristande dränering.",
+    "aliases": [],
+    "category": "Fukt och byggfysik",
+    "image": "fukt",
+    "services": [
+      "kallardranering",
+      "fuktskydd",
+      "dranering"
+    ],
+    "sources": [
+      "BOV"
+    ],
+    "reviewStatus": "draft",
+    "reviewedAt": null,
+    "reviewer": null
+  },
+  {
+    "id": "saltutfallning",
+    "term": "Saltutfällning",
+    "definition": "Synliga salter som kristalliserat när fukt transporterats genom ett material och avdunstat.",
+    "aliases": [
+      "salter",
+      "salpeter"
+    ],
+    "category": "Fukt och byggfysik",
+    "image": "fukt",
+    "services": [
+      "kallardranering",
+      "fuktskydd",
+      "dranering"
+    ],
+    "sources": [
+      "BOV"
+    ],
+    "reviewStatus": "draft",
+    "reviewedAt": null,
+    "reviewer": null
+  },
+  {
+    "id": "puts",
+    "term": "Puts",
+    "definition": "Bruksskikt på vägg som ger skydd eller ytfinish.",
+    "aliases": [],
+    "category": "Fukt och byggfysik",
+    "image": "fukt",
+    "services": [
+      "kallardranering",
+      "fuktskydd",
+      "dranering"
+    ],
+    "sources": [
+      "BOV"
+    ],
+    "reviewStatus": "draft",
+    "reviewedAt": null,
+    "reviewer": null
+  },
+  {
+    "id": "avflagning",
+    "term": "Avflagning",
+    "definition": "När färg eller annat ytskikt släpper från underlaget.",
+    "aliases": [],
+    "category": "Fukt och byggfysik",
+    "image": "fukt",
+    "services": [
+      "kallardranering",
+      "fuktskydd",
+      "dranering"
+    ],
+    "sources": [
+      "BOV"
+    ],
+    "reviewStatus": "draft",
+    "reviewedAt": null,
+    "reviewer": null
+  },
+  {
+    "id": "fuktflack",
+    "term": "Fuktfläck",
+    "definition": "Missfärgning som kan ha samband med fukt men behöver utredas.",
+    "aliases": [],
+    "category": "Fukt och byggfysik",
+    "image": "fukt",
+    "services": [
+      "kallardranering",
+      "fuktskydd",
+      "dranering"
+    ],
+    "sources": [
+      "BOV"
+    ],
+    "reviewStatus": "draft",
+    "reviewedAt": null,
+    "reviewer": null
+  },
+  {
+    "id": "varmeisolering",
+    "term": "Värmeisolering",
+    "definition": "Material eller konstruktion som bromsar värmeflödet.",
+    "aliases": [],
+    "category": "Fukt och byggfysik",
+    "image": "fukt",
+    "services": [
+      "kallardranering",
+      "fuktskydd",
+      "dranering"
+    ],
+    "sources": [
+      "BOV"
+    ],
+    "reviewStatus": "draft",
+    "reviewedAt": null,
+    "reviewer": null
+  },
+  {
+    "id": "koldbrygga",
+    "term": "Köldbrygga",
+    "definition": "Del av konstruktionen där värme lättare passerar än genom omgivande delar.",
+    "aliases": [],
+    "category": "Fukt och byggfysik",
+    "image": "fukt",
+    "services": [
+      "kallardranering",
+      "fuktskydd",
+      "dranering"
+    ],
+    "sources": [
+      "BOV"
+    ],
+    "reviewStatus": "draft",
+    "reviewedAt": null,
+    "reviewer": null
+  },
+  {
+    "id": "varmekonduktivitet",
+    "term": "Värmekonduktivitet",
+    "definition": "Mått på hur lätt ett material leder värme, ofta kallat lambda.",
+    "aliases": [
+      "lambda-värde"
+    ],
+    "category": "Fukt och byggfysik",
+    "image": "fukt",
+    "services": [
+      "kallardranering",
+      "fuktskydd",
+      "dranering"
+    ],
+    "sources": [
+      "BOV"
+    ],
+    "reviewStatus": "draft",
+    "reviewedAt": null,
+    "reviewer": null
+  },
+  {
+    "id": "avfuktare",
+    "term": "Avfuktare",
+    "definition": "Utrustning som minskar mängden vattenånga i luft, utan att i sig lösa markvattenproblem.",
+    "aliases": [],
+    "category": "Fukt och byggfysik",
+    "image": "fukt",
+    "services": [
+      "kallardranering",
+      "fuktskydd",
+      "dranering"
+    ],
+    "sources": [
+      "BOV"
+    ],
+    "reviewStatus": "draft",
+    "reviewedAt": null,
+    "reviewer": null
+  },
+  {
+    "id": "ventilation",
+    "term": "Ventilation",
+    "definition": "Luftväxling som påverkar bland annat luftkvalitet och fuktförhållanden.",
+    "aliases": [],
+    "category": "Fukt och byggfysik",
+    "image": "fukt",
+    "services": [
+      "kallardranering",
+      "fuktskydd",
+      "dranering"
+    ],
+    "sources": [
+      "BOV"
+    ],
+    "reviewStatus": "draft",
+    "reviewedAt": null,
+    "reviewer": null
+  },
+  {
+    "id": "torktid",
+    "term": "Torktid",
+    "definition": "Tiden tills ett material nått lämpliga fuktförhållanden för nästa arbetsmoment.",
+    "aliases": [],
+    "category": "Fukt och byggfysik",
+    "image": "fukt",
+    "services": [
+      "kallardranering",
+      "fuktskydd",
+      "dranering"
+    ],
+    "sources": [
+      "BOV"
+    ],
+    "reviewStatus": "draft",
+    "reviewedAt": null,
+    "reviewer": null
+  },
+  {
+    "id": "uttorkning",
+    "term": "Uttorkning",
+    "definition": "Process där fukt lämnar ett material eller utrymme.",
+    "aliases": [],
+    "category": "Fukt och byggfysik",
+    "image": "fukt",
+    "services": [
+      "kallardranering",
+      "fuktskydd",
+      "dranering"
+    ],
+    "sources": [
+      "BOV"
+    ],
+    "reviewStatus": "draft",
+    "reviewedAt": null,
+    "reviewer": null
+  },
+  {
+    "id": "vattentryck",
+    "term": "Vattentryck",
+    "definition": "Tryck som vatten utövar mot en konstruktion.",
+    "aliases": [],
+    "category": "Fukt och byggfysik",
+    "image": "fukt",
+    "services": [
+      "kallardranering",
+      "fuktskydd",
+      "dranering"
+    ],
+    "sources": [
+      "BOV"
+    ],
+    "reviewStatus": "draft",
+    "reviewedAt": null,
+    "reviewer": null
+  },
+  {
+    "id": "hydrostatiskt-tryck",
+    "term": "Hydrostatiskt tryck",
+    "definition": "Tryck från stillastående vatten som ökar med vattendjupet.",
+    "aliases": [],
+    "category": "Fukt och byggfysik",
+    "image": "fukt",
+    "services": [
+      "kallardranering",
+      "fuktskydd",
+      "dranering"
+    ],
+    "sources": [
+      "BOV"
+    ],
+    "reviewStatus": "draft",
+    "reviewedAt": null,
+    "reviewer": null
+  },
+  {
+    "id": "radon",
+    "term": "Radon",
+    "definition": "Radioaktiv gas som kan komma från mark, byggmaterial eller vatten; mäts separat.",
+    "aliases": [],
+    "category": "Fukt och byggfysik",
+    "image": "fukt",
+    "services": [
+      "kallardranering",
+      "fuktskydd",
+      "dranering"
+    ],
+    "sources": [
+      "BOV"
+    ],
+    "reviewStatus": "draft",
+    "reviewedAt": null,
+    "reviewer": null
+  },
+  {
+    "id": "invandig-isolering",
+    "term": "Invändig isolering",
+    "definition": "Isolering på insidan av en grundvägg som kräver fuktteknisk bedömning.",
+    "aliases": [],
+    "category": "Fukt och byggfysik",
+    "image": "fukt",
+    "services": [
+      "kallardranering",
+      "fuktskydd",
+      "dranering"
+    ],
+    "sources": [
+      "BOV"
+    ],
+    "reviewStatus": "draft",
+    "reviewedAt": null,
+    "reviewer": null
+  },
+  {
+    "id": "utvandig-isolering",
+    "term": "Utvändig isolering",
+    "definition": "Isolering på utsidan av grundvägg som ingår i en projekterad lösning.",
+    "aliases": [],
+    "category": "Fukt och byggfysik",
+    "image": "fukt",
+    "services": [
+      "kallardranering",
+      "fuktskydd",
+      "dranering"
+    ],
+    "sources": [
+      "BOV"
+    ],
+    "reviewStatus": "draft",
+    "reviewedAt": null,
+    "reviewer": null
+  },
+  {
+    "id": "draneringsskiva",
+    "term": "Dräneringsskiva",
+    "definition": "Skiva som ingår i ett system för dränering och ofta värmeisolering.",
+    "aliases": [],
+    "category": "Material och produktsystem",
+    "image": "skivor",
+    "services": [
+      "fuktskydd",
+      "dranering"
+    ],
+    "sources": [
+      "PORD",
+      "ISOD",
+      "BOV"
+    ],
+    "reviewStatus": "draft",
+    "reviewedAt": null,
+    "reviewer": null
+  },
+  {
+    "id": "pordran",
+    "term": "Pordrän",
+    "definition": "Varumärke för dränerande isoleringssystem; använd aktuella monteringsanvisningar.",
+    "aliases": [
+      "Pordränskiva"
+    ],
+    "category": "Material och produktsystem",
+    "image": "skivor",
+    "services": [
+      "fuktskydd",
+      "dranering"
+    ],
+    "sources": [
+      "PORD",
+      "ISOD",
+      "BOV"
+    ],
+    "reviewStatus": "draft",
+    "reviewedAt": null,
+    "reviewer": null
+  },
+  {
+    "id": "isodran",
+    "term": "Isodrän",
+    "definition": "Varumärke för dränerande isoleringssystem; använd aktuella arbetsinstruktioner.",
+    "aliases": [
+      "Isodränskiva"
+    ],
+    "category": "Material och produktsystem",
+    "image": "skivor",
+    "services": [
+      "fuktskydd",
+      "dranering"
+    ],
+    "sources": [
+      "PORD",
+      "ISOD",
+      "BOV"
+    ],
+    "reviewStatus": "draft",
+    "reviewedAt": null,
+    "reviewer": null
+  },
+  {
+    "id": "knoppmatta",
+    "term": "Knoppmatta",
+    "definition": "Profilerad plastmatta som används i vissa fuktskyddssystem.",
+    "aliases": [
+      "grundmursmatta"
+    ],
+    "category": "Material och produktsystem",
+    "image": "skivor",
+    "services": [
+      "fuktskydd",
+      "dranering"
+    ],
+    "sources": [
+      "PORD",
+      "ISOD",
+      "BOV"
+    ],
+    "reviewStatus": "draft",
+    "reviewedAt": null,
+    "reviewer": null
+  },
+  {
+    "id": "eps",
+    "term": "EPS",
+    "definition": "Expanderad polystyren, ett isoleringsmaterial med olika produktspecifika egenskaper.",
+    "aliases": [
+      "cellplast"
+    ],
+    "category": "Material och produktsystem",
+    "image": "skivor",
+    "services": [
+      "fuktskydd",
+      "dranering"
+    ],
+    "sources": [
+      "PORD",
+      "ISOD",
+      "BOV"
+    ],
+    "reviewStatus": "draft",
+    "reviewedAt": null,
+    "reviewer": null
+  },
+  {
+    "id": "xps",
+    "term": "XPS",
+    "definition": "Extruderad polystyren, ett isoleringsmaterial med produktspecifika egenskaper.",
+    "aliases": [],
+    "category": "Material och produktsystem",
+    "image": "skivor",
+    "services": [
+      "fuktskydd",
+      "dranering"
+    ],
+    "sources": [
+      "PORD",
+      "ISOD",
+      "BOV"
+    ],
+    "reviewStatus": "draft",
+    "reviewedAt": null,
+    "reviewer": null
+  },
+  {
+    "id": "cellplast",
+    "term": "Cellplast",
+    "definition": "Samlingsnamn för plastbaserade isoleringsmaterial med cellstruktur.",
+    "aliases": [],
+    "category": "Material och produktsystem",
+    "image": "skivor",
+    "services": [
+      "fuktskydd",
+      "dranering"
+    ],
+    "sources": [
+      "PORD",
+      "ISOD",
+      "BOV"
+    ],
+    "reviewStatus": "draft",
+    "reviewedAt": null,
+    "reviewer": null
+  },
+  {
+    "id": "tatskikt",
+    "term": "Tätskikt",
+    "definition": "Skikt utformat för att begränsa vatteninträngning enligt sitt system.",
+    "aliases": [],
+    "category": "Material och produktsystem",
+    "image": "skivor",
+    "services": [
+      "fuktskydd",
+      "dranering"
+    ],
+    "sources": [
+      "PORD",
+      "ISOD",
+      "BOV"
+    ],
+    "reviewStatus": "draft",
+    "reviewedAt": null,
+    "reviewer": null
+  },
+  {
+    "id": "bitumen",
+    "term": "Bitumen",
+    "definition": "Bitumenbaserat bindemedel som förekommer i vissa äldre och moderna skyddssystem.",
+    "aliases": [],
+    "category": "Material och produktsystem",
+    "image": "skivor",
+    "services": [
+      "fuktskydd",
+      "dranering"
+    ],
+    "sources": [
+      "PORD",
+      "ISOD",
+      "BOV"
+    ],
+    "reviewStatus": "draft",
+    "reviewedAt": null,
+    "reviewer": null
+  },
+  {
+    "id": "skyddsskiva",
+    "term": "Skyddsskiva",
+    "definition": "Skiva som skyddar underliggande konstruktion eller fuktskydd mot mekanisk påverkan.",
+    "aliases": [],
+    "category": "Material och produktsystem",
+    "image": "skivor",
+    "services": [
+      "fuktskydd",
+      "dranering"
+    ],
+    "sources": [
+      "PORD",
+      "ISOD",
+      "BOV"
+    ],
+    "reviewStatus": "draft",
+    "reviewedAt": null,
+    "reviewer": null
+  },
+  {
+    "id": "systemkomponent",
+    "term": "Systemkomponent",
+    "definition": "Del som ingår i en specificerad, kompatibel produktlösning.",
+    "aliases": [],
+    "category": "Material och produktsystem",
+    "image": "skivor",
+    "services": [
+      "fuktskydd",
+      "dranering"
+    ],
+    "sources": [
+      "PORD",
+      "ISOD",
+      "BOV"
+    ],
+    "reviewStatus": "draft",
+    "reviewedAt": null,
+    "reviewer": null
+  },
+  {
+    "id": "monteringsanvisning",
+    "term": "Monteringsanvisning",
+    "definition": "Tillverkarens instruktioner för korrekt hantering och installation.",
+    "aliases": [],
+    "category": "Material och produktsystem",
+    "image": "skivor",
+    "services": [
+      "fuktskydd",
+      "dranering"
+    ],
+    "sources": [
+      "PORD",
+      "ISOD",
+      "BOV"
+    ],
+    "reviewStatus": "draft",
+    "reviewedAt": null,
+    "reviewer": null
+  },
+  {
+    "id": "produktblad",
+    "term": "Produktblad",
+    "definition": "Dokument som beskriver en specifik produkts egenskaper och användning.",
+    "aliases": [],
+    "category": "Material och produktsystem",
+    "image": "skivor",
+    "services": [
+      "fuktskydd",
+      "dranering"
+    ],
+    "sources": [
+      "PORD",
+      "ISOD",
+      "BOV"
+    ],
+    "reviewStatus": "draft",
+    "reviewedAt": null,
+    "reviewer": null
+  },
+  {
+    "id": "tryckhallfasthet",
+    "term": "Tryckhållfasthet",
+    "definition": "Materialets motstånd mot tryckbelastning.",
+    "aliases": [],
+    "category": "Material och produktsystem",
+    "image": "skivor",
+    "services": [
+      "fuktskydd",
+      "dranering"
+    ],
+    "sources": [
+      "PORD",
+      "ISOD",
+      "BOV"
+    ],
+    "reviewStatus": "draft",
+    "reviewedAt": null,
+    "reviewer": null
+  },
+  {
+    "id": "porositet",
+    "term": "Porositet",
+    "definition": "Andel hålrum i ett material, vilket kan påverka vatten- och lufttransport.",
+    "aliases": [],
+    "category": "Material och produktsystem",
+    "image": "skivor",
+    "services": [
+      "fuktskydd",
+      "dranering"
+    ],
+    "sources": [
+      "PORD",
+      "ISOD",
+      "BOV"
+    ],
+    "reviewStatus": "draft",
+    "reviewedAt": null,
+    "reviewer": null
+  },
+  {
+    "id": "perforering",
+    "term": "Perforering",
+    "definition": "Öppningar i exempelvis dräneringsrör som gör att vatten kan komma in.",
+    "aliases": [],
+    "category": "Material och produktsystem",
+    "image": "skivor",
+    "services": [
+      "fuktskydd",
+      "dranering"
+    ],
+    "sources": [
+      "PORD",
+      "ISOD",
+      "BOV"
+    ],
+    "reviewStatus": "draft",
+    "reviewedAt": null,
+    "reviewer": null
+  },
+  {
+    "id": "makadam",
+    "term": "Makadam",
+    "definition": "Krossat stenmaterial som sorteras till olika kornstorlekar.",
+    "aliases": [],
+    "category": "Jord och massor",
+    "image": "lager",
+    "services": [
+      "markarbeten",
+      "tomtdranering",
+      "husgrunder"
+    ],
+    "sources": [
+      "SGU",
+      "SGUV",
+      "SGI"
+    ],
+    "reviewStatus": "draft",
+    "reviewedAt": null,
+    "reviewer": null
+  },
+  {
+    "id": "grus",
+    "term": "Grus",
+    "definition": "Naturligt eller bearbetat stenmaterial i varierande kornstorlek.",
+    "aliases": [],
+    "category": "Jord och massor",
+    "image": "lager",
+    "services": [
+      "markarbeten",
+      "tomtdranering",
+      "husgrunder"
+    ],
+    "sources": [
+      "SGU",
+      "SGUV",
+      "SGI"
+    ],
+    "reviewStatus": "draft",
+    "reviewedAt": null,
+    "reviewer": null
+  },
+  {
+    "id": "ballast",
+    "term": "Ballast",
+    "definition": "Stenmaterial som bland annat används i betong och marklager.",
+    "aliases": [],
+    "category": "Jord och massor",
+    "image": "lager",
+    "services": [
+      "markarbeten",
+      "tomtdranering",
+      "husgrunder"
+    ],
+    "sources": [
+      "SGU",
+      "SGUV",
+      "SGI"
+    ],
+    "reviewStatus": "draft",
+    "reviewedAt": null,
+    "reviewer": null
+  },
+  {
+    "id": "stenmjol",
+    "term": "Stenmjöl",
+    "definition": "Finkornigt krossmaterial som bland annat används vid markstensläggning.",
+    "aliases": [],
+    "category": "Jord och massor",
+    "image": "lager",
+    "services": [
+      "markarbeten",
+      "tomtdranering",
+      "husgrunder"
+    ],
+    "sources": [
+      "SGU",
+      "SGUV",
+      "SGI"
+    ],
+    "reviewStatus": "draft",
+    "reviewedAt": null,
+    "reviewer": null
+  },
+  {
+    "id": "kornstorlek",
+    "term": "Kornstorlek",
+    "definition": "Storleken på partiklarna i jord eller stenmaterial.",
+    "aliases": [],
+    "category": "Jord och massor",
+    "image": "lager",
+    "services": [
+      "markarbeten",
+      "tomtdranering",
+      "husgrunder"
+    ],
+    "sources": [
+      "SGU",
+      "SGUV",
+      "SGI"
+    ],
+    "reviewStatus": "draft",
+    "reviewedAt": null,
+    "reviewer": null
+  },
+  {
+    "id": "fraktion",
+    "term": "Fraktion",
+    "definition": "Beteckning för ett intervall av kornstorlekar hos ett sorterat material.",
+    "aliases": [],
+    "category": "Jord och massor",
+    "image": "lager",
+    "services": [
+      "markarbeten",
+      "tomtdranering",
+      "husgrunder"
+    ],
+    "sources": [
+      "SGU",
+      "SGUV",
+      "SGI"
+    ],
+    "reviewStatus": "draft",
+    "reviewedAt": null,
+    "reviewer": null
+  },
+  {
+    "id": "geotextil",
+    "term": "Geotextil",
+    "definition": "Textilt material som kan separera, filtrera eller förstärka marklager.",
+    "aliases": [
+      "markduk",
+      "fiberduk"
+    ],
+    "category": "Jord och massor",
+    "image": "lager",
+    "services": [
+      "markarbeten",
+      "tomtdranering",
+      "husgrunder"
+    ],
+    "sources": [
+      "SGU",
+      "SGUV",
+      "SGI"
+    ],
+    "reviewStatus": "draft",
+    "reviewedAt": null,
+    "reviewer": null
+  },
+  {
+    "id": "filterlager",
+    "term": "Filterlager",
+    "definition": "Materiallager som släpper igenom vatten och begränsar transport av partiklar.",
+    "aliases": [],
+    "category": "Jord och massor",
+    "image": "lager",
+    "services": [
+      "markarbeten",
+      "tomtdranering",
+      "husgrunder"
+    ],
+    "sources": [
+      "SGU",
+      "SGUV",
+      "SGI"
+    ],
+    "reviewStatus": "draft",
+    "reviewedAt": null,
+    "reviewer": null
+  },
+  {
+    "id": "barlager",
+    "term": "Bärlager",
+    "definition": "Packat lager som fördelar belastningen under en yta eller konstruktion.",
+    "aliases": [],
+    "category": "Jord och massor",
+    "image": "lager",
+    "services": [
+      "markarbeten",
+      "tomtdranering",
+      "husgrunder"
+    ],
+    "sources": [
+      "SGU",
+      "SGUV",
+      "SGI"
+    ],
+    "reviewStatus": "draft",
+    "reviewedAt": null,
+    "reviewer": null
+  },
+  {
+    "id": "forstarkningslager",
+    "term": "Förstärkningslager",
+    "definition": "Lager som förbättrar marköverbyggnadens bärighet.",
+    "aliases": [],
+    "category": "Jord och massor",
+    "image": "lager",
+    "services": [
+      "markarbeten",
+      "tomtdranering",
+      "husgrunder"
+    ],
+    "sources": [
+      "SGU",
+      "SGUV",
+      "SGI"
+    ],
+    "reviewStatus": "draft",
+    "reviewedAt": null,
+    "reviewer": null
+  },
+  {
+    "id": "sattlager",
+    "term": "Sättlager",
+    "definition": "Avjämnande lager direkt under exempelvis marksten.",
+    "aliases": [],
+    "category": "Jord och massor",
+    "image": "lager",
+    "services": [
+      "markarbeten",
+      "tomtdranering",
+      "husgrunder"
+    ],
+    "sources": [
+      "SGU",
+      "SGUV",
+      "SGI"
+    ],
+    "reviewStatus": "draft",
+    "reviewedAt": null,
+    "reviewer": null
+  },
+  {
+    "id": "matjord",
+    "term": "Matjord",
+    "definition": "Organiskt rik övre jord som ofta används för växtetablering.",
+    "aliases": [],
+    "category": "Jord och massor",
+    "image": "lager",
+    "services": [
+      "markarbeten",
+      "tomtdranering",
+      "husgrunder"
+    ],
+    "sources": [
+      "SGU",
+      "SGUV",
+      "SGI"
+    ],
+    "reviewStatus": "draft",
+    "reviewedAt": null,
+    "reviewer": null
+  },
+  {
+    "id": "lera",
+    "term": "Lera",
+    "definition": "Finkornig jordart som kan ha låg genomsläpplighet och föränderliga bärighetsegenskaper.",
+    "aliases": [
+      "lerjord"
+    ],
+    "category": "Jord och massor",
+    "image": "lager",
+    "services": [
+      "markarbeten",
+      "tomtdranering",
+      "husgrunder"
+    ],
+    "sources": [
+      "SGU",
+      "SGUV",
+      "SGI"
+    ],
+    "reviewStatus": "draft",
+    "reviewedAt": null,
+    "reviewer": null
+  },
+  {
+    "id": "silt",
+    "term": "Silt",
+    "definition": "Finkornig jord mellan lera och sand i partikelstorlek.",
+    "aliases": [],
+    "category": "Jord och massor",
+    "image": "lager",
+    "services": [
+      "markarbeten",
+      "tomtdranering",
+      "husgrunder"
+    ],
+    "sources": [
+      "SGU",
+      "SGUV",
+      "SGI"
+    ],
+    "reviewStatus": "draft",
+    "reviewedAt": null,
+    "reviewer": null
+  },
+  {
+    "id": "sand",
+    "term": "Sand",
+    "definition": "Jordart med större korn än silt och ofta högre genomsläpplighet.",
+    "aliases": [],
+    "category": "Jord och massor",
+    "image": "lager",
+    "services": [
+      "markarbeten",
+      "tomtdranering",
+      "husgrunder"
+    ],
+    "sources": [
+      "SGU",
+      "SGUV",
+      "SGI"
+    ],
+    "reviewStatus": "draft",
+    "reviewedAt": null,
+    "reviewer": null
+  },
+  {
+    "id": "moran",
+    "term": "Morän",
+    "definition": "Jord som avsatts av glaciärer och kan innehålla flera kornstorlekar.",
+    "aliases": [],
+    "category": "Jord och massor",
+    "image": "lager",
+    "services": [
+      "markarbeten",
+      "tomtdranering",
+      "husgrunder"
+    ],
+    "sources": [
+      "SGU",
+      "SGUV",
+      "SGI"
+    ],
+    "reviewStatus": "draft",
+    "reviewedAt": null,
+    "reviewer": null
+  },
+  {
+    "id": "moranlera",
+    "term": "Moränlera",
+    "definition": "Lerrik morän med egenskaper som behöver bedömas lokalt.",
+    "aliases": [],
+    "category": "Jord och massor",
+    "image": "lager",
+    "services": [
+      "markarbeten",
+      "tomtdranering",
+      "husgrunder"
+    ],
+    "sources": [
+      "SGU",
+      "SGUV",
+      "SGI"
+    ],
+    "reviewStatus": "draft",
+    "reviewedAt": null,
+    "reviewer": null
+  },
+  {
+    "id": "torv",
+    "term": "Torv",
+    "definition": "Organisk jord bildad av delvis nedbrutna växter.",
+    "aliases": [],
+    "category": "Jord och massor",
+    "image": "lager",
+    "services": [
+      "markarbeten",
+      "tomtdranering",
+      "husgrunder"
+    ],
+    "sources": [
+      "SGU",
+      "SGUV",
+      "SGI"
+    ],
+    "reviewStatus": "draft",
+    "reviewedAt": null,
+    "reviewer": null
+  },
+  {
+    "id": "fyllnadsmassor",
+    "term": "Fyllnadsmassor",
+    "definition": "Material som lagts dit för att fylla ut eller bygga upp mark.",
+    "aliases": [],
+    "category": "Jord och massor",
+    "image": "lager",
+    "services": [
+      "markarbeten",
+      "tomtdranering",
+      "husgrunder"
+    ],
+    "sources": [
+      "SGU",
+      "SGUV",
+      "SGI"
+    ],
+    "reviewStatus": "draft",
+    "reviewedAt": null,
+    "reviewer": null
+  },
+  {
+    "id": "schaktmassor",
+    "term": "Schaktmassor",
+    "definition": "Jord, sten eller annat material som tas upp vid schaktning.",
+    "aliases": [],
+    "category": "Jord och massor",
+    "image": "lager",
+    "services": [
+      "markarbeten",
+      "tomtdranering",
+      "husgrunder"
+    ],
+    "sources": [
+      "SGU",
+      "SGUV",
+      "SGI"
+    ],
+    "reviewStatus": "draft",
+    "reviewedAt": null,
+    "reviewer": null
+  },
+  {
+    "id": "masshantering",
+    "term": "Masshantering",
+    "definition": "Planering, sortering, transport, återanvändning och mottagning av massor.",
+    "aliases": [],
+    "category": "Jord och massor",
+    "image": "lager",
+    "services": [
+      "markarbeten",
+      "tomtdranering",
+      "husgrunder"
+    ],
+    "sources": [
+      "SGU",
+      "SGUV",
+      "SGI"
+    ],
+    "reviewStatus": "draft",
+    "reviewedAt": null,
+    "reviewer": null
+  },
+  {
+    "id": "markfororening",
+    "term": "Markförorening",
+    "definition": "Ämnen i marken som kan innebära risk för hälsa eller miljö.",
+    "aliases": [],
+    "category": "Jord och massor",
+    "image": "lager",
+    "services": [
+      "markarbeten",
+      "tomtdranering",
+      "husgrunder"
+    ],
+    "sources": [
+      "SGU",
+      "SGUV",
+      "SGI"
+    ],
+    "reviewStatus": "draft",
+    "reviewedAt": null,
+    "reviewer": null
+  },
+  {
+    "id": "genomslapplighet",
+    "term": "Genomsläpplighet",
+    "definition": "Markens eller ett materials förmåga att släppa igenom vatten.",
+    "aliases": [
+      "permeabilitet"
+    ],
+    "category": "Jord och massor",
+    "image": "lager",
+    "services": [
+      "markarbeten",
+      "tomtdranering",
+      "husgrunder"
+    ],
+    "sources": [
+      "SGU",
+      "SGUV",
+      "SGI"
+    ],
+    "reviewStatus": "draft",
+    "reviewedAt": null,
+    "reviewer": null
+  },
+  {
+    "id": "infiltration",
+    "term": "Infiltration",
+    "definition": "När vatten tränger ner från markytan i jorden.",
+    "aliases": [],
+    "category": "Jord och massor",
+    "image": "magasin",
+    "services": [
+      "markarbeten",
+      "tomtdranering",
+      "husgrunder"
+    ],
+    "sources": [
+      "SGU",
+      "SGUV",
+      "SGI"
+    ],
+    "reviewStatus": "draft",
+    "reviewedAt": null,
+    "reviewer": null
+  },
+  {
+    "id": "grundvatten",
+    "term": "Grundvatten",
+    "definition": "Vatten som fyller hålrum i jord och berg under grundvattenytan.",
+    "aliases": [],
+    "category": "Jord och massor",
+    "image": "lager",
+    "services": [
+      "markarbeten",
+      "tomtdranering",
+      "husgrunder"
+    ],
+    "sources": [
+      "SGU",
+      "SGUV",
+      "SGI"
+    ],
+    "reviewStatus": "draft",
+    "reviewedAt": null,
+    "reviewer": null
+  },
+  {
+    "id": "grundvattenniva",
+    "term": "Grundvattennivå",
+    "definition": "Nivån där markens hålrum är vattenmättade under rådande förhållanden.",
+    "aliases": [],
+    "category": "Jord och massor",
+    "image": "lager",
+    "services": [
+      "markarbeten",
+      "tomtdranering",
+      "husgrunder"
+    ],
+    "sources": [
+      "SGU",
+      "SGUV",
+      "SGI"
+    ],
+    "reviewStatus": "draft",
+    "reviewedAt": null,
+    "reviewer": null
+  },
+  {
+    "id": "jordlagerfoljd",
+    "term": "Jordlagerföljd",
+    "definition": "Ordningen och tjockleken hos olika jordlager under markytan.",
+    "aliases": [],
+    "category": "Jord och massor",
+    "image": "lager",
+    "services": [
+      "markarbeten",
+      "tomtdranering",
+      "husgrunder"
+    ],
+    "sources": [
+      "SGU",
+      "SGUV",
+      "SGI"
+    ],
+    "reviewStatus": "draft",
+    "reviewedAt": null,
+    "reviewer": null
+  },
+  {
+    "id": "jordprov",
+    "term": "Jordprov",
+    "definition": "Prov av markmaterial för att bedöma exempelvis sammansättning eller förorening.",
+    "aliases": [],
+    "category": "Jord och massor",
+    "image": "lager",
+    "services": [
+      "markarbeten",
+      "tomtdranering",
+      "husgrunder"
+    ],
+    "sources": [
+      "SGU",
+      "SGUV",
+      "SGI"
+    ],
+    "reviewStatus": "draft",
+    "reviewedAt": null,
+    "reviewer": null
+  },
+  {
+    "id": "geoteknik",
+    "term": "Geoteknik",
+    "definition": "Kunskapsområde om jord, berg och deras mekaniska egenskaper.",
+    "aliases": [],
+    "category": "Jord och massor",
+    "image": "lager",
+    "services": [
+      "markarbeten",
+      "tomtdranering",
+      "husgrunder"
+    ],
+    "sources": [
+      "SGU",
+      "SGUV",
+      "SGI"
+    ],
+    "reviewStatus": "draft",
+    "reviewedAt": null,
+    "reviewer": null
+  },
+  {
+    "id": "geoteknisk-undersokning",
+    "term": "Geoteknisk undersökning",
+    "definition": "Undersökning av markens egenskaper som underlag för byggande.",
+    "aliases": [],
+    "category": "Jord och massor",
+    "image": "lager",
+    "services": [
+      "markarbeten",
+      "tomtdranering",
+      "husgrunder"
+    ],
+    "sources": [
+      "SGU",
+      "SGUV",
+      "SGI"
+    ],
+    "reviewStatus": "draft",
+    "reviewedAt": null,
+    "reviewer": null
+  },
+  {
+    "id": "barighet",
+    "term": "Bärighet",
+    "definition": "Markens eller konstruktionens förmåga att bära en last.",
+    "aliases": [],
+    "category": "Jord och massor",
+    "image": "lager",
+    "services": [
+      "markarbeten",
+      "tomtdranering",
+      "husgrunder"
+    ],
+    "sources": [
+      "SGU",
+      "SGUV",
+      "SGI"
+    ],
+    "reviewStatus": "draft",
+    "reviewedAt": null,
+    "reviewer": null
+  },
+  {
+    "id": "packning",
+    "term": "Packning",
+    "definition": "Bearbetning som gör ett jord- eller stenlager tätare och stabilare.",
+    "aliases": [],
+    "category": "Jord och massor",
+    "image": "lager",
+    "services": [
+      "markarbeten",
+      "tomtdranering",
+      "husgrunder"
+    ],
+    "sources": [
+      "SGU",
+      "SGUV",
+      "SGI"
+    ],
+    "reviewStatus": "draft",
+    "reviewedAt": null,
+    "reviewer": null
+  },
+  {
+    "id": "sattning",
+    "term": "Sättning",
+    "definition": "Nedåtrörelse i jord eller konstruktion, ofta till följd av kompression.",
+    "aliases": [],
+    "category": "Jord och massor",
+    "image": "schakt",
+    "services": [
+      "markarbeten",
+      "tomtdranering",
+      "husgrunder"
+    ],
+    "sources": [
+      "SGU",
+      "SGUV",
+      "SGI"
+    ],
+    "reviewStatus": "draft",
+    "reviewedAt": null,
+    "reviewer": null
+  },
+  {
+    "id": "tjale",
+    "term": "Tjäle",
+    "definition": "Frusen mark när vattnet i jorden fryser.",
+    "aliases": [],
+    "category": "Jord och massor",
+    "image": "lager",
+    "services": [
+      "markarbeten",
+      "tomtdranering",
+      "husgrunder"
+    ],
+    "sources": [
+      "SGU",
+      "SGUV",
+      "SGI"
+    ],
+    "reviewStatus": "draft",
+    "reviewedAt": null,
+    "reviewer": null
+  },
+  {
+    "id": "tjallyft",
+    "term": "Tjällyft",
+    "definition": "Markrörelse uppåt som kan uppstå när vatten fryser i jord.",
+    "aliases": [],
+    "category": "Jord och massor",
+    "image": "lager",
+    "services": [
+      "markarbeten",
+      "tomtdranering",
+      "husgrunder"
+    ],
+    "sources": [
+      "SGU",
+      "SGUV",
+      "SGI"
+    ],
+    "reviewStatus": "draft",
+    "reviewedAt": null,
+    "reviewer": null
+  },
+  {
+    "id": "erosion",
+    "term": "Erosion",
+    "definition": "Borttransport av jord eller annat material, exempelvis genom rinnande vatten.",
+    "aliases": [],
+    "category": "Jord och massor",
+    "image": "lager",
+    "services": [
+      "markarbeten",
+      "tomtdranering",
+      "husgrunder"
+    ],
+    "sources": [
+      "SGU",
+      "SGUV",
+      "SGI"
+    ],
+    "reviewStatus": "draft",
+    "reviewedAt": null,
+    "reviewer": null
+  },
+  {
+    "id": "skred",
+    "term": "Skred",
+    "definition": "Rörelse där en sammanhängande jordmassa glider eller förskjuts.",
+    "aliases": [],
+    "category": "Jord och massor",
+    "image": "lager",
+    "services": [
+      "markarbeten",
+      "tomtdranering",
+      "husgrunder"
+    ],
+    "sources": [
+      "SGU",
+      "SGUV",
+      "SGI"
+    ],
+    "reviewStatus": "draft",
+    "reviewedAt": null,
+    "reviewer": null
+  },
+  {
+    "id": "slant",
+    "term": "Slänt",
+    "definition": "Lutande markyta som kan kräva stabilitetsbedömning.",
+    "aliases": [],
+    "category": "Jord och massor",
+    "image": "lager",
+    "services": [
+      "markarbeten",
+      "tomtdranering",
+      "husgrunder"
+    ],
+    "sources": [
+      "SGU",
+      "SGUV",
+      "SGI"
+    ],
+    "reviewStatus": "draft",
+    "reviewedAt": null,
+    "reviewer": null
+  },
+  {
+    "id": "dagvatten",
+    "term": "Dagvatten",
+    "definition": "Regn- och smältvatten som rinner av från mark, tak och andra ytor.",
+    "aliases": [
+      "regnvatten"
+    ],
+    "category": "Dagvatten och VA",
+    "image": "dagvatten",
+    "services": [
+      "dagvatten",
+      "va-arbeten",
+      "oversvamningsskydd"
+    ],
+    "sources": [
+      "NSVA",
+      "NSVAP",
+      "NSVAO",
+      "HBD"
+    ],
+    "reviewStatus": "draft",
+    "reviewedAt": null,
+    "reviewer": null
+  },
+  {
+    "id": "spillvatten",
+    "term": "Spillvatten",
+    "definition": "Förorenat vatten från exempelvis hushållets toalett, bad och disk.",
+    "aliases": [],
+    "category": "Dagvatten och VA",
+    "image": "dagvatten",
+    "services": [
+      "dagvatten",
+      "va-arbeten",
+      "oversvamningsskydd"
+    ],
+    "sources": [
+      "NSVA",
+      "NSVAP",
+      "NSVAO",
+      "HBD"
+    ],
+    "reviewStatus": "draft",
+    "reviewedAt": null,
+    "reviewer": null
+  },
+  {
+    "id": "avloppsvatten",
+    "term": "Avloppsvatten",
+    "definition": "Samlingsnamn som omfattar olika typer av avlett vatten, bland annat spillvatten.",
+    "aliases": [],
+    "category": "Dagvatten och VA",
+    "image": "dagvatten",
+    "services": [
+      "dagvatten",
+      "va-arbeten",
+      "oversvamningsskydd"
+    ],
+    "sources": [
+      "NSVA",
+      "NSVAP",
+      "NSVAO",
+      "HBD"
+    ],
+    "reviewStatus": "draft",
+    "reviewedAt": null,
+    "reviewer": null
+  },
+  {
+    "id": "va",
+    "term": "VA",
+    "definition": "Förkortning för vatten och avlopp.",
+    "aliases": [],
+    "category": "Dagvatten och VA",
+    "image": "dagvatten",
+    "services": [
+      "dagvatten",
+      "va-arbeten",
+      "oversvamningsskydd"
+    ],
+    "sources": [
+      "NSVA",
+      "NSVAP",
+      "NSVAO",
+      "HBD"
+    ],
+    "reviewStatus": "draft",
+    "reviewedAt": null,
+    "reviewer": null
+  },
+  {
+    "id": "va-huvudman",
+    "term": "VA-huvudman",
+    "definition": "Organisation som ansvarar för den allmänna VA-anläggningen inom sitt område.",
+    "aliases": [],
+    "category": "Dagvatten och VA",
+    "image": "dagvatten",
+    "services": [
+      "dagvatten",
+      "va-arbeten",
+      "oversvamningsskydd"
+    ],
+    "sources": [
+      "NSVA",
+      "NSVAP",
+      "NSVAO",
+      "HBD"
+    ],
+    "reviewStatus": "draft",
+    "reviewedAt": null,
+    "reviewer": null
+  },
+  {
+    "id": "servisledning",
+    "term": "Servisledning",
+    "definition": "Ledning som förbinder en fastighets ledningssystem med huvudledningen.",
+    "aliases": [],
+    "category": "Dagvatten och VA",
+    "image": "dagvatten",
+    "services": [
+      "dagvatten",
+      "va-arbeten",
+      "oversvamningsskydd"
+    ],
+    "sources": [
+      "NSVA",
+      "NSVAP",
+      "NSVAO",
+      "HBD"
+    ],
+    "reviewStatus": "draft",
+    "reviewedAt": null,
+    "reviewer": null
+  },
+  {
+    "id": "forbindelsepunkt",
+    "term": "Förbindelsepunkt",
+    "definition": "Bestämd gräns mellan allmän VA-anläggning och fastighetens VA-installation.",
+    "aliases": [],
+    "category": "Dagvatten och VA",
+    "image": "dagvatten",
+    "services": [
+      "dagvatten",
+      "va-arbeten",
+      "oversvamningsskydd"
+    ],
+    "sources": [
+      "NSVA",
+      "NSVAP",
+      "NSVAO",
+      "HBD"
+    ],
+    "reviewStatus": "draft",
+    "reviewedAt": null,
+    "reviewer": null
+  },
+  {
+    "id": "huvudledning",
+    "term": "Huvudledning",
+    "definition": "Ledning i ett övergripande nät som flera fastigheter kan vara anslutna till.",
+    "aliases": [],
+    "category": "Dagvatten och VA",
+    "image": "dagvatten",
+    "services": [
+      "dagvatten",
+      "va-arbeten",
+      "oversvamningsskydd"
+    ],
+    "sources": [
+      "NSVA",
+      "NSVAP",
+      "NSVAO",
+      "HBD"
+    ],
+    "reviewStatus": "draft",
+    "reviewedAt": null,
+    "reviewer": null
+  },
+  {
+    "id": "kombinerat-ledningsnat",
+    "term": "Kombinerat ledningsnät",
+    "definition": "Ledningssystem där dagvatten och spillvatten leds i samma ledning.",
+    "aliases": [],
+    "category": "Dagvatten och VA",
+    "image": "dagvatten",
+    "services": [
+      "dagvatten",
+      "va-arbeten",
+      "oversvamningsskydd"
+    ],
+    "sources": [
+      "NSVA",
+      "NSVAP",
+      "NSVAO",
+      "HBD"
+    ],
+    "reviewStatus": "draft",
+    "reviewedAt": null,
+    "reviewer": null
+  },
+  {
+    "id": "separatsystem",
+    "term": "Separatsystem",
+    "definition": "Ledningssystem där olika vattentyper hålls i separata ledningar.",
+    "aliases": [
+      "duplikatsystem"
+    ],
+    "category": "Dagvatten och VA",
+    "image": "dagvatten",
+    "services": [
+      "dagvatten",
+      "va-arbeten",
+      "oversvamningsskydd"
+    ],
+    "sources": [
+      "NSVA",
+      "NSVAP",
+      "NSVAO",
+      "HBD"
+    ],
+    "reviewStatus": "draft",
+    "reviewedAt": null,
+    "reviewer": null
+  },
+  {
+    "id": "stupror",
+    "term": "Stuprör",
+    "definition": "Vertikalt rör som leder takvatten från hängränna vidare.",
+    "aliases": [],
+    "category": "Dagvatten och VA",
+    "image": "dagvatten",
+    "services": [
+      "dagvatten",
+      "va-arbeten",
+      "oversvamningsskydd"
+    ],
+    "sources": [
+      "NSVA",
+      "NSVAP",
+      "NSVAO",
+      "HBD"
+    ],
+    "reviewStatus": "draft",
+    "reviewedAt": null,
+    "reviewer": null
+  },
+  {
+    "id": "hangranna",
+    "term": "Hängränna",
+    "definition": "Ränna vid takfot som samlar upp vatten från taket.",
+    "aliases": [],
+    "category": "Dagvatten och VA",
+    "image": "dagvatten",
+    "services": [
+      "dagvatten",
+      "va-arbeten",
+      "oversvamningsskydd"
+    ],
+    "sources": [
+      "NSVA",
+      "NSVAP",
+      "NSVAO",
+      "HBD"
+    ],
+    "reviewStatus": "draft",
+    "reviewedAt": null,
+    "reviewer": null
+  },
+  {
+    "id": "dagvattenledning",
+    "term": "Dagvattenledning",
+    "definition": "Ledning som avleder dagvatten till en godkänd mottagare.",
+    "aliases": [],
+    "category": "Dagvatten och VA",
+    "image": "dagvatten",
+    "services": [
+      "dagvatten",
+      "va-arbeten",
+      "oversvamningsskydd"
+    ],
+    "sources": [
+      "NSVA",
+      "NSVAP",
+      "NSVAO",
+      "HBD"
+    ],
+    "reviewStatus": "draft",
+    "reviewedAt": null,
+    "reviewer": null
+  },
+  {
+    "id": "dagvattenbrunn",
+    "term": "Dagvattenbrunn",
+    "definition": "Brunn som tar emot eller samlar upp dagvatten.",
+    "aliases": [],
+    "category": "Dagvatten och VA",
+    "image": "dagvatten",
+    "services": [
+      "dagvatten",
+      "va-arbeten",
+      "oversvamningsskydd"
+    ],
+    "sources": [
+      "NSVA",
+      "NSVAP",
+      "NSVAO",
+      "HBD"
+    ],
+    "reviewStatus": "draft",
+    "reviewedAt": null,
+    "reviewer": null
+  },
+  {
+    "id": "sandfang",
+    "term": "Sandfång",
+    "definition": "Del av brunn som fångar sediment innan vattnet fortsätter.",
+    "aliases": [],
+    "category": "Dagvatten och VA",
+    "image": "dagvatten",
+    "services": [
+      "dagvatten",
+      "va-arbeten",
+      "oversvamningsskydd"
+    ],
+    "sources": [
+      "NSVA",
+      "NSVAP",
+      "NSVAO",
+      "HBD"
+    ],
+    "reviewStatus": "draft",
+    "reviewedAt": null,
+    "reviewer": null
+  },
+  {
+    "id": "spygatt",
+    "term": "Spygatt",
+    "definition": "Brunn eller golvavlopp i exempelvis en källartrappa eller garagenedfart.",
+    "aliases": [],
+    "category": "Dagvatten och VA",
+    "image": "dagvatten",
+    "services": [
+      "dagvatten",
+      "va-arbeten",
+      "oversvamningsskydd"
+    ],
+    "sources": [
+      "NSVA",
+      "NSVAP",
+      "NSVAO",
+      "HBD"
+    ],
+    "reviewStatus": "draft",
+    "reviewedAt": null,
+    "reviewer": null
+  },
+  {
+    "id": "ranndal",
+    "term": "Ränndal",
+    "definition": "Formad vattenväg i mark eller beläggning som leder avrinning.",
+    "aliases": [],
+    "category": "Dagvatten och VA",
+    "image": "dagvatten",
+    "services": [
+      "dagvatten",
+      "va-arbeten",
+      "oversvamningsskydd"
+    ],
+    "sources": [
+      "NSVA",
+      "NSVAP",
+      "NSVAO",
+      "HBD"
+    ],
+    "reviewStatus": "draft",
+    "reviewedAt": null,
+    "reviewer": null
+  },
+  {
+    "id": "avvattningsranna",
+    "term": "Avvattningsränna",
+    "definition": "Ränna som samlar upp vatten från en yta, exempelvis framför garage.",
+    "aliases": [],
+    "category": "Dagvatten och VA",
+    "image": "dagvatten",
+    "services": [
+      "dagvatten",
+      "va-arbeten",
+      "oversvamningsskydd"
+    ],
+    "sources": [
+      "NSVA",
+      "NSVAP",
+      "NSVAO",
+      "HBD"
+    ],
+    "reviewStatus": "draft",
+    "reviewedAt": null,
+    "reviewer": null
+  },
+  {
+    "id": "pumpbrunn",
+    "term": "Pumpbrunn",
+    "definition": "Brunn där pump lyfter vatten när avledning med självfall inte är tillräcklig.",
+    "aliases": [],
+    "category": "Dagvatten och VA",
+    "image": "dagvatten",
+    "services": [
+      "dagvatten",
+      "va-arbeten",
+      "oversvamningsskydd"
+    ],
+    "sources": [
+      "NSVA",
+      "NSVAP",
+      "NSVAO",
+      "HBD"
+    ],
+    "reviewStatus": "draft",
+    "reviewedAt": null,
+    "reviewer": null
+  },
+  {
+    "id": "drankbar-pump",
+    "term": "Dränkbar pump",
+    "definition": "Pump avsedd att arbeta nedsänkt i vätska enligt sin specifikation.",
+    "aliases": [],
+    "category": "Dagvatten och VA",
+    "image": "dagvatten",
+    "services": [
+      "dagvatten",
+      "va-arbeten",
+      "oversvamningsskydd"
+    ],
+    "sources": [
+      "NSVA",
+      "NSVAP",
+      "NSVAO",
+      "HBD"
+    ],
+    "reviewStatus": "draft",
+    "reviewedAt": null,
+    "reviewer": null
+  },
+  {
+    "id": "backventil",
+    "term": "Backventil",
+    "definition": "Ventil som begränsar flöde i motsatt riktning; val och underhåll är viktiga.",
+    "aliases": [],
+    "category": "Dagvatten och VA",
+    "image": "dagvatten",
+    "services": [
+      "dagvatten",
+      "va-arbeten",
+      "oversvamningsskydd"
+    ],
+    "sources": [
+      "NSVA",
+      "NSVAP",
+      "NSVAO",
+      "HBD"
+    ],
+    "reviewStatus": "draft",
+    "reviewedAt": null,
+    "reviewer": null
+  },
+  {
+    "id": "aterstromningsskydd",
+    "term": "Återströmningsskydd",
+    "definition": "Anordning som minskar risk för att vatten rinner tillbaka i ett system.",
+    "aliases": [],
+    "category": "Dagvatten och VA",
+    "image": "dagvatten",
+    "services": [
+      "dagvatten",
+      "va-arbeten",
+      "oversvamningsskydd"
+    ],
+    "sources": [
+      "NSVA",
+      "NSVAP",
+      "NSVAO",
+      "HBD"
+    ],
+    "reviewStatus": "draft",
+    "reviewedAt": null,
+    "reviewer": null
+  },
+  {
+    "id": "aterstromning",
+    "term": "Återströmning",
+    "definition": "När vatten rör sig bakåt i en ledning eller installation.",
+    "aliases": [],
+    "category": "Dagvatten och VA",
+    "image": "dagvatten",
+    "services": [
+      "dagvatten",
+      "va-arbeten",
+      "oversvamningsskydd"
+    ],
+    "sources": [
+      "NSVA",
+      "NSVAP",
+      "NSVAO",
+      "HBD"
+    ],
+    "reviewStatus": "draft",
+    "reviewedAt": null,
+    "reviewer": null
+  },
+  {
+    "id": "damning",
+    "term": "Dämning",
+    "definition": "När vattennivån stiger i ett system och begränsar avledningen.",
+    "aliases": [],
+    "category": "Dagvatten och VA",
+    "image": "dagvatten",
+    "services": [
+      "dagvatten",
+      "va-arbeten",
+      "oversvamningsskydd"
+    ],
+    "sources": [
+      "NSVA",
+      "NSVAP",
+      "NSVAO",
+      "HBD"
+    ],
+    "reviewStatus": "draft",
+    "reviewedAt": null,
+    "reviewer": null
+  },
+  {
+    "id": "damningsniva",
+    "term": "Dämningsnivå",
+    "definition": "Nivå som används för att bedöma risk att vatten från nätet påverkar en fastighet.",
+    "aliases": [],
+    "category": "Dagvatten och VA",
+    "image": "dagvatten",
+    "services": [
+      "dagvatten",
+      "va-arbeten",
+      "oversvamningsskydd"
+    ],
+    "sources": [
+      "NSVA",
+      "NSVAP",
+      "NSVAO",
+      "HBD"
+    ],
+    "reviewStatus": "draft",
+    "reviewedAt": null,
+    "reviewer": null
+  },
+  {
+    "id": "braddning",
+    "term": "Bräddning",
+    "definition": "Avledning när en anläggnings normala kapacitet eller nivå överskrids.",
+    "aliases": [],
+    "category": "Dagvatten och VA",
+    "image": "magasin",
+    "services": [
+      "dagvatten",
+      "va-arbeten",
+      "oversvamningsskydd"
+    ],
+    "sources": [
+      "NSVA",
+      "NSVAP",
+      "NSVAO",
+      "HBD"
+    ],
+    "reviewStatus": "draft",
+    "reviewedAt": null,
+    "reviewer": null
+  },
+  {
+    "id": "recipient",
+    "term": "Recipient",
+    "definition": "Vattenområde eller annan mottagare som tar emot avlett vatten.",
+    "aliases": [],
+    "category": "Dagvatten och VA",
+    "image": "dagvatten",
+    "services": [
+      "dagvatten",
+      "va-arbeten",
+      "oversvamningsskydd"
+    ],
+    "sources": [
+      "NSVA",
+      "NSVAP",
+      "NSVAO",
+      "HBD"
+    ],
+    "reviewStatus": "draft",
+    "reviewedAt": null,
+    "reviewer": null
+  },
+  {
+    "id": "lod",
+    "term": "LOD",
+    "definition": "Lokalt omhändertagande av dagvatten, exempelvis infiltration eller fördröjning.",
+    "aliases": [],
+    "category": "Dagvatten och VA",
+    "image": "magasin",
+    "services": [
+      "dagvatten",
+      "va-arbeten",
+      "oversvamningsskydd"
+    ],
+    "sources": [
+      "NSVA",
+      "NSVAP",
+      "NSVAO",
+      "HBD"
+    ],
+    "reviewStatus": "draft",
+    "reviewedAt": null,
+    "reviewer": null
+  },
+  {
+    "id": "stenkista",
+    "term": "Stenkista",
+    "definition": "Fyllning av stenmaterial där hålrummen kan lagra och avleda vatten.",
+    "aliases": [],
+    "category": "Dagvatten och VA",
+    "image": "magasin",
+    "services": [
+      "dagvatten",
+      "va-arbeten",
+      "oversvamningsskydd"
+    ],
+    "sources": [
+      "NSVA",
+      "NSVAP",
+      "NSVAO",
+      "HBD"
+    ],
+    "reviewStatus": "draft",
+    "reviewedAt": null,
+    "reviewer": null
+  },
+  {
+    "id": "dagvattenkassett",
+    "term": "Dagvattenkassett",
+    "definition": "Modul med hålrum för lagring eller infiltration av dagvatten.",
+    "aliases": [],
+    "category": "Dagvatten och VA",
+    "image": "magasin",
+    "services": [
+      "dagvatten",
+      "va-arbeten",
+      "oversvamningsskydd"
+    ],
+    "sources": [
+      "NSVA",
+      "NSVAP",
+      "NSVAO",
+      "HBD"
+    ],
+    "reviewStatus": "draft",
+    "reviewedAt": null,
+    "reviewer": null
+  },
+  {
+    "id": "fordrojningsmagasin",
+    "term": "Fördröjningsmagasin",
+    "definition": "Anläggning som tillfälligt lagrar vatten och begränsar utflödet.",
+    "aliases": [],
+    "category": "Dagvatten och VA",
+    "image": "magasin",
+    "services": [
+      "dagvatten",
+      "va-arbeten",
+      "oversvamningsskydd"
+    ],
+    "sources": [
+      "NSVA",
+      "NSVAP",
+      "NSVAO",
+      "HBD"
+    ],
+    "reviewStatus": "draft",
+    "reviewedAt": null,
+    "reviewer": null
+  },
+  {
+    "id": "infiltrationsmagasin",
+    "term": "Infiltrationsmagasin",
+    "definition": "Anläggning som ger vatten utrymme att tränga ner i lämplig jord.",
+    "aliases": [],
+    "category": "Dagvatten och VA",
+    "image": "magasin",
+    "services": [
+      "dagvatten",
+      "va-arbeten",
+      "oversvamningsskydd"
+    ],
+    "sources": [
+      "NSVA",
+      "NSVAP",
+      "NSVAO",
+      "HBD"
+    ],
+    "reviewStatus": "draft",
+    "reviewedAt": null,
+    "reviewer": null
+  },
+  {
+    "id": "regnbadd",
+    "term": "Regnbädd",
+    "definition": "Planterad yta utformad för att ta emot, fördröja och ibland rena dagvatten.",
+    "aliases": [],
+    "category": "Dagvatten och VA",
+    "image": "magasin",
+    "services": [
+      "dagvatten",
+      "va-arbeten",
+      "oversvamningsskydd"
+    ],
+    "sources": [
+      "NSVA",
+      "NSVAP",
+      "NSVAO",
+      "HBD"
+    ],
+    "reviewStatus": "draft",
+    "reviewedAt": null,
+    "reviewer": null
+  },
+  {
+    "id": "flode",
+    "term": "Flöde",
+    "definition": "Vattenvolym som passerar per tidsenhet.",
+    "aliases": [],
+    "category": "Dagvatten och VA",
+    "image": "dagvatten",
+    "services": [
+      "dagvatten",
+      "va-arbeten",
+      "oversvamningsskydd"
+    ],
+    "sources": [
+      "NSVA",
+      "NSVAP",
+      "NSVAO",
+      "HBD"
+    ],
+    "reviewStatus": "draft",
+    "reviewedAt": null,
+    "reviewer": null
+  },
+  {
+    "id": "dimensionering",
+    "term": "Dimensionering",
+    "definition": "Beräkning och val av kapacitet, storlek eller konstruktion för aktuella krav.",
+    "aliases": [],
+    "category": "Dagvatten och VA",
+    "image": "dagvatten",
+    "services": [
+      "dagvatten",
+      "va-arbeten",
+      "oversvamningsskydd"
+    ],
+    "sources": [
+      "NSVA",
+      "NSVAP",
+      "NSVAO",
+      "HBD"
+    ],
+    "reviewStatus": "draft",
+    "reviewedAt": null,
+    "reviewer": null
+  },
+  {
+    "id": "spolning",
+    "term": "Spolning",
+    "definition": "Rengöring av en ledning med vatten och anpassad utrustning.",
+    "aliases": [],
+    "category": "Dagvatten och VA",
+    "image": "dagvatten",
+    "services": [
+      "dagvatten",
+      "va-arbeten",
+      "oversvamningsskydd"
+    ],
+    "sources": [
+      "NSVA",
+      "NSVAP",
+      "NSVAO",
+      "HBD"
+    ],
+    "reviewStatus": "draft",
+    "reviewedAt": null,
+    "reviewer": null
+  },
+  {
+    "id": "rorinspektion",
+    "term": "Rörinspektion",
+    "definition": "Undersökning av ledningens skick, ofta med kamera.",
+    "aliases": [],
+    "category": "Dagvatten och VA",
+    "image": "dagvatten",
+    "services": [
+      "dagvatten",
+      "va-arbeten",
+      "oversvamningsskydd"
+    ],
+    "sources": [
+      "NSVA",
+      "NSVAP",
+      "NSVAO",
+      "HBD"
+    ],
+    "reviewStatus": "draft",
+    "reviewedAt": null,
+    "reviewer": null
+  },
+  {
+    "id": "skyfall",
+    "term": "Skyfall",
+    "definition": "Mycket intensiv nederbörd som kan skapa stora ytvattenflöden.",
+    "aliases": [],
+    "category": "Skyfall och marknivåer",
+    "image": "skyfall",
+    "services": [
+      "oversvamningsskydd",
+      "tomtplanering",
+      "dagvatten"
+    ],
+    "sources": [
+      "HBG",
+      "NSVAP",
+      "SGU"
+    ],
+    "reviewStatus": "draft",
+    "reviewedAt": null,
+    "reviewer": null
+  },
+  {
+    "id": "oversvamning",
+    "term": "Översvämning",
+    "definition": "När vatten täcker en yta som normalt är torr.",
+    "aliases": [],
+    "category": "Skyfall och marknivåer",
+    "image": "skyfall",
+    "services": [
+      "oversvamningsskydd",
+      "tomtplanering",
+      "dagvatten"
+    ],
+    "sources": [
+      "HBG",
+      "NSVAP",
+      "SGU"
+    ],
+    "reviewStatus": "draft",
+    "reviewedAt": null,
+    "reviewer": null
+  },
+  {
+    "id": "aterkomsttid",
+    "term": "Återkomsttid",
+    "definition": "Statistiskt mått för hur ofta en viss händelsenivå kan överskridas, inte en tidtabell.",
+    "aliases": [],
+    "category": "Skyfall och marknivåer",
+    "image": "skyfall",
+    "services": [
+      "oversvamningsskydd",
+      "tomtplanering",
+      "dagvatten"
+    ],
+    "sources": [
+      "HBG",
+      "NSVAP",
+      "SGU"
+    ],
+    "reviewStatus": "draft",
+    "reviewedAt": null,
+    "reviewer": null
+  },
+  {
+    "id": "skyfallskarta",
+    "term": "Skyfallskarta",
+    "definition": "Modellbaserat underlag för möjliga vattenansamlingar och flöden vid extrem nederbörd.",
+    "aliases": [],
+    "category": "Skyfall och marknivåer",
+    "image": "skyfall",
+    "services": [
+      "oversvamningsskydd",
+      "tomtplanering",
+      "dagvatten"
+    ],
+    "sources": [
+      "HBG",
+      "NSVAP",
+      "SGU"
+    ],
+    "reviewStatus": "draft",
+    "reviewedAt": null,
+    "reviewer": null
+  },
+  {
+    "id": "lagpunkt",
+    "term": "Lågpunkt",
+    "definition": "Plats där vatten kan samlas på grund av terrängens form.",
+    "aliases": [],
+    "category": "Skyfall och marknivåer",
+    "image": "tomtlutning",
+    "services": [
+      "oversvamningsskydd",
+      "tomtplanering",
+      "dagvatten"
+    ],
+    "sources": [
+      "HBG",
+      "NSVAP",
+      "SGU"
+    ],
+    "reviewStatus": "draft",
+    "reviewedAt": null,
+    "reviewer": null
+  },
+  {
+    "id": "avrinningsvag",
+    "term": "Avrinningsväg",
+    "definition": "Stråk där vatten rinner vidare över eller genom marken.",
+    "aliases": [],
+    "category": "Skyfall och marknivåer",
+    "image": "skyfall",
+    "services": [
+      "oversvamningsskydd",
+      "tomtplanering",
+      "dagvatten"
+    ],
+    "sources": [
+      "HBG",
+      "NSVAP",
+      "SGU"
+    ],
+    "reviewStatus": "draft",
+    "reviewedAt": null,
+    "reviewer": null
+  },
+  {
+    "id": "avrinningsomrade",
+    "term": "Avrinningsområde",
+    "definition": "Område vars vatten rinner mot en gemensam mottagare.",
+    "aliases": [],
+    "category": "Skyfall och marknivåer",
+    "image": "skyfall",
+    "services": [
+      "oversvamningsskydd",
+      "tomtplanering",
+      "dagvatten"
+    ],
+    "sources": [
+      "HBG",
+      "NSVAP",
+      "SGU"
+    ],
+    "reviewStatus": "draft",
+    "reviewedAt": null,
+    "reviewer": null
+  },
+  {
+    "id": "ytvatten",
+    "term": "Ytvatten",
+    "definition": "Vatten som finns eller rinner på markytan.",
+    "aliases": [],
+    "category": "Skyfall och marknivåer",
+    "image": "tomtlutning",
+    "services": [
+      "oversvamningsskydd",
+      "tomtplanering",
+      "dagvatten"
+    ],
+    "sources": [
+      "HBG",
+      "NSVAP",
+      "SGU"
+    ],
+    "reviewStatus": "draft",
+    "reviewedAt": null,
+    "reviewer": null
+  },
+  {
+    "id": "hardgjord-yta",
+    "term": "Hårdgjord yta",
+    "definition": "Yta, till exempel asfalt, där vatten ofta infiltrerar mindre än i öppen jord.",
+    "aliases": [],
+    "category": "Skyfall och marknivåer",
+    "image": "skyfall",
+    "services": [
+      "oversvamningsskydd",
+      "tomtplanering",
+      "dagvatten"
+    ],
+    "sources": [
+      "HBG",
+      "NSVAP",
+      "SGU"
+    ],
+    "reviewStatus": "draft",
+    "reviewedAt": null,
+    "reviewer": null
+  },
+  {
+    "id": "hojdsattning",
+    "term": "Höjdsättning",
+    "definition": "Planering av markens nivåer för funktion, tillgänglighet och avrinning.",
+    "aliases": [],
+    "category": "Skyfall och marknivåer",
+    "image": "tomtlutning",
+    "services": [
+      "oversvamningsskydd",
+      "tomtplanering",
+      "dagvatten"
+    ],
+    "sources": [
+      "HBG",
+      "NSVAP",
+      "SGU"
+    ],
+    "reviewStatus": "draft",
+    "reviewedAt": null,
+    "reviewer": null
+  },
+  {
+    "id": "bakfall",
+    "term": "Bakfall",
+    "definition": "Lutning i oönskad riktning, exempelvis in mot ett hus.",
+    "aliases": [],
+    "category": "Skyfall och marknivåer",
+    "image": "tomtlutning",
+    "services": [
+      "oversvamningsskydd",
+      "tomtplanering",
+      "dagvatten"
+    ],
+    "sources": [
+      "HBG",
+      "NSVAP",
+      "SGU"
+    ],
+    "reviewStatus": "draft",
+    "reviewedAt": null,
+    "reviewer": null
+  },
+  {
+    "id": "marklutning",
+    "term": "Marklutning",
+    "definition": "Markytans höjdförändring i en viss riktning.",
+    "aliases": [],
+    "category": "Skyfall och marknivåer",
+    "image": "tomtlutning",
+    "services": [
+      "oversvamningsskydd",
+      "tomtplanering",
+      "dagvatten"
+    ],
+    "sources": [
+      "HBG",
+      "NSVAP",
+      "SGU"
+    ],
+    "reviewStatus": "draft",
+    "reviewedAt": null,
+    "reviewer": null
+  },
+  {
+    "id": "markniva",
+    "term": "Marknivå",
+    "definition": "Höjden på markytan vid en viss punkt.",
+    "aliases": [],
+    "category": "Skyfall och marknivåer",
+    "image": "tomtlutning",
+    "services": [
+      "oversvamningsskydd",
+      "tomtplanering",
+      "dagvatten"
+    ],
+    "sources": [
+      "HBG",
+      "NSVAP",
+      "SGU"
+    ],
+    "reviewStatus": "draft",
+    "reviewedAt": null,
+    "reviewer": null
+  },
+  {
+    "id": "terrassering",
+    "term": "Terrassering",
+    "definition": "Indelning av lutande mark i nivåer, ofta med stödkonstruktioner.",
+    "aliases": [],
+    "category": "Skyfall och marknivåer",
+    "image": "tomtlutning",
+    "services": [
+      "oversvamningsskydd",
+      "tomtplanering",
+      "dagvatten"
+    ],
+    "sources": [
+      "HBG",
+      "NSVAP",
+      "SGU"
+    ],
+    "reviewStatus": "draft",
+    "reviewedAt": null,
+    "reviewer": null
+  },
+  {
+    "id": "oversvamningsbarriar",
+    "term": "Översvämningsbarriär",
+    "definition": "Tillfällig eller permanent avskärmning av vattenflöde, som måste placeras med hänsyn till omgivningen.",
+    "aliases": [],
+    "category": "Skyfall och marknivåer",
+    "image": "skyfall",
+    "services": [
+      "oversvamningsskydd",
+      "tomtplanering",
+      "dagvatten"
+    ],
+    "sources": [
+      "HBG",
+      "NSVAP",
+      "SGU"
+    ],
+    "reviewStatus": "draft",
+    "reviewedAt": null,
+    "reviewer": null
+  },
+  {
+    "id": "havsniva",
+    "term": "Havsnivå",
+    "definition": "Vattenytans höjd i havet, som varierar över tid.",
+    "aliases": [],
+    "category": "Skyfall och marknivåer",
+    "image": "skyfall",
+    "services": [
+      "oversvamningsskydd",
+      "tomtplanering",
+      "dagvatten"
+    ],
+    "sources": [
+      "HBG",
+      "NSVAP",
+      "SGU"
+    ],
+    "reviewStatus": "draft",
+    "reviewedAt": null,
+    "reviewer": null
+  },
+  {
+    "id": "hogvatten",
+    "term": "Högvatten",
+    "definition": "Tillfälligt hög vattennivå i hav, sjö eller vattendrag.",
+    "aliases": [],
+    "category": "Skyfall och marknivåer",
+    "image": "skyfall",
+    "services": [
+      "oversvamningsskydd",
+      "tomtplanering",
+      "dagvatten"
+    ],
+    "sources": [
+      "HBG",
+      "NSVAP",
+      "SGU"
+    ],
+    "reviewStatus": "draft",
+    "reviewedAt": null,
+    "reviewer": null
+  },
+  {
+    "id": "kusterosion",
+    "term": "Kusterosion",
+    "definition": "Förändring av kust genom borttransport av material.",
+    "aliases": [],
+    "category": "Skyfall och marknivåer",
+    "image": "skyfall",
+    "services": [
+      "oversvamningsskydd",
+      "tomtplanering",
+      "dagvatten"
+    ],
+    "sources": [
+      "HBG",
+      "NSVAP",
+      "SGU"
+    ],
+    "reviewStatus": "draft",
+    "reviewedAt": null,
+    "reviewer": null
+  },
+  {
+    "id": "klimatanpassning",
+    "term": "Klimatanpassning",
+    "definition": "Åtgärder som minskar sårbarhet för dagens och framtidens klimatpåverkan.",
+    "aliases": [],
+    "category": "Skyfall och marknivåer",
+    "image": "skyfall",
+    "services": [
+      "oversvamningsskydd",
+      "tomtplanering",
+      "dagvatten"
+    ],
+    "sources": [
+      "HBG",
+      "NSVAP",
+      "SGU"
+    ],
+    "reviewStatus": "draft",
+    "reviewedAt": null,
+    "reviewer": null
+  },
+  {
+    "id": "hembesok",
+    "term": "Hembesök",
+    "definition": "Besök hos fastighetsägaren för att bedöma projektets förutsättningar.",
+    "aliases": [],
+    "category": "Entreprenad, markarbete och ekonomi",
+    "image": "process",
+    "services": [
+      "markarbeten",
+      "dranering"
+    ],
+    "sources": [
+      "KOV",
+      "KOV2",
+      "ROT",
+      "LED",
+      "AV"
+    ],
+    "reviewStatus": "draft",
+    "reviewedAt": null,
+    "reviewer": null
+  },
+  {
+    "id": "platsbesok",
+    "term": "Platsbesök",
+    "definition": "Besök på arbetsplats för att bedöma omfattning, risker och åtkomst.",
+    "aliases": [],
+    "category": "Entreprenad, markarbete och ekonomi",
+    "image": "process",
+    "services": [
+      "markarbeten",
+      "dranering"
+    ],
+    "sources": [
+      "KOV",
+      "KOV2",
+      "ROT",
+      "LED",
+      "AV"
+    ],
+    "reviewStatus": "draft",
+    "reviewedAt": null,
+    "reviewer": null
+  },
+  {
+    "id": "offert",
+    "term": "Offert",
+    "definition": "Erbjudande med angiven omfattning, pris och villkor.",
+    "aliases": [],
+    "category": "Entreprenad, markarbete och ekonomi",
+    "image": "process",
+    "services": [
+      "markarbeten",
+      "dranering"
+    ],
+    "sources": [
+      "KOV",
+      "KOV2",
+      "ROT",
+      "LED",
+      "AV"
+    ],
+    "reviewStatus": "draft",
+    "reviewedAt": null,
+    "reviewer": null
+  },
+  {
+    "id": "fast-pris",
+    "term": "Fast pris",
+    "definition": "Avtalad prisform för en bestämd omfattning.",
+    "aliases": [],
+    "category": "Entreprenad, markarbete och ekonomi",
+    "image": "process",
+    "services": [
+      "markarbeten",
+      "dranering"
+    ],
+    "sources": [
+      "KOV",
+      "KOV2",
+      "ROT",
+      "LED",
+      "AV"
+    ],
+    "reviewStatus": "draft",
+    "reviewedAt": null,
+    "reviewer": null
+  },
+  {
+    "id": "ungefarligt-pris",
+    "term": "Ungefärligt pris",
+    "definition": "Prisuppskattning som omfattas av avtal och tillämpliga konsumentregler.",
+    "aliases": [],
+    "category": "Entreprenad, markarbete och ekonomi",
+    "image": "process",
+    "services": [
+      "markarbeten",
+      "dranering"
+    ],
+    "sources": [
+      "KOV",
+      "KOV2",
+      "ROT",
+      "LED",
+      "AV"
+    ],
+    "reviewStatus": "draft",
+    "reviewedAt": null,
+    "reviewer": null
+  },
+  {
+    "id": "lopande-rakning",
+    "term": "Löpande räkning",
+    "definition": "Prisform baserad på exempelvis tid och redovisade kostnader.",
+    "aliases": [],
+    "category": "Entreprenad, markarbete och ekonomi",
+    "image": "process",
+    "services": [
+      "markarbeten",
+      "dranering"
+    ],
+    "sources": [
+      "KOV",
+      "KOV2",
+      "ROT",
+      "LED",
+      "AV"
+    ],
+    "reviewStatus": "draft",
+    "reviewedAt": null,
+    "reviewer": null
+  },
+  {
+    "id": "lopmeter",
+    "term": "Löpmeter",
+    "definition": "Längdmått som ofta används för att ange hur långt en grund eller ledning sträcker sig.",
+    "aliases": [],
+    "category": "Entreprenad, markarbete och ekonomi",
+    "image": "process",
+    "services": [
+      "markarbeten",
+      "dranering"
+    ],
+    "sources": [
+      "KOV",
+      "KOV2",
+      "ROT",
+      "LED",
+      "AV"
+    ],
+    "reviewStatus": "draft",
+    "reviewedAt": null,
+    "reviewer": null
+  },
+  {
+    "id": "arbetskostnad",
+    "term": "Arbetskostnad",
+    "definition": "Kostnad för det arbete som utförs; ROT kan bara beräknas på berättigad arbetskostnad.",
+    "aliases": [],
+    "category": "Entreprenad, markarbete och ekonomi",
+    "image": "process",
+    "services": [
+      "markarbeten",
+      "dranering"
+    ],
+    "sources": [
+      "KOV",
+      "KOV2",
+      "ROT",
+      "LED",
+      "AV"
+    ],
+    "reviewStatus": "draft",
+    "reviewedAt": null,
+    "reviewer": null
+  },
+  {
+    "id": "materialkostnad",
+    "term": "Materialkostnad",
+    "definition": "Kostnad för produkter och material i arbetet.",
+    "aliases": [],
+    "category": "Entreprenad, markarbete och ekonomi",
+    "image": "process",
+    "services": [
+      "markarbeten",
+      "dranering"
+    ],
+    "sources": [
+      "KOV",
+      "KOV2",
+      "ROT",
+      "LED",
+      "AV"
+    ],
+    "reviewStatus": "draft",
+    "reviewedAt": null,
+    "reviewer": null
+  },
+  {
+    "id": "maskinkostnad",
+    "term": "Maskinkostnad",
+    "definition": "Kostnad för maskiner och utrustning; skilj från avdragsberättigad arbetskostnad.",
+    "aliases": [],
+    "category": "Entreprenad, markarbete och ekonomi",
+    "image": "process",
+    "services": [
+      "markarbeten",
+      "dranering"
+    ],
+    "sources": [
+      "KOV",
+      "KOV2",
+      "ROT",
+      "LED",
+      "AV"
+    ],
+    "reviewStatus": "draft",
+    "reviewedAt": null,
+    "reviewer": null
+  },
+  {
+    "id": "rot-avdrag",
+    "term": "ROT-avdrag",
+    "definition": "Skattereduktion för vissa arbeten på bostad, enligt aktuella villkor.",
+    "aliases": [
+      "rot",
+      "rotavdrag"
+    ],
+    "category": "Entreprenad, markarbete och ekonomi",
+    "image": "process",
+    "services": [
+      "markarbeten",
+      "dranering"
+    ],
+    "sources": [
+      "KOV",
+      "KOV2",
+      "ROT",
+      "LED",
+      "AV"
+    ],
+    "reviewStatus": "draft",
+    "reviewedAt": null,
+    "reviewer": null
+  },
+  {
+    "id": "f-skatt",
+    "term": "F-skatt",
+    "definition": "Skatteform som visar att företag ansvarar för preliminärskatt och sociala avgifter.",
+    "aliases": [],
+    "category": "Entreprenad, markarbete och ekonomi",
+    "image": "process",
+    "services": [
+      "markarbeten",
+      "dranering"
+    ],
+    "sources": [
+      "KOV",
+      "KOV2",
+      "ROT",
+      "LED",
+      "AV"
+    ],
+    "reviewStatus": "draft",
+    "reviewedAt": null,
+    "reviewer": null
+  },
+  {
+    "id": "ata-arbete",
+    "term": "ÄTA-arbete",
+    "definition": "Ändrings-, tilläggs- eller avgående arbete som behöver hanteras enligt avtalet.",
+    "aliases": [
+      "tilläggsarbete",
+      "ändringsarbete"
+    ],
+    "category": "Entreprenad, markarbete och ekonomi",
+    "image": "process",
+    "services": [
+      "markarbeten",
+      "dranering"
+    ],
+    "sources": [
+      "KOV",
+      "KOV2",
+      "ROT",
+      "LED",
+      "AV"
+    ],
+    "reviewStatus": "draft",
+    "reviewedAt": null,
+    "reviewer": null
+  },
+  {
+    "id": "garanti",
+    "term": "Garanti",
+    "definition": "Avtalat åtagande med villkor om omfattning och tid, skilt från lagstadgade rättigheter.",
+    "aliases": [],
+    "category": "Entreprenad, markarbete och ekonomi",
+    "image": "process",
+    "services": [
+      "markarbeten",
+      "dranering"
+    ],
+    "sources": [
+      "KOV",
+      "KOV2",
+      "ROT",
+      "LED",
+      "AV"
+    ],
+    "reviewStatus": "draft",
+    "reviewedAt": null,
+    "reviewer": null
+  },
+  {
+    "id": "reklamation",
+    "term": "Reklamation",
+    "definition": "Meddelande till näringsidkare om ett fel i vara eller tjänst.",
+    "aliases": [],
+    "category": "Entreprenad, markarbete och ekonomi",
+    "image": "process",
+    "services": [
+      "markarbeten",
+      "dranering"
+    ],
+    "sources": [
+      "KOV",
+      "KOV2",
+      "ROT",
+      "LED",
+      "AV"
+    ],
+    "reviewStatus": "draft",
+    "reviewedAt": null,
+    "reviewer": null
+  },
+  {
+    "id": "egenkontroll",
+    "term": "Egenkontroll",
+    "definition": "Dokumenterade kontroller som utföraren gör för att verifiera arbetet.",
+    "aliases": [],
+    "category": "Entreprenad, markarbete och ekonomi",
+    "image": "process",
+    "services": [
+      "markarbeten",
+      "dranering"
+    ],
+    "sources": [
+      "KOV",
+      "KOV2",
+      "ROT",
+      "LED",
+      "AV"
+    ],
+    "reviewStatus": "draft",
+    "reviewedAt": null,
+    "reviewer": null
+  },
+  {
+    "id": "slutkontroll",
+    "term": "Slutkontroll",
+    "definition": "Avslutande kontroll av utfört arbete och dokumentation.",
+    "aliases": [],
+    "category": "Entreprenad, markarbete och ekonomi",
+    "image": "process",
+    "services": [
+      "markarbeten",
+      "dranering"
+    ],
+    "sources": [
+      "KOV",
+      "KOV2",
+      "ROT",
+      "LED",
+      "AV"
+    ],
+    "reviewStatus": "draft",
+    "reviewedAt": null,
+    "reviewer": null
+  },
+  {
+    "id": "besiktning",
+    "term": "Besiktning",
+    "definition": "Systematisk granskning av arbete, ofta av sakkunnig eller oberoende person.",
+    "aliases": [],
+    "category": "Entreprenad, markarbete och ekonomi",
+    "image": "process",
+    "services": [
+      "markarbeten",
+      "dranering"
+    ],
+    "sources": [
+      "KOV",
+      "KOV2",
+      "ROT",
+      "LED",
+      "AV"
+    ],
+    "reviewStatus": "draft",
+    "reviewedAt": null,
+    "reviewer": null
+  },
+  {
+    "id": "kontrollplan",
+    "term": "Kontrollplan",
+    "definition": "Plan över vilka moment som ska kontrolleras och dokumenteras.",
+    "aliases": [],
+    "category": "Entreprenad, markarbete och ekonomi",
+    "image": "process",
+    "services": [
+      "markarbeten",
+      "dranering"
+    ],
+    "sources": [
+      "KOV",
+      "KOV2",
+      "ROT",
+      "LED",
+      "AV"
+    ],
+    "reviewStatus": "draft",
+    "reviewedAt": null,
+    "reviewer": null
+  },
+  {
+    "id": "teknisk-livslangd",
+    "term": "Teknisk livslängd",
+    "definition": "Bedömd tid en konstruktion eller produkt kan fylla sin funktion under givna förutsättningar.",
+    "aliases": [],
+    "category": "Entreprenad, markarbete och ekonomi",
+    "image": "process",
+    "services": [
+      "markarbeten",
+      "dranering"
+    ],
+    "sources": [
+      "KOV",
+      "KOV2",
+      "ROT",
+      "LED",
+      "AV"
+    ],
+    "reviewStatus": "draft",
+    "reviewedAt": null,
+    "reviewer": null
+  },
+  {
+    "id": "tidsplan",
+    "term": "Tidsplan",
+    "definition": "Plan för arbetsmoment, leveranser, avbrott och överlämning.",
+    "aliases": [],
+    "category": "Entreprenad, markarbete och ekonomi",
+    "image": "process",
+    "services": [
+      "markarbeten",
+      "dranering"
+    ],
+    "sources": [
+      "KOV",
+      "KOV2",
+      "ROT",
+      "LED",
+      "AV"
+    ],
+    "reviewStatus": "draft",
+    "reviewedAt": null,
+    "reviewer": null
+  },
+  {
+    "id": "etapp",
+    "term": "Etapp",
+    "definition": "Avgränsad del av ett projekt som genomförs i en planerad ordning.",
+    "aliases": [],
+    "category": "Entreprenad, markarbete och ekonomi",
+    "image": "process",
+    "services": [
+      "markarbeten",
+      "dranering"
+    ],
+    "sources": [
+      "KOV",
+      "KOV2",
+      "ROT",
+      "LED",
+      "AV"
+    ],
+    "reviewStatus": "draft",
+    "reviewedAt": null,
+    "reviewer": null
+  },
+  {
+    "id": "ledningsanvisning",
+    "term": "Ledningsanvisning",
+    "definition": "Information eller utsättning av befintliga ledningar före grävning.",
+    "aliases": [
+      "kabelanvisning",
+      "utsättning"
+    ],
+    "category": "Entreprenad, markarbete och ekonomi",
+    "image": "schakt",
+    "services": [
+      "markarbeten",
+      "dranering"
+    ],
+    "sources": [
+      "KOV",
+      "KOV2",
+      "ROT",
+      "LED",
+      "AV"
+    ],
+    "reviewStatus": "draft",
+    "reviewedAt": null,
+    "reviewer": null
+  },
+  {
+    "id": "schakt",
+    "term": "Schakt",
+    "definition": "Utgrävning av jord, sten eller andra massor.",
+    "aliases": [
+      "schaktning",
+      "grävning"
+    ],
+    "category": "Entreprenad, markarbete och ekonomi",
+    "image": "schakt",
+    "services": [
+      "markarbeten",
+      "dranering"
+    ],
+    "sources": [
+      "KOV",
+      "KOV2",
+      "ROT",
+      "LED",
+      "AV"
+    ],
+    "reviewStatus": "draft",
+    "reviewedAt": null,
+    "reviewer": null
+  },
+  {
+    "id": "schaktslant",
+    "term": "Schaktslänt",
+    "definition": "Lutande sida i en utgrävning; stabiliteten måste bedömas.",
+    "aliases": [],
+    "category": "Entreprenad, markarbete och ekonomi",
+    "image": "schakt",
+    "services": [
+      "markarbeten",
+      "dranering"
+    ],
+    "sources": [
+      "KOV",
+      "KOV2",
+      "ROT",
+      "LED",
+      "AV"
+    ],
+    "reviewStatus": "draft",
+    "reviewedAt": null,
+    "reviewer": null
+  },
+  {
+    "id": "schaktstod",
+    "term": "Schaktstöd",
+    "definition": "Stödkonstruktion som begränsar rasrisk i utgrävningar.",
+    "aliases": [],
+    "category": "Entreprenad, markarbete och ekonomi",
+    "image": "schakt",
+    "services": [
+      "markarbeten",
+      "dranering"
+    ],
+    "sources": [
+      "KOV",
+      "KOV2",
+      "ROT",
+      "LED",
+      "AV"
+    ],
+    "reviewStatus": "draft",
+    "reviewedAt": null,
+    "reviewer": null
+  },
+  {
+    "id": "aterfyllning",
+    "term": "Återfyllning",
+    "definition": "Att fylla igen schakt med lämpliga material enligt projekteringen.",
+    "aliases": [
+      "återfyllnad"
+    ],
+    "category": "Entreprenad, markarbete och ekonomi",
+    "image": "process",
+    "services": [
+      "markarbeten",
+      "dranering"
+    ],
+    "sources": [
+      "KOV",
+      "KOV2",
+      "ROT",
+      "LED",
+      "AV"
+    ],
+    "reviewStatus": "draft",
+    "reviewedAt": null,
+    "reviewer": null
+  },
+  {
+    "id": "aterstallning",
+    "term": "Återställning",
+    "definition": "Att färdigställa berörda ytor efter arbete enligt avtal.",
+    "aliases": [],
+    "category": "Entreprenad, markarbete och ekonomi",
+    "image": "process",
+    "services": [
+      "markarbeten",
+      "dranering"
+    ],
+    "sources": [
+      "KOV",
+      "KOV2",
+      "ROT",
+      "LED",
+      "AV"
+    ],
+    "reviewStatus": "draft",
+    "reviewedAt": null,
+    "reviewer": null
+  },
+  {
+    "id": "etablering",
+    "term": "Etablering",
+    "definition": "Förberedelse av arbetsplats, transporter, utrustning och skydd.",
+    "aliases": [],
+    "category": "Entreprenad, markarbete och ekonomi",
+    "image": "process",
+    "services": [
+      "markarbeten",
+      "dranering"
+    ],
+    "sources": [
+      "KOV",
+      "KOV2",
+      "ROT",
+      "LED",
+      "AV"
+    ],
+    "reviewStatus": "draft",
+    "reviewedAt": null,
+    "reviewer": null
+  },
+  {
+    "id": "bortforsling",
+    "term": "Bortforsling",
+    "definition": "Transport av uppgrävda eller rivna material till lämplig mottagare.",
+    "aliases": [],
+    "category": "Entreprenad, markarbete och ekonomi",
+    "image": "process",
+    "services": [
+      "markarbeten",
+      "dranering"
+    ],
+    "sources": [
+      "KOV",
+      "KOV2",
+      "ROT",
+      "LED",
+      "AV"
+    ],
+    "reviewStatus": "draft",
+    "reviewedAt": null,
+    "reviewer": null
+  },
+  {
+    "id": "marklov",
+    "term": "Marklov",
+    "definition": "Kommunalt lov som kan krävas vid vissa markåtgärder enligt gällande regler.",
+    "aliases": [],
+    "category": "Entreprenad, markarbete och ekonomi",
+    "image": "process",
+    "services": [
+      "markarbeten",
+      "dranering"
+    ],
+    "sources": [
+      "KOV",
+      "KOV2",
+      "ROT",
+      "LED",
+      "AV"
+    ],
+    "reviewStatus": "draft",
+    "reviewedAt": null,
+    "reviewer": null
+  },
+  {
+    "id": "bygglov",
+    "term": "Bygglov",
+    "definition": "Kommunalt lov som kan krävas för vissa byggåtgärder.",
+    "aliases": [],
+    "category": "Entreprenad, markarbete och ekonomi",
+    "image": "process",
+    "services": [
+      "markarbeten",
+      "dranering"
+    ],
+    "sources": [
+      "KOV",
+      "KOV2",
+      "ROT",
+      "LED",
+      "AV"
+    ],
+    "reviewStatus": "draft",
+    "reviewedAt": null,
+    "reviewer": null
+  },
+  {
+    "id": "situationsplan",
+    "term": "Situationsplan",
+    "definition": "Ritning som visar fastighet och placering av planerade åtgärder.",
+    "aliases": [],
+    "category": "Entreprenad, markarbete och ekonomi",
+    "image": "process",
+    "services": [
+      "markarbeten",
+      "dranering"
+    ],
+    "sources": [
+      "KOV",
+      "KOV2",
+      "ROT",
+      "LED",
+      "AV"
+    ],
+    "reviewStatus": "draft",
+    "reviewedAt": null,
+    "reviewer": null
+  },
+  {
+    "id": "relationshandling",
+    "term": "Relationshandling",
+    "definition": "Dokumentation som visar hur anläggningen faktiskt utförts.",
+    "aliases": [],
+    "category": "Entreprenad, markarbete och ekonomi",
+    "image": "process",
+    "services": [
+      "markarbeten",
+      "dranering"
+    ],
+    "sources": [
+      "KOV",
+      "KOV2",
+      "ROT",
+      "LED",
+      "AV"
+    ],
+    "reviewStatus": "draft",
+    "reviewedAt": null,
+    "reviewer": null
+  },
+  {
+    "id": "underentreprenor",
+    "term": "Underentreprenör",
+    "definition": "Företag som utför en del av en annan entreprenörs uppdrag.",
+    "aliases": [],
+    "category": "Entreprenad, markarbete och ekonomi",
+    "image": "process",
+    "services": [
+      "markarbeten",
+      "dranering"
+    ],
+    "sources": [
+      "KOV",
+      "KOV2",
+      "ROT",
+      "LED",
+      "AV"
+    ],
+    "reviewStatus": "draft",
+    "reviewedAt": null,
+    "reviewer": null
+  },
+  {
+    "id": "entreprenad",
+    "term": "Entreprenad",
+    "definition": "Avtalat arbete som utförs av en entreprenör.",
+    "aliases": [],
+    "category": "Entreprenad, markarbete och ekonomi",
+    "image": "process",
+    "services": [
+      "markarbeten",
+      "dranering"
+    ],
+    "sources": [
+      "KOV",
+      "KOV2",
+      "ROT",
+      "LED",
+      "AV"
+    ],
+    "reviewStatus": "draft",
+    "reviewedAt": null,
+    "reviewer": null
+  },
+  {
+    "id": "entreprenor",
+    "term": "Entreprenör",
+    "definition": "Företag eller person som åtar sig att utföra ett arbete.",
+    "aliases": [],
+    "category": "Entreprenad, markarbete och ekonomi",
+    "image": "process",
+    "services": [
+      "markarbeten",
+      "dranering"
+    ],
+    "sources": [
+      "KOV",
+      "KOV2",
+      "ROT",
+      "LED",
+      "AV"
+    ],
+    "reviewStatus": "draft",
+    "reviewedAt": null,
+    "reviewer": null
+  },
+  {
+    "id": "marksten",
+    "term": "Marksten",
+    "definition": "Sten eller betongelement som används för belagda markytor.",
+    "aliases": [],
+    "category": "Utemiljö och konstruktion",
+    "image": "marksten",
+    "services": [
+      "stensattning",
+      "stodmurar",
+      "tomtplanering",
+      "uppfarter"
+    ],
+    "sources": [
+      "SGI",
+      "SGU",
+      "NSVAP"
+    ],
+    "reviewStatus": "draft",
+    "reviewedAt": null,
+    "reviewer": null
+  },
+  {
+    "id": "plattlaggning",
+    "term": "Plattläggning",
+    "definition": "Läggning av plattor på en förberedd underbyggnad.",
+    "aliases": [],
+    "category": "Utemiljö och konstruktion",
+    "image": "marksten",
+    "services": [
+      "stensattning",
+      "stodmurar",
+      "tomtplanering",
+      "uppfarter"
+    ],
+    "sources": [
+      "SGI",
+      "SGU",
+      "NSVAP"
+    ],
+    "reviewStatus": "draft",
+    "reviewedAt": null,
+    "reviewer": null
+  },
+  {
+    "id": "stensattning",
+    "term": "Stensättning",
+    "definition": "Anläggning av en yta eller konstruktion med stenmaterial.",
+    "aliases": [],
+    "category": "Utemiljö och konstruktion",
+    "image": "marksten",
+    "services": [
+      "stensattning",
+      "stodmurar",
+      "tomtplanering",
+      "uppfarter"
+    ],
+    "sources": [
+      "SGI",
+      "SGU",
+      "NSVAP"
+    ],
+    "reviewStatus": "draft",
+    "reviewedAt": null,
+    "reviewer": null
+  },
+  {
+    "id": "kantsten",
+    "term": "Kantsten",
+    "definition": "Sten som avslutar en beläggning eller skiljer ytor åt.",
+    "aliases": [],
+    "category": "Utemiljö och konstruktion",
+    "image": "marksten",
+    "services": [
+      "stensattning",
+      "stodmurar",
+      "tomtplanering",
+      "uppfarter"
+    ],
+    "sources": [
+      "SGI",
+      "SGU",
+      "NSVAP"
+    ],
+    "reviewStatus": "draft",
+    "reviewedAt": null,
+    "reviewer": null
+  },
+  {
+    "id": "kantstod",
+    "term": "Kantstöd",
+    "definition": "Stöd som hjälper en beläggning att behålla sitt läge.",
+    "aliases": [],
+    "category": "Utemiljö och konstruktion",
+    "image": "marksten",
+    "services": [
+      "stensattning",
+      "stodmurar",
+      "tomtplanering",
+      "uppfarter"
+    ],
+    "sources": [
+      "SGI",
+      "SGU",
+      "NSVAP"
+    ],
+    "reviewStatus": "draft",
+    "reviewedAt": null,
+    "reviewer": null
+  },
+  {
+    "id": "fog",
+    "term": "Fog",
+    "definition": "Utrymme mellan plattor eller stenar som fylls med lämpligt material.",
+    "aliases": [],
+    "category": "Utemiljö och konstruktion",
+    "image": "marksten",
+    "services": [
+      "stensattning",
+      "stodmurar",
+      "tomtplanering",
+      "uppfarter"
+    ],
+    "sources": [
+      "SGI",
+      "SGU",
+      "NSVAP"
+    ],
+    "reviewStatus": "draft",
+    "reviewedAt": null,
+    "reviewer": null
+  },
+  {
+    "id": "fogmaterial",
+    "term": "Fogmaterial",
+    "definition": "Material avsett för fogarna mellan marksten eller plattor.",
+    "aliases": [],
+    "category": "Utemiljö och konstruktion",
+    "image": "marksten",
+    "services": [
+      "stensattning",
+      "stodmurar",
+      "tomtplanering",
+      "uppfarter"
+    ],
+    "sources": [
+      "SGI",
+      "SGU",
+      "NSVAP"
+    ],
+    "reviewStatus": "draft",
+    "reviewedAt": null,
+    "reviewer": null
+  },
+  {
+    "id": "underbyggnad",
+    "term": "Underbyggnad",
+    "definition": "Lager under en färdig markyta som ger bärighet och funktion.",
+    "aliases": [],
+    "category": "Utemiljö och konstruktion",
+    "image": "marksten",
+    "services": [
+      "stensattning",
+      "stodmurar",
+      "tomtplanering",
+      "uppfarter"
+    ],
+    "sources": [
+      "SGI",
+      "SGU",
+      "NSVAP"
+    ],
+    "reviewStatus": "draft",
+    "reviewedAt": null,
+    "reviewer": null
+  },
+  {
+    "id": "stodmur",
+    "term": "Stödmur",
+    "definition": "Konstruktion som håller tillbaka jord eller andra massor.",
+    "aliases": [],
+    "category": "Utemiljö och konstruktion",
+    "image": "stodmur",
+    "services": [
+      "stensattning",
+      "stodmurar",
+      "tomtplanering",
+      "uppfarter"
+    ],
+    "sources": [
+      "SGI",
+      "SGU",
+      "NSVAP"
+    ],
+    "reviewStatus": "draft",
+    "reviewedAt": null,
+    "reviewer": null
+  },
+  {
+    "id": "gabion",
+    "term": "Gabion",
+    "definition": "Nätkorg fylld med sten, användbar i projekterade markkonstruktioner.",
+    "aliases": [],
+    "category": "Utemiljö och konstruktion",
+    "image": "stodmur",
+    "services": [
+      "stensattning",
+      "stodmurar",
+      "tomtplanering",
+      "uppfarter"
+    ],
+    "sources": [
+      "SGI",
+      "SGU",
+      "NSVAP"
+    ],
+    "reviewStatus": "draft",
+    "reviewedAt": null,
+    "reviewer": null
+  },
+  {
+    "id": "jordtryck",
+    "term": "Jordtryck",
+    "definition": "Tryck från jordmassor mot en konstruktion, påverkat av bland annat vatten och last.",
+    "aliases": [],
+    "category": "Utemiljö och konstruktion",
+    "image": "stodmur",
+    "services": [
+      "stensattning",
+      "stodmurar",
+      "tomtplanering",
+      "uppfarter"
+    ],
+    "sources": [
+      "SGI",
+      "SGU",
+      "NSVAP"
+    ],
+    "reviewStatus": "draft",
+    "reviewedAt": null,
+    "reviewer": null
+  },
+  {
+    "id": "stabilitet",
+    "term": "Stabilitet",
+    "definition": "Förmåga hos mark eller konstruktion att stå emot ras, glidning eller annan rörelse.",
+    "aliases": [],
+    "category": "Utemiljö och konstruktion",
+    "image": "stodmur",
+    "services": [
+      "stensattning",
+      "stodmurar",
+      "tomtplanering",
+      "uppfarter"
+    ],
+    "sources": [
+      "SGI",
+      "SGU",
+      "NSVAP"
+    ],
+    "reviewStatus": "draft",
+    "reviewedAt": null,
+    "reviewer": null
+  },
+  {
+    "id": "markforstarkning",
+    "term": "Markförstärkning",
+    "definition": "Åtgärder som förbättrar markens bärighet eller stabilitet.",
+    "aliases": [],
+    "category": "Utemiljö och konstruktion",
+    "image": "schakt",
+    "services": [
+      "stensattning",
+      "stodmurar",
+      "tomtplanering",
+      "uppfarter"
+    ],
+    "sources": [
+      "SGI",
+      "SGU",
+      "NSVAP"
+    ],
+    "reviewStatus": "draft",
+    "reviewedAt": null,
+    "reviewer": null
+  },
+  {
+    "id": "grovplanering",
+    "term": "Grovplanering",
+    "definition": "Övergripande formning och höjdsättning av mark inför senare moment.",
+    "aliases": [],
+    "category": "Utemiljö och konstruktion",
+    "image": "tomtlutning",
+    "services": [
+      "stensattning",
+      "stodmurar",
+      "tomtplanering",
+      "uppfarter"
+    ],
+    "sources": [
+      "SGI",
+      "SGU",
+      "NSVAP"
+    ],
+    "reviewStatus": "draft",
+    "reviewedAt": null,
+    "reviewer": null
+  },
+  {
+    "id": "finplanering",
+    "term": "Finplanering",
+    "definition": "Slutlig bearbetning av nivåer och ytor inför färdigställande.",
+    "aliases": [],
+    "category": "Utemiljö och konstruktion",
+    "image": "tomtlutning",
+    "services": [
+      "stensattning",
+      "stodmurar",
+      "tomtplanering",
+      "uppfarter"
+    ],
+    "sources": [
+      "SGI",
+      "SGU",
+      "NSVAP"
+    ],
+    "reviewStatus": "draft",
+    "reviewedAt": null,
+    "reviewer": null
+  },
+  {
+    "id": "vaxtbadd",
+    "term": "Växtbädd",
+    "definition": "Jordvolym för växters etablering och tillväxt.",
+    "aliases": [],
+    "category": "Utemiljö och konstruktion",
+    "image": "marksten",
+    "services": [
+      "stensattning",
+      "stodmurar",
+      "tomtplanering",
+      "uppfarter"
+    ],
+    "sources": [
+      "SGI",
+      "SGU",
+      "NSVAP"
+    ],
+    "reviewStatus": "draft",
+    "reviewedAt": null,
+    "reviewer": null
+  },
+  {
+    "id": "rullgras",
+    "term": "Rullgräs",
+    "definition": "Färdigodlad gräsmatta som läggs på ett förberett underlag.",
+    "aliases": [],
+    "category": "Utemiljö och konstruktion",
+    "image": "marksten",
+    "services": [
+      "stensattning",
+      "stodmurar",
+      "tomtplanering",
+      "uppfarter"
+    ],
+    "sources": [
+      "SGI",
+      "SGU",
+      "NSVAP"
+    ],
+    "reviewStatus": "draft",
+    "reviewedAt": null,
+    "reviewer": null
+  },
+  {
+    "id": "grusuppfart",
+    "term": "Grusuppfart",
+    "definition": "Körbar yta med grus- eller krossmaterial som ytskikt.",
+    "aliases": [],
+    "category": "Utemiljö och konstruktion",
+    "image": "marksten",
+    "services": [
+      "stensattning",
+      "stodmurar",
+      "tomtplanering",
+      "uppfarter"
+    ],
+    "sources": [
+      "SGI",
+      "SGU",
+      "NSVAP"
+    ],
+    "reviewStatus": "draft",
+    "reviewedAt": null,
+    "reviewer": null
+  },
+  {
+    "id": "asfalt",
+    "term": "Asfalt",
+    "definition": "Beläggning av stenmaterial med bituminöst bindemedel.",
+    "aliases": [],
+    "category": "Utemiljö och konstruktion",
+    "image": "marksten",
+    "services": [
+      "stensattning",
+      "stodmurar",
+      "tomtplanering",
+      "uppfarter"
+    ],
+    "sources": [
+      "SGI",
+      "SGU",
+      "NSVAP"
+    ],
+    "reviewStatus": "draft",
+    "reviewedAt": null,
+    "reviewer": null
+  },
+  {
+    "id": "bergschakt",
+    "term": "Bergschakt",
+    "definition": "Borttagning av berg för att skapa utrymme för planerad konstruktion.",
+    "aliases": [],
+    "category": "Utemiljö och konstruktion",
+    "image": "schakt",
+    "services": [
+      "stensattning",
+      "stodmurar",
+      "tomtplanering",
+      "uppfarter"
+    ],
+    "sources": [
+      "SGI",
+      "SGU",
+      "NSVAP"
+    ],
+    "reviewStatus": "draft",
+    "reviewedAt": null,
+    "reviewer": null
+  },
+  {
+    "id": "bergsprackning",
+    "term": "Bergspräckning",
+    "definition": "Kontrollerad bearbetning för att dela berg, utförd med lämplig specialistkompetens.",
+    "aliases": [],
+    "category": "Utemiljö och konstruktion",
+    "image": "schakt",
+    "services": [
+      "stensattning",
+      "stodmurar",
+      "tomtplanering",
+      "uppfarter"
+    ],
+    "sources": [
+      "SGI",
+      "SGU",
+      "NSVAP"
+    ],
+    "reviewStatus": "draft",
+    "reviewedAt": null,
+    "reviewer": null
+  },
+  {
+    "id": "poolschakt",
+    "term": "Poolschakt",
+    "definition": "Utgrävning för pool och dess tillhörande markkonstruktion.",
+    "aliases": [],
+    "category": "Utemiljö och konstruktion",
+    "image": "schakt",
+    "services": [
+      "stensattning",
+      "stodmurar",
+      "tomtplanering",
+      "uppfarter"
+    ],
+    "sources": [
+      "SGI",
+      "SGU",
+      "NSVAP"
+    ],
+    "reviewStatus": "draft",
+    "reviewedAt": null,
+    "reviewer": null
+  }
+]

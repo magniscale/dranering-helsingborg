@@ -1,0 +1,25 @@
+{
+  "generatedAt": "2026-12-04T02:59:55.640Z",
+  "counts": {
+    "services": 20,
+    "guides": 50,
+    "glossary": 235
+  },
+  "errors": [],
+  "blockers": [
+    "company.json: legalName ej bekräftat",
+    "company.json: orgNumber ej bekräftat",
+    "company.json: phone ej bekräftat",
+    "company.json: email ej bekräftat",
+    "company.json: visitFee ej bekräftat",
+    "company.json: warranty ej bekräftat",
+    "company.json: priceRanges ej bekräftat",
+    "company.json: reviewer ej bekräftat",
+    "ingen tjänst har status approved",
+    "ingen guide har status approved",
+    "ingen ort har verifierad täckning (ortssidor publiceras inte)",
+    "PUBLIC_TURNSTILE_SITE_KEY saknas eller är Cloudflares testnyckel",
+    "wrangler.jsonc: D1-databas (DB) ej konfigurerad med riktigt database_id",
+    "Domän, DNS och Cloudflare Access ej godkända (sätt LAUNCH_DOMAIN_APPROVED=1 när klart)"
+  ]
+}

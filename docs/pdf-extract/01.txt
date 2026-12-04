@@ -1,0 +1,1284 @@
+ DRÄNERING HELSINGBORG / CLAUDE BYGGPAKET 01
+
+
+
+
+ Innehållskarta och lokal SEO
+ En komplett lokal tjänsteplattform med dränering som huvudsakligt erbjudande.
+
+
+
+  20 tjänsteområden
+
+  Dränering, fukt, dagvatten och kompletterande mark- och anläggningsarbete.
+
+
+  Mål: dränering Helsingborg
+
+  Startsidan är primär för den kommersiella sökningen. Guider och tjänstesidor stödjer den.
+
+
+  Boka hembesök
+
+  Kundens nästa steg efter information om problem, pris, metod och trygghet.
+
+
+
+ Så används dokumentet
+ Läs tillsammans med 02 Guider, 03 Design och bilder, 04 Ordbok samt 05 Teknisk byggmanual. De
+ föreslagna tjänsterna får publiceras kommersiellt först när verkligt utbud är bekräftat.
+ Version 2.0 | 4 december 2026 | Arbetsunderlag, ej färdiggranskad webbplats
+
+
+
+
+DRÄNERING HELSINGBORG / 01 INNEHÅLLSKARTA                                                        01
+ DRÄNERING HELSINGBORG
+
+
+
+ Positionering, budskap och ansvar
+ Kärnbudskap
+ Dränering Helsingborg hjälper fastighetsägare att förstå och åtgärda markrelaterade fukt- och
+ vattenproblem. Prioritera rätt åtgärd framför att sälja en viss metod. Företaget är en lokal utförare, inte en
+ nationell offertportal. Verifiera faktisk juridisk ägare, organisationsnummer, F-skatt, försäkringar, ansvar och
+ kontaktuppgifter innan lansering.
+
+  Föreslagen startsidetext
+
+  Dränering i Helsingborg för ett torrt och tryggt hus. Vi hjälper dig från första bedömning och tydlig offert
+  till planering, dränering, återställning och hantering av ROT-avdrag när du uppfyller villkoren. Boka ett
+  hembesök så går vi igenom husets förutsättningar och vad som behöver göras.
+
+
+
+ Trygghetslöften
+ Tydlig skriftlig prisbild med moms, moment, förutsättningar, tillägg, arbetskostnad och övriga kostnader.
+ Garanti på alla dräneringar enligt skriftliga villkor; ägaren måste lämna garantitid, omfattning och undantag.
+ Inga påhittade garantilängder, certifieringar, omdömen, anställda eller kundprojekt. Ingen automatisk
+ utfästelse om kostnadsfritt hembesök eller fast pris utan beslut.
+
+ Målgrupper
+ Villaägare med källare; fastighetsköpare; villaägare som renoverar källaren; BRF och fastighetsägare; företag
+ med dagvatten- eller markproblem. Privata leads: hembesök. Företag: platsbesök.
+
+ Primär och sekundär CTA
+ Primär: Boka hembesök. Bekräftelsen ska vara en förfrågan tills en verklig tid avtalats. Sekundär: Läs om pris
+ och ROT, Ring oss (verifierat nummer), Jämför lösningar. CTA nära beslutsstöd, inte i varje stycke.
+
+
+
+
+DRÄNERING HELSINGBORG / 01 INNEHÅLLSKARTA                                                                         02
+ DRÄNERING HELSINGBORG
+
+
+
+ Sitemap och informationsarkitektur
+  Sidtyp                        URL / roll
+
+  Startsida                     / • primär för dränering Helsingborg
+
+  Tjänster                      /tjanster/ • översikt; /tjanster/{slug}/
+
+  Kunskapsbank                  /guider/ • kategorier och sök; /guider/{slug}/ från en gemensam mall
+
+  Ordbok                        /ordbok/ • sökbar HTML med termankare #term; ej tunna term-URL:er
+
+  Områden                       /omraden/ • nav; /omraden/{ort}/ för verkliga serviceområden
+
+  Referenser                    /referenser/ • verifierade case; exempel under /exempel/
+
+  Pris & kontakt                /pris/ • prislogik; /boka-hembesok/; /kontakt/
+
+  Förtroende                    /om-oss/; /garanti/; /integritet/; /kakor/; /villkor/
+
+  Företag                       /foretag-och-brf/ • platsbesök, ansvar och upphandling
+
+  Övrigt                        /tack/ (noindex); /404.html (404)
+
+
+
+ Canonical och kannibalisering
+ Startsidan ska bära exakt huvudintention dränering Helsingborg. /tjanster/dranering/ har metod- och
+ processintention med fokus på dränering av husgrund, unik text och egen canonical. Om två sidor blir
+ innehållsmässigt överlappande, slå ihop dem och gör permanent omdirigering; bygg inte ytterligare
+ /dranering-helsingborg/ som duplicerar startsidan. Prisnav /pris/ ger kort väg till guiderna, medan guiden
+ vad-kostar-dranering är fördjupningen.
+
+ Meny
+ Tjänster (dränering, dagvatten, mark/anläggning), Guider, Ordbok, Områden, Referenser, Om oss. Primär
+ knapp Boka hembesök. Mobil: kompakt meny och en enda lätt CTA.
+
+
+
+
+DRÄNERING HELSINGBORG / 01 INNEHÅLLSKARTA                                                                     03
+ DRÄNERING HELSINGBORG
+
+
+
+ Startsidan: rubriker och webbcopy
+ H1: Dränering i Helsingborg
+ Vi hjälper dig att förstå fuktproblemen och planera rätt dräneringslösning för ditt hus. Tydlig prisbild, garanti
+ enligt villkor och hjälp hela vägen från hembesök till återställning och ROT.
+
+ H2: Känner du igen något av detta?
+ Unken lukt, färg som släpper, fuktiga källarväggar, saltutfällningar eller vatten efter regn? Det kan bero på
+ dränering, dagvatten, kondens eller andra fuktkällor. Länka symptomkort till egna guider.
+
+ H2: Så fungerar en dränering
+ Förklara vattenvägar och grundmur med grundsektion.svg. Hänvisa till /tjanster/dranering/ för arbetsmetod
+ och kontroll.
+
+ H2: Så går det till från första kontakt
+ Hembesök, skriftlig offert, projekt- och tidsplanering, ledningskontroll, schakt, installation, kontroll och
+ återställning. Visa process.svg.
+
+ H2: Vad kostar dränering i Helsingborg?
+ Djup, omkrets, jord, åtkomst, material, massor och återställning avgör. Visa tydlig kalkylstruktur och
+ illustrativt exempel med förutsättningar. Boka hembesök för individuell offert.
+
+ H2: Dränering, dagvatten och markarbeten
+ Visa de viktigaste tjänsterna med kort nyttotext och internlänk till respektive sida.
+
+ H2: Vatten och markförhållanden i Helsingborg
+ Hänvisa till stadens skyfallsmodell och SGU:s kartor. Förklara att marken varierar från fastighet till fastighet.
+
+ H2: Referenser och exempel
+ Endast verifierade projekt under referenser. Illustrativa exempel märks tydligt som fiktiva i rubrik, bild och
+ pris.
+
+ H2: Vanliga frågor om dränering
+ Besvara de 8–12 viktigaste frågorna direkt med länk till relevant fördjupning.
+
+ H2: Boka hembesök
+ Berätta kort vad besöket omfattar, vem som kontaktar kunden, eventuell avgift och att tid bekräftas separat.
+
+
+
+
+DRÄNERING HELSINGBORG / 01 INNEHÅLLSKARTA                                                                         04
+ DRÄNERING HELSINGBORG
+
+
+
+ Gemensam tjänstemall: 23 sektioner
+ 01: H1: tjänsten + lokalt sammanhang
+ 02: Ingress: vem tjänsten hjälper och varför
+ 03: Hero med specifik bild, CTA och verifierade trygghetslöften
+ 04: Snabbnavigation till viktiga frågor
+ 05: Vad tjänsten är och hur den fungerar
+ 06: Symptom eller projektbehov
+ 07: När tjänsten inte är rätt lösning
+ 08: Orsaker och undersökning
+ 09: Risker med att vänta, utan skrämsel
+ 10: Fastighetstyper och tillämpningar
+ 11: Material och produktlösningar med källor
+ 12: Alternativa metoder och jämförelser
+ 13: Arbetsprocess från hembesök till överlämning
+ 14: Säkerhet, ledningar, myndigheter och eventuella tillstånd
+ 15: Lokala mark- och vattenförhållanden
+ 16: Dagvatten och relaterade tjänster
+ 17: Prisfaktorer och tydligt räkneexempel där lämpligt
+ 18: ROT och villkor när tillämpligt
+ 19: Tidsplan och påverkan på vardagen
+ 20: Återställning och dokumentation
+ 21: Garanti, reklamation och kvalitetssäkring
+ 22: Tjänstespecifik FAQ, relevanta guider och lokala länkar
+ 23: Boka hembesök med förifylld tjänst
+
+
+ SEO-regler
+ H1 en gång, H2 för ämnesavsnitt och H3 för underfrågor. H4 endast vid verkligt behov. Bygg inte sidans
+ längd efter en ordkvot; besvara frågorna fullständigt. Redaktionell granskare och källor i löptext. Lägg
+ internlänkar där de hjälper besökaren, inte i konstlade ortslistor.
+
+
+
+
+DRÄNERING HELSINGBORG / 01 INNEHÅLLSKARTA                                                                   05
+ TJÄNST / DRANERING
+
+
+
+ Dränering av husgrund
+ URL: /tjanster/dranering/
+ H1: Dränering av husgrund i Helsingborg
+ Ingress: Skydda grundmuren mot markrelaterad fukt med en lösning anpassad till huset. Vid ett hembesök
+ går vi igenom förutsättningarna och vilken omfattning som är lämplig.
+ Sökintention och symptom: Källarlukt, saltutfällningar, fuktiga väggar, vatten efter regn.
+
+ H2 och H3: redaktionell outline
+ H2: Vad är dränering?
+ H2: Tecken på att huset behöver dräneras
+ H2: När är annan åtgärd bättre?
+ H2: Systemets delar och material
+ H2: Så går arbetet till
+ H2: Pris, ROT och tidsplan
+ H2: Garanti och återställning
+
+
+ Arbetsprocess
+ 1: Hembesök och fuktbild
+ 2: Ledningar och riskbedömning
+ 3: Etappvis schakt
+ 4: Kontroll och förberedelse av grundmur
+ 5: Dräneringsrör och utvändigt fuktskydd
+ 6: Kontroll före återfyllning
+ 7: Återställning och överlämning
+
+
+ FAQ: färdiga svar
+ Måste hela huset grävas upp?: Nej, omfattningen avgörs av systemets skick och orsaken.
+ Försvinner all källarlukt?: Inte säkert, eftersom ventilation, golvfukt och andra skador kan bidra.
+ Kan jag bo kvar?: Ofta, men tillträde, buller och säkerhet planeras individuellt.
+ Internlänkar: /tjanster/fuktskydd/; /tjanster/dagvatten/; /tjanster/markarbeten/; /tjanster/tomtplanering/
+ Illustration: /illustrations/grundsektion.svg
+ Guideförslag: /guider/unken-lukt-kallare/; /guider/fuktiga-kallarvaggar/; /guider/saltutfallningar/; /guider/mogel-i-kallaren/;
+ /guider/vatten-pa-kallargolvet/
+ CTA: Boka hembesök • förifyll tjänst Dränering av husgrund; komplettera med platsbesök för BRF/företag.
+ Källor / kontrollera vid publicering: BOV, PORD, ISOD, ROT, KOV
+
+
+
+
+DRÄNERING HELSINGBORG / 01 INNEHÅLLSKARTA                                                                                          06
+ TJÄNST / KALLARDRANERING
+
+
+
+ Källardränering
+ URL: /tjanster/kallardranering/
+ H1: Källardränering i Helsingborg
+ Ingress: Utred och minska fuktbelastningen på källarväggar. Vid ett hembesök går vi igenom
+ förutsättningarna och vilken omfattning som är lämplig.
+ Sökintention och symptom: Puts släpper, väggar luktar, fukt vid golv.
+
+ H2 och H3: redaktionell outline
+ H2: Fukt i källare
+ H2: Vägg eller golv?
+ H2: Fuktutredning före renovering
+ H2: Utvändig isolering
+ H2: När kan ytskikt återställas?
+
+
+ Arbetsprocess
+ 1: Inspektera väggar och golv
+ 2: Bedöm fuktkällor
+ 3: Planera åtkomst
+ 4: Åtgärda utvändigt
+ 5: Mät och följ upp innan inredning
+
+
+ FAQ: färdiga svar
+ Kan jag måla direkt?: Vänta tills materialens fuktförhållanden och lämpligt ytskikt bedömts.
+ Hjälper avfuktare?: Den kan minska luftfuktigheten men löser inte vattenbelastning utifrån.
+ Internlänkar: /tjanster/dranering/; /tjanster/fuktskydd/; /tjanster/dagvatten/
+ Illustration: /illustrations/grundsektion.svg
+ Guideförslag: /guider/unken-lukt-kallare/; /guider/fuktiga-kallarvaggar/; /guider/saltutfallningar/; /guider/mogel-i-kallaren/;
+ /guider/fukt-i-kallargolv/
+ CTA: Boka hembesök • förifyll tjänst Källardränering; komplettera med platsbesök för BRF/företag.
+ Källor / kontrollera vid publicering: BOV, PORD, ISOD
+
+
+
+
+DRÄNERING HELSINGBORG / 01 INNEHÅLLSKARTA                                                                                          07
+ TJÄNST / FUKTSKYDD
+
+
+
+ Fuktskydd och grundisolering
+ URL: /tjanster/fuktskydd/
+ H1: Fuktskydd och grundisolering i Helsingborg
+ Ingress: Anpassa väggens fuktskydd och isolering till konstruktionen. Vid ett hembesök går vi igenom
+ förutsättningarna och vilken omfattning som är lämplig.
+ Sökintention och symptom: Kalla källarväggar, avflagning, kondens, åldrat skydd.
+
+ H2 och H3: redaktionell outline
+ H2: Fuktskydd kontra dränering
+ H2: Pordrän och Isodrän
+ H2: Täta och dränerande lösningar
+ H2: Anslutningar och sockel
+ H2: Kontroll och dokumentation
+
+
+ Arbetsprocess
+ 1: Kontrollera underlag
+ 2: Välj system med projektör/leverantör
+ 3: Förbered mur
+ 4: Montera enligt systemanvisning
+ 5: Skydda överkant och dokumentera
+
+
+ FAQ: färdiga svar
+ Är tjockast skiva bäst?: Nej, konstruktion, fukt, last och isoleringsbehov styr.
+ Kan man blanda system?: Kontrollera kompatibilitet och leverantörens anvisning.
+ Internlänkar: /tjanster/dranering/; /tjanster/kallardranering/; /tjanster/husgrunder/
+ Illustration: /illustrations/skivor.svg
+ Guideförslag: /guider/unken-lukt-kallare/; /guider/fuktiga-kallarvaggar/; /guider/saltutfallningar/; /guider/mogel-i-kallaren/;
+ /guider/fukt-i-kallargolv/
+ CTA: Boka hembesök • förifyll tjänst Fuktskydd och grundisolering; komplettera med platsbesök för
+ BRF/företag.
+ Källor / kontrollera vid publicering: BOV, PORD, ISOD
+
+
+
+
+DRÄNERING HELSINGBORG / 01 INNEHÅLLSKARTA                                                                                          08
+ TJÄNST / TOMTDRANERING
+
+
+
+ Tomtdränering
+ URL: /tjanster/tomtdranering/
+ H1: Tomtdränering i Helsingborg
+ Ingress: Minska stående vatten på tomten efter bedömning av avrinning och jord. Vid ett hembesök går vi
+ igenom förutsättningarna och vilken omfattning som är lämplig.
+ Sökintention och symptom: Blöt gräsmatta, vattenpölar, lerig mark.
+
+ H2 och H3: redaktionell outline
+ H2: Varför är tomten blöt?
+ H2: Marklutning och jordarter
+ H2: Dräneringsstråk
+ H2: Utlopp och ansvar
+ H2: Återställning
+
+
+ Arbetsprocess
+ 1: Kartlägg lågpunkter
+ 2: Undersök jord och utlopp
+ 3: Planera avvattning
+ 4: Installera och kontrollera
+ 5: Återställ mark
+
+
+ FAQ: färdiga svar
+ Kan jag leda vattnet till grannen?: Nej, utforma lösningen så att andra inte skadas.
+ Räcker en stenkista?: Bara om infiltration och placering är lämpliga.
+ Internlänkar: /tjanster/dagvatten/; /tjanster/tomtplanering/; /tjanster/markarbeten/
+ Illustration: /illustrations/tomtlutning.svg
+ Guideförslag: /guider/blot-grasmatta/; /guider/stenkista-eller-kassetter/; /guider/markforhallanden-helsingborg/;
+ /guider/dranering-odakra-paarp/
+ CTA: Boka hembesök • förifyll tjänst Tomtdränering; komplettera med platsbesök för BRF/företag.
+ Källor / kontrollera vid publicering: SGU, NSVAP, HBD
+
+
+
+
+DRÄNERING HELSINGBORG / 01 INNEHÅLLSKARTA                                                                            09
+ TJÄNST / DAGVATTEN
+
+
+
+ Dagvattenhantering
+ URL: /tjanster/dagvatten/
+ H1: Dagvattenhantering i Helsingborg
+ Ingress: Led regn- och smältvatten till rätt mottagare utan att belasta grunden. Vid ett hembesök går vi
+ igenom förutsättningarna och vilken omfattning som är lämplig.
+ Sökintention och symptom: Stuprör svämmar över, pölar vid fasad, vatten i garagenedfart.
+
+ H2 och H3: redaktionell outline
+ H2: Dagvatten, dräneringsvatten och spillvatten
+ H2: Stuprör och ledningar
+ H2: Brunnar och magasin
+ H2: Kommunala regler
+ H2: Skyfall och underhåll
+
+
+ Arbetsprocess
+ 1: Inspektera avrinning
+ 2: Kontrollera anslutning med NSVA
+ 3: Dimensionera lösning
+ 4: Installera separata ledningar där tillåtet
+ 5: Funktionskontroll
+
+
+ FAQ: färdiga svar
+ Får dagvatten gå till avloppet?: Kontrollera fastighetens system och NSVA:s krav.
+ Kan dränering ensam stoppa skyfall?: Nej, markytor och kapacitet måste också bedömas.
+ Internlänkar: /tjanster/dranering/; /tjanster/tomtdranering/; /tjanster/stenkista/; /tjanster/va-arbeten/;
+ /tjanster/oversvamningsskydd/
+ Illustration: /illustrations/dagvatten.svg
+ Guideförslag: /guider/vatten-pa-kallargolvet/; /guider/blot-grasmatta/; /guider/vatten-mot-husgrund/;
+ /guider/vatten-i-garaget/; /guider/dranering-fungerar-inte/
+ CTA: Boka hembesök • förifyll tjänst Dagvattenhantering; komplettera med platsbesök för BRF/företag.
+ Källor / kontrollera vid publicering: NSVA, NSVAP, NSVAO, HBD
+
+
+
+
+DRÄNERING HELSINGBORG / 01 INNEHÅLLSKARTA                                                                     10
+ TJÄNST / STENKISTA
+
+
+
+ Stenkista och dagvattenmagasin
+ URL: /tjanster/stenkista/
+ H1: Stenkista och dagvattenmagasin i Helsingborg
+ Ingress: Utred om infiltration eller fördröjning passar fastigheten. Vid ett hembesök går vi igenom
+ förutsättningarna och vilken omfattning som är lämplig.
+ Sökintention och symptom: Överbelastat utlopp, vatten på uppfart, dålig avrinning.
+
+ H2 och H3: redaktionell outline
+ H2: Infiltration eller fördröjning?
+ H2: Stenkista mot kassetter
+ H2: Jordens genomsläpplighet
+ H2: Placering och bräddning
+ H2: Skötsel
+
+
+ Arbetsprocess
+ 1: Kontrollera grundvatten och jord
+ 2: Stäm av regler
+ 3: Dimensionera med säkerhetsavstånd
+ 4: Installera inlopp och inspektion
+ 5: Dokumentera bräddväg
+
+
+ FAQ: färdiga svar
+ Kan man installera i tät lera?: Ofta krävs annan lösning eller särskild dimensionering.
+ Hur stor ska den vara?: Beror på yta, regn, jord, utlopp och lokala krav.
+ Internlänkar: /tjanster/dagvatten/; /tjanster/tomtdranering/; /tjanster/oversvamningsskydd/
+ Illustration: /illustrations/magasin.svg
+ Guideförslag: /guider/blot-grasmatta/; /guider/stenkista-eller-kassetter/; /guider/dagvatten-nsva-helsingborg/
+ CTA: Boka hembesök • förifyll tjänst Stenkista och dagvattenmagasin; komplettera med platsbesök för
+ BRF/företag.
+ Källor / kontrollera vid publicering: SGU, SGUV, HBD, NSVAP
+
+
+
+
+DRÄNERING HELSINGBORG / 01 INNEHÅLLSKARTA                                                                         11
+ TJÄNST / OVERSVAMNINGSSKYDD
+
+
+
+ Översvämningsskydd och skyfall
+ URL: /tjanster/oversvamningsskydd/
+ H1: Översvämningsskydd och skyfall i Helsingborg
+ Ingress: Identifiera vattenvägar och minska sårbarheten med anpassade åtgärder. Vid ett hembesök går vi
+ igenom förutsättningarna och vilken omfattning som är lämplig.
+ Sökintention och symptom: Vatten vid källartrappa, garage eller entré, återströmning.
+
+ H2 och H3: redaktionell outline
+ H2: Vatten från mark, ledning eller hav?
+ H2: Skyfallskarta
+ H2: Höjdsättning och barriärer
+ H2: Pumpning och återströmning
+ H2: Akuta kontaktvägar
+
+
+ Arbetsprocess
+ 1: Kartlägg risk och ansvar
+ 2: Kontakta NSVA vid VA-fråga
+ 3: Projektera ytor och pump/avledning
+ 4: Utför
+ 5: Testa och planera underhåll
+
+
+ FAQ: färdiga svar
+ Vem ringer jag akut?: Vid fara för liv ring 112, kontakta försäkring och NSVA vid relevant översvämning.
+ Kan en backventil lösa allt?: Nej, den är en del av en bedömd VA-lösning.
+ Internlänkar: /tjanster/dagvatten/; /tjanster/dranering/; /tjanster/tomtplanering/; /tjanster/va-arbeten/
+ Illustration: /illustrations/skyfall.svg
+ Guideförslag: /guider/vatten-pa-kallargolvet/; /guider/vatten-i-garaget/; /guider/pumpbrunn-eller-sjalvfall/;
+ /guider/backventil-aterstromning/; /guider/forsakring-fuktskada/
+ CTA: Boka hembesök • förifyll tjänst Översvämningsskydd och skyfall; komplettera med platsbesök för
+ BRF/företag.
+ Källor / kontrollera vid publicering: HBG, NSVA, NSVAP
+
+
+
+
+DRÄNERING HELSINGBORG / 01 INNEHÅLLSKARTA                                                                        12
+ TJÄNST / VA-ARBETEN
+
+
+
+ VA-arbeten och ledningsschakt
+ URL: /tjanster/va-arbeten/
+ H1: VA-arbeten och ledningsschakt i Helsingborg
+ Ingress: Planera säkra arbeten för vatten, spillvatten och dagvatten. Vid ett hembesök går vi igenom
+ förutsättningarna och vilken omfattning som är lämplig.
+ Sökintention och symptom: Stopp, trasiga ledningar, felkoppling, återkommande läckage.
+
+ H2 och H3: redaktionell outline
+ H2: VA och ansvar
+ H2: Ledningsanvisning
+ H2: Byte av ledningar
+ H2: Anslutning och samordning
+ H2: Provning
+
+
+ Arbetsprocess
+ 1: Utred ledningar
+ 2: Ledningskollen
+ 3: Kontrollera tillstånd och fackkompetens
+ 4: Schakta och lägg ledning
+ 5: Provning och återställning
+
+
+ FAQ: färdiga svar
+ Vem äger servisledningen?: Kontrollera förbindelsepunkten och VA-huvudmannens besked.
+ Måste allt bytas samtidigt?: Bedöm skick och samordningsnytta.
+ Internlänkar: /tjanster/dagvatten/; /tjanster/markarbeten/; /tjanster/ledningsarbeten/
+ Illustration: /illustrations/dagvatten.svg
+ Guideförslag: /guider/vatten-pa-kallargolvet/; /guider/draneringsror/; /guider/pumpbrunn-eller-sjalvfall/;
+ /guider/backventil-aterstromning/; /guider/rotavdrag-dranering/
+ CTA: Boka hembesök • förifyll tjänst VA-arbeten och ledningsschakt; komplettera med platsbesök för
+ BRF/företag.
+ Källor / kontrollera vid publicering: NSVA, HBV, LED
+
+
+
+
+DRÄNERING HELSINGBORG / 01 INNEHÅLLSKARTA                                                                     13
+ TJÄNST / MARKARBETEN
+
+
+
+ Markarbeten och schaktning
+ URL: /tjanster/markarbeten/
+ H1: Markarbeten och schaktning i Helsingborg
+ Ingress: Förbered mark säkert inför byggnation, vattenlösningar och utemiljö. Vid ett hembesök går vi
+ igenom förutsättningarna och vilken omfattning som är lämplig.
+ Sökintention och symptom: Ojämn eller instabil mark, behov av schakt för ny konstruktion.
+
+ H2 och H3: redaktionell outline
+ H2: Vad ingår?
+ H2: Schakt och massor
+ H2: Säkerhet och ledningar
+ H2: Bärighet och packning
+ H2: Kostnad och återställning
+
+
+ Arbetsprocess
+ 1: Besiktiga plats
+ 2: Sök ledningar och tillstånd
+ 3: Planera schakt och massor
+ 4: Utför med rätt maskin och skydd
+ 5: Kontrollera nivåer och lämna över
+
+
+ FAQ: färdiga svar
+ Hur nära huset kan man gräva?: Bedöms efter grund och mark, schakt får inte underminera grunden.
+ Vad händer med massorna?: Sorteras och hanteras utifrån kvalitet och regler.
+ Internlänkar: /tjanster/dranering/; /tjanster/husgrunder/; /tjanster/tomtplanering/; /tjanster/markforstarkning/
+ Illustration: /illustrations/schakt.svg
+ Guideförslag: /guider/sprickor-grund-sattningar/; /guider/hur-gar-dranering-till/; /guider/hur-lang-tid-dranering/;
+ /guider/dranera-vinter/; /guider/makadam-och-markduk/
+ CTA: Boka hembesök • förifyll tjänst Markarbeten och schaktning; komplettera med platsbesök för
+ BRF/företag.
+ Källor / kontrollera vid publicering: LED, AV, NV, SGI
+
+
+
+
+DRÄNERING HELSINGBORG / 01 INNEHÅLLSKARTA                                                                              14
+ TJÄNST / HUSGRUNDER
+
+
+
+ Husgrunder och grundläggning
+ URL: /tjanster/husgrunder/
+ H1: Husgrunder och grundläggning i Helsingborg
+ Ingress: Förbered en stabil, fuktsäker grund utifrån konstruktörens krav. Vid ett hembesök går vi igenom
+ förutsättningarna och vilken omfattning som är lämplig.
+ Sökintention och symptom: Nybyggnad, tillbyggnad, garage eller sättningsrisk.
+
+ H2 och H3: redaktionell outline
+ H2: Grundtyper
+ H2: Platta på mark
+ H2: Bärlager och kapillärbrytning
+ H2: Isolering och radonskydd
+ H2: Kontroll inför gjutning
+
+
+ Arbetsprocess
+ 1: Geoteknisk bedömning
+ 2: Projektering
+ 3: Schakt
+ 4: Bärlager och packning
+ 5: Ledningar och isolering
+ 6: Kontroll inför gjutning
+
+
+ FAQ: färdiga svar
+ Kan man bygga på lera?: Kräver bedömning av bärighet och sättningar.
+ Vad ingår i grundofferten?: Specificera mark, ledningar, isolering, gjutning och gränsdragning.
+ Internlänkar: /tjanster/markarbeten/; /tjanster/markforstarkning/; /tjanster/garagegrund/; /tjanster/fuktskydd/
+ Illustration: /illustrations/platta.svg
+ Guideförslag: /guider/fukt-i-kallargolv/; /guider/sprickor-grund-sattningar/; /guider/makadam-och-markduk/
+ CTA: Boka hembesök • förifyll tjänst Husgrunder och grundläggning; komplettera med platsbesök för
+ BRF/företag.
+ Källor / kontrollera vid publicering: SGI, SGU, BOV
+
+
+
+
+DRÄNERING HELSINGBORG / 01 INNEHÅLLSKARTA                                                                          15
+ TJÄNST / GARAGEGRUND
+
+
+
+ Garagegrund och tillbyggnad
+ URL: /tjanster/garagegrund/
+ H1: Garagegrund och tillbyggnad i Helsingborg
+ Ingress: Planera grund och avvattning före byggstart. Vid ett hembesök går vi igenom förutsättningarna och
+ vilken omfattning som är lämplig.
+ Sökintention och symptom: Ny garagebyggnad, låg garageinfart, tillbyggnad.
+
+ H2 och H3: redaktionell outline
+ H2: Grundtyp
+ H2: Marknivåer och dränering
+ H2: Garageinfart
+ H2: Bygglov och projektgräns
+ H2: Pris
+
+
+ Arbetsprocess
+ 1: Kontrollera ritning och tillstånd
+ 2: Schakta
+ 3: Bygg underlag
+ 4: Förbered ledningar
+ 5: Kontrollera innan nästa entreprenad
+
+
+ FAQ: färdiga svar
+ Behövs dränering runt garage?: Beror på grundtyp och vattenbelastning.
+ Måste gammal grund tas bort?: Bedöms utifrån konstruktion och skick.
+ Internlänkar: /tjanster/husgrunder/; /tjanster/markarbeten/; /tjanster/dagvatten/; /tjanster/uppfarter/
+ Illustration: /illustrations/platta.svg
+ Guideförslag: /guider/vatten-i-garaget/
+ CTA: Boka hembesök • förifyll tjänst Garagegrund och tillbyggnad; komplettera med platsbesök för
+ BRF/företag.
+ Källor / kontrollera vid publicering: HBL, BOV, SGI
+
+
+
+
+DRÄNERING HELSINGBORG / 01 INNEHÅLLSKARTA                                                                  16
+ TJÄNST / TOMTPLANERING
+
+
+
+ Tomtplanering och finplanering
+ URL: /tjanster/tomtplanering/
+ H1: Tomtplanering och finplanering i Helsingborg
+ Ingress: Skapa fungerande höjder, tillgängliga ytor och naturlig avrinning. Vid ett hembesök går vi igenom
+ förutsättningarna och vilken omfattning som är lämplig.
+ Sökintention och symptom: Mark lutar mot huset, svårskött slänt, ojämn gräsmatta.
+
+ H2 och H3: redaktionell outline
+ H2: Grov- och finplanering
+ H2: Höjdsättning
+ H2: Jord och massor
+ H2: Tillstånd
+ H2: Så återställs tomten
+
+
+ Arbetsprocess
+ 1: Mät höjder
+ 2: Planera vattenvägar
+ 3: Flytta och forma massor
+ 4: Packa där det behövs
+ 5: Lägg matjord och återställ
+
+
+ FAQ: färdiga svar
+ Kan all mark göras plan?: Nivåer och avrinning behöver fungera, ibland krävs stödmur.
+ Kan jag behöva marklov?: Kontakta kommunen om planerad nivåändring.
+ Internlänkar: /tjanster/tomtdranering/; /tjanster/markarbeten/; /tjanster/stodmurar/; /tjanster/tradgardsanlaggning/
+ Illustration: /illustrations/tomtlutning.svg
+ Guideförslag: /guider/blot-grasmatta/; /guider/vatten-mot-husgrund/; /guider/kontrollera-marklutning/;
+ /guider/forbered-skyfall/; /guider/dranering-odakra-paarp/
+ CTA: Boka hembesök • förifyll tjänst Tomtplanering och finplanering; komplettera med platsbesök för
+ BRF/företag.
+ Källor / kontrollera vid publicering: HBL, NSVAP, SGU
+
+
+
+
+DRÄNERING HELSINGBORG / 01 INNEHÅLLSKARTA                                                                               17
+ TJÄNST / STENSATTNING
+
+
+
+ Stensättning och marksten
+ URL: /tjanster/stensattning/
+ H1: Stensättning och marksten i Helsingborg
+ Ingress: Anlägg hållbara gångar, entréer och uteplatser med rätt underbyggnad. Vid ett hembesök går vi
+ igenom förutsättningarna och vilken omfattning som är lämplig.
+ Sökintention och symptom: Sättningar, vickande plattor, vattenpölar.
+
+ H2 och H3: redaktionell outline
+ H2: Materialval
+ H2: Underbyggnad
+ H2: Kantstöd
+ H2: Fall och avvattning
+ H2: Underhåll
+
+
+ Arbetsprocess
+ 1: Planera nivåer
+ 2: Schakta
+ 3: Bygg och packa lager
+ 4: Lägg sten och kantstöd
+ 5: Kontrollera fall och fogar
+
+
+ FAQ: färdiga svar
+ Varför sjunker markstenen?: Underlag, packning, vatten eller belastning kan bidra.
+ Kan gammal sten återbrukas?: Ja om den är hel och passar lösningen.
+ Internlänkar: /tjanster/uppfarter/; /tjanster/tomtplanering/; /tjanster/dagvatten/
+ Illustration: /illustrations/marksten.svg
+ Guideförslag: /guider/underhall-marksten/
+ CTA: Boka hembesök • förifyll tjänst Stensättning och marksten; komplettera med platsbesök för
+ BRF/företag.
+ Källor / kontrollera vid publicering: SGU, NSVAP
+
+
+
+
+DRÄNERING HELSINGBORG / 01 INNEHÅLLSKARTA                                                                 18
+ TJÄNST / STODMURAR
+
+
+
+ Stödmurar och terrassering
+ URL: /tjanster/stodmurar/
+ H1: Stödmurar och terrassering i Helsingborg
+ Ingress: Håll tillbaka jord med dimensionerad konstruktion och vattenavledning. Vid ett hembesök går vi
+ igenom förutsättningarna och vilken omfattning som är lämplig.
+ Sökintention och symptom: Lutande mur, sprickor, jordtryck, erosion.
+
+ H2 och H3: redaktionell outline
+ H2: Stödmur kontra trädgårdsmur
+ H2: Jordtryck
+ H2: Dränering bakom mur
+ H2: Dimensionering och lov
+ H2: Underhåll
+
+
+ Arbetsprocess
+ 1: Bedöm jord och last
+ 2: Kontrollera lov
+ 3: Projektera grund och mur
+ 4: Installera dränering
+ 5: Kontrollera och återfyll
+
+
+ FAQ: färdiga svar
+ Kan jag räta upp en lutande mur?: Utred stabilitet först, undvik arbete intill instabil mur.
+ Behövs bygglov?: Beror på utformning, plats och regler, fråga kommunen.
+ Internlänkar: /tjanster/tomtplanering/; /tjanster/markforstarkning/; /tjanster/dagvatten/
+ Illustration: /illustrations/stodmur.svg
+ Guideförslag: /guider/kontrollera-stodmur/
+ CTA: Boka hembesök • förifyll tjänst Stödmurar och terrassering; komplettera med platsbesök för
+ BRF/företag.
+ Källor / kontrollera vid publicering: SGI, HBL
+
+
+
+
+DRÄNERING HELSINGBORG / 01 INNEHÅLLSKARTA                                                                  19
+ TJÄNST / UPPFARTER
+
+
+
+ Uppfarter och parkeringar
+ URL: /tjanster/uppfarter/
+ H1: Uppfarter och parkeringar i Helsingborg
+ Ingress: Bygg en körbar yta som tål lasten och leder bort vatten. Vid ett hembesök går vi igenom
+ förutsättningarna och vilken omfattning som är lämplig.
+ Sökintention och symptom: Spårbildning, tjällyft, vatten vid garage.
+
+ H2 och H3: redaktionell outline
+ H2: Grus, marksten och asfalt
+ H2: Bärlager
+ H2: Fall
+ H2: Avvattningsränna
+ H2: Kostnad och underhåll
+
+
+ Arbetsprocess
+ 1: Bedöm trafiklast
+ 2: Planera höjder
+ 3: Schakta
+ 4: Packa bärlager
+ 5: Lägg ytskikt och kontrollera avrinning
+
+
+ FAQ: färdiga svar
+ Vad är billigast?: Jämför hela konstruktionen och underhållet, inte enbart ytskiktet.
+ Kan vattnet ledas ut på gatan?: Kontrollera kommunens krav och undvik att skapa problem.
+ Internlänkar: /tjanster/stensattning/; /tjanster/dagvatten/; /tjanster/tomtplanering/
+ Illustration: /illustrations/marksten.svg
+ Guideförslag: /guider/vatten-i-garaget/; /guider/underhall-marksten/
+ CTA: Boka hembesök • förifyll tjänst Uppfarter och parkeringar; komplettera med platsbesök för
+ BRF/företag.
+ Källor / kontrollera vid publicering: NSVAP, HBD
+
+
+
+
+DRÄNERING HELSINGBORG / 01 INNEHÅLLSKARTA                                                           20
+ TJÄNST / TRADGARDSANLAGGNING
+
+
+
+ Trädgårdsanläggning och återställning
+ URL: /tjanster/tradgardsanlaggning/
+ H1: Trädgårdsanläggning och återställning i Helsingborg
+ Ingress: Återställ eller utveckla grönytor efter markarbete. Vid ett hembesök går vi igenom förutsättningarna
+ och vilken omfattning som är lämplig.
+ Sökintention och symptom: Skadad gräsmatta, hård jord, blöta planteringar.
+
+ H2 och H3: redaktionell outline
+ H2: Återställning efter dränering
+ H2: Matjord och växtbädd
+ H2: Gräsmatta
+ H2: Skydda ledningar och fuktskydd
+ H2: Skötsel
+
+
+ Arbetsprocess
+ 1: Dokumentera befintligt
+ 2: Planera material
+ 3: Justera mark
+ 4: Lägg matjord och gräs
+ 5: Lämna skötselråd
+
+
+ FAQ: färdiga svar
+ Måste hela trädgården göras om?: Nej, omfattning avtalas efter arbetszon och transporter.
+ När får jag plantera?: Efter slutlig nivå och hänsyn till ledningar och grund.
+ Internlänkar: /tjanster/dranering/; /tjanster/tomtplanering/; /tjanster/stensattning/
+ Illustration: /illustrations/tomtlutning.svg
+ Guideförslag: /guider/hur-gar-dranering-till/; /guider/dranera-vinter/; /guider/vad-kostar-dranering/;
+ /guider/skotsel-efter-dranering/
+ CTA: Boka hembesök • förifyll tjänst Trädgårdsanläggning och återställning; komplettera med platsbesök för
+ BRF/företag.
+ Källor / kontrollera vid publicering: BOV, NSVAP
+
+
+
+
+DRÄNERING HELSINGBORG / 01 INNEHÅLLSKARTA                                                                    21
+ TJÄNST / POOLGRAVNING
+
+
+
+ Poolgrävning
+ URL: /tjanster/poolgravning/
+ H1: Poolgrävning i Helsingborg
+ Ingress: Förbered poolplats med rätt stabilitet, grundvattenhantering och åtkomst. Vid ett hembesök går vi
+ igenom förutsättningarna och vilken omfattning som är lämplig.
+ Sökintention och symptom: Planerad pool, hög vattennivå eller trång tomt.
+
+ H2 och H3: redaktionell outline
+ H2: Markbedömning
+ H2: Grundvatten och upplyftning
+ H2: Schakt
+ H2: Massor
+ H2: Poolgrund och återställning
+
+
+ Arbetsprocess
+ 1: Kontrollera poolleverantörens krav
+ 2: Ledningsanvisning
+ 3: Riskbedöm schakt
+ 4: Schakta och förbered botten
+ 5: Överlämna till poolinstallatör
+
+
+ FAQ: färdiga svar
+ Kan pool installeras på alla tomter?: Beror på jord, vatten, åtkomst och konstruktion.
+ Ingår poolen?: Specificera vem som ansvarar för pool och installation.
+ Internlänkar: /tjanster/markarbeten/; /tjanster/husgrunder/; /tjanster/dagvatten/
+ Illustration: /illustrations/schakt.svg
+ Guideförslag: Relaterade guider via tjänstens kompletterande tjänster.
+ CTA: Boka hembesök • förifyll tjänst Poolgrävning; komplettera med platsbesök för BRF/företag.
+ Källor / kontrollera vid publicering: SGU, SGUV, LED
+
+
+
+
+DRÄNERING HELSINGBORG / 01 INNEHÅLLSKARTA                                                                     22
+ TJÄNST / MARKFORSTARKNING
+
+
+
+ Markförstärkning och sättningar
+ URL: /tjanster/markforstarkning/
+ H1: Markförstärkning och sättningar i Helsingborg
+ Ingress: Utred markens stabilitet innan åtgärd väljs. Vid ett hembesök går vi igenom förutsättningarna och
+ vilken omfattning som är lämplig.
+ Sökintention och symptom: Sprickor, sjunkande mark, lutning, återkommande sättningar.
+
+ H2 och H3: redaktionell outline
+ H2: Vad orsakar sättningar?
+ H2: Geoteknisk utredning
+ H2: Materialbyte och packning
+ H2: Specialistmetoder
+ H2: Kontroll
+
+
+ Arbetsprocess
+ 1: Avgränsa risk
+ 2: Anlita geotekniker vid behov
+ 3: Välj projekterad metod
+ 4: Utför med kontroll
+ 5: Följ upp rörelser
+
+
+ FAQ: färdiga svar
+ Kan man bara fylla igen sättningen?: Inte utan att bedöma bakomliggande orsak.
+ Kan dränering orsaka rörelser?: Förändrade vattenförhållanden kan påverka vissa jordar.
+ Internlänkar: /tjanster/markarbeten/; /tjanster/husgrunder/; /tjanster/stodmurar/
+ Illustration: /illustrations/schakt.svg
+ Guideförslag: /guider/sprickor-grund-sattningar/; /guider/kontrollera-stodmur/; /guider/markforhallanden-helsingborg/
+ CTA: Boka hembesök • förifyll tjänst Markförstärkning och sättningar; komplettera med platsbesök för
+ BRF/företag.
+ Källor / kontrollera vid publicering: SGI, SGU, SGUV
+
+
+
+
+DRÄNERING HELSINGBORG / 01 INNEHÅLLSKARTA                                                                                23
+ TJÄNST / LEDNINGSARBETEN
+
+
+
+ Kabel- och ledningsarbeten
+ URL: /tjanster/ledningsarbeten/
+ H1: Kabel- och ledningsarbeten i Helsingborg
+ Ingress: Utför markförberedelser för ledningar med samordnad fackkompetens. Vid ett hembesök går vi
+ igenom förutsättningarna och vilken omfattning som är lämplig.
+ Sökintention och symptom: Ny el, fiber, belysning eller laddpunkt.
+
+ H2 och H3: redaktionell outline
+ H2: Ledningsanvisning
+ H2: Schakt och skyddsrör
+ H2: Samordning med installatör
+ H2: Återfyllning
+ H2: Dokumentation
+
+
+ Arbetsprocess
+ 1: Kontakta ledningsägare
+ 2: Planera sträckning
+ 3: Schakta säkert
+ 4: Förlägg enligt ansvarig installatör
+ 5: Dokumentera
+
+
+ FAQ: färdiga svar
+ Får en markentreprenör koppla el?: Elinstallation ska utföras av behörigt registrerat elinstallationsföretag
+ där krav gäller.
+ Kan ledningar läggas i samma schakt?: Samordna avstånd och krav med ledningsägare.
+ Internlänkar: /tjanster/markarbeten/; /tjanster/va-arbeten/
+ Illustration: /illustrations/schakt.svg
+ Guideförslag: Relaterade guider via tjänstens kompletterande tjänster.
+ CTA: Boka hembesök • förifyll tjänst Kabel- och ledningsarbeten; komplettera med platsbesök för
+ BRF/företag.
+ Källor / kontrollera vid publicering: LED, AV
+
+
+
+
+DRÄNERING HELSINGBORG / 01 INNEHÅLLSKARTA                                                                       24
+ TJÄNST / BERGARBETEN
+
+
+
+ Bergschakt och rivning
+ URL: /tjanster/bergarbeten/
+ H1: Bergschakt och rivning i Helsingborg
+ Ingress: Hantera berg eller befintliga konstruktioner med rätt specialistkompetens. Vid ett hembesök går vi
+ igenom förutsättningarna och vilken omfattning som är lämplig.
+ Sökintention och symptom: Berg i schakt, gammal betong, hinder i mark.
+
+ H2 och H3: redaktionell outline
+ H2: Berg eller block?
+ H2: Metodval
+ H2: Risker och omgivning
+ H2: Tillstånd
+ H2: Masshantering
+
+
+ Arbetsprocess
+ 1: Inventera hinder
+ 2: Bedöm vibrationer och konstruktion
+ 3: Anlita behörig specialist vid behov
+ 4: Utför kontrollerat
+ 5: Transportera och återställ
+
+
+ FAQ: färdiga svar
+ Kan allt berg spräckas utan risk?: Nej, omgivning och metod måste bedömas.
+ Ingår bortforsling?: Specificera massor och mottagare.
+ Internlänkar: /tjanster/markarbeten/; /tjanster/husgrunder/; /tjanster/markforstarkning/
+ Illustration: /illustrations/schakt.svg
+ Guideförslag: Relaterade guider via tjänstens kompletterande tjänster.
+ CTA: Boka hembesök • förifyll tjänst Bergschakt och rivning; komplettera med platsbesök för BRF/företag.
+ Källor / kontrollera vid publicering: AV, SGI, NV
+
+
+
+
+DRÄNERING HELSINGBORG / 01 INNEHÅLLSKARTA                                                                      25
+ DRÄNERING HELSINGBORG
+
+
+
+ Dränering: komplett symptom- och
+ FAQ-bank
+ Vad är skillnaden mellan fuktskydd och dränering?: Dränering avleder vatten. Fuktskydd begränsar
+ fuktbelastningen på konstruktionen. Båda behöver fungera tillsammans.
+ Vad betyder vit beläggning på en källarvägg?: Salt kan kristallisera när vatten transporteras genom
+ materialet. Det visar inte ensamt var fukten kommer från.
+ Varför luktar det efter regn?: Ökad vattenbelastning kan bidra, men lukt kan också ha andra orsaker.
+ Dokumentera mönstret och utred.
+ Behöver jag ny dränering om golvet är fuktigt?: Inte nödvändigtvis. Fukt från under plattan, installationer
+ och kondens behöver undersökas.
+ Går det att dränera på vintern?: Det beror på väder, tjäle, säkra arbetsförhållanden och systemets
+ anvisningar.
+ Kan jag göra det själv?: Schakt nära grund kan orsaka ras, skador och ledningsavbrott. Låt sakkunnig bedöma
+ och planera arbetet.
+ Hur ofta ska dränering bytas?: Funktion och skick är avgörande. Ålder kan vara en anledning till
+ undersökning, inte ett automatiskt bytesintervall.
+ Måste jag byta dagvattenrör också?: Nej, men befintliga ledningar, anslutning och funktion bör kontrolleras
+ när marken ändå öppnas.
+ Måste altanen tas bort?: Åtkomst och konstruktion avgör. Specificera demontering och återställning i
+ offerten.
+ Vad händer med växterna?: Skydda eller flytta där möjligt; dokumentera vad som ingår i återställningen.
+ När kan jag renovera källaren?: Efter bedömning av konstruktionens fukttillstånd och lämpligt materialval,
+ inte efter en generell väntetid.
+ Kan jag få ROT?: Dränering av berättigad bostad kan omfattas; kontrollera person, ägande, arbetsmoment,
+ betalning och övriga villkor.
+ Gäller garantin alla fuktproblem?: Garantin har avtalad omfattning; andra fuktkällor kan ligga utanför
+ arbetet. Specificera villkoren.
+ Kan dränering förbättra inomhusklimatet?: Minskad fuktbelastning kan bidra till bättre förutsättningar, men
+ inomhusproblem kan kräva fler åtgärder.
+ Källor / kontrollera vid publicering: BOV, PORD, ISOD, ROT, KOV
+
+
+
+
+DRÄNERING HELSINGBORG / 01 INNEHÅLLSKARTA                                                                      26
+ DRÄNERING HELSINGBORG
+
+
+
+ Lokal täckning: Helsingborg och
+ kommundelar
+ Förslag på orter och stadsdelar, inte en uppgift om faktisk geografisk täckning. Helsingborgs
+ områdesbeskrivningar bekräftar flera av orterna. Publicera ortssidor endast när verksamheten verkligen
+ utför arbetet där och kan ge lokala underlag. Använd /omraden/ som nav; lokalt primär CTA går till förifylld
+ bokning.
+
+ Södra staden
+ Råå, Ättekulla, Högasten, Miatorp, Planteringen. Undersök kust- och lågpunktsperspektiv med stadens
+ kartor. Åtkomst, marknivå, vattenvägar och garage.
+
+ Sydöstra staden
+ Ramlösa, Elineberg, Eskilsminne, Gustavslund, Närlunda. Fokusera grundtyp, tomtutformning och dagvatten,
+ inte generella risketiketter.
+
+ Östra staden
+ Husensjö, Adolfsberg, Rosengården, Ragnvalla, Västergård, Wilson park, Sofieberg, Fältabacken. Utgå från
+ fastighetens förutsättningar, ledningsanslutning och höjder.
+
+ Södra landsbygden
+ Påarp, Rydebäck, Bårslöv, Gantofta, Vallåkra. Utred jordarter, markavrinning, åtkomst och VA-lösning
+ individuellt.
+
+ Norra landsbygden
+ Ödåkra, Hittarp-Laröd, Allerum, Domsten, Hasslarp, Kattarp, Mörarp, Tånga-Rögle, Utvälinge. Använd SGU
+ och stadens underlag; skilj kust, landsbygd och lokala nät.
+
+ Övriga stadsdelar
+ Drottninghög, Dalhem, Berga, Tågaborg, Stattena, Olympia, Maria Park. Verifiera avgränsning och
+ serviceområde i stadens områdesregister innan publicering.
+
+ Prioriterade ortssidor
+ Råå, Ramlösa, Ödåkra, Påarp, Rydebäck, Hittarp/Laröd, Bårslöv, Gantofta, Allerum och Mörarp är föreslagna
+ första kandidater. Prioritering grundas på geografisk relevans, inte uppmätt sökvolym. Expandera till fler
+ kommuner endast om faktisk täckning och lokal efterfrågan motiverar det.
+ Källor / kontrollera vid publicering: HBA, HBG, SGU, SGUV, NSVA
+
+
+
+
+DRÄNERING HELSINGBORG / 01 INNEHÅLLSKARTA                                                                       27
+ DRÄNERING HELSINGBORG
+
+
+
+ Mall för en lokal landningssida
+ H1: Dränering i [ort]
+ Saklig ingress med verklig närvaro eller täckning. Ingen falsk lokal adress.
+
+ H2: Förutsättningarna i [ort]
+ Verifierade jordarter från SGU, terräng, markens genomsläpplighet, ledningsförhållanden och kartans
+ begränsningar. Aldrig en diagnos för en hel ort.
+
+ H2: Vanliga frågor för husägare
+ Vilka hustyper är relevanta? Vad bör undersökas före grävning? Vilka vattenvägar och myndighetsfrågor
+ gäller? Styrk påståenden.
+
+ H2: Våra dränerings- och marktjänster
+ Länka till /tjanster/dranering/, kallardranering, fuktskydd och dagvatten. Länka relevanta guider.
+
+ H2: Pris, tidsplan och garanti
+ Samma transparenta prislogik med ortsspecifik åtkomst endast när dokumenterad. Inga kopierade
+ schablonpriser.
+
+ H2: Hembesök i [ort]
+ Förifyll ort och tjänst. Visa verifierat telefonnummer och villkor.
+
+  Publiceringsgrind
+
+  Varje lokal sida ska ha dokumenterad täckning, unika sakuppgifter, källor och redaktionell granskning. Om
+  uppgifterna inte räcker, behåll orten i en områdeslista utan egen indexerbar sida. Undvik dörrsidor och
+  massgenererade ortsvarianter.
+
+
+
+
+DRÄNERING HELSINGBORG / 01 INNEHÅLLSKARTA                                                                     28
+ DRÄNERING HELSINGBORG
+
+
+
+ Pris, ROT och illustrativa kalkyler
+ Använd momsinklusive pris till privatpersoner. Följande tre räkneexempel är konstruerade kalkyler, inte
+ marknadspriser eller historiska offerter. De ska märkas tydligt på webbplatsen eller ersättas av företagets
+ godkända prisunderlag.
+
+   Exempel (kr inkl. moms)                            A: Grund         B: Tomt                C: Garage
+
+   Arbete                                             95 000           40 000                 32 000
+
+   Maskin/utrustning                                  30 000           14 000                 12 000
+
+   Material                                           40 000           18 000                 14 000
+
+   Transport/massor                                   22 000           8 000                  6 000
+
+   Återställning (separat)                            13 000           10 000                 6 000
+
+   Totalt före ev. ROT                                200 000          90 000                 70 000
+
+   Illustrativt ROT på verifierat berättigat arbete   28 500*          Ej antaget             Ej antaget
+
+   Totalt efter illustrativt ROT                      171 500*         90 000                 70 000
+
+ * Exempel A antar att 95 000 kr är berättigad arbetskostnad, att en person uppfyller alla krav och har
+ utrymme för avdraget. Skatteverkets regler för 2026 anger 30 procent av berättigad arbetskostnad och
+ högst 50 000 kr ROT per person och beskattningsår. Maskiner, material och resor ska inte räknas in som
+ arbete. Pröva faktiska moment och villkor; tomt- och garageåtgärder är inte automatiskt ROT-berättigade.
+ Företaget ansöker efter betalning enligt gällande förfarande.
+
+ Offertformat
+ Ange omfattning, prisform, delposter, avgränsning, material, maskin, masshantering, återställning,
+ tilläggsprocess, tidsplan, ROT-underlag, garantivillkor och betalningsvillkor. Inga bindande prisuppgifter från
+ en okalibrerad kalkylator.
+ Källor / kontrollera vid publicering: ROT, ROT2, KOV, KOV2
+
+
+
+
+DRÄNERING HELSINGBORG / 01 INNEHÅLLSKARTA                                                                      29
+ DRÄNERING HELSINGBORG
+
+
+
+ Internlänkning och lanseringsprioritet
+ Länkmodell
+ Varje guide har 2–5 naturliga länkar till relevanta tjänster, en länk till huvudintentionens startsida när den är
+ relevant, 1–2 kompletterande guider och vid verklig lokal kontext en relevant ortssida. Använd varierad
+ naturlig ankartext, inte systematisk exakt match. Alla länkar är vanliga HTML-länkar. Huvudsidor länkar
+ tillbaka till relevanta guider och ordbokens ankare.
+
+ Prioriterad första release
+ Startsida, dränering, källardränering, fuktskydd, dagvatten, markarbeten, pris, bokning, garanti, om oss och
+ de 12 symptomguiderna. Därefter 50 guider, komplett ordlista och verkliga ortssidor. Kompletterande
+ tjänster publiceras när utbudet är bekräftat.
+
+ Mätning
+ Google Search Console: impressions, klick, position för dränering Helsingborg och relaterade queries,
+ indexstatus och Core Web Vitals. Följ andel organisk trafik som ger bekräftade hembesöksförfrågningar,
+ offert och vunnet projekt. Kontrollera sökintention, SERP och sökvolymer före och efter lansering. Nummer
+ 1 är mål, aldrig garanti.
+
+
+
+
+DRÄNERING HELSINGBORG / 01 INNEHÅLLSKARTA                                                                            30
+ FAKTA OCH VERIFIERING
+
+
+
+ Källregister
+ Källor kontrollerade eller identifierade 4 december 2026. Länkarna används som redaktionella startpunkter.
+ Hämta senaste uppgifter före publicering, ange granskare, datum och exakt källa vid tekniska, lokala,
+ juridiska eller ekonomiska påståenden. Källor märkta kontrollera är vägledande ingångar, inte verifiering av
+ en specifik regel.
+ BOV • Boverket: Fuktrisker med källare
+ https://www.boverket.se/sv/byggande/forebygg-fel-brister-skador/risker-byggande/risker-fuktskador/fuktrisker-for-grund/fuktriske
+ r-med-kallare/
+ PORD • Pordrän: Källare, monteringsanvisning
+ https://www.pordran.se/anvisningar-och-fakta/kallare/
+ ISOD • Isodrän: Arbetsinstruktion källare
+ https://www.isodran.se/arbetsinstruktioner/kallarvagg
+ SGU • SGU: Kartvisare jordarter
+ https://www.sgu.se/produkter-och-tjanster/kartor/kartvisaren/jordkartvisare/
+ SGUV • SGU: Kartvisare grundvatten
+ https://www.sgu.se/produkter-och-tjanster/kartor/kartvisaren/grundvattenkartvisare/
+ HBG • Helsingborg: Digital modell för översvämningsrisk
+ https://helsingborg.se/trafik-och-stadsplanering/planering-och-utveckling/ovriga-planer-och-utredningar/klimatanpassning/oversvam
+ ningsmodellering/
+ HBA • Helsingborg: Områdesbeskrivningar
+ https://helsingborg.se/kommun-och-politik/statistik/omradesbeskrivningar/
+ HBD • Helsingborg: Dagvattenplan och dagvattenpolicy
+ https://helsingborg.se/trafik-och-stadsplanering/planering-och-utveckling/ovriga-planer-och-utredningar/dagvattenplan-och-dagvatt
+ enpolicy/
+ HBV • Helsingborg: Vatten och avlopp
+ https://helsingborg.se/bo-bygga-och-miljo/vatten-och-avlopp/
+ NSVA • NSVA: Om du drabbas av översvämning
+ https://nsva.se/mitt-vatten/om-nagot-gar-snett/om-du-drabbas-av-oversvamning/
+ NSVAP • NSVA: Förebygg översvämningar
+ https://nsva.se/mitt-vatten/oversvamning/sa-forebygger-du-oversvamningar/
+ ROT • Skatteverket: Så fungerar rotavdraget
+ https://www.skatteverket.se/privat/fastigheterochbostad/rotarbeteochrutarbete/safungerarrotavdraget.4.5947400c11f47f7f9dd80
+ 004014.html
+ ROT2 • Skatteverket: Vad räknas som rotarbete? 2026.5
+ https://www4.skatteverket.se/rattsligvagledning/edition/2026.5/2945.html
+ KOV • Konsumentverket: Anlita hantverkare
+ https://www.konsumentverket.se/varor-och-tjanster/anlita-hantverkare/
+ KOV2 • Konsumentverket: Reklamera hantverkare
+ https://www.konsumentverket.se/varor-och-tjanster-process/reklamera-hantverkare/
+ LED • Ledningskollen: Ledningsanvisning
+ https://www.ledningskollen.se/
+ HBL • Helsingborg: Teknisk handbok, tillstånd och dispenser
+ https://tekniskhandbok.helsingborg.se/generellt/tillstand-och-dispenser/
+ SGI • SGI: Geoteknik (kontrollera aktuell vägledning)
+ https://www.sgi.se/
+ AV • Arbetsmiljöverket: Schaktarbete (kontrollera aktuell föreskrift)
+ https://www.av.se/
+ NV • Naturvårdsverket: masshantering och avfall
+ https://www.naturvardsverket.se/
+ GOOG • Google: Helpful, reliable, people-first content
+ https://developers.google.com/search/docs/fundamentals/creating-helpful-content
+ SPAM • Google: Spam policies
+ https://developers.google.com/search/docs/essentials/spam-policies
+
+
+
+
+DRÄNERING HELSINGBORG / 01 INNEHÅLLSKARTA                                                                                        31
+

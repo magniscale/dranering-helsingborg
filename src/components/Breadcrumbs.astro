@@ -1,0 +1,7 @@
+---
+const { items } = Astro.props as { items: { name: string; href?: string }[] };
+const site = Astro.site!.origin;
+const ld = { "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: items.map((it, i) => ({ "@type": "ListItem", position: i + 1, name: it.name, ...(it.href ? { item: site + it.href } : {}) })) };
+---
+<nav class="crumbs wrap" aria-label="Brödsmulor"><ol>{items.map((it) => <li>{it.href ? <a href={it.href}>{it.name}</a> : <span aria-current="page">{it.name}</span>}</li>)}</ol></nav>
+<script type="application/ld+json" set:html={JSON.stringify(ld)} />

@@ -1,0 +1,4 @@
+# Kopiera till .dev.vars (ignoreras av Git). Produktion: npx wrangler secret put <NAMN>
+TURNSTILE_SECRET_KEY=1x0000000000000000000000000000000AA   # Cloudflares publika testnyckel (alltid pass)
+HASH_SALT=byt-mig
+# NOTIFY_WEBHOOK_URL=

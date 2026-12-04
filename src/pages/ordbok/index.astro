@@ -1,0 +1,42 @@
+---
+import Base from "../../layouts/Base.astro"; import { glossary, imgInfo } from "../../lib/site";
+const sv = (a: string, b: string) => a.localeCompare(b, "sv");
+const terms = [...glossary].sort((a, b) => sv(a.term, b.term));
+const letterOf = (t: string) => t[0].toLocaleUpperCase("sv");
+const letters = [...new Set(terms.map((t) => letterOf(t.term)))];
+const cats = [...new Set(terms.map((t) => t.category))].sort(sv);
+---
+<Base title="Dräneringsordbok – 235 begrepp förklarade" description="Sökbar ordbok med 235 begrepp om dränering, fukt, dagvatten, VA, markarbete och ROT. Sök på synonymer, med eller utan å, ä och ö." crumbs={[{name:"Start",href:"/"},{name:"Ordbok"}]}>
+<div class="wrap"><h1>Dräneringsordbok</h1><p>235 begrepp på vanlig svenska. Ordboken är ett redaktionellt underlag och ersätter inte produktanvisningar, myndighetsbeslut eller projektering. Alla poster är utkast tills en fackgranskare godkänt dem.</p>
+<form id="gform" role="search"><label for="gq">Sök begrepp</label><input id="gq" type="search" autocomplete="off" placeholder="t.ex. dränrör, RF, markduk, salpeter, ROT">
+<label for="gcat">Kategori</label><select id="gcat"><option value="">Alla kategorier</option>{cats.map((c) => <option>{c}</option>)}</select>
+<p><button class="btn sec" type="reset" id="greset">Rensa sökning</button></p></form>
+<p id="gcount" class="meta" aria-live="polite">{terms.length} begrepp</p>
+<p id="gnone" hidden>Inga begrepp matchar. Prova en kortare sökning eller rensa filtret.</p>
+<nav aria-label="A till Ö"><ul class="alpha">{letters.map((l) => <li><a href={`#bokstav-${l}`}>{l}</a></li>)}</ul></nav>
+<div id="list">{letters.map((l) => <section data-letter={l} aria-labelledby={`bokstav-${l}`}><h2 id={`bokstav-${l}`} style="margin-bottom:0">{l}</h2><dl class="terms">{terms.filter((t) => letterOf(t.term) === l).map((t) => <div data-id={t.id} data-cat={t.category}>
+ <dt id={t.id}><a href={`#${t.id}`} style="color:inherit;text-decoration:none">{t.term}</a> <span class="badge" title="Ej fackgranskad">utkast</span></dt>
+ <dd>{t.definition}{t.aliases.length > 0 && <span class="meta"> Även: {t.aliases.join(", ")}.</span>}<br /><span class="meta">{t.category}</span>
+ {imgInfo(t.image) && <img src={`/illustrations/${t.image}.svg`} alt={imgInfo(t.image)!.alt} width="100" height="70" loading="lazy" decoding="async" style="display:block;margin-top:4px;border:1px solid var(--line);border-radius:6px" />}</dd></div>)}</dl></section>)}</div>
+<dl class="terms" id="ranked" hidden aria-label="Sökträffar sorterade efter relevans"></dl></div>
+<script>
+import { norm, rank } from "../../lib/text.ts";
+type E = { id: string; term: string; definition: string; aliases: string[]; category: string };
+const q = document.getElementById("gq") as HTMLInputElement, cat = document.getElementById("gcat") as HTMLSelectElement;
+const rows = [...document.querySelectorAll<HTMLElement>("#list [data-id]")]; const home = new Map(rows.map((r) => [r, r.parentElement!]));
+const sections = [...document.querySelectorAll<HTMLElement>("#list section")], ranked = document.getElementById("ranked")!, alpha = document.querySelector<HTMLElement>(".alpha")!; let idx: E[] | null = null;
+async function load() { if (!idx) idx = await (await fetch("/ordbok/search.json")).json(); return idx!; }
+async function run() {
+  const data = await load(); const order = new Map(rank(data, q.value).map((e, i) => [e.id, i])); let n = 0;
+  rows.forEach((r) => { const ok = order.has(r.dataset.id!) && (!cat.value || r.dataset.cat === cat.value); r.hidden = !ok; if (ok) n++; });
+  if (q.value.trim()) { [...rows].filter((r) => !r.hidden).sort((a, b) => order.get(a.dataset.id!)! - order.get(b.dataset.id!)!).forEach((r) => ranked.appendChild(r)); }
+  else rows.forEach((r) => home.get(r)!.appendChild(r)); // tillbaka i A–Ö-ordning
+  const searching = !!q.value.trim(); ranked.hidden = !searching; alpha.hidden = searching;
+  sections.forEach((s) => { s.hidden = searching || !s.querySelector("[data-id]:not([hidden])"); });
+  (document.getElementById("gcount") as HTMLElement).textContent = `${n} begrepp`; (document.getElementById("gnone") as HTMLElement).hidden = n > 0;
+}
+q.addEventListener("focus", load, { once: true }); q.addEventListener("input", run); cat.addEventListener("change", run);
+document.getElementById("gform")!.addEventListener("reset", () => setTimeout(() => location.reload(), 0));
+void norm;
+</script>
+</Base>

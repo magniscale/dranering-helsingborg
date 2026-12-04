@@ -1,0 +1,27 @@
+{
+  "version": "2.0",
+  "layoutReference": "https://vast-bygg-anlaggning.vexxa.chatgpt.site/",
+  "paletteInspiration": "Helsingborgs IF, egna färgkoder; ingen klubbkoppling",
+  "colors": {
+    "primary": "#B91C2B",
+    "primaryHover": "#991625",
+    "secondary": "#174A93",
+    "text": "#162A44",
+    "background": "#FFFFFF",
+    "surface": "#F5F7FA",
+    "infoSurface": "#EDF3FA",
+    "border": "#D7DFEB",
+    "onPrimary": "#FFFFFF",
+    "onSecondary": "#FFFFFF",
+    "focus": "#174A93",
+    "warning": "#9A3412"
+  },
+  "usage": {
+    "primary": "Boka hembesök",
+    "secondary": "Länkar och sekundära CTA",
+    "text": "Rubriker, brödtext, footer med vit text"
+  },
+  "motion": "none",
+  "referenceStatus": "not verified in this environment",
+  "overrideReferenceColors": true
+}

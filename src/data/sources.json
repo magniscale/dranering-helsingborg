@@ -1,0 +1,268 @@
+[
+  {
+    "id": "BOV",
+    "name": "Boverket: Fuktrisker med källare",
+    "url": "https://www.boverket.se/sv/byggande/forebygg-fel-brister-skador/risker-byggande/risker-fuktskador/fuktrisker-for-grund/fuktrisker-med-kallare/",
+    "accessDate": "2026-12-04",
+    "reviewStatus": "verify-before-publication"
+  },
+  {
+    "id": "ROT",
+    "name": "Skatteverket: Så fungerar rotavdraget",
+    "url": "https://www.skatteverket.se/privat/fastigheterochbostad/rotarbeteochrutarbete/safungerarrotavdraget.4.5947400c11f47f7f9dd80004014.html",
+    "accessDate": "2026-12-04",
+    "reviewStatus": "verify-before-publication"
+  },
+  {
+    "id": "ROT2",
+    "name": "Skatteverket: Vad räknas som rotarbete? 2026.5",
+    "url": "https://www4.skatteverket.se/rattsligvagledning/edition/2026.5/2945.html",
+    "accessDate": "2026-12-04",
+    "reviewStatus": "verify-before-publication"
+  },
+  {
+    "id": "KOV",
+    "name": "Konsumentverket: Anlita hantverkare",
+    "url": "https://www.konsumentverket.se/varor-och-tjanster/anlita-hantverkare/",
+    "accessDate": "2026-12-04",
+    "reviewStatus": "verify-before-publication"
+  },
+  {
+    "id": "KOV2",
+    "name": "Konsumentverket: Reklamera hantverkare",
+    "url": "https://www.konsumentverket.se/varor-och-tjanster-process/reklamera-hantverkare/",
+    "accessDate": "2026-12-04",
+    "reviewStatus": "verify-before-publication"
+  },
+  {
+    "id": "PORD",
+    "name": "Pordrän: Källare, monteringsanvisning",
+    "url": "https://www.pordran.se/anvisningar-och-fakta/kallare/",
+    "accessDate": "2026-12-04",
+    "reviewStatus": "verify-before-publication"
+  },
+  {
+    "id": "ISOD",
+    "name": "Isodrän: Arbetsinstruktion källare",
+    "url": "https://www.isodran.se/arbetsinstruktioner/kallarvagg",
+    "accessDate": "2026-12-04",
+    "reviewStatus": "verify-before-publication"
+  },
+  {
+    "id": "SGU",
+    "name": "SGU: Kartvisare jordarter",
+    "url": "https://www.sgu.se/produkter-och-tjanster/kartor/kartvisaren/jordkartvisare/",
+    "accessDate": "2026-12-04",
+    "reviewStatus": "verify-before-publication"
+  },
+  {
+    "id": "SGUV",
+    "name": "SGU: Kartvisare grundvatten",
+    "url": "https://www.sgu.se/produkter-och-tjanster/kartor/kartvisaren/grundvattenkartvisare/",
+    "accessDate": "2026-12-04",
+    "reviewStatus": "verify-before-publication"
+  },
+  {
+    "id": "HBG",
+    "name": "Helsingborg: Digital modell för översvämningsrisk",
+    "url": "https://helsingborg.se/trafik-och-stadsplanering/planering-och-utveckling/ovriga-planer-och-utredningar/klimatanpassning/oversvamningsmodellering/",
+    "accessDate": "2026-12-04",
+    "reviewStatus": "verify-before-publication"
+  },
+  {
+    "id": "HBD",
+    "name": "Helsingborg: Dagvattenplan och dagvattenpolicy",
+    "url": "https://helsingborg.se/trafik-och-stadsplanering/planering-och-utveckling/ovriga-planer-och-utredningar/dagvattenplan-och-dagvattenpolicy/",
+    "accessDate": "2026-12-04",
+    "reviewStatus": "verify-before-publication"
+  },
+  {
+    "id": "HBA",
+    "name": "Helsingborg: Områdesbeskrivningar",
+    "url": "https://helsingborg.se/kommun-och-politik/statistik/omradesbeskrivningar/",
+    "accessDate": "2026-12-04",
+    "reviewStatus": "verify-before-publication"
+  },
+  {
+    "id": "HBV",
+    "name": "Helsingborg: Vatten och avlopp",
+    "url": "https://helsingborg.se/bo-bygga-och-miljo/vatten-och-avlopp/",
+    "accessDate": "2026-12-04",
+    "reviewStatus": "verify-before-publication"
+  },
+  {
+    "id": "NSVA",
+    "name": "NSVA: Om du drabbas av översvämning",
+    "url": "https://nsva.se/mitt-vatten/om-nagot-gar-snett/om-du-drabbas-av-oversvamning/",
+    "accessDate": "2026-12-04",
+    "reviewStatus": "verify-before-publication"
+  },
+  {
+    "id": "NSVAP",
+    "name": "NSVA: Förebygg översvämningar",
+    "url": "https://nsva.se/mitt-vatten/oversvamning/sa-forebygger-du-oversvamningar/",
+    "accessDate": "2026-12-04",
+    "reviewStatus": "verify-before-publication"
+  },
+  {
+    "id": "NSVAO",
+    "name": "NSVA: Ordlista vatten",
+    "url": "https://nsva.se/mitt-vatten/dricksvatten/vattenlaget-2026",
+    "accessDate": "2026-12-04",
+    "reviewStatus": "verify-before-publication"
+  },
+  {
+    "id": "LED",
+    "name": "Ledningskollen: Ledningsanvisning",
+    "url": "https://www.ledningskollen.se/",
+    "accessDate": "2026-12-04",
+    "reviewStatus": "verify-before-publication"
+  },
+  {
+    "id": "HBL",
+    "name": "Helsingborg: Teknisk handbok, tillstånd och dispenser",
+    "url": "https://tekniskhandbok.helsingborg.se/generellt/tillstand-och-dispenser/",
+    "accessDate": "2026-12-04",
+    "reviewStatus": "verify-before-publication"
+  },
+  {
+    "id": "GOOG",
+    "name": "Google: Helpful, reliable, people-first content",
+    "url": "https://developers.google.com/search/docs/fundamentals/creating-helpful-content",
+    "accessDate": "2026-12-04",
+    "reviewStatus": "verify-before-publication"
+  },
+  {
+    "id": "SPAM",
+    "name": "Google: Spam policies",
+    "url": "https://developers.google.com/search/docs/essentials/spam-policies",
+    "accessDate": "2026-12-04",
+    "reviewStatus": "verify-before-publication"
+  },
+  {
+    "id": "CWV",
+    "name": "Google: Core Web Vitals",
+    "url": "https://developers.google.com/search/docs/appearance/core-web-vitals",
+    "accessDate": "2026-12-04",
+    "reviewStatus": "verify-before-publication"
+  },
+  {
+    "id": "CF",
+    "name": "Cloudflare: Workers Static Assets",
+    "url": "https://developers.cloudflare.com/workers/static-assets/",
+    "accessDate": "2026-12-04",
+    "reviewStatus": "verify-before-publication"
+  },
+  {
+    "id": "CFB",
+    "name": "Cloudflare: Static Assets configuration",
+    "url": "https://developers.cloudflare.com/workers/static-assets/binding/",
+    "accessDate": "2026-12-04",
+    "reviewStatus": "verify-before-publication"
+  },
+  {
+    "id": "ASTRO",
+    "name": "Cloudflare: Astro framework guide",
+    "url": "https://developers.cloudflare.com/workers/framework-guides/web-apps/astro/",
+    "accessDate": "2026-12-04",
+    "reviewStatus": "verify-before-publication"
+  },
+  {
+    "id": "CFP",
+    "name": "Cloudflare: Pages build configuration",
+    "url": "https://developers.cloudflare.com/pages/configuration/build-configuration/",
+    "accessDate": "2026-12-04",
+    "reviewStatus": "verify-before-publication"
+  },
+  {
+    "id": "TURN",
+    "name": "Cloudflare: Turnstile server validation",
+    "url": "https://developers.cloudflare.com/turnstile/get-started/server-side-validation/",
+    "accessDate": "2026-12-04",
+    "reviewStatus": "verify-before-publication"
+  },
+  {
+    "id": "SEC",
+    "name": "Cloudflare: Environment variables",
+    "url": "https://developers.cloudflare.com/workers/configuration/environment-variables/",
+    "accessDate": "2026-12-04",
+    "reviewStatus": "verify-before-publication"
+  },
+  {
+    "id": "PEX",
+    "name": "Pexels: License",
+    "url": "https://www.pexels.com/license/",
+    "accessDate": "2026-12-04",
+    "reviewStatus": "verify-before-publication"
+  },
+  {
+    "id": "UNS",
+    "name": "Unsplash: License",
+    "url": "https://unsplash.com/license",
+    "accessDate": "2026-12-04",
+    "reviewStatus": "verify-before-publication"
+  },
+  {
+    "id": "CC",
+    "name": "Creative Commons: CC BY-SA 4.0",
+    "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "accessDate": "2026-12-04",
+    "reviewStatus": "verify-before-publication"
+  },
+  {
+    "id": "IMY",
+    "name": "IMY: Dataskydd (kontrollera aktuell vägledning)",
+    "url": "https://www.imy.se/",
+    "accessDate": "2026-12-04",
+    "reviewStatus": "verify-before-publication"
+  },
+  {
+    "id": "SGI",
+    "name": "SGI: Geoteknik (kontrollera aktuell vägledning)",
+    "url": "https://www.sgi.se/",
+    "accessDate": "2026-12-04",
+    "reviewStatus": "verify-before-publication"
+  },
+  {
+    "id": "AV",
+    "name": "Arbetsmiljöverket: Schaktarbete (kontrollera aktuell föreskrift)",
+    "url": "https://www.av.se/",
+    "accessDate": "2026-12-04",
+    "reviewStatus": "verify-before-publication"
+  },
+  {
+    "id": "ME",
+    "name": "Maskinentreprenörerna: branschinformation",
+    "url": "https://www.me.se/",
+    "accessDate": "2026-12-04",
+    "reviewStatus": "verify-before-publication"
+  },
+  {
+    "id": "SV",
+    "name": "Svenskt Vatten: VA-branschinformation",
+    "url": "https://www.svensktvatten.se/",
+    "accessDate": "2026-12-04",
+    "reviewStatus": "verify-before-publication"
+  },
+  {
+    "id": "SMHI",
+    "name": "SMHI: Varningar och hydrologi",
+    "url": "https://www.smhi.se/",
+    "accessDate": "2026-12-04",
+    "reviewStatus": "verify-before-publication"
+  },
+  {
+    "id": "NV",
+    "name": "Naturvårdsverket: masshantering och avfall",
+    "url": "https://www.naturvardsverket.se/",
+    "accessDate": "2026-12-04",
+    "reviewStatus": "verify-before-publication"
+  },
+  {
+    "id": "PTS",
+    "name": "PTS: kakor och elektronisk kommunikation",
+    "url": "https://www.pts.se/",
+    "accessDate": "2026-12-04",
+    "reviewStatus": "verify-before-publication"
+  }
+]

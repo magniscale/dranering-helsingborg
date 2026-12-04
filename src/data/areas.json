@@ -1,0 +1,12 @@
+[
+ {"slug":"raa","name":"Råå","group":"Södra staden","sources":["HBA","HBG","SGU"],"focus":"Kust- och lågpunktsperspektiv: undersök stadens översvämningsmodell och marknivåer, åtkomst och garage.","guides":["dranera-hus-raa-ramlosa","skyfall-helsingborg"]},
+ {"slug":"ramlosa","name":"Ramlösa","group":"Sydöstra staden","sources":["HBA","SGU","NSVA"],"focus":"Grundtyp, tomtutformning och dagvatten för den enskilda fastigheten.","guides":["dranera-hus-raa-ramlosa","dagvatten-nsva-helsingborg"]},
+ {"slug":"odakra","name":"Ödåkra","group":"Norra landsbygden","sources":["HBA","SGU","SGUV"],"focus":"Jordarter, avrinning och tomtplanering enligt SGU:s kartor och stadens underlag.","guides":["dranering-odakra-paarp","markforhallanden-helsingborg"]},
+ {"slug":"paarp","name":"Påarp","group":"Södra landsbygden","sources":["HBA","SGU","NSVA"],"focus":"Jordarter, markavrinning, åtkomst och VA-lösning utreds fastighet för fastighet.","guides":["dranering-odakra-paarp","dagvatten-nsva-helsingborg"]},
+ {"slug":"rydeback","name":"Rydebäck","group":"Södra landsbygden","sources":["HBA","SGU","HBG"],"focus":"Kustnära läge: kontrollera översvämningsmodell, marknivåer och VA-lösning.","guides":["skyfall-helsingborg","markforhallanden-helsingborg"]},
+ {"slug":"hittarp-larod","name":"Hittarp/Laröd","group":"Norra landsbygden","sources":["HBA","SGU","HBG"],"focus":"Skilj kust, landsbygd och lokala nät; använd SGU och stadens underlag.","guides":["markforhallanden-helsingborg","skyfall-helsingborg"]},
+ {"slug":"barslov","name":"Bårslöv","group":"Södra landsbygden","sources":["HBA","SGU","NSVA"],"focus":"Jordarter, avrinning och VA-anslutning utreds individuellt.","guides":["markforhallanden-helsingborg","dagvatten-nsva-helsingborg"]},
+ {"slug":"gantofta","name":"Gantofta","group":"Södra landsbygden","sources":["HBA","SGU","NSVA"],"focus":"Jordarter, avrinning och åtkomst utreds individuellt.","guides":["markforhallanden-helsingborg","dagvatten-nsva-helsingborg"]},
+ {"slug":"allerum","name":"Allerum","group":"Norra landsbygden","sources":["HBA","SGU","NSVA"],"focus":"Landsbygdsläge: kontrollera jordart, avrinning och VA-lösning.","guides":["markforhallanden-helsingborg","dagvatten-nsva-helsingborg"]},
+ {"slug":"morarp","name":"Mörarp","group":"Norra landsbygden","sources":["HBA","SGU","NSVA"],"focus":"Landsbygdsläge: kontrollera jordart, avrinning och VA-lösning.","guides":["markforhallanden-helsingborg","dagvatten-nsva-helsingborg"]}
+]

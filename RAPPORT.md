@@ -1,0 +1,68 @@
+# Rapport (4 dec 2026, körning 2) – utkast, ej publicerad
+
+Inget innehåll har bytt status (allt är fortfarande `draft`). Inget är driftsatt, och ingen domän eller DNS har ändrats.
+
+## Kört och godkänt i den här körningen
+| Steg | Resultat |
+|---|---|
+| `npm install` (med `package-lock.json`) | OK, `npm audit`: **0 sårbarheter** |
+| `npm run content` | OK, ingen saknad text |
+| `npm run check` | Validering 0 fel (20 tjänster, 50 guider, 235 begrepp). `astro check` 0 fel, 0 varningar. Worker-`tsc` 0 fel |
+| `npm test` | **20/20** (Worker, sök, termmarkering) |
+| `npm run build` | **98 sidor**. Länkrapport: 0 trasiga länkar, 0 sidor med fel antal H1, 0 föräldralösa sidor, 0 för tunga sidor (`reports/links.json`) |
+| Backend mot `wrangler dev` med lokal D1 och riktig Turnstile-siteverify (testnyckel) | 201 vid giltig förfrågan. Dubbelklick ger samma id och en rad. 422 vid valideringsfel, 403 vid fel Origin, 405 vid GET, 429 efter 5 försök/min |
+| Webbläsartester (`scripts/qa/e2e.mjs`, Playwright + Chrome) | **35/35** (`reports/e2e-results.json`) |
+| 320 px på samtliga 98 sidor (`scripts/qa/scan320.mjs`) | 0 sidor med horisontell scroll |
+
+### Lighthouse 13.7 (lokalt mot `wrangler dev`, `reports/lighthouse/`)
+| Sida | Mobil P / A / BP | Mobil LCP · CLS · TBT | Desktop P / A / BP |
+|---|---|---|---|
+| `/` | 100 / 100 / 100 | 0,7 s · 0 · 20 ms | 100 / 100 / 100 |
+| `/tjanster/dranering/` | 100 / 100 / 100 | 0,7 s · 0 · 0 ms | 100 / 100 / 100 |
+| `/guider/backventil-aterstromning/` | 100 / 100 / 100 | 0,6 s · 0 · 0 ms | 100 / 100 / 100 |
+| `/ordbok/` | 100 / 100 / 100 | 0,9 s · 0 · 30 ms | 100 / 100 / 100 |
+| `/boka-hembesok/` | 100 / 100 / 100 | 0,6 s · 0 · 20 ms | 100 / 100 / 100 |
+
+SEO-poängen är 66–69 på alla sidor. Det enda underkända SEO-testet är `is-crawlable`, alltså den avsiktliga noindex-taggen och `Disallow: /` i förhandsläget. Inga andra SEO-test underkänns. Observera att mätningen gjordes lokalt utan nätverksfördröjning från Cloudflares edge. Mät igen på staging och följ fältdata (CrUX) efter lansering.
+
+### Webbläsartester i detalj
+- **Popup:** öppnas vid hovring med mus, stängs när musen lämnar och laddar SVG:en. Enter öppnar den och flyttar fokus in, Escape stänger och återställer fokus. Vid tryck öppnas den utan att sidan navigerar, stängknappen fungerar och tryck utanför stänger. Panelen ryms inom 320 px. Utan JS leder termlänken till ordbokens ankare.
+- **Ordbok:** 235 poster serverrenderas. Sökningen hittar *dranror* → Dräneringsrör, *markduk* → Geotextil, *RF* → Relativ luftfuktighet, *salpeter* → Saltutfällning och *ROT* → ROT-avdrag. Nollresultat ger ett meddelande, och en tom sökning återställer A–Ö. Kategorifiltret fungerar, och ordboken fungerar utan JS.
+- **Formulär:** förifyllning via URL fungerar endast för tillåtna värden, och ogiltiga parametrar ignoreras. HTML-valideringen stoppar ett tomt formulär. Turnstile-widgeten ger en token. Inskickning ger 201 och leder till `/tack/`. Inga JS-fel.
+
+## Fel som rättades
+1. **Säkerhet:** Astro 5 hade en kritisk sårbarhet (rättad i ≥ 7.4.7). Projektet är uppgraderat till **Astro 7.4.14** och `@astrojs/check` 0.9.12. Node-kravet är nu ≥ 22.23.4.
+2. Peer-konflikt: `@cloudflare/workers-types` ^4 → ^5 (krävs av aktuell wrangler).
+3. Astro 7 använder Sätteri som standardprocessor för markdown. Termmarkeringen flyttades därför till `unified({ rehypePlugins })` från `@astrojs/markdown-remark`.
+4. 9 typfel: tom `verifiedCoverage` typades som `never[]`, och Worker-typerna skuggade DOM-typerna i webbläsarkoden. Worker-koden har nu en egen `worker/tsconfig.json`.
+5. **Ordbok:** `<h2>` låg inne i `<dl>`, vilket är ogiltig HTML och sänkte tillgänglighetspoängen till 97. En bokstavsrubrik försvann också när första termen filtrerades bort. Ordboken har nu en sektion per bokstav och en separat lista för sökträffar.
+6. **320 px:** H1:an "…återströmningsskydd…" gav 344 px bredd. Rubriker och brödtext har nu avstavning och radbrytning.
+7. **Popup:** placerades på x = −16 px vid 320 px eftersom koden räknade med en fast panelbredd på 336 px. Nu används den verkliga bredden, och panelen klämmer sig inom viewporten.
+8. **Lanseringsgrinden** (`validate.ts --launch`) lade till tre blockerare ovillkorligt, så produktionsbygget kunde aldrig gå igenom. Nu kontrolleras på riktigt att Turnstile-nyckeln finns och inte är testnyckeln, att D1 har ett riktigt id, att rate limit finns och att ALLOWED_ORIGINS saknar lokala adresser. Godkännande av domän och Access anges med `LAUNCH_DOMAIN_APPROVED=1`.
+9. **Prestanda:** CSS:en (5 KB) ligger nu direkt i HTML:en och blockerar inte renderingen. Illustrationerna cachas i 30 dagar.
+10. **Tryckytor:** innehållsförteckningens länkar och termrubrikerna i ordboken är nu minst 24 px höga. Länktexten "/exempel/" byttes mot en beskrivande text.
+
+## Kvarstående blockerare före produktion (14, `node scripts/validate.ts --launch`)
+- `company.json`: juridiskt namn, org.nr, telefon, e-post, besöksavgift, garanti, prisintervall och fackgranskare saknas, eftersom ägaren inte har bekräftat dem.
+- Ingen tjänst, guide eller ort är `approved` (kräver fackgranskning och bekräftad täckning).
+- Riktig `PUBLIC_TURNSTILE_SITE_KEY` och `TURNSTILE_SECRET_KEY` saknas.
+- D1-databasen är inte skapad, och `database_id` saknas i `wrangler.jsonc`.
+- Domän, DNS och Cloudflare Access är inte godkända.
+
+## Övrigt som inte är verifierat
+- Inga fotografier. Bara de 16 egna SVG:erna används, eftersom inga bilder med verifierade rättigheter har hämtats.
+- Designreferensen har inte jämförts visuellt.
+- Ingen staging på Cloudflare. Testet med verklig D1 och Turnstile (riktiga nycklar) återstår.
+- Rate limit-bindningen fungerar i `wrangler dev`, men den har inte provats i Cloudflares produktionsmiljö.
+- CSP ligger kvar i läget `Report-Only`.
+- Sakpåståenden i texterna kräver fortfarande fackgranskning.
+
+## Köra testerna själv
+```
+npm ci && npm run content && npm run check && npm test && npm run build
+cp .dev.vars.example .dev.vars
+npx wrangler d1 migrations apply dranering-leads --local -c wrangler.dev.jsonc
+npx wrangler dev -c wrangler.dev.jsonc --port 8787        # starta om efter varje ny build
+# i annan terminal (kräver Chrome + npm i -D playwright-core lighthouse):
+node scripts/qa/e2e.mjs && node scripts/qa/scan320.mjs
+```

@@ -1,0 +1,20 @@
+---
+import { getCollection } from "astro:content"; import Base from "../../layouts/Base.astro"; import { isLive } from "../../lib/site";
+const guides = (await getCollection("guides")).filter((g) => isLive(g.data.status));
+const cats = ["Problem", "Process", "Produkt", "Pris och ROT", "DIY", "Lokalt"].filter((c) => guides.some((g) => g.data.category === c));
+---
+<Base title="Guider om dränering, fukt och dagvatten i Helsingborg" description="Kunskapsbank med guider om fukt i källare, dränering, material, pris och ROT samt lokala frågor i Helsingborg. Svar först, därefter fördjupning." crumbs={[{name:"Start",href:"/"},{name:"Guider"}]}>
+<div class="wrap"><h1>Guider om dränering och fukt</h1><p>Svar på vanliga frågor om fuktiga källare, dränering, material, pris och lokala förhållanden.</p>
+<form role="search" id="guide-search" style="max-width:520px"><label for="gq">Sök i guiderna</label><input id="gq" type="search" autocomplete="off" placeholder="t.ex. mögel, pris, Pordrän"><p id="gcount" class="meta" aria-live="polite"></p></form>
+{cats.map((c) => <section data-cat><h2>{c}</h2><div class="grid">{guides.filter((g) => g.data.category === c).map((g) => <div class="card" data-guide><a class="stretch" href={`/guider/${g.data.slug}/`}><h3>{g.data.title}</h3><p>{g.data.description}</p></a></div>)}</div></section>)}
+<p id="gnone" hidden>Inga guider matchar sökningen. Rensa sökningen eller <a href="/ordbok/">sök i ordboken</a>.</p></div>
+<script>
+import { norm } from "../../lib/text.ts";
+const q = document.getElementById("gq") as HTMLInputElement, cards = [...document.querySelectorAll<HTMLElement>("[data-guide]")];
+const texts = cards.map((c) => norm(c.textContent ?? ""));
+q.addEventListener("input", () => { const n = norm(q.value); let k = 0;
+  cards.forEach((c, i) => { const hit = !n || texts[i].includes(n); c.hidden = !hit; if (hit) k++; });
+  document.querySelectorAll<HTMLElement>("[data-cat]").forEach((s) => (s.hidden = ![...s.querySelectorAll<HTMLElement>("[data-guide]")].some((c) => !c.hidden)));
+  (document.getElementById("gnone") as HTMLElement).hidden = k > 0; (document.getElementById("gcount") as HTMLElement).textContent = n ? `${k} träffar` : ""; });
+</script>
+</Base>

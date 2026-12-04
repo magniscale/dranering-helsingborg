@@ -1,0 +1,52 @@
+[
+  {
+    "id": "case-1",
+    "fictional": true,
+    "label": "Fiktivt räkneexempel, inte utfört arbete",
+    "image": "case-1",
+    "service": "dranering",
+    "costSEKInclVAT": {
+      "work": 95000,
+      "machine": 30000,
+      "materials": 40000,
+      "transport": 22000,
+      "restoration": 13000,
+      "total": 200000,
+      "illustrativeROT": 28500,
+      "illustrativeNet": 171500
+    },
+    "assumptions": "95 000 kr är berättigad arbetskostnad och kunden uppfyller samtliga ROT-villkor. 2026 års regler."
+  },
+  {
+    "id": "case-2",
+    "fictional": true,
+    "label": "Fiktivt räkneexempel, inte utfört arbete",
+    "image": "case-2",
+    "service": "tomtdranering",
+    "costSEKInclVAT": {
+      "work": 40000,
+      "machine": 14000,
+      "materials": 18000,
+      "transport": 8000,
+      "restoration": 10000,
+      "total": 90000,
+      "illustrativeROT": 0
+    }
+  },
+  {
+    "id": "case-3",
+    "fictional": true,
+    "label": "Fiktivt räkneexempel, inte utfört arbete",
+    "image": "case-3",
+    "service": "dagvatten",
+    "costSEKInclVAT": {
+      "work": 32000,
+      "machine": 12000,
+      "materials": 14000,
+      "transport": 6000,
+      "restoration": 6000,
+      "total": 70000,
+      "illustrativeROT": 0
+    }
+  }
+]

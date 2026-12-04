@@ -1,0 +1,19 @@
+---
+import { getCollection } from "astro:content";
+import Base from "../../layouts/Base.astro"; import CTA from "../../components/CTA.astro";
+import areas from "../../data/areas.json"; import { MODE, company, srcMap } from "../../lib/site";
+export function getStaticPaths() { return areas.filter((a) => MODE === "preview" || company.verifiedCoverage.includes(a.slug)).map((a) => ({ params: { slug: a.slug }, props: { a } })); }
+const { a } = Astro.props; const guides = await getCollection("guides");
+const gl = a.guides.map((id: string) => guides.find((g) => g.data.slug === id)).filter(Boolean);
+const status = company.verifiedCoverage.includes(a.slug) ? "approved" : "draft";
+---
+<Base title={`Dränering i ${a.name}, Helsingborg | Dränering Helsingborg`} description={`Dränering och dagvatten i ${a.name}: så tar du reda på jordart, vattenvägar och ledningar för din fastighet inför hembesök.`} status={status} crumbs={[{name:"Start",href:"/"},{name:"Områden",href:"/omraden/"},{name:a.name}]}>
+<div class="wrap"><article class="prose"><h1>Dränering i {a.name}</h1>
+{status === "draft" && <div class="note warn"><span class="badge">UTKAST</span> Täckning och lokala fakta är ännu inte bekräftade. Sidan är inte indexerbar.</div>}
+<h2>Förutsättningarna i {a.name}</h2><p>{a.focus} Marken varierar från fastighet till fastighet, och kartor är underlag, inte en diagnos. Ta reda på jordart i SGU:s jordkartvisare, grundvatten i SGU:s grundvattenkartvisare och översvämningsrisk i Helsingborgs digitala modell.</p>
+<p class="meta">Källor: {a.sources.map((id: string, i: number) => <>{i ? ", " : ""}{srcMap.get(id) ? <a href={srcMap.get(id)!.url} rel="noopener">{srcMap.get(id)!.name}</a> : id}</>)}</p>
+<h2>Vanliga frågor för husägare</h2><ul><li>Vilken grundtyp och vilket ytskikt har källaren?</li><li>Var rinner vatten efter regn, och var finns lågpunkter?</li><li>Vilka ledningar finns i marken? Begär ledningsanvisning före grävning.</li></ul>
+<h2>Våra tjänster och guider</h2><ul><li><a href="/tjanster/dranering/">Dränering av husgrund</a></li><li><a href="/tjanster/kallardranering/">Källardränering</a></li><li><a href="/tjanster/dagvatten/">Dagvatten</a></li>{gl.map((g: any) => <li><a href={`/guider/${g.data.slug}/`}>{g.data.title}</a></li>)}</ul>
+<h2>Pris, tidsplan och garanti</h2><p>Samma prislogik gäller överallt; se <a href="/pris/">pris och ROT</a> och <a href="/garanti/">garanti</a>. Åtkomst och förutsättningar bedöms på plats.</p>
+<h2>Hembesök i {a.name}</h2><p><CTA service="dranering" area={a.name} /></p></article></div>
+</Base>

@@ -1,0 +1,230 @@
+{
+  "illustrations": [
+    {
+      "id": "grundsektion",
+      "title": "Husgrund och dränering",
+      "alt": "Tvärsnitt av källarvägg med utvändigt fuktskydd, dränerande material och perforerat rör som leder vatten till ett projekterat utlopp.",
+      "file": "illustrations/grundsektion.svg",
+      "creator": "OpenAI generated vector artwork for this project",
+      "type": "original-schematic",
+      "fictional": false
+    },
+    {
+      "id": "dagvatten",
+      "title": "Tre vattenflöden vid ett hus",
+      "alt": "Principbild som skiljer tak- och dagvattenledning, dräneringsledning och spillvatten. Anslutning och eventuell pumpning måste fastställas med VA-huvudmannen.",
+      "file": "illustrations/dagvatten.svg",
+      "creator": "OpenAI generated vector artwork for this project",
+      "type": "original-schematic",
+      "fictional": false
+    },
+    {
+      "id": "fukt",
+      "title": "Markfukt eller kondens?",
+      "alt": "Två principskisser som visar fukt från mark genom en mur och kondens när fuktig luft möter en kall yta.",
+      "file": "illustrations/fukt.svg",
+      "creator": "OpenAI generated vector artwork for this project",
+      "type": "original-schematic",
+      "fictional": false
+    },
+    {
+      "id": "skivor",
+      "title": "Olika principer för fuktskydd",
+      "alt": "Principiell jämförelse mellan dränerande isolerskiva och ett system med profilerad matta och separat isolering. Ej produkt- eller monteringsritning.",
+      "file": "illustrations/skivor.svg",
+      "creator": "OpenAI generated vector artwork for this project",
+      "type": "original-schematic",
+      "fictional": false
+    },
+    {
+      "id": "lager",
+      "title": "Marklager och separering",
+      "alt": "Principsnitt med ytskikt, avjämning, krossmaterial, eventuell geotextil och befintlig jord. Lagerföljden anpassas till anläggningen.",
+      "file": "illustrations/lager.svg",
+      "creator": "OpenAI generated vector artwork for this project",
+      "type": "original-schematic",
+      "fictional": false
+    },
+    {
+      "id": "platta",
+      "title": "Platta på mark",
+      "alt": "Schematisk platta med betong, isolering, kapillärbrytande lager och underlag. Dimensionering och placering bestäms för byggnaden.",
+      "file": "illustrations/platta.svg",
+      "creator": "OpenAI generated vector artwork for this project",
+      "type": "original-schematic",
+      "fictional": false
+    },
+    {
+      "id": "tomtlutning",
+      "title": "Marklutning och vattenvägar",
+      "alt": "Hus med mark som lutar bort från grunden mot en planerad vattenväg och lågpunkt. Vattnet får inte orsaka skada på andra fastigheter.",
+      "file": "illustrations/tomtlutning.svg",
+      "creator": "OpenAI generated vector artwork for this project",
+      "type": "original-schematic",
+      "fictional": false
+    },
+    {
+      "id": "magasin",
+      "title": "Stenkista eller dagvattenkassetter",
+      "alt": "Två principiella magasin med olika fyllning. Infiltration är en möjlig funktion endast där platsen är lämplig.",
+      "file": "illustrations/magasin.svg",
+      "creator": "OpenAI generated vector artwork for this project",
+      "type": "original-schematic",
+      "fictional": false
+    },
+    {
+      "id": "skyfall",
+      "title": "Skyfall och lågpunkter",
+      "alt": "Schematisk tomt med vatten som rinner mot en lågpunkt och en barriär som kan skydda entré om den projekteras rätt.",
+      "file": "illustrations/skyfall.svg",
+      "creator": "OpenAI generated vector artwork for this project",
+      "type": "original-schematic",
+      "fictional": false
+    },
+    {
+      "id": "schakt",
+      "title": "Säkert planerat schakt",
+      "alt": "Principbild av en utgrävning med slänt, markerad arbetszon och maskin utanför schaktet. Ingen dimensionerings- eller säkerhetsanvisning.",
+      "file": "illustrations/schakt.svg",
+      "creator": "OpenAI generated vector artwork for this project",
+      "type": "original-schematic",
+      "fictional": false
+    },
+    {
+      "id": "marksten",
+      "title": "Underbyggnad för marksten",
+      "alt": "Marksten med fog, kantstöd, sättlager, bärande lager och befintlig undergrund. Tjocklekar styrs av jord och belastning.",
+      "file": "illustrations/marksten.svg",
+      "creator": "OpenAI generated vector artwork for this project",
+      "type": "original-schematic",
+      "fictional": false
+    },
+    {
+      "id": "stodmur",
+      "title": "Stödmur och vatten bakom muren",
+      "alt": "Principbild av stödmur med jordtryck, grund, dränerande lager och avledning. Konstruktören bedömer stabilitet och dimensioner.",
+      "file": "illustrations/stodmur.svg",
+      "creator": "OpenAI generated vector artwork for this project",
+      "type": "original-schematic",
+      "fictional": false
+    },
+    {
+      "id": "process",
+      "title": "Dränering från start till mål",
+      "alt": "Sex steg: hembesök, planering, schakt, installation, kontroll och återställning.",
+      "file": "illustrations/process.svg",
+      "creator": "OpenAI generated vector artwork for this project",
+      "type": "original-schematic",
+      "fictional": false
+    },
+    {
+      "id": "case-1",
+      "title": "Källarvägg och ny dränering",
+      "alt": "Fiktivt före- och efterexempel i två principskisser, inte fotografi av ett utfört projekt.",
+      "file": "illustrations/case-1.svg",
+      "creator": "OpenAI generated vector artwork for this project",
+      "type": "original-schematic",
+      "fictional": true
+    },
+    {
+      "id": "case-2",
+      "title": "Vatten på tomten",
+      "alt": "Fiktivt före- och efterexempel i två principskisser, inte fotografi av ett utfört projekt.",
+      "file": "illustrations/case-2.svg",
+      "creator": "OpenAI generated vector artwork for this project",
+      "type": "original-schematic",
+      "fictional": true
+    },
+    {
+      "id": "case-3",
+      "title": "Garageinfart och dagvatten",
+      "alt": "Fiktivt före- och efterexempel i två principskisser, inte fotografi av ett utfört projekt.",
+      "file": "illustrations/case-3.svg",
+      "creator": "OpenAI generated vector artwork for this project",
+      "type": "original-schematic",
+      "fictional": true
+    }
+  ],
+  "photoCandidates": [
+    {
+      "id": "EX01",
+      "name": "Anna Kharkivska, grävmaskin i ledningsschakt",
+      "source": "https://unsplash.com/photos/excavator-digging-a-trench-in-the-road-ODhDwtSE75k",
+      "license": "Unsplash License",
+      "alt": "Grävmaskin som öppnar ett ledningsschakt i en väg.",
+      "placement": "Markarbete, VA",
+      "downloaded": false,
+      "approval": "verify-on-asset-page-before-use"
+    },
+    {
+      "id": "EX02",
+      "name": "insung yoon, grävmaskin på byggplats",
+      "source": "https://unsplash.com/photos/an-excavator-digs-in-a-construction-site-klmA2e0dUoo",
+      "license": "Unsplash License",
+      "alt": "Grävmaskin arbetar med jordmassor på en byggplats.",
+      "placement": "Schaktning",
+      "downloaded": false,
+      "approval": "verify-on-asset-page-before-use"
+    },
+    {
+      "id": "EX03",
+      "name": "Defrino Maasy, grävmaskin i jord",
+      "source": "https://unsplash.com/photos/a-yellow-excavator-digging-in-dirt-at-a-construction-site-jPsmNCgLghU",
+      "license": "Unsplash License",
+      "alt": "Gul grävmaskin gräver i mark på byggplats.",
+      "placement": "Markarbete",
+      "downloaded": false,
+      "approval": "verify-on-asset-page-before-use"
+    },
+    {
+      "id": "EX04",
+      "name": "John Kakuk, schakt med skydd",
+      "source": "https://unsplash.com/photos/a-construction-vehicle-in-a-dirt-field-GK3GYxaFc-8",
+      "license": "Unsplash License",
+      "alt": "Grävmaskin vid ett schakt med skyddsutrustning.",
+      "placement": "Säkerhet, schakt",
+      "downloaded": false,
+      "approval": "verify-on-asset-page-before-use"
+    },
+    {
+      "id": "EX05",
+      "name": "Pexels, kompakt grävmaskin",
+      "source": "https://www.pexels.com/photo/compact-excavator-at-construction-site-20609454/",
+      "license": "Pexels License",
+      "alt": "Kompakt grävmaskin på en byggplats intill byggnad.",
+      "placement": "Tjänsteöversikt",
+      "downloaded": false,
+      "approval": "verify-on-asset-page-before-use"
+    },
+    {
+      "id": "EX06",
+      "name": "Pexels, grävmaskin nära bostäder",
+      "source": "https://www.pexels.com/photo/construction-site-with-excavator-in-suburban-area-35974200/",
+      "license": "Pexels License",
+      "alt": "Grävmaskin vid avgränsad byggarbetsplats i bostadsområde.",
+      "placement": "Markarbete",
+      "downloaded": false,
+      "approval": "verify-on-asset-page-before-use"
+    },
+    {
+      "id": "EX07",
+      "name": "Pexels, grävskopa i jord",
+      "source": "https://www.pexels.com/photo/industrial-excavator-digging-at-construction-site-34422183/",
+      "license": "Pexels License",
+      "alt": "Närbild av grävskopa och jordmassor.",
+      "placement": "Masshantering",
+      "downloaded": false,
+      "approval": "verify-on-asset-page-before-use"
+    },
+    {
+      "id": "EX08",
+      "name": "Pexels, maskin vid nybyggnad",
+      "source": "https://www.pexels.com/photo/construction-site-with-excavator-18214889/",
+      "license": "Pexels License",
+      "alt": "Grävmaskin på byggplats med träkonstruktioner.",
+      "placement": "Grundläggning",
+      "downloaded": false,
+      "approval": "verify-on-asset-page-before-use"
+    }
+  ]
+}

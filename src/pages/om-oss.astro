@@ -1,0 +1,8 @@
+---
+import Base from "../layouts/Base.astro"; import CTA from "../components/CTA.astro"; import { company } from "../lib/site";
+---
+<Base title="Om Dränering Helsingborg" description="Om Dränering Helsingborg: lokal utförare av dränering, dagvatten och markarbeten. Företagsuppgifter publiceras när de är verifierade." status="draft" crumbs={[{name:"Start",href:"/"},{name:"Om oss"}]}>
+<div class="wrap"><article class="prose"><h1>Om oss</h1>
+<div class="note warn"><span class="badge">UTKAST</span> Juridiskt namn, organisationsnummer, F-skatt, försäkring och kompetens är inte bekräftade.</div>
+<p>Dränering Helsingborg hjälper fastighetsägare att förstå och åtgärda markrelaterade fukt- och vattenproblem. Vi prioriterar rätt åtgärd framför att sälja en viss metod.</p>{company.legalName ? <p>{company.legalName}, org.nr {company.orgNumber}</p> : <p class="meta">Företagsuppgifter ej bekräftade.</p>}
+</article></div></Base>

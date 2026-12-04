@@ -1,0 +1,579 @@
+ DRÄNERING HELSINGBORG / CLAUDE BYGGPAKET 05
+
+
+
+
+ Teknisk specifikation och
+ Claude-manual
+ Från innehållsbriefar och design till snabb, statisk och driftsättningsbar webbplats på Cloudflare.
+
+
+
+  Astro + TypeScript
+
+  Statisk HTML för innehåll; Cloudflare Workers Static Assets för hosting, en separat API-route för
+  formulär.
+
+
+  Mätbar prestanda
+
+  Budget: LCP ≤ 2,5 s, INP ≤ 200 ms, CLS ≤ 0,1. Ingen effektbaserad design.
+
+
+  Claude som utvecklare
+
+  Konkret masterprompt, filstruktur, datamodell, deployment, tester och lanseringsgrindar.
+
+
+
+ Så används dokumentet
+ Detta är en teknisk byggspecifikation, inte en färdig kodbas eller driftsatt webbplats. Claude ska använda de
+ fyra PDF:erna och det maskinläsbara ZIP-paketet. Verifiera aktuell Cloudflare- och Astro-dokumentation
+ före deployment.
+ Version 2.0 | 4 december 2026 | Arbetsunderlag, ej färdiggranskad webbplats
+
+
+
+
+DRÄNERING HELSINGBORG / 05 TEKNIK OCH CLAUDE-MANUAL                                                          01
+ DRÄNERING HELSINGBORG
+
+
+
+ Arkitektur: bygg en statisk webbplats
+ Vald arkitektur
+ Astro med TypeScript och content collections. Astro output static; förgenerera HTML för varje aktiv tjänst,
+ guide, lokal sida och case med getStaticPaths(). Publicera statiskt innehåll via Cloudflare Workers Static
+ Assets. Worker körs för /api/*; statiska resurser serveras utan onödig serverlogik. Cloudflare Pages är ett
+ godtagbart alternativ med Pages Functions om kontot redan använder Pages. Inga krav på en särskild SPA
+ eller ett externt CMS.
+
+ Fördelar
+ Sökrobotar och användare får färdigt HTML-innehåll, snabb första rendering, ingen serverdatabas för
+ läsning av guider och minimal JS. Datadrivna mallar separerar innehåll och design; inga 50 duplicerade
+ kodfiler för guider. Git-versionerad redaktionell data. Enkla komponenter med Astro, CSS och vanilla
+ TypeScript. Använd inte React/Vue för statisk text.
+
+ Rekommenderad repo-struktur
+ Anpassa till aktuell Astro-version. Följande är projektstruktur, inte färdig implementation.
+ src/content.config.ts: Zod-scheman för collections
+ src/content/services/: 20 tjänsteposter och redaktionell copy
+ src/content/guides/: 50 guideposter från JSON/Markdown
+ src/content/areas/: Godkända lokala områden
+ src/content/examples/: Tydligt illustrativa exempel
+ src/data/glossary.json: 235 termer, aliases, bilder och källor
+ src/data/sources.json: Källregister med URL och granskning
+ src/components/: Header, Footer, CTA, ArticleLayout, ServiceLayout, GlossaryPopover, Search
+ src/pages/tjanster/[slug].astro: En tjänstemall med statiska paths
+ src/pages/guider/[slug].astro: En guidemall med statiska paths
+ src/pages/omraden/[slug].astro: En områdesmall med statiska paths
+ src/pages/ordbok/index.astro: Sökbar ordbok
+ src/pages/boka-hembesok.astro: Tillgängligt formulär
+ public/illustrations/: 16 SVG-källfiler
+ src/assets/photos/: Nedladdade, rättighetskontrollerade bilder
+ worker/index.ts: POST /api/lead, övriga API-routes avvisas
+ wrangler.jsonc, package.json, README.md: Deployment, scripts, instruktioner
+
+
+
+
+DRÄNERING HELSINGBORG / 05 TEKNIK OCH CLAUDE-MANUAL                                                            02
+ DRÄNERING HELSINGBORG
+
+
+
+ CMS, collections och byggvalidering
+  Collection                Fält som måste finnas
+
+  services                  slug, title, intent, intro, symptoms, sections, steps, faq, relatedServices, guideIds, image, sources,
+                            seo, status, reviewedAt
+
+  guides                    slug, title, category, intent, description, body, outline, serviceIds, areaIds, relatedGuides, glossaryIds,
+                            image, sources, author, reviewer, publishedAt, updatedAt, seo, status
+
+  areas                     slug, name, municipality, coverageVerified, facts, sourceIds, serviceIds, guideIds, seo, status
+
+  glossary                  id, term, definition, aliases, category, image, services, sources, reviewStatus, reviewedAt, reviewer
+
+  examples                  id, label, fictional, summary, beforeAfterImage, costBreakdown, assumptions, relatedServiceIds,
+                            status
+
+  projects                  id, consent, locality, photos, description, dates, cost, documentation, verified, status
+
+  images                    id, localFile, originalUrl, creator, license, proof, alt, approved, visualType
+
+  sources                   id, name, url, accessDate, reviewedAt, relevantClaims
+
+
+
+ Validering som stoppar build
+ Obligatoriska fält, unika sluggar, dubbletttitlar, korrekt käll-id, bild-id och internlänk-id, tillåtna statusvärden,
+ inga publika platshållare, inga olicensierade fotografier, inga indexerbara utkast. Granskning måste finnas för
+ tekniska råd, lokala riskpåståenden och juridiska uppgifter. Sluggar i data är ASCII. Enhetlig trailing slash och
+ canonical. Filnamn och sluggar ska inte ändras godtyckligt efter indexering.
+
+ Redaktionell arbetsgång
+ draft → faktagranskning → verifierade företagstjänster/orter → approved → publicerad. Claude ska skriva
+ full text baserat på briefarna, lämna en granskningslista och inte märka dem expertgranskade utan verklig
+ granskare. Vid ändring av rättslig fakta eller ROT uppdateras alla beroende sidor. Ägare kan redigera
+ Markdown i Git eller ett senare godkänt Git-baserat CMS.
+
+
+
+
+DRÄNERING HELSINGBORG / 05 TEKNIK OCH CLAUDE-MANUAL                                                                                   03
+ DRÄNERING HELSINGBORG
+
+
+
+ SEO: tekniska krav och organisk tillväxt
+ HTML och indexering
+ Statisk HTML med en H1, semantiska sektioner, brödsmulor, unik title och meta description, beskrivande
+ bild-alt, självpekande canonical. XML-sitemap över endast godkända 200-sidor. robots.txt tillåter publika
+ resurser, hänvisar till sitemap. Tack-, preview-, filter- och test-URL:er noindex eller skyddas med access. 404
+ returnerar riktig 404, inte SPA-fallback. 301 för domänvarianter och ändrade sluggar.
+
+ Strukturerad data
+ Organization/LocalBusiness endast med verkliga företagsuppgifter, Service med faktisk tjänst,
+ BreadcrumbList, Article med verkligt publicerings- och granskningsdatum. Markup ska matcha synligt
+ innehåll. FAQPage endast när korrekt och relevant; lova inte FAQ-rich results. Ingen Review,
+ AggregateRating, falska projekt eller falsk adress. Testa schema med validator och Search Console.
+
+ Lokal SEO
+ Startsidan riktas mot dränering Helsingborg. Skapa Google Business Profile bara om verksamheten är
+ berättigad; serviceområdesföretag utan kundmottagning ska inte visa en påhittad adress. Matcha namn,
+ telefon, öppettider och verkliga serviceområden. Bygg trovärdiga lokala länkar via riktiga projekt,
+ leverantörer, partners och branschsammanhang. Undvik köpta länkar och duplicerade lokala landningssidor.
+
+ SEO och guidekvalitet
+ Svara först på frågan, visa praktiska lösningar, beskriv begränsningar och länka till tjänst. Inga onaturliga
+ sökordsupprepningar. Analysera verklig SERP, Search Console och sökordsdata när tillgängligt;
+ prioritetslistan är inte en verifierad sökvolymstudie. Utvärdera dränering Helsingborg, dränera hus
+ Helsingborg, pris, fukt, Pordrän, Isodrän och lokala varianter.
+ Källor / kontrollera vid publicering: GOOG, SPAM, CWV
+
+
+
+
+DRÄNERING HELSINGBORG / 05 TEKNIK OCH CLAUDE-MANUAL                                                              04
+ DRÄNERING HELSINGBORG
+
+
+
+ Sök, ordbok och internlänkar
+ Sökindex
+ Förgenerera kompakta JSON-index för guider/tjänster och ordboken vid build. Vanlig statisk lista som
+ fallback. Lazy-import endast när användaren fokuserar på sökfältet, matcha svenska diakritiska tecken och
+ alias. Inga tredjepartsanrop per tangenttryck. Visa kategori, titel, kort utdrag och URL. Lägg inte hela
+ artikeltexter i JS-bundlen.
+
+ GlossaryPopover
+ En global liten panel, återanvänd DOM, event delegation. Vid build kopplas annoterade termer till
+ data-term-id; hämta termdefinition och bild först när panelen behövs. Använd naturliga HTML-länkar till
+ /ordbok/#id, progressive enhancement med knapp och tillgänglig popover. Innehållet får inte täcka termens
+ trigger, försvinna vid pointerflytt eller låsa tangentbordsfokus. På mobil ska panel öppnas vid tap och kunna
+ stängas. Ladda endast en illustration i taget. Ordlistan har 235 definitioner serverrenderade även utan JS.
+
+ Klickbar innehållsstruktur
+ Automatiska brödsmulor, relaterade tjänster, relevanta guider och lokalt anpassade länkar baserat på
+ datarelationer. Bygg en länkrapport med inlänkar per tjänst och orphans. Kontrollera alla URL:er före
+ publicering och filtrera bort opublicerade destinationer. En automatiskt genererad HTML-länklista får inte bli
+ en stor lista av irrelevanta orter.
+
+
+
+
+DRÄNERING HELSINGBORG / 05 TEKNIK OCH CLAUDE-MANUAL                                                           05
+ DRÄNERING HELSINGBORG
+
+
+
+ Prestandabudget och laddningsstrategi
+   Mätpunkt                           Mål / test
+
+   LCP                                ≤ 2,5 s vid 75:e percentil i fält; labbmål ≤ 2,0 s på utvald mobilprofil
+
+   INP                                ≤ 200 ms vid 75:e percentil; labb: TBT som diagnostiskt stöd, inte INP-ersättning
+
+   CLS                                ≤ 0,1 vid 75:e percentil; labbmål ≤ 0,05
+
+   HTML                               < 70 kB gzip per normal sida; ordlista kan överskrida vid komplett text
+
+   CSS                                < 30 kB gzip på primära sidor
+
+   Initial JS                         ≤ 35 kB gzip före interaktion på normala sidor; consent/Turnstile redovisas separat
+
+   Hero                               ≤ 180 kB på vald responsiv variant, AVIF/WebP
+
+   Initial transfer                   Mål ≤ 400 kB för normal tjänstesida vid första mobila visning, mät inklusive tredjepart
+
+   Lighthouse                         Prestanda ≥ 95 som labbmål, SEO ≥ 95, accessibility ≥ 95; ingen garanti
+
+   Popup                              Ingen extern bildhämtning vid initial load, liten SVG laddas på öppning
+
+
+
+ Optimera före release
+ Minifiera HTML, CSS, JS och SVG med relevanta byggverktyg. Använd Cloudflares komprimering för text,
+ förhashade assetnamn och lång immutable cache där lämpligt; kortare HTML-cache så uppdateringar syns.
+ Använd responsive srcset och sizes, dimensioner, hero-prioritet och lazy loading. Ta bort oanvänd CSS, inga
+ ikonteckensnitt, ingen video, inga animationer, ingen tredjepartswidget i hero. Självhosta högst en fontfamilj
+ med få WOFF2-vikter eller systemfont. Testa på fysisk mobil och simulerad långsam anslutning.
+
+ Testa efter deployment
+ Lighthouse CI på startsida, dränering, guide, ordbok och boka-sida. Kontrollera DevTools Network, filmstrip,
+ main-thread, assetstorlekar och cache. Search Console/CrUX när tillräcklig fältdata finns. Mät faktisk
+ prestanda, inte enbart Lighthouse.
+ Källor / kontrollera vid publicering: CWV, CF, CFB
+
+
+
+
+DRÄNERING HELSINGBORG / 05 TEKNIK OCH CLAUDE-MANUAL                                                                             06
+ DRÄNERING HELSINGBORG
+
+
+
+ Offertformulär: fungerande leadflöde
+ Copy och fält
+ Boka hembesök. Förklara att förfrågan inte är bindande tidsbokning. Fält: tjänst, ort/postnummer,
+ fastighetstyp, beskrivning, önskad kontakt, namn, telefon eller e-post (minst en), frivillig önskad tid. Beskriv
+ hur personuppgifter används och länka integritetspolicy. Förifyll service/area från URL endast från allowlist.
+ Undvik personnummer och filuppladdning i första versionen.
+
+ API och lagring
+ POST /api/lead med JSON eller formulärdata, Content-Type-kontroll, storleksgräns, servervalidering,
+ schema, honeypot, rate limiting, Turnstile med server-side Siteverify. Tillåt inte cross-origin-anrop från
+ okända domäner; kontrollera Origin/host. Skydda hemligheter med Worker secrets. Skicka till godkänt CRM
+ eller lagra i D1 med minimala fält, behörighetskontroll och avtalad gallring. Använd idempotensnyckel vid
+ retry så att dubbelklick inte skapar dubbel lead. Logga teknisk status men inte personuppgifter i klartext.
+ Bekräfta först när lead verkligen lagrats, inte när enbart frontend klickats. E-post via godkänd transaktionell
+ leverantör, utan att förlora lead vid leveransfel.
+
+ Feltillstånd
+ Visa valideringsfel inline med fokus; timeout och spamavvisning ger tydlig information; bevara inmatning
+ lokalt i sessionen utan att skriva känsliga uppgifter i URL eller analytics. Ge alternativ att ringa ett verifierat
+ nummer. Success response 201 med id, inte känslig information. Fel: 400/422, 429, 503. Redirect /tack/
+ endast efter lyckad lagring. Testa med syntetiska data i preview.
+
+ Integritet och cookies
+ Verifiera rättslig grund, personuppgiftsansvarig, ändamål, mottagare, lagringstid, rättigheter, kontakt och
+ eventuella tredjelandsöverföringar. Ingå personuppgiftsbiträdesavtal där relevant. Icke-nödvändig analys
+ och marknadsföring får inte starta innan giltigt samtycke där det krävs. Avvisa ska vara lika lätt som
+ acceptera. Utred faktisk cookie-/trackinglista. Ingen falsk allmän GDPR-certifiering.
+ Källor / kontrollera vid publicering: TURN, SEC, IMY, PTS
+
+
+
+
+DRÄNERING HELSINGBORG / 05 TEKNIK OCH CLAUDE-MANUAL                                                                    07
+ DRÄNERING HELSINGBORG
+
+
+
+ Cloudflare: konkret driftsättning
+ 1. Git och build
+ Skapa Git-repo med package-lock, Node-version, README, npm ci, npm run check, npm run test, npm run
+ build. Astro static output dist/. Testa lokalt med npm run dev och npm run preview. Publicera inte utkast.
+ Separera staging från produktion.
+
+ 2. Worker-konfiguration
+ Exempel på wrangler.jsonc för statisk Astro-output och egen API-worker. Kontrollera aktuella schema och
+ asset-routing vid implementering. Anpassa projektnamn och compatibility_date till faktisk build.
+ {
+ "$schema": "./node_modules/wrangler/config-schema.json",
+ "name": "dranering-helsingborg",
+ "main": "worker/index.ts",
+ "compatibility_date": "2026-12-04",
+ "assets": {
+ "directory": "./dist",
+ "binding": "ASSETS",
+ "run_worker_first": ["/api/*"],
+ "not_found_handling": "404-page"
+ }
+ }
+
+
+ 3. Routing och miljö
+ Worker returnerar API-svar på POST /api/lead, 405 för fel metod och 404 för okända API-routes. Övriga
+ anrop till ASSETS.fetch där behövs. Hemligheter med npx wrangler secret put TURNSTILE_SECRET_KEY
+ och motsvarande godkända CRM/e-postnycklar; aldrig i Git eller frontend. D1-binding/CRM endast om
+ ägaren godkänner och kontot har resurser. Skapa separata preview-resurser.
+
+ 4. Deploy
+ npm run build && npx wrangler deploy. Alternativ: Cloudflare Workers Builds kopplat till repo,
+ byggkommando npm run build och deploykommando npx wrangler deploy. För Pages: build npm run build,
+ output dist, Pages Functions för API. Använd en vald arkitektur, inte båda parallellt.
+
+
+
+
+DRÄNERING HELSINGBORG / 05 TEKNIK OCH CLAUDE-MANUAL                                                           08
+ DRÄNERING HELSINGBORG
+
+
+
+ Cloudflare: domän och drift
+ 5. Domän och HTTPS
+ Verifiera domännamn och ägarskap, förslag draneringhelsingborg.se (inte verifierad registrering).
+ Konfigurera Cloudflare Custom Domains eller Pages custom domain enligt vald miljö. Kontrollera DNS,
+ HTTPS, canonical host, www/icke-www-redirect och HTTP→HTTPS. Behåll e-postens
+ MX/SPF/DKIM/DMARC. Ändra inte DNS eller publicera produktion utan godkännande.
+
+ 6. Headers, säkerhet och cache
+ Konfigurera CSP som tillåter nödvändiga resurser och Turnstile, Referrer-Policy, X-Content-Type-Options,
+ lämplig Permissions-Policy och frame-ancestors. Testa CSP först i report-only; HSTS först efter verifierad
+ HTTPS och domänpolicy. Publicera inte hemliga filer, source maps med känslig kod eller interna data.
+ API-svar och persondata no-store. Fingerprintade assets lång cache, HTML uppdateras vid deploy; test med
+ curl och verklig webbläsare. Kontrollera Cloudflare plan och fakturering.
+
+ 7. Preview, release och rollback
+ Skydda preview med Cloudflare Access eller annan behörighetskontroll, inte enbart noindex. Kör
+ acceptanstester i preview, få godkännande, deploy till produktion. Dokumentera deployment-ID,
+ Git-commit, versionsdatum och rollback till tidigare fungerande version. Testa återställning och backup av
+ lead-data enligt avtalad driftmodell.
+
+ 8. Mätning efter lansering
+ Verifiera sitemap i Search Console, inspektera startsidan och representativa guide-URL:er. Mät giltiga leads
+ och faktiska bokningar. Registrera konvertering endast efter lagrad lead, och följ tillåten consent. Ingen
+ personlig formulärdata i URL, analys eller eventparametrar. Larm för API-fel, formuläravvisningar och
+ driftproblem.
+ Källor / kontrollera vid publicering: CF, CFB, ASTRO, CFP, SEC, TURN
+
+
+
+
+DRÄNERING HELSINGBORG / 05 TEKNIK OCH CLAUDE-MANUAL                                                             09
+ DRÄNERING HELSINGBORG
+
+
+
+ Claude masterprompt: kopiera denna
+ Du är senior svensk SEO-redaktör, UX-designer, Astro/TypeScript-utvecklare och Cloudflare-specialist.
+ Bygg en komplett webbplats för Dränering Helsingborg med primärt mål att få organiska besökare på
+ dränering Helsingborg och relevanta problem-, pris-, produkt- och lokala sökningar, samt konvertera dem till
+ förfrågningar om hembesök. Nummer 1 på Google är ett mål, inte ett löfte.
+ Läs alla fem PDF:er samt ZIP-paketets JSON, SVG och README i sin helhet. Följ dokument 01 för
+ informationsarkitektur, 02 för 50 guidebriefar, 03 för design och bildrättigheter, 04 för 235 ord och 05 för
+ teknik. Kontrollera designreferensen https://vast-bygg-anlaggning.vexxa.chatgpt.site/ på desktop och
+ mobil; återanvänd dess layout, typografi, bildproportioner, navigering, kort och sektionsrytm. Färgprofilen
+ ska däremot alltid vara röd (#B91C2B), vit (#FFFFFF) och blå (#174A93), med mörkblå text (#162A44),
+ ljusblå ytor (#EDF3FA) och röda bokningsknappar. Följ data/design-tokens.json och dokument 03 även om
+ referensen använder andra färger. Om referensen inte kan öppnas, använd sidmallarna i dokument 03 och
+ redovisa att layouten inte är verifierad. Använd inte HIF:s logotyp eller antyd något samarbete med klubben.
+ Kopiera inte varumärke eller innehåll utan rättigheter.
+ Bygg ett riktigt Git-projekt i Astro + TypeScript med statiskt genererade HTML-sidor och återanvändbara
+ layoutkomponenter. Använd content collections och en gemensam dynamisk statisk guidemall, inte 50
+ hårdkodade layouter. Generera 20 tjänstemallar från poster, 50 kompletta artiklar från briefarna, en sökbar
+ HTML-ordbok med samtliga 235 begrepp, relevanta godkända ortssidor, pris, garanti, om oss, kontakt,
+ policyer, bokning, exempel och riktiga referenser endast om dokumenterade. Skriv fullständig svensk copy
+ och svara på frågan först. Källhänvisa till aktuella myndigheter och produktanvisningar. Skilj material,
+ arbetskostnad och ROT. Lägg in tydliga internlänkar och CTA i relevant kontext. Företagsuppgifter, faktisk
+ tjänstetäckning, pris och garantivillkor måste bekräftas; hitta inte på certifieringar eller kundprojekt. De tre
+ före/efter-exemplen är fiktiva illustrativa kalkyler och måste märkas tydligt i rubrik, bild och pris. Använd
+ aldrig falska recensioner.
+ Implementera sökbar ordlista med synonymmatchning, å/ä/ö-normalisering, filter, A–Ö-navigering och
+ vanliga ankarlänkar. Låt relevanta ord i guider visa en liten definition och illustration när besökaren hovrar,
+ fokuserar eller trycker. Panelen ska gå att stänga med Escape och på mobil, fungera med tangentbord och
+ skärmläsare, och inte störa sidans layout. Återanvänd SVG-familjerna men gör termen tydlig med egen
+ markering eller enkel ikon vid behov. Inget tungt UI-bibliotek. Innehållet ska vara tillgängligt utan JavaScript.
+ Bygg ett fungerande offert-/hembesöksformulär med servervalidering, Turnstile Siteverify, rate limiting och
+ verifierad lagring eller CRM, idempotens, säkra hemligheter och tydlig felhantering. Bekräfta aldrig bokad tid
+ utan faktisk bokning. Integritet och cookiehantering ska spegla faktiska integrationer. Ingen PII i analytics.
+ Ladda ned fria bilder från dokumenterade bildkällor efter rättighetskontroll, spara licensmanifest,
+ komprimera till responsiva AVIF/WebP, använd SVG för principskisser, beskrivande alt och lazy loading där
+ lämpligt. Inga effekter, videohero, tunga ramverk eller animationer. Använd prestandabudgeten i dokument
+ 05.
+ Gör projektet Cloudflare-kompatibelt från början: Astro static output dist/, Cloudflare Workers Static Assets
+ med /api/*-worker eller Pages + Functions om befintlig miljö kräver det. Skapa package-lock,
+ wrangler-konfiguration, README, deploymentinstruktion, miljövariabelexempel utan hemligheter,
+ bygg-/testscript, sitemap, robots, redirects, schema och säkerhetsheaders. Kontrollera aktuell
+ Cloudflare-dokumentation. Leverera en körbar kodbas och en build som passerar. Redovisa filstruktur, antal
+ genererade sidor, länkrapport, bildstorlekar, licenser, Lighthouse-resultat, formulärtest, ordlistetest och
+ eventuella blockerare. Gör preview privat och testbar; publicera inte eller ändra domän/DNS utan
+ godkännande. Om verkliga uppgifter saknas, behåll berörda poster som draft och skapa en tydlig
+ kompletteringslista i stället för att hitta på. Genomför etapperna nedan i samma repo och testa efter varje
+
+
+
+DRÄNERING HELSINGBORG / 05 TEKNIK OCH CLAUDE-MANUAL                                                                 10
+ etapp.
+
+
+
+
+DRÄNERING HELSINGBORG / 05 TEKNIK OCH CLAUDE-MANUAL   11
+ DRÄNERING HELSINGBORG
+
+
+
+ Byggetapper och leveransordning
+ Etapp 1: förbered
+ Läs briefar och data, kontrollera referensdesign, inventera verifierade företagsuppgifter och fakta. Skapa
+ Git-repo, design tokens, collection-scheman och renderbara mallar.
+
+ Etapp 2: kärnwebb
+ Bygg startsida, nav, service-layout, dränering, källare, fuktskydd, dagvatten, pris, garanti, kontakt och
+ bokningslayout. Implementera responsiva bilder, breadcrumbs och SEO.
+
+ Etapp 3: innehåll
+ Bygg alla bekräftade tjänster, 50 guideposter med riktiga texter, ordlista med 235 termer och illustrationer,
+ lokala nav och aktiva ortssidor, fiktiva exempel tydligt märkta. Lägg källor och internlänkar. Granska alla
+ påståenden.
+
+ Etapp 4: funktion
+ Implementera sök, hover/touch-popover, filter, offert-API, consent, lagring, felhantering och analytics enligt
+ godkännande. Testa utan JS där relevant och tangentbord/mobil.
+
+ Etapp 5: Cloudflare preview
+ Build, säkerhetskontroll, rättighetsregister, staging-resurser, private preview, Lighthouse CI, länktest,
+ formulärtest och SEO-crawl. Redovisa kvarstående data och tillstånd.
+
+ Etapp 6: lansering
+ Efter godkännande: koppla domän, SSL, canonical, sitemap, Search Console, riktig leadtest, verifiera
+ indexering och följ prestanda. Dokumentera rollback och drift.
+
+  Definition av färdig
+
+  Koden ska kunna hämtas och köras från ett repo, generera HTML och deployas till Cloudflare. Sidor utan
+  bekräftad fakta förblir utkast. Det räcker inte med en screenshot, en mockup, en SPA-prototyp eller en
+  lista med rubriker.
+
+
+
+
+DRÄNERING HELSINGBORG / 05 TEKNIK OCH CLAUDE-MANUAL                                                              12
+ DRÄNERING HELSINGBORG
+
+
+
+ Acceptanstester inför lansering
+ 01: npm ci fungerar från ren checkout
+ 02: npm run check och test passerar
+ 03: npm run build skapar dist utan fel
+ 04: 20 tjänsteposter finns och godkända publiceras
+ 05: 50 guider finns i en collection, en gemensam layout
+ 06: Alla publicerade guider har unik text, H1, metadata och källor
+ 07: 235 ord finns med unika id och definitioner
+ 08: Sök på RF, markduk, dränrör, salpeter och ROT ger avsedda träffar
+ 09: Sök på å/ä/ö och ASCII fungerar
+ 10: Sökfilter och nollresultat är tillgängliga
+ 11: Termpopup fungerar med mus
+ 12: Termpopup fungerar med touch
+ 13: Termpopup fungerar med Tab/Enter/Escape
+ 14: Ordlista och länkar läsbara utan JS
+ 15: Enbart relevanta termförekomster markeras
+ 16: SVG laddas först när det behövs i popup
+ 17: Alla externa foton har licensbevis och alt
+ 18: Ingen bild påhittad som faktisk kundreferens
+ 19: Exempel märks i rubrik, bild och kalkyl
+ 20: Alla 16 egna SVG-filer renderas
+ 21: Responsiva bilder har srcset och width/height
+ 22: Hero laddas med korrekt prioritet
+ 23: Ingen animation eller videohero
+ 24: Core Web Vitals och budget mäts på representativa sidor
+ 25: Sidor fungerar på 320 px och desktop
+ 26: WCAG AA kontrast och tydliga fokusramar
+ 27: Sitemap innehåller bara godkända canonical-URL:er
+ 28: Alla publika internlänkar returnerar förväntad status
+ 29: Okänd URL returnerar 404
+ 30: Dubbletter omdirigeras till canonical
+ 31: Schema-data motsvarar synligt innehåll
+ 32: Lokala sidor har täckningsbevis och unik faktagranskning
+ 33: Verifierad juridisk avsändare och kontakt
+ 34: Garantivillkor har verkligt innehåll
+ 35: ROT beräknas på berättigad arbetskostnad med datum
+ 36: Offertformulär avvisar ogiltiga värden på servern
+ 37: Turnstile token valideras server-side
+ 38: Spam/rate limit testas
+ 39: API-fel ger återförsök och inget falskt success
+ 40: Giltig testlead lagras en gång vid dubbelklick
+ 41: CRM/e-postfel tappar inte lagrad lead
+ 42: Ingen PII i loggar, URL eller analytics
+ 43: Consent testas med avvisa/acceptera och återkalla
+
+
+
+
+DRÄNERING HELSINGBORG / 05 TEKNIK OCH CLAUDE-MANUAL                      13
+ 44: Policyer beskriver verkliga integrationer
+ 45: Preview skyddad med access
+ 46: Worker static assets och /api routing testade
+ 47: HTTPS och canonical host testade före release
+ 48: DNS och publicering godkända
+ 49: Rollback dokumenterad och testad
+ 50: Rapport över blockerare, mätresultat och kvarvarande utkast
+
+
+
+
+DRÄNERING HELSINGBORG / 05 TEKNIK OCH CLAUDE-MANUAL                14
+ DRÄNERING HELSINGBORG
+
+
+
+ Ägaruppgifter som måste fyllas i
+ Juridiskt företagsnamn och org.nr: Inte bekräftat. Överför inte uppgifter från Markentreprenor.se eller Väst
+ Bygg & Anläggning.
+ Domän: Förslag draneringhelsingborg.se. Kontrollera registrering, DNS och ägande.
+ Telefon och e-post: Verifiera fungerande kontaktvägar och vem som ansvarar för leads.
+ Serviceområden och tjänsteutbud: Godkänn vilka av 20 områden och lokala orter som faktiskt erbjuds.
+ Garanti: Alla dräneringar enligt användarens önskemål; fastställ skriftlig garantitid, omfattning och undantag.
+ Pris och besök: Godkänn verkliga prisintervall, moms, offertprocess, besöksavgift och ROT-hantering.
+ Referenser och bilder: Inga verkliga case levererade. Samla egna foton, kundgodkännande och
+ kostnadsunderlag.
+ Fackgranskare: Namn/roll, kompetens, och godkännande av teknisk och lokal copy.
+ Cloudflare/Git: Konto, repo, staging, valt lead-CRM, DPA och driftansvar; hemligheter utanför dokument.
+ Design: Referensen kunde inte öppnas vid den nya kontrollen. Den obligatoriska röd-vita-blå profilen gäller
+ oavsett. Tillhandahåll skärmbilder om Claude inte heller kan läsa sidan.
+
+ Slutlig leverans
+ Källkod, Git-repo, statisk build, README, design tokens, innehållsdata, assetmanifest, licensbevis, kvalitets-
+ och prestandarapport, testlogg, källregister, redirectlista, draftlista samt deploy- och rollbackinstruktioner.
+
+
+
+
+DRÄNERING HELSINGBORG / 05 TEKNIK OCH CLAUDE-MANUAL                                                                15
+ FAKTA OCH VERIFIERING
+
+
+
+ Källregister
+ Källor kontrollerade eller identifierade 4 december 2026. Länkarna används som redaktionella startpunkter.
+ Hämta senaste uppgifter före publicering, ange granskare, datum och exakt källa vid tekniska, lokala,
+ juridiska eller ekonomiska påståenden. Källor märkta kontrollera är vägledande ingångar, inte verifiering av
+ en specifik regel.
+ GOOG • Google: Helpful, reliable, people-first content
+ https://developers.google.com/search/docs/fundamentals/creating-helpful-content
+ SPAM • Google: Spam policies
+ https://developers.google.com/search/docs/essentials/spam-policies
+ CWV • Google: Core Web Vitals
+ https://developers.google.com/search/docs/appearance/core-web-vitals
+ CF • Cloudflare: Workers Static Assets
+ https://developers.cloudflare.com/workers/static-assets/
+ CFB • Cloudflare: Static Assets configuration
+ https://developers.cloudflare.com/workers/static-assets/binding/
+ ASTRO • Cloudflare: Astro framework guide
+ https://developers.cloudflare.com/workers/framework-guides/web-apps/astro/
+ CFP • Cloudflare: Pages build configuration
+ https://developers.cloudflare.com/pages/configuration/build-configuration/
+ TURN • Cloudflare: Turnstile server validation
+ https://developers.cloudflare.com/turnstile/get-started/server-side-validation/
+ SEC • Cloudflare: Environment variables
+ https://developers.cloudflare.com/workers/configuration/environment-variables/
+ IMY • IMY: Dataskydd (kontrollera aktuell vägledning)
+ https://www.imy.se/
+ PTS • PTS: kakor och elektronisk kommunikation
+ https://www.pts.se/
+ KOV • Konsumentverket: Anlita hantverkare
+ https://www.konsumentverket.se/varor-och-tjanster/anlita-hantverkare/
+ ROT • Skatteverket: Så fungerar rotavdraget
+ https://www.skatteverket.se/privat/fastigheterochbostad/rotarbeteochrutarbete/safungerarrotavdraget.4.5947400c11f47f7f9dd80
+ 004014.html
+
+
+
+
+DRÄNERING HELSINGBORG / 05 TEKNIK OCH CLAUDE-MANUAL                                                                            16
+

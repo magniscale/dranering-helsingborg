@@ -1,0 +1,887 @@
+ DRÄNERING HELSINGBORG / CLAUDE BYGGPAKET 04
+
+
+
+
+ Den stora dräneringsordboken
+ 235 begrepp förklarade på vanlig svenska med bildfamiljer, synonymer och tjänstelänkar.
+
+
+
+  235 definitioner
+
+  Dränering, byggfysik, jordarter, produkter, dagvatten, VA, entreprenad, ROT och markanläggning.
+
+
+  Sökning och termförklaringar
+
+  En sökbar ordbok samt interaktiva förklaringar i guider, tillgängliga med mus, tangentbord och touch.
+
+
+  Maskinläsbar data
+
+  glossary.json i ZIP innehåller id, term, definition, synonymer, bild, tjänster och källgrupper.
+
+
+
+ Så används dokumentet
+ Orden och definitionerna är ett redaktionellt underlag. En fackgranskare ska kontrollera definitioner och
+ exakta källor före publicering. Illustrationsfamiljerna är schematiska och kan återanvändas för närliggande
+ begrepp.
+ Version 2.0 | 4 december 2026 | Arbetsunderlag, ej färdiggranskad webbplats
+
+
+
+
+DRÄNERING HELSINGBORG / 04 ORDBOK                                                                              01
+ DRÄNERING HELSINGBORG
+
+
+
+ Sökbar och tillgänglig ordbok
+ Sökfunktion
+ Bygg /ordbok/ som statisk HTML med alla definitioner, alfabetisk ankarnavigation A–Ö och kategorifilter.
+ Klientsök matchar term, definition och synonymer; normalisera gemener, å/ä/ö och bindestreck utan att
+ förlora originalet. Sök på exempelvis dränrör, RF, markduk, salpeter och ROT. Sortera exakt träff först, sedan
+ prefix, alias, övriga matchningar. Visa antal träffar, nollresultat och Rensa sökning; använd aria-live för antal.
+
+ Hovring och touch
+ Vid första relevanta förekomst per artikelavsnitt används en riktig knapp med diskret prickad
+ understrykning, synlig fokusram och aria-expanded. Visa kort definition, relaterad liten SVG och länken Läs
+ mer i ordboken. Öppna på pointerenter för mus, fokus eller Enter/Space för tangentbord, och tryck för
+ mobil. Håll öppet när pekaren går till panelen; stäng Escape, stängknapp eller klick utanför. En panel åt
+ gången. Innehåll med länk är en non-modal popover, inte en enkel tooltip-roll. Fokus flyttas endast vid
+ uttrycklig interaktion och återställs vid stängning.
+
+ Automatisk termmatchning
+ Använd redaktionell Markdown/MDX-komponent eller build-time AST-transform. Matcha längsta fras först
+ med Unicode-ordgräns. Exkludera rubriker, länkar, kod, formulär, navigation och redan definierade element.
+ Matcha inte delsträngar (VA i vatten). Länk eller knapp första förekomsten, inte varje upprepning. Ambigua
+ alias som salpeter eller mögel redigeras manuellt. Ingen duplicerad termtext i DOM för SEO. En vanlig
+ ankarlänk till /ordbok/#id finns som fallback utan JS.
+
+ Bild i varje begrepp
+ Varje term har image-id som pekar till relevant av de 13 SVG-familjerna. Skapa term-specifik liten
+ crop/markering eller enkel ikon om bildfamiljen inte förklarar termen tillräckligt tydligt. Ladda bilder i
+ panelen först när den öppnas. Textdefinition ska alltid gå att läsa utan bild.
+
+ Källor och data
+ Alla poster har id, term, definition, aliases, category, image, services, sources, reviewStatus, reviewedAt och
+ reviewer. Status är draft tills sakkunnig godkänt. Ordboken får inte ersätta produktanvisning,
+ myndighetsbeslut eller projektering.
+
+
+
+
+DRÄNERING HELSINGBORG / 04 ORDBOK                                                                                  02
+ ORDBOK / 1–10 AV 30
+
+
+
+ Dränering och grund
+ Dränering • System som leder bort vatten från marken runt en byggnad eller en yta.
+ Sök / bild: dränera, omdränering • grundsektion.svg
+ Dräneringssystem • Samverkande rör, material och utlopp som avleder vatten från marken.
+ Sök / bild: Dräneringssystem • grundsektion.svg
+ Dräneringsledning • Ledning som samlar upp och transporterar dräneringsvatten.
+ Sök / bild: dräneringsrör • grundsektion.svg
+ Dräneringsrör • Rör med öppningar avsedda att ta emot vatten från omgivande dräneringsmaterial.
+ Sök / bild: dränrör • grundsektion.svg
+ Dräneringsvatten • Vatten som avleds från mark kring en konstruktion.
+ Sök / bild: Dräneringsvatten • grundsektion.svg
+ Dräneringsnivå • Nivån där systemet är avsett att avleda vatten, vald efter grundens konstruktion.
+ Sök / bild: Dräneringsnivå • grundsektion.svg
+ Dräneringsskikt • Genomsläppligt material som ger vatten en väg mot dräneringsledningen.
+ Sök / bild: Dräneringsskikt • grundsektion.svg
+ Grundmur • Vägg i grundkonstruktionen som för ner laster och ofta står mot mark.
+ Sök / bild: källarmur • grundsektion.svg
+ Grundsula • Breddad bärande del under en mur som fördelar lasten mot marken.
+ Sök / bild: sula • grundsektion.svg
+ Källarvägg • Vägg i ett källarutrymme, ofta delvis eller helt under markytan.
+ Sök / bild: Källarvägg • grundsektion.svg
+ Källgrupper: BOV, PORD, ISOD
+ Tjänstelänkar: /tjanster/dranering/; /tjanster/kallardranering/
+
+
+
+
+DRÄNERING HELSINGBORG / 04 ORDBOK                                                                     03
+ ORDBOK / 11–20 AV 30
+
+
+
+ Dränering och grund
+ Sockel • Den synliga nedersta delen av byggnadens yttervägg eller grund.
+ Sök / bild: Sockel • grundsektion.svg
+ Källare • Våningsplan helt eller delvis under omgivande marknivå.
+ Sök / bild: Källare • grundsektion.svg
+ Krypgrund • Grund med ett luftutrymme mellan mark och bjälklag.
+ Sök / bild: Krypgrund • grundsektion.svg
+ Platta på mark • Betongplatta som bärs av ett förberett underlag på marken.
+ Sök / bild: Platta på mark • platta.svg
+ Kantbalk • Förstärkt kant på en platta som kan bära väggarnas laster.
+ Sök / bild: Kantbalk • platta.svg
+ Betongplatta • Horisontell konstruktion av betong, exempelvis ett grundgolv.
+ Sök / bild: Betongplatta • platta.svg
+ Bjälklag • Bärande konstruktion mellan våningar eller mellan grund och bostad.
+ Sök / bild: Bjälklag • platta.svg
+ Källartrappa • Trappa till källaringång som kan samla regnvatten om avledningen brister.
+ Sök / bild: Källartrappa • grundsektion.svg
+ Grundläggning • Arbetet och konstruktionen som överför byggnadens last till mark eller berg.
+ Sök / bild: Grundläggning • platta.svg
+ Kapillärbrytande lager • Materiallager som begränsar uppsugning av vatten genom små porer.
+ Sök / bild: Kapillärbrytande lager • platta.svg
+ Källgrupper: BOV, PORD, ISOD
+ Tjänstelänkar: /tjanster/dranering/; /tjanster/kallardranering/
+
+
+
+
+DRÄNERING HELSINGBORG / 04 ORDBOK                                                               04
+ ORDBOK / 21–30 AV 30
+
+
+
+ Dränering och grund
+ Täcklist • Systemkomponent vid överkant som avslutar och skyddar monterade skivor.
+ Sök / bild: Täcklist • grundsektion.svg
+ Anslutningsdetalj • Utformning där olika material eller konstruktionsdelar möts.
+ Sök / bild: Anslutningsdetalj • grundsektion.svg
+ Genomföring • Öppning i grund eller vägg där exempelvis rör passerar.
+ Sök / bild: Genomföring • grundsektion.svg
+ Dräneringsbrunn • Brunn i dräneringssystemet för uppsamling, kontroll eller avledning.
+ Sök / bild: Dräneringsbrunn • grundsektion.svg
+ Spolbrunn • Åtkomstpunkt där en ledning kan kontrolleras eller spolas av fackman.
+ Sök / bild: rensbrunn • grundsektion.svg
+ Fall • Lutning som hjälper vatten att rinna mot en avsedd mottagare.
+ Sök / bild: Fall • grundsektion.svg
+ Självfall • Avledning där vatten rinner med hjälp av tyngdkraften, utan pump.
+ Sök / bild: Självfall • grundsektion.svg
+ Utlopp • Punkt där vatten lämnar en ledning eller anläggning till godkänd mottagare.
+ Sök / bild: Utlopp • grundsektion.svg
+ Rörskarv • Förbindning mellan två rördelar.
+ Sök / bild: Rörskarv • grundsektion.svg
+ Rörbädd • Material som stöder ett rör och skyddar det mot ojämn belastning.
+ Sök / bild: Rörbädd • grundsektion.svg
+ Källgrupper: BOV, PORD, ISOD
+ Tjänstelänkar: /tjanster/dranering/; /tjanster/kallardranering/
+
+
+
+
+DRÄNERING HELSINGBORG / 04 ORDBOK                                                         05
+ ORDBOK / 1–12 AV 36
+
+
+
+ Fukt och byggfysik
+ Markfukt • Fukt i jorden kring eller under en byggnad.
+ Sök / bild: Markfukt • fukt.svg
+ Fuktbelastning • Mängden fukt som en konstruktion utsätts för över tid.
+ Sök / bild: Fuktbelastning • fukt.svg
+ Fuktskada • Skada på material eller byggnad som uppstått genom olämplig fuktpåverkan.
+ Sök / bild: Fuktskada • fukt.svg
+ Fuktmätning • Undersökning av fukt i luft eller material med en metod som passar frågan.
+ Sök / bild: Fuktmätning • fukt.svg
+ Fuktutredning • Systematisk undersökning av fuktkällor, omfattning och möjliga åtgärder.
+ Sök / bild: Fuktutredning • fukt.svg
+ Fuktsakkunnig • Person med särskild kompetens inom fukt och byggnadsfysik.
+ Sök / bild: Fuktsakkunnig • fukt.svg
+ Relativ luftfuktighet • Andel av luftens möjliga vattenånginnehåll vid en viss temperatur, i procent.
+ Sök / bild: RF, luftfuktighet • fukt.svg
+ Fuktkvot • Vattenmassans förhållande till ett materials torra massa.
+ Sök / bild: Fuktkvot • fukt.svg
+ Ånghalt • Mängden vattenånga per volym luft.
+ Sök / bild: Ånghalt • fukt.svg
+ Hygrometer • Instrument som mäter luftens fuktighet.
+ Sök / bild: Hygrometer • fukt.svg
+ Daggpunkt • Temperatur där luft med ett visst vattenånginnehåll når mättnad.
+ Sök / bild: Daggpunkt • fukt.svg
+ Kondens • Vattenånga som övergår till flytande vatten på tillräckligt kalla ytor.
+ Sök / bild: Kondens • fukt.svg
+ Källgrupper: BOV
+ Tjänstelänkar: /tjanster/kallardranering/; /tjanster/fuktskydd/; /tjanster/dranering/
+
+
+
+
+DRÄNERING HELSINGBORG / 04 ORDBOK                                                                        06
+ ORDBOK / 13–24 AV 36
+
+
+
+ Fukt och byggfysik
+ Kapillärsugning • Vattnets rörelse genom små porer i exempelvis jord eller murverk.
+ Sök / bild: kapillär fukttransport • fukt.svg
+ Diffusion • Transport av ämnen, exempelvis vattenånga, driven av skillnader i koncentration eller ångtryck.
+ Sök / bild: Diffusion • fukt.svg
+ Ånggenomsläpplighet • Ett materials förmåga att släppa igenom vattenånga.
+ Sök / bild: Ånggenomsläpplighet • fukt.svg
+ Ångspärr • Skikt med stort motstånd mot transport av vattenånga.
+ Sök / bild: Ångspärr • fukt.svg
+ Fuktspärr • Skikt avsett att begränsa fukttransport, med egenskaper beroende på produkt.
+ Sök / bild: Fuktspärr • fukt.svg
+ Fuktskydd • Åtgärder eller material som begränsar skadlig fukt i en konstruktion.
+ Sök / bild: Fuktskydd • fukt.svg
+ Mikrobiell påväxt • Tillväxt av mikroorganismer på material under gynnsamma förhållanden.
+ Sök / bild: mögel, svartmögel • fukt.svg
+ Källarlukt • Unken eller jordig lukt som kan ha flera orsaker, inte bara bristande dränering.
+ Sök / bild: Källarlukt • fukt.svg
+ Saltutfällning • Synliga salter som kristalliserat när fukt transporterats genom ett material och avdunstat.
+ Sök / bild: salter, salpeter • fukt.svg
+ Puts • Bruksskikt på vägg som ger skydd eller ytfinish.
+ Sök / bild: Puts • fukt.svg
+ Avflagning • När färg eller annat ytskikt släpper från underlaget.
+ Sök / bild: Avflagning • fukt.svg
+ Fuktfläck • Missfärgning som kan ha samband med fukt men behöver utredas.
+ Sök / bild: Fuktfläck • fukt.svg
+ Källgrupper: BOV
+ Tjänstelänkar: /tjanster/kallardranering/; /tjanster/fuktskydd/; /tjanster/dranering/
+
+
+
+
+DRÄNERING HELSINGBORG / 04 ORDBOK                                                                               07
+ ORDBOK / 25–36 AV 36
+
+
+
+ Fukt och byggfysik
+ Värmeisolering • Material eller konstruktion som bromsar värmeflödet.
+ Sök / bild: Värmeisolering • fukt.svg
+ Köldbrygga • Del av konstruktionen där värme lättare passerar än genom omgivande delar.
+ Sök / bild: Köldbrygga • fukt.svg
+ Värmekonduktivitet • Mått på hur lätt ett material leder värme, ofta kallat lambda.
+ Sök / bild: lambda-värde • fukt.svg
+ Avfuktare • Utrustning som minskar mängden vattenånga i luft, utan att i sig lösa markvattenproblem.
+ Sök / bild: Avfuktare • fukt.svg
+ Ventilation • Luftväxling som påverkar bland annat luftkvalitet och fuktförhållanden.
+ Sök / bild: Ventilation • fukt.svg
+ Torktid • Tiden tills ett material nått lämpliga fuktförhållanden för nästa arbetsmoment.
+ Sök / bild: Torktid • fukt.svg
+ Uttorkning • Process där fukt lämnar ett material eller utrymme.
+ Sök / bild: Uttorkning • fukt.svg
+ Vattentryck • Tryck som vatten utövar mot en konstruktion.
+ Sök / bild: Vattentryck • fukt.svg
+ Hydrostatiskt tryck • Tryck från stillastående vatten som ökar med vattendjupet.
+ Sök / bild: Hydrostatiskt tryck • fukt.svg
+ Radon • Radioaktiv gas som kan komma från mark, byggmaterial eller vatten; mäts separat.
+ Sök / bild: Radon • fukt.svg
+ Invändig isolering • Isolering på insidan av en grundvägg som kräver fuktteknisk bedömning.
+ Sök / bild: Invändig isolering • fukt.svg
+ Utvändig isolering • Isolering på utsidan av grundvägg som ingår i en projekterad lösning.
+ Sök / bild: Utvändig isolering • fukt.svg
+ Källgrupper: BOV
+ Tjänstelänkar: /tjanster/kallardranering/; /tjanster/fuktskydd/; /tjanster/dranering/
+
+
+
+
+DRÄNERING HELSINGBORG / 04 ORDBOK                                                                       08
+ ORDBOK / 1–8 AV 16
+
+
+
+ Material och produktsystem
+ Dräneringsskiva • Skiva som ingår i ett system för dränering och ofta värmeisolering.
+ Sök / bild: Dräneringsskiva • skivor.svg
+ Pordrän • Varumärke för dränerande isoleringssystem; använd aktuella monteringsanvisningar.
+ Sök / bild: Pordränskiva • skivor.svg
+ Isodrän • Varumärke för dränerande isoleringssystem; använd aktuella arbetsinstruktioner.
+ Sök / bild: Isodränskiva • skivor.svg
+ Knoppmatta • Profilerad plastmatta som används i vissa fuktskyddssystem.
+ Sök / bild: grundmursmatta • skivor.svg
+ EPS • Expanderad polystyren, ett isoleringsmaterial med olika produktspecifika egenskaper.
+ Sök / bild: cellplast • skivor.svg
+ XPS • Extruderad polystyren, ett isoleringsmaterial med produktspecifika egenskaper.
+ Sök / bild: XPS • skivor.svg
+ Cellplast • Samlingsnamn för plastbaserade isoleringsmaterial med cellstruktur.
+ Sök / bild: Cellplast • skivor.svg
+ Tätskikt • Skikt utformat för att begränsa vatteninträngning enligt sitt system.
+ Sök / bild: Tätskikt • skivor.svg
+ Källgrupper: PORD, ISOD, BOV
+ Tjänstelänkar: /tjanster/fuktskydd/; /tjanster/dranering/
+
+
+
+
+DRÄNERING HELSINGBORG / 04 ORDBOK                                                              09
+ ORDBOK / 9–16 AV 16
+
+
+
+ Material och produktsystem
+ Bitumen • Bitumenbaserat bindemedel som förekommer i vissa äldre och moderna skyddssystem.
+ Sök / bild: Bitumen • skivor.svg
+ Skyddsskiva • Skiva som skyddar underliggande konstruktion eller fuktskydd mot mekanisk påverkan.
+ Sök / bild: Skyddsskiva • skivor.svg
+ Systemkomponent • Del som ingår i en specificerad, kompatibel produktlösning.
+ Sök / bild: Systemkomponent • skivor.svg
+ Monteringsanvisning • Tillverkarens instruktioner för korrekt hantering och installation.
+ Sök / bild: Monteringsanvisning • skivor.svg
+ Produktblad • Dokument som beskriver en specifik produkts egenskaper och användning.
+ Sök / bild: Produktblad • skivor.svg
+ Tryckhållfasthet • Materialets motstånd mot tryckbelastning.
+ Sök / bild: Tryckhållfasthet • skivor.svg
+ Porositet • Andel hålrum i ett material, vilket kan påverka vatten- och lufttransport.
+ Sök / bild: Porositet • skivor.svg
+ Perforering • Öppningar i exempelvis dräneringsrör som gör att vatten kan komma in.
+ Sök / bild: Perforering • skivor.svg
+ Källgrupper: PORD, ISOD, BOV
+ Tjänstelänkar: /tjanster/fuktskydd/; /tjanster/dranering/
+
+
+
+
+DRÄNERING HELSINGBORG / 04 ORDBOK                                                                    10
+ ORDBOK / 1–9 AV 38
+
+
+
+ Jord och massor
+ Makadam • Krossat stenmaterial som sorteras till olika kornstorlekar.
+ Sök / bild: Makadam • lager.svg
+ Grus • Naturligt eller bearbetat stenmaterial i varierande kornstorlek.
+ Sök / bild: Grus • lager.svg
+ Ballast • Stenmaterial som bland annat används i betong och marklager.
+ Sök / bild: Ballast • lager.svg
+ Stenmjöl • Finkornigt krossmaterial som bland annat används vid markstensläggning.
+ Sök / bild: Stenmjöl • lager.svg
+ Kornstorlek • Storleken på partiklarna i jord eller stenmaterial.
+ Sök / bild: Kornstorlek • lager.svg
+ Fraktion • Beteckning för ett intervall av kornstorlekar hos ett sorterat material.
+ Sök / bild: Fraktion • lager.svg
+ Geotextil • Textilt material som kan separera, filtrera eller förstärka marklager.
+ Sök / bild: markduk, fiberduk • lager.svg
+ Filterlager • Materiallager som släpper igenom vatten och begränsar transport av partiklar.
+ Sök / bild: Filterlager • lager.svg
+ Bärlager • Packat lager som fördelar belastningen under en yta eller konstruktion.
+ Sök / bild: Bärlager • lager.svg
+ Källgrupper: SGU, SGUV, SGI
+ Tjänstelänkar: /tjanster/markarbeten/; /tjanster/tomtdranering/; /tjanster/husgrunder/
+
+
+
+
+DRÄNERING HELSINGBORG / 04 ORDBOK                                                              11
+ ORDBOK / 10–19 AV 38
+
+
+
+ Jord och massor
+ Förstärkningslager • Lager som förbättrar marköverbyggnadens bärighet.
+ Sök / bild: Förstärkningslager • lager.svg
+ Sättlager • Avjämnande lager direkt under exempelvis marksten.
+ Sök / bild: Sättlager • lager.svg
+ Matjord • Organiskt rik övre jord som ofta används för växtetablering.
+ Sök / bild: Matjord • lager.svg
+ Lera • Finkornig jordart som kan ha låg genomsläpplighet och föränderliga bärighetsegenskaper.
+ Sök / bild: lerjord • lager.svg
+ Silt • Finkornig jord mellan lera och sand i partikelstorlek.
+ Sök / bild: Silt • lager.svg
+ Sand • Jordart med större korn än silt och ofta högre genomsläpplighet.
+ Sök / bild: Sand • lager.svg
+ Morän • Jord som avsatts av glaciärer och kan innehålla flera kornstorlekar.
+ Sök / bild: Morän • lager.svg
+ Moränlera • Lerrik morän med egenskaper som behöver bedömas lokalt.
+ Sök / bild: Moränlera • lager.svg
+ Torv • Organisk jord bildad av delvis nedbrutna växter.
+ Sök / bild: Torv • lager.svg
+ Fyllnadsmassor • Material som lagts dit för att fylla ut eller bygga upp mark.
+ Sök / bild: Fyllnadsmassor • lager.svg
+ Källgrupper: SGU, SGUV, SGI
+ Tjänstelänkar: /tjanster/markarbeten/; /tjanster/tomtdranering/; /tjanster/husgrunder/
+
+
+
+
+DRÄNERING HELSINGBORG / 04 ORDBOK                                                                 12
+ ORDBOK / 20–28 AV 38
+
+
+
+ Jord och massor
+ Schaktmassor • Jord, sten eller annat material som tas upp vid schaktning.
+ Sök / bild: Schaktmassor • lager.svg
+ Masshantering • Planering, sortering, transport, återanvändning och mottagning av massor.
+ Sök / bild: Masshantering • lager.svg
+ Markförorening • Ämnen i marken som kan innebära risk för hälsa eller miljö.
+ Sök / bild: Markförorening • lager.svg
+ Genomsläpplighet • Markens eller ett materials förmåga att släppa igenom vatten.
+ Sök / bild: permeabilitet • lager.svg
+ Infiltration • När vatten tränger ner från markytan i jorden.
+ Sök / bild: Infiltration • magasin.svg
+ Grundvatten • Vatten som fyller hålrum i jord och berg under grundvattenytan.
+ Sök / bild: Grundvatten • lager.svg
+ Grundvattennivå • Nivån där markens hålrum är vattenmättade under rådande förhållanden.
+ Sök / bild: Grundvattennivå • lager.svg
+ Jordlagerföljd • Ordningen och tjockleken hos olika jordlager under markytan.
+ Sök / bild: Jordlagerföljd • lager.svg
+ Jordprov • Prov av markmaterial för att bedöma exempelvis sammansättning eller förorening.
+ Sök / bild: Jordprov • lager.svg
+ Källgrupper: SGU, SGUV, SGI
+ Tjänstelänkar: /tjanster/markarbeten/; /tjanster/tomtdranering/; /tjanster/husgrunder/
+
+
+
+
+DRÄNERING HELSINGBORG / 04 ORDBOK                                                             13
+ ORDBOK / 29–38 AV 38
+
+
+
+ Jord och massor
+ Geoteknik • Kunskapsområde om jord, berg och deras mekaniska egenskaper.
+ Sök / bild: Geoteknik • lager.svg
+ Geoteknisk undersökning • Undersökning av markens egenskaper som underlag för byggande.
+ Sök / bild: Geoteknisk undersökning • lager.svg
+ Bärighet • Markens eller konstruktionens förmåga att bära en last.
+ Sök / bild: Bärighet • lager.svg
+ Packning • Bearbetning som gör ett jord- eller stenlager tätare och stabilare.
+ Sök / bild: Packning • lager.svg
+ Sättning • Nedåtrörelse i jord eller konstruktion, ofta till följd av kompression.
+ Sök / bild: Sättning • schakt.svg
+ Tjäle • Frusen mark när vattnet i jorden fryser.
+ Sök / bild: Tjäle • lager.svg
+ Tjällyft • Markrörelse uppåt som kan uppstå när vatten fryser i jord.
+ Sök / bild: Tjällyft • lager.svg
+ Erosion • Borttransport av jord eller annat material, exempelvis genom rinnande vatten.
+ Sök / bild: Erosion • lager.svg
+ Skred • Rörelse där en sammanhängande jordmassa glider eller förskjuts.
+ Sök / bild: Skred • lager.svg
+ Slänt • Lutande markyta som kan kräva stabilitetsbedömning.
+ Sök / bild: Slänt • lager.svg
+ Källgrupper: SGU, SGUV, SGI
+ Tjänstelänkar: /tjanster/markarbeten/; /tjanster/tomtdranering/; /tjanster/husgrunder/
+
+
+
+
+DRÄNERING HELSINGBORG / 04 ORDBOK                                                          14
+ ORDBOK / 1–9 AV 37
+
+
+
+ Dagvatten och VA
+ Dagvatten • Regn- och smältvatten som rinner av från mark, tak och andra ytor.
+ Sök / bild: regnvatten • dagvatten.svg
+ Spillvatten • Förorenat vatten från exempelvis hushållets toalett, bad och disk.
+ Sök / bild: Spillvatten • dagvatten.svg
+ Avloppsvatten • Samlingsnamn som omfattar olika typer av avlett vatten, bland annat spillvatten.
+ Sök / bild: Avloppsvatten • dagvatten.svg
+ VA • Förkortning för vatten och avlopp.
+ Sök / bild: VA • dagvatten.svg
+ VA-huvudman • Organisation som ansvarar för den allmänna VA-anläggningen inom sitt område.
+ Sök / bild: VA-huvudman • dagvatten.svg
+ Servisledning • Ledning som förbinder en fastighets ledningssystem med huvudledningen.
+ Sök / bild: Servisledning • dagvatten.svg
+ Förbindelsepunkt • Bestämd gräns mellan allmän VA-anläggning och fastighetens VA-installation.
+ Sök / bild: Förbindelsepunkt • dagvatten.svg
+ Huvudledning • Ledning i ett övergripande nät som flera fastigheter kan vara anslutna till.
+ Sök / bild: Huvudledning • dagvatten.svg
+ Kombinerat ledningsnät • Ledningssystem där dagvatten och spillvatten leds i samma ledning.
+ Sök / bild: Kombinerat ledningsnät • dagvatten.svg
+ Källgrupper: NSVA, NSVAP, NSVAO, HBD
+ Tjänstelänkar: /tjanster/dagvatten/; /tjanster/va-arbeten/; /tjanster/oversvamningsskydd/
+
+
+
+
+DRÄNERING HELSINGBORG / 04 ORDBOK                                                                   15
+ ORDBOK / 10–18 AV 37
+
+
+
+ Dagvatten och VA
+ Separatsystem • Ledningssystem där olika vattentyper hålls i separata ledningar.
+ Sök / bild: duplikatsystem • dagvatten.svg
+ Stuprör • Vertikalt rör som leder takvatten från hängränna vidare.
+ Sök / bild: Stuprör • dagvatten.svg
+ Hängränna • Ränna vid takfot som samlar upp vatten från taket.
+ Sök / bild: Hängränna • dagvatten.svg
+ Dagvattenledning • Ledning som avleder dagvatten till en godkänd mottagare.
+ Sök / bild: Dagvattenledning • dagvatten.svg
+ Dagvattenbrunn • Brunn som tar emot eller samlar upp dagvatten.
+ Sök / bild: Dagvattenbrunn • dagvatten.svg
+ Sandfång • Del av brunn som fångar sediment innan vattnet fortsätter.
+ Sök / bild: Sandfång • dagvatten.svg
+ Spygatt • Brunn eller golvavlopp i exempelvis en källartrappa eller garagenedfart.
+ Sök / bild: Spygatt • dagvatten.svg
+ Ränndal • Formad vattenväg i mark eller beläggning som leder avrinning.
+ Sök / bild: Ränndal • dagvatten.svg
+ Avvattningsränna • Ränna som samlar upp vatten från en yta, exempelvis framför garage.
+ Sök / bild: Avvattningsränna • dagvatten.svg
+ Källgrupper: NSVA, NSVAP, NSVAO, HBD
+ Tjänstelänkar: /tjanster/dagvatten/; /tjanster/va-arbeten/; /tjanster/oversvamningsskydd/
+
+
+
+
+DRÄNERING HELSINGBORG / 04 ORDBOK                                                            16
+ ORDBOK / 19–27 AV 37
+
+
+
+ Dagvatten och VA
+ Pumpbrunn • Brunn där pump lyfter vatten när avledning med självfall inte är tillräcklig.
+ Sök / bild: Pumpbrunn • dagvatten.svg
+ Dränkbar pump • Pump avsedd att arbeta nedsänkt i vätska enligt sin specifikation.
+ Sök / bild: Dränkbar pump • dagvatten.svg
+ Backventil • Ventil som begränsar flöde i motsatt riktning; val och underhåll är viktiga.
+ Sök / bild: Backventil • dagvatten.svg
+ Återströmningsskydd • Anordning som minskar risk för att vatten rinner tillbaka i ett system.
+ Sök / bild: Återströmningsskydd • dagvatten.svg
+ Återströmning • När vatten rör sig bakåt i en ledning eller installation.
+ Sök / bild: Återströmning • dagvatten.svg
+ Dämning • När vattennivån stiger i ett system och begränsar avledningen.
+ Sök / bild: Dämning • dagvatten.svg
+ Dämningsnivå • Nivå som används för att bedöma risk att vatten från nätet påverkar en fastighet.
+ Sök / bild: Dämningsnivå • dagvatten.svg
+ Bräddning • Avledning när en anläggnings normala kapacitet eller nivå överskrids.
+ Sök / bild: Bräddning • magasin.svg
+ Recipient • Vattenområde eller annan mottagare som tar emot avlett vatten.
+ Sök / bild: Recipient • dagvatten.svg
+ Källgrupper: NSVA, NSVAP, NSVAO, HBD
+ Tjänstelänkar: /tjanster/dagvatten/; /tjanster/va-arbeten/; /tjanster/oversvamningsskydd/
+
+
+
+
+DRÄNERING HELSINGBORG / 04 ORDBOK                                                                   17
+ ORDBOK / 28–37 AV 37
+
+
+
+ Dagvatten och VA
+ LOD • Lokalt omhändertagande av dagvatten, exempelvis infiltration eller fördröjning.
+ Sök / bild: LOD • magasin.svg
+ Stenkista • Fyllning av stenmaterial där hålrummen kan lagra och avleda vatten.
+ Sök / bild: Stenkista • magasin.svg
+ Dagvattenkassett • Modul med hålrum för lagring eller infiltration av dagvatten.
+ Sök / bild: Dagvattenkassett • magasin.svg
+ Fördröjningsmagasin • Anläggning som tillfälligt lagrar vatten och begränsar utflödet.
+ Sök / bild: Fördröjningsmagasin • magasin.svg
+ Infiltrationsmagasin • Anläggning som ger vatten utrymme att tränga ner i lämplig jord.
+ Sök / bild: Infiltrationsmagasin • magasin.svg
+ Regnbädd • Planterad yta utformad för att ta emot, fördröja och ibland rena dagvatten.
+ Sök / bild: Regnbädd • magasin.svg
+ Flöde • Vattenvolym som passerar per tidsenhet.
+ Sök / bild: Flöde • dagvatten.svg
+ Dimensionering • Beräkning och val av kapacitet, storlek eller konstruktion för aktuella krav.
+ Sök / bild: Dimensionering • dagvatten.svg
+ Spolning • Rengöring av en ledning med vatten och anpassad utrustning.
+ Sök / bild: Spolning • dagvatten.svg
+ Rörinspektion • Undersökning av ledningens skick, ofta med kamera.
+ Sök / bild: Rörinspektion • dagvatten.svg
+ Källgrupper: NSVA, NSVAP, NSVAO, HBD
+ Tjänstelänkar: /tjanster/dagvatten/; /tjanster/va-arbeten/; /tjanster/oversvamningsskydd/
+
+
+
+
+DRÄNERING HELSINGBORG / 04 ORDBOK                                                                 18
+ ORDBOK / 1–9 AV 19
+
+
+
+ Skyfall och marknivåer
+ Skyfall • Mycket intensiv nederbörd som kan skapa stora ytvattenflöden.
+ Sök / bild: Skyfall • skyfall.svg
+ Översvämning • När vatten täcker en yta som normalt är torr.
+ Sök / bild: Översvämning • skyfall.svg
+ Återkomsttid • Statistiskt mått för hur ofta en viss händelsenivå kan överskridas, inte en tidtabell.
+ Sök / bild: Återkomsttid • skyfall.svg
+ Skyfallskarta • Modellbaserat underlag för möjliga vattenansamlingar och flöden vid extrem nederbörd.
+ Sök / bild: Skyfallskarta • skyfall.svg
+ Lågpunkt • Plats där vatten kan samlas på grund av terrängens form.
+ Sök / bild: Lågpunkt • tomtlutning.svg
+ Avrinningsväg • Stråk där vatten rinner vidare över eller genom marken.
+ Sök / bild: Avrinningsväg • skyfall.svg
+ Avrinningsområde • Område vars vatten rinner mot en gemensam mottagare.
+ Sök / bild: Avrinningsområde • skyfall.svg
+ Ytvatten • Vatten som finns eller rinner på markytan.
+ Sök / bild: Ytvatten • tomtlutning.svg
+ Hårdgjord yta • Yta, till exempel asfalt, där vatten ofta infiltrerar mindre än i öppen jord.
+ Sök / bild: Hårdgjord yta • skyfall.svg
+ Källgrupper: HBG, NSVAP, SGU
+ Tjänstelänkar: /tjanster/oversvamningsskydd/; /tjanster/tomtplanering/; /tjanster/dagvatten/
+
+
+
+
+DRÄNERING HELSINGBORG / 04 ORDBOK                                                                        19
+ ORDBOK / 10–19 AV 19
+
+
+
+ Skyfall och marknivåer
+ Höjdsättning • Planering av markens nivåer för funktion, tillgänglighet och avrinning.
+ Sök / bild: Höjdsättning • tomtlutning.svg
+ Bakfall • Lutning i oönskad riktning, exempelvis in mot ett hus.
+ Sök / bild: Bakfall • tomtlutning.svg
+ Marklutning • Markytans höjdförändring i en viss riktning.
+ Sök / bild: Marklutning • tomtlutning.svg
+ Marknivå • Höjden på markytan vid en viss punkt.
+ Sök / bild: Marknivå • tomtlutning.svg
+ Terrassering • Indelning av lutande mark i nivåer, ofta med stödkonstruktioner.
+ Sök / bild: Terrassering • tomtlutning.svg
+ Översvämningsbarriär • Tillfällig eller permanent avskärmning av vattenflöde, som måste placeras med
+ hänsyn till omgivningen.
+ Sök / bild: Översvämningsbarriär • skyfall.svg
+ Havsnivå • Vattenytans höjd i havet, som varierar över tid.
+ Sök / bild: Havsnivå • skyfall.svg
+ Högvatten • Tillfälligt hög vattennivå i hav, sjö eller vattendrag.
+ Sök / bild: Högvatten • skyfall.svg
+ Kusterosion • Förändring av kust genom borttransport av material.
+ Sök / bild: Kusterosion • skyfall.svg
+ Klimatanpassning • Åtgärder som minskar sårbarhet för dagens och framtidens klimatpåverkan.
+ Sök / bild: Klimatanpassning • skyfall.svg
+ Källgrupper: HBG, NSVAP, SGU
+ Tjänstelänkar: /tjanster/oversvamningsskydd/; /tjanster/tomtplanering/; /tjanster/dagvatten/
+
+
+
+
+DRÄNERING HELSINGBORG / 04 ORDBOK                                                                       20
+ ORDBOK / 1–9 AV 37
+
+
+
+ Entreprenad, markarbete och ekonomi
+ Hembesök • Besök hos fastighetsägaren för att bedöma projektets förutsättningar.
+ Sök / bild: Hembesök • process.svg
+ Platsbesök • Besök på arbetsplats för att bedöma omfattning, risker och åtkomst.
+ Sök / bild: Platsbesök • process.svg
+ Offert • Erbjudande med angiven omfattning, pris och villkor.
+ Sök / bild: Offert • process.svg
+ Fast pris • Avtalad prisform för en bestämd omfattning.
+ Sök / bild: Fast pris • process.svg
+ Ungefärligt pris • Prisuppskattning som omfattas av avtal och tillämpliga konsumentregler.
+ Sök / bild: Ungefärligt pris • process.svg
+ Löpande räkning • Prisform baserad på exempelvis tid och redovisade kostnader.
+ Sök / bild: Löpande räkning • process.svg
+ Löpmeter • Längdmått som ofta används för att ange hur långt en grund eller ledning sträcker sig.
+ Sök / bild: Löpmeter • process.svg
+ Arbetskostnad • Kostnad för det arbete som utförs; ROT kan bara beräknas på berättigad arbetskostnad.
+ Sök / bild: Arbetskostnad • process.svg
+ Materialkostnad • Kostnad för produkter och material i arbetet.
+ Sök / bild: Materialkostnad • process.svg
+ Källgrupper: KOV, KOV2, ROT, LED, AV
+ Tjänstelänkar: /tjanster/markarbeten/; /tjanster/dranering/
+
+
+
+
+DRÄNERING HELSINGBORG / 04 ORDBOK                                                                        21
+ ORDBOK / 10–18 AV 37
+
+
+
+ Entreprenad, markarbete och ekonomi
+ Maskinkostnad • Kostnad för maskiner och utrustning; skilj från avdragsberättigad arbetskostnad.
+ Sök / bild: Maskinkostnad • process.svg
+ ROT-avdrag • Skattereduktion för vissa arbeten på bostad, enligt aktuella villkor.
+ Sök / bild: rot, rotavdrag • process.svg
+ F-skatt • Skatteform som visar att företag ansvarar för preliminärskatt och sociala avgifter.
+ Sök / bild: F-skatt • process.svg
+ ÄTA-arbete • Ändrings-, tilläggs- eller avgående arbete som behöver hanteras enligt avtalet.
+ Sök / bild: tilläggsarbete, ändringsarbete • process.svg
+ Garanti • Avtalat åtagande med villkor om omfattning och tid, skilt från lagstadgade rättigheter.
+ Sök / bild: Garanti • process.svg
+ Reklamation • Meddelande till näringsidkare om ett fel i vara eller tjänst.
+ Sök / bild: Reklamation • process.svg
+ Egenkontroll • Dokumenterade kontroller som utföraren gör för att verifiera arbetet.
+ Sök / bild: Egenkontroll • process.svg
+ Slutkontroll • Avslutande kontroll av utfört arbete och dokumentation.
+ Sök / bild: Slutkontroll • process.svg
+ Besiktning • Systematisk granskning av arbete, ofta av sakkunnig eller oberoende person.
+ Sök / bild: Besiktning • process.svg
+ Källgrupper: KOV, KOV2, ROT, LED, AV
+ Tjänstelänkar: /tjanster/markarbeten/; /tjanster/dranering/
+
+
+
+
+DRÄNERING HELSINGBORG / 04 ORDBOK                                                                    22
+ ORDBOK / 19–27 AV 37
+
+
+
+ Entreprenad, markarbete och ekonomi
+ Kontrollplan • Plan över vilka moment som ska kontrolleras och dokumenteras.
+ Sök / bild: Kontrollplan • process.svg
+ Teknisk livslängd • Bedömd tid en konstruktion eller produkt kan fylla sin funktion under givna
+ förutsättningar.
+ Sök / bild: Teknisk livslängd • process.svg
+ Tidsplan • Plan för arbetsmoment, leveranser, avbrott och överlämning.
+ Sök / bild: Tidsplan • process.svg
+ Etapp • Avgränsad del av ett projekt som genomförs i en planerad ordning.
+ Sök / bild: Etapp • process.svg
+ Ledningsanvisning • Information eller utsättning av befintliga ledningar före grävning.
+ Sök / bild: kabelanvisning, utsättning • schakt.svg
+ Schakt • Utgrävning av jord, sten eller andra massor.
+ Sök / bild: schaktning, grävning • schakt.svg
+ Schaktslänt • Lutande sida i en utgrävning; stabiliteten måste bedömas.
+ Sök / bild: Schaktslänt • schakt.svg
+ Schaktstöd • Stödkonstruktion som begränsar rasrisk i utgrävningar.
+ Sök / bild: Schaktstöd • schakt.svg
+ Återfyllning • Att fylla igen schakt med lämpliga material enligt projekteringen.
+ Sök / bild: återfyllnad • process.svg
+ Källgrupper: KOV, KOV2, ROT, LED, AV
+ Tjänstelänkar: /tjanster/markarbeten/; /tjanster/dranering/
+
+
+
+
+DRÄNERING HELSINGBORG / 04 ORDBOK                                                                  23
+ ORDBOK / 28–37 AV 37
+
+
+
+ Entreprenad, markarbete och ekonomi
+ Återställning • Att färdigställa berörda ytor efter arbete enligt avtal.
+ Sök / bild: Återställning • process.svg
+ Etablering • Förberedelse av arbetsplats, transporter, utrustning och skydd.
+ Sök / bild: Etablering • process.svg
+ Bortforsling • Transport av uppgrävda eller rivna material till lämplig mottagare.
+ Sök / bild: Bortforsling • process.svg
+ Marklov • Kommunalt lov som kan krävas vid vissa markåtgärder enligt gällande regler.
+ Sök / bild: Marklov • process.svg
+ Bygglov • Kommunalt lov som kan krävas för vissa byggåtgärder.
+ Sök / bild: Bygglov • process.svg
+ Situationsplan • Ritning som visar fastighet och placering av planerade åtgärder.
+ Sök / bild: Situationsplan • process.svg
+ Relationshandling • Dokumentation som visar hur anläggningen faktiskt utförts.
+ Sök / bild: Relationshandling • process.svg
+ Underentreprenör • Företag som utför en del av en annan entreprenörs uppdrag.
+ Sök / bild: Underentreprenör • process.svg
+ Entreprenad • Avtalat arbete som utförs av en entreprenör.
+ Sök / bild: Entreprenad • process.svg
+ Entreprenör • Företag eller person som åtar sig att utföra ett arbete.
+ Sök / bild: Entreprenör • process.svg
+ Källgrupper: KOV, KOV2, ROT, LED, AV
+ Tjänstelänkar: /tjanster/markarbeten/; /tjanster/dranering/
+
+
+
+
+DRÄNERING HELSINGBORG / 04 ORDBOK                                                        24
+ ORDBOK / 1–11 AV 22
+
+
+
+ Utemiljö och konstruktion
+ Marksten • Sten eller betongelement som används för belagda markytor.
+ Sök / bild: Marksten • marksten.svg
+ Plattläggning • Läggning av plattor på en förberedd underbyggnad.
+ Sök / bild: Plattläggning • marksten.svg
+ Stensättning • Anläggning av en yta eller konstruktion med stenmaterial.
+ Sök / bild: Stensättning • marksten.svg
+ Kantsten • Sten som avslutar en beläggning eller skiljer ytor åt.
+ Sök / bild: Kantsten • marksten.svg
+ Kantstöd • Stöd som hjälper en beläggning att behålla sitt läge.
+ Sök / bild: Kantstöd • marksten.svg
+ Fog • Utrymme mellan plattor eller stenar som fylls med lämpligt material.
+ Sök / bild: Fog • marksten.svg
+ Fogmaterial • Material avsett för fogarna mellan marksten eller plattor.
+ Sök / bild: Fogmaterial • marksten.svg
+ Underbyggnad • Lager under en färdig markyta som ger bärighet och funktion.
+ Sök / bild: Underbyggnad • marksten.svg
+ Stödmur • Konstruktion som håller tillbaka jord eller andra massor.
+ Sök / bild: Stödmur • stodmur.svg
+ Gabion • Nätkorg fylld med sten, användbar i projekterade markkonstruktioner.
+ Sök / bild: Gabion • stodmur.svg
+ Jordtryck • Tryck från jordmassor mot en konstruktion, påverkat av bland annat vatten och last.
+ Sök / bild: Jordtryck • stodmur.svg
+ Källgrupper: SGI, SGU, NSVAP
+ Tjänstelänkar: /tjanster/stensattning/; /tjanster/stodmurar/; /tjanster/tomtplanering/; /tjanster/uppfarter/
+
+
+
+
+DRÄNERING HELSINGBORG / 04 ORDBOK                                                                               25
+ ORDBOK / 12–22 AV 22
+
+
+
+ Utemiljö och konstruktion
+ Stabilitet • Förmåga hos mark eller konstruktion att stå emot ras, glidning eller annan rörelse.
+ Sök / bild: Stabilitet • stodmur.svg
+ Markförstärkning • Åtgärder som förbättrar markens bärighet eller stabilitet.
+ Sök / bild: Markförstärkning • schakt.svg
+ Grovplanering • Övergripande formning och höjdsättning av mark inför senare moment.
+ Sök / bild: Grovplanering • tomtlutning.svg
+ Finplanering • Slutlig bearbetning av nivåer och ytor inför färdigställande.
+ Sök / bild: Finplanering • tomtlutning.svg
+ Växtbädd • Jordvolym för växters etablering och tillväxt.
+ Sök / bild: Växtbädd • marksten.svg
+ Rullgräs • Färdigodlad gräsmatta som läggs på ett förberett underlag.
+ Sök / bild: Rullgräs • marksten.svg
+ Grusuppfart • Körbar yta med grus- eller krossmaterial som ytskikt.
+ Sök / bild: Grusuppfart • marksten.svg
+ Asfalt • Beläggning av stenmaterial med bituminöst bindemedel.
+ Sök / bild: Asfalt • marksten.svg
+ Bergschakt • Borttagning av berg för att skapa utrymme för planerad konstruktion.
+ Sök / bild: Bergschakt • schakt.svg
+ Bergspräckning • Kontrollerad bearbetning för att dela berg, utförd med lämplig specialistkompetens.
+ Sök / bild: Bergspräckning • schakt.svg
+ Poolschakt • Utgrävning för pool och dess tillhörande markkonstruktion.
+ Sök / bild: Poolschakt • schakt.svg
+ Källgrupper: SGI, SGU, NSVAP
+ Tjänstelänkar: /tjanster/stensattning/; /tjanster/stodmurar/; /tjanster/tomtplanering/; /tjanster/uppfarter/
+
+
+
+
+DRÄNERING HELSINGBORG / 04 ORDBOK                                                                               26
+ FAKTA OCH VERIFIERING
+
+
+
+ Källregister
+ Källor kontrollerade eller identifierade 4 december 2026. Länkarna används som redaktionella startpunkter.
+ Hämta senaste uppgifter före publicering, ange granskare, datum och exakt källa vid tekniska, lokala,
+ juridiska eller ekonomiska påståenden. Källor märkta kontrollera är vägledande ingångar, inte verifiering av
+ en specifik regel.
+ BOV • Boverket: Fuktrisker med källare
+ https://www.boverket.se/sv/byggande/forebygg-fel-brister-skador/risker-byggande/risker-fuktskador/fuktrisker-for-grund/fuktriske
+ r-med-kallare/
+ PORD • Pordrän: Källare, monteringsanvisning
+ https://www.pordran.se/anvisningar-och-fakta/kallare/
+ ISOD • Isodrän: Arbetsinstruktion källare
+ https://www.isodran.se/arbetsinstruktioner/kallarvagg
+ SGU • SGU: Kartvisare jordarter
+ https://www.sgu.se/produkter-och-tjanster/kartor/kartvisaren/jordkartvisare/
+ SGUV • SGU: Kartvisare grundvatten
+ https://www.sgu.se/produkter-och-tjanster/kartor/kartvisaren/grundvattenkartvisare/
+ SGI • SGI: Geoteknik (kontrollera aktuell vägledning)
+ https://www.sgi.se/
+ NSVA • NSVA: Om du drabbas av översvämning
+ https://nsva.se/mitt-vatten/om-nagot-gar-snett/om-du-drabbas-av-oversvamning/
+ NSVAP • NSVA: Förebygg översvämningar
+ https://nsva.se/mitt-vatten/oversvamning/sa-forebygger-du-oversvamningar/
+ NSVAO • NSVA: Ordlista vatten
+ https://nsva.se/mitt-vatten/dricksvatten/vattenlaget-2026
+ HBD • Helsingborg: Dagvattenplan och dagvattenpolicy
+ https://helsingborg.se/trafik-och-stadsplanering/planering-och-utveckling/ovriga-planer-och-utredningar/dagvattenplan-och-dagvatt
+ enpolicy/
+ HBG • Helsingborg: Digital modell för översvämningsrisk
+ https://helsingborg.se/trafik-och-stadsplanering/planering-och-utveckling/ovriga-planer-och-utredningar/klimatanpassning/oversvam
+ ningsmodellering/
+ KOV • Konsumentverket: Anlita hantverkare
+ https://www.konsumentverket.se/varor-och-tjanster/anlita-hantverkare/
+ KOV2 • Konsumentverket: Reklamera hantverkare
+ https://www.konsumentverket.se/varor-och-tjanster-process/reklamera-hantverkare/
+ ROT • Skatteverket: Så fungerar rotavdraget
+ https://www.skatteverket.se/privat/fastigheterochbostad/rotarbeteochrutarbete/safungerarrotavdraget.4.5947400c11f47f7f9dd80
+ 004014.html
+ LED • Ledningskollen: Ledningsanvisning
+ https://www.ledningskollen.se/
+ AV • Arbetsmiljöverket: Schaktarbete (kontrollera aktuell föreskrift)
+ https://www.av.se/
+
+
+
+
+DRÄNERING HELSINGBORG / 04 ORDBOK                                                                                                27
+

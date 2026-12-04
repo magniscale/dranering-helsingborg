@@ -1,0 +1,1505 @@
+[
+  {
+    "category": "Problem",
+    "slug": "unken-lukt-kallare",
+    "title": "Varför luktar det unket i källaren?",
+    "intent": "Identifiera fuktkällan, inte sälja en åtgärd innan orsaken är känd.",
+    "outline": [
+      "Lukten: jordig, kemisk eller avlopp",
+      "Var i huset märks den?",
+      "Fukt från mark kontra kondens och ventilation",
+      "Kontroll utan att riva",
+      "När behövs fuktutredning?"
+    ],
+    "services": [
+      "dranering",
+      "kallardranering",
+      "fuktskydd"
+    ],
+    "glossaryIds": [
+      "kallarlukt",
+      "kondens",
+      "mikrobiell-pavaxt"
+    ],
+    "sources": [
+      "BOV"
+    ],
+    "image": "fukt",
+    "cta": "Boka hembesök",
+    "status": "draft"
+  },
+  {
+    "category": "Problem",
+    "slug": "fuktiga-kallarvaggar",
+    "title": "Fuktiga källarväggar: vad betyder fläckarna?",
+    "intent": "Skilj markfukt från installationer och kondens.",
+    "outline": [
+      "Var fläckarna sitter",
+      "Förändring efter regn",
+      "Grundmur och utvändigt skydd",
+      "Mätningens begränsningar",
+      "Rätt åtgärd före nya ytskikt"
+    ],
+    "services": [
+      "kallardranering",
+      "dranering",
+      "fuktskydd"
+    ],
+    "glossaryIds": [
+      "markfukt",
+      "fuktmatning",
+      "grundmur"
+    ],
+    "sources": [
+      "BOV"
+    ],
+    "image": "grundsektion",
+    "cta": "Boka hembesök",
+    "status": "draft"
+  },
+  {
+    "category": "Problem",
+    "slug": "saltutfallningar",
+    "title": "Vita saltutfällningar på källarväggar",
+    "intent": "Förklara salter och varför orsaken behöver bedömas.",
+    "outline": [
+      "Hur saltutfällningar bildas",
+      "Skillnad mot mikrobiell påväxt",
+      "När puts och färg släpper",
+      "Dokumentera förändring",
+      "Bedömning av väggens fukt"
+    ],
+    "services": [
+      "kallardranering",
+      "fuktskydd",
+      "dranering"
+    ],
+    "glossaryIds": [
+      "saltutfallning",
+      "kapillarsugning",
+      "puts"
+    ],
+    "sources": [
+      "BOV"
+    ],
+    "image": "fukt",
+    "cta": "Boka hembesök",
+    "status": "draft"
+  },
+  {
+    "category": "Problem",
+    "slug": "mogel-i-kallaren",
+    "title": "Mögel i källaren: vad kan dränering hjälpa med?",
+    "intent": "Undvik säker artbestämning från bilder och hälsolöften.",
+    "outline": [
+      "Mikrobiell tillväxt och fukt",
+      "Vad dränering kan påverka",
+      "Ventilation och inredning",
+      "Fackmässig utredning och sanering",
+      "När kan rummet användas igen?"
+    ],
+    "services": [
+      "kallardranering",
+      "dranering",
+      "fuktskydd"
+    ],
+    "glossaryIds": [
+      "mikrobiell-pavaxt",
+      "relativ-luftfuktighet",
+      "fuktskada"
+    ],
+    "sources": [
+      "BOV"
+    ],
+    "image": "fukt",
+    "cta": "Boka hembesök",
+    "status": "draft"
+  },
+  {
+    "category": "Problem",
+    "slug": "vatten-pa-kallargolvet",
+    "title": "Vatten på källargolvet efter regn: gör så här",
+    "intent": "Ge säker triage och rätt kontaktväg.",
+    "outline": [
+      "Undvik el och förorenat vatten",
+      "Markvatten kontra återströmning",
+      "Dokumentera och kontakta försäkring",
+      "NSVA eller entreprenör?",
+      "Förebygg ny skada"
+    ],
+    "services": [
+      "oversvamningsskydd",
+      "dagvatten",
+      "dranering",
+      "va-arbeten"
+    ],
+    "glossaryIds": [
+      "aterstromning",
+      "spillvatten",
+      "skyfall"
+    ],
+    "sources": [
+      "NSVA",
+      "HBV"
+    ],
+    "image": "skyfall",
+    "cta": "Boka hembesök",
+    "status": "draft"
+  },
+  {
+    "category": "Problem",
+    "slug": "fukt-i-kallargolv",
+    "title": "Fukt i källargolv trots dränering",
+    "intent": "Beskriv begränsningar för väggdränering.",
+    "outline": [
+      "Kapillär transport under platta",
+      "Golvets ålder och material",
+      "Vattenledningar och läckage",
+      "Fuktmätning inför golvläggning",
+      "När konstruktör eller fuktsakkunnig behövs"
+    ],
+    "services": [
+      "kallardranering",
+      "husgrunder",
+      "fuktskydd"
+    ],
+    "glossaryIds": [
+      "kapillarbrytande-lager",
+      "betongplatta",
+      "markfukt"
+    ],
+    "sources": [
+      "BOV"
+    ],
+    "image": "platta",
+    "cta": "Boka hembesök",
+    "status": "draft"
+  },
+  {
+    "category": "Problem",
+    "slug": "kondens-eller-markfukt",
+    "title": "Kondens eller dålig dränering? Så skiljer man dem åt",
+    "intent": "Minska felaktiga beställningar.",
+    "outline": [
+      "Temperatur och daggpunkt",
+      "Fläckarnas placering",
+      "Sommarfukt och vinterfukt",
+      "Logga temperatur och RF",
+      "När utvändig åtgärd är rimlig"
+    ],
+    "services": [
+      "kallardranering",
+      "fuktskydd",
+      "dranering"
+    ],
+    "glossaryIds": [
+      "kondens",
+      "daggpunkt",
+      "relativ-luftfuktighet"
+    ],
+    "sources": [
+      "BOV"
+    ],
+    "image": "fukt",
+    "cta": "Boka hembesök",
+    "status": "draft"
+  },
+  {
+    "category": "Problem",
+    "slug": "blot-grasmatta",
+    "title": "Varför är gräsmattan alltid blöt?",
+    "intent": "Länka problem till tomtavvattning.",
+    "outline": [
+      "Regn, jordtyp och lågpunkter",
+      "Ytvatten eller högt grundvatten",
+      "Kontrollera stuprör",
+      "Infiltration kontra avledning",
+      "När behöver marken planeras om?"
+    ],
+    "services": [
+      "tomtdranering",
+      "dagvatten",
+      "tomtplanering",
+      "stenkista"
+    ],
+    "glossaryIds": [
+      "lagpunkt",
+      "infiltration",
+      "moranlera"
+    ],
+    "sources": [
+      "SGU",
+      "NSVAP"
+    ],
+    "image": "tomtlutning",
+    "cta": "Boka hembesök",
+    "status": "draft"
+  },
+  {
+    "category": "Problem",
+    "slug": "vatten-mot-husgrund",
+    "title": "Marken lutar mot huset: risker och lösningar",
+    "intent": "Förklara vattenvägar utan standardmått.",
+    "outline": [
+      "Identifiera bakfall",
+      "Takvatten och hårdgjorda ytor",
+      "Marknivå vid sockel",
+      "Alternativ: höjdsättning, ränna, magasin",
+      "Kontrollera grannpåverkan"
+    ],
+    "services": [
+      "tomtplanering",
+      "dranering",
+      "dagvatten"
+    ],
+    "glossaryIds": [
+      "bakfall",
+      "sockel",
+      "avrinningsvag"
+    ],
+    "sources": [
+      "NSVAP",
+      "BOV"
+    ],
+    "image": "tomtlutning",
+    "cta": "Boka hembesök",
+    "status": "draft"
+  },
+  {
+    "category": "Problem",
+    "slug": "vatten-i-garaget",
+    "title": "Vatten i garaget eller garagenedfarten",
+    "intent": "Identifiera inflödesväg och dämning.",
+    "outline": [
+      "Kontrollera tröskel och markfall",
+      "Ränna och spygatt",
+      "Pumpning kontra självfall",
+      "Vid regn: dokumentera säkert",
+      "Projektera åtgärd med fackman"
+    ],
+    "services": [
+      "dagvatten",
+      "oversvamningsskydd",
+      "uppfarter",
+      "garagegrund"
+    ],
+    "glossaryIds": [
+      "spygatt",
+      "damning",
+      "pumpbrunn"
+    ],
+    "sources": [
+      "NSVAP",
+      "NSVA"
+    ],
+    "image": "skyfall",
+    "cta": "Boka hembesök",
+    "status": "draft"
+  },
+  {
+    "category": "Problem",
+    "slug": "sprickor-grund-sattningar",
+    "title": "Sprickor i husgrund och sättningar: när är det allvarligt?",
+    "intent": "Styr till professionell riskbedömning.",
+    "outline": [
+      "Gamla kontra nya sprickor",
+      "Tecken på rörelse",
+      "Mark och grundvatten",
+      "Undvik schakt intill instabil grund",
+      "Kontakta konstruktör eller geotekniker"
+    ],
+    "services": [
+      "markforstarkning",
+      "husgrunder",
+      "markarbeten",
+      "dranering"
+    ],
+    "glossaryIds": [
+      "sattning",
+      "grundsula",
+      "geoteknik"
+    ],
+    "sources": [
+      "SGI",
+      "SGUV"
+    ],
+    "image": "schakt",
+    "cta": "Boka hembesök",
+    "status": "draft"
+  },
+  {
+    "category": "Problem",
+    "slug": "dranering-fungerar-inte",
+    "title": "Ny dränering men fortfarande fukt: vad kan vara fel?",
+    "intent": "Felsök utan att anta fel i arbetet.",
+    "outline": [
+      "Torktid och byggmaterial",
+      "Utlopp, brunnar och ledning",
+      "Fuktkällor under golv",
+      "Dokumentation och avtal",
+      "När reklamation eller oberoende kontroll är lämplig"
+    ],
+    "services": [
+      "dranering",
+      "kallardranering",
+      "dagvatten"
+    ],
+    "glossaryIds": [
+      "egenkontroll",
+      "draneringsledning",
+      "fuktmatning"
+    ],
+    "sources": [
+      "BOV",
+      "KOV2"
+    ],
+    "image": "grundsektion",
+    "cta": "Boka hembesök",
+    "status": "draft"
+  },
+  {
+    "category": "Process",
+    "slug": "nar-dranera-om",
+    "title": "Hur vet jag när huset behöver dräneras om?",
+    "intent": "Förklara funktion före ålder.",
+    "outline": [
+      "Dräneringens ålder och historik",
+      "Symptomcheck",
+      "Inspektion av brunnar",
+      "Fuktutredning",
+      "Prioritering före renovering"
+    ],
+    "services": [
+      "dranering",
+      "kallardranering"
+    ],
+    "glossaryIds": [
+      "draneringssystem",
+      "spolbrunn",
+      "fuktskada"
+    ],
+    "sources": [
+      "BOV"
+    ],
+    "image": "grundsektion",
+    "cta": "Boka hembesök",
+    "status": "draft"
+  },
+  {
+    "category": "Process",
+    "slug": "hur-gar-dranering-till",
+    "title": "Så går en dränering till från hembesök till återställning",
+    "intent": "Visa hela leveransen.",
+    "outline": [
+      "Hembesök och offert",
+      "Ledningsanvisning och schakt",
+      "Grundmur och dräneringssystem",
+      "Kontroll före återfyllnad",
+      "Återställning, dokumentation och ROT"
+    ],
+    "services": [
+      "dranering",
+      "fuktskydd",
+      "markarbeten",
+      "tradgardsanlaggning"
+    ],
+    "glossaryIds": [
+      "schakt",
+      "aterfyllning",
+      "egenkontroll"
+    ],
+    "sources": [
+      "PORD",
+      "ISOD",
+      "LED"
+    ],
+    "image": "process",
+    "cta": "Boka hembesök",
+    "status": "draft"
+  },
+  {
+    "category": "Process",
+    "slug": "hur-lang-tid-dranering",
+    "title": "Hur lång tid tar det att dränera ett hus?",
+    "intent": "Sätt realistiska förväntningar.",
+    "outline": [
+      "Omkrets och djup",
+      "Åtkomst, väder och jord",
+      "Etapper och leveranser",
+      "Bo kvar och passage",
+      "Hur ändringar i tidsplan kommuniceras"
+    ],
+    "services": [
+      "dranering",
+      "markarbeten"
+    ],
+    "glossaryIds": [
+      "etapp",
+      "schakt",
+      "tidsplan"
+    ],
+    "sources": [
+      "KOV",
+      "AV"
+    ],
+    "image": "process",
+    "cta": "Boka hembesök",
+    "status": "draft"
+  },
+  {
+    "category": "Process",
+    "slug": "dranera-en-sida",
+    "title": "Kan man dränera en sida av huset i taget?",
+    "intent": "Jämför delåtgärd och helhetslösning.",
+    "outline": [
+      "När lokal fukt är avgränsad",
+      "Systemets kontinuitet",
+      "Skarvar och anslutningar",
+      "Risk med att lämna gamla delar",
+      "Kostnad och dokumentation"
+    ],
+    "services": [
+      "dranering",
+      "kallardranering"
+    ],
+    "glossaryIds": [
+      "draneringsledning",
+      "grundmur",
+      "etapp"
+    ],
+    "sources": [
+      "BOV",
+      "PORD",
+      "ISOD"
+    ],
+    "image": "grundsektion",
+    "cta": "Boka hembesök",
+    "status": "draft"
+  },
+  {
+    "category": "Process",
+    "slug": "dranera-vinter",
+    "title": "Går det att dränera på vintern?",
+    "intent": "Bedöm tjäle, säkerhet och material.",
+    "outline": [
+      "Väder och tjälad mark",
+      "Schakt- och vattenhantering",
+      "Materialens temperaturkrav",
+      "Återställning som kan vänta",
+      "Frågor inför vinteroffert"
+    ],
+    "services": [
+      "dranering",
+      "markarbeten",
+      "tradgardsanlaggning"
+    ],
+    "glossaryIds": [
+      "tjale",
+      "aterfyllning",
+      "schakt"
+    ],
+    "sources": [
+      "AV",
+      "PORD",
+      "ISOD"
+    ],
+    "image": "process",
+    "cta": "Boka hembesök",
+    "status": "draft"
+  },
+  {
+    "category": "Process",
+    "slug": "kallarrenovering-fore-dranering",
+    "title": "Dränera före källarrenovering? Rätt ordning",
+    "intent": "Undvik inbyggd fukt i nya ytskikt.",
+    "outline": [
+      "Utred väggar och golv",
+      "Åtgärda vattenkällor",
+      "Följ upp fukt",
+      "Välj lämpliga material",
+      "Samordna med inomhusentreprenör"
+    ],
+    "services": [
+      "kallardranering",
+      "fuktskydd",
+      "dranering"
+    ],
+    "glossaryIds": [
+      "fuktsparr",
+      "diffusion",
+      "fuktkvot"
+    ],
+    "sources": [
+      "BOV"
+    ],
+    "image": "fukt",
+    "cta": "Boka hembesök",
+    "status": "draft"
+  },
+  {
+    "category": "Process",
+    "slug": "hur-lange-haller-dranering",
+    "title": "Hur länge håller en dränering?",
+    "intent": "Undvik garanterad livslängd.",
+    "outline": [
+      "Material, utförande och mark",
+      "Utlopp och skötsel",
+      "Tecken på nedsatt funktion",
+      "Inspektion och dokument",
+      "Garanti kontra teknisk livslängd"
+    ],
+    "services": [
+      "dranering",
+      "dagvatten"
+    ],
+    "glossaryIds": [
+      "teknisk-livslangd",
+      "garanti",
+      "spolbrunn"
+    ],
+    "sources": [
+      "BOV",
+      "KOV"
+    ],
+    "image": "grundsektion",
+    "cta": "Boka hembesök",
+    "status": "draft"
+  },
+  {
+    "category": "Process",
+    "slug": "dranering-eller-avfuktare",
+    "title": "Dränering eller avfuktare: vilken lösning passar?",
+    "intent": "Jämför mekanismer och kompletterande åtgärder.",
+    "outline": [
+      "Fukt i luft kontra vatten i mark",
+      "När avfuktning hjälper",
+      "När utvändigt fuktskydd behövs",
+      "Driftkostnader och uppföljning",
+      "Kombinera efter utredning"
+    ],
+    "services": [
+      "dranering",
+      "kallardranering",
+      "fuktskydd"
+    ],
+    "glossaryIds": [
+      "avfuktare",
+      "kondens",
+      "markfukt"
+    ],
+    "sources": [
+      "BOV"
+    ],
+    "image": "fukt",
+    "cta": "Boka hembesök",
+    "status": "draft"
+  },
+  {
+    "category": "Produkt",
+    "slug": "pordran-eller-isodran",
+    "title": "Pordrän eller Isodrän: vad ska jag välja?",
+    "intent": "Jämför system utan osakligt vinnarpåstående.",
+    "outline": [
+      "Systemprinciper",
+      "Skivor, överkant och dränering",
+      "Underlag och belastning",
+      "Jämför kompletta offerter",
+      "Följ respektive systemanvisning"
+    ],
+    "services": [
+      "fuktskydd",
+      "dranering",
+      "kallardranering"
+    ],
+    "glossaryIds": [
+      "pordran",
+      "isodran",
+      "draneringsskiva"
+    ],
+    "sources": [
+      "PORD",
+      "ISOD"
+    ],
+    "image": "skivor",
+    "cta": "Boka hembesök",
+    "status": "draft"
+  },
+  {
+    "category": "Produkt",
+    "slug": "knoppmatta-eller-dranerande-skiva",
+    "title": "Knoppmatta eller dränerande isolerskiva?",
+    "intent": "Förklara olika funktioner och konstruktioner.",
+    "outline": [
+      "Vad en knoppmatta gör",
+      "Dränerande isolering",
+      "Fukttransport och värme",
+      "Kompatibilitet och anslutningar",
+      "När projektering behövs"
+    ],
+    "services": [
+      "fuktskydd",
+      "dranering"
+    ],
+    "glossaryIds": [
+      "knoppmatta",
+      "draneringsskiva",
+      "diffusion"
+    ],
+    "sources": [
+      "BOV",
+      "PORD",
+      "ISOD"
+    ],
+    "image": "skivor",
+    "cta": "Boka hembesök",
+    "status": "draft"
+  },
+  {
+    "category": "Produkt",
+    "slug": "draneringsror",
+    "title": "Dräneringsrör: funktion, material och placering",
+    "intent": "Förklara utan universella installationsmått.",
+    "outline": [
+      "Perforerat kontra tätt rör",
+      "Systemets nivå och fall",
+      "Filtermaterial och geotextil",
+      "Inspektion och utlopp",
+      "Dokumenterad kontroll"
+    ],
+    "services": [
+      "dranering",
+      "dagvatten",
+      "va-arbeten"
+    ],
+    "glossaryIds": [
+      "draneringsror",
+      "fall",
+      "geotextil"
+    ],
+    "sources": [
+      "PORD",
+      "ISOD"
+    ],
+    "image": "grundsektion",
+    "cta": "Boka hembesök",
+    "status": "draft"
+  },
+  {
+    "category": "Produkt",
+    "slug": "makadam-och-markduk",
+    "title": "Makadam och markduk vid dränering",
+    "intent": "Förklara separering och vattenflöde.",
+    "outline": [
+      "Makadam kontra grus",
+      "Varför kornstorlek spelar roll",
+      "Geotextilens roll",
+      "Risk för igensättning",
+      "Välj enligt projektering"
+    ],
+    "services": [
+      "dranering",
+      "markarbeten",
+      "husgrunder"
+    ],
+    "glossaryIds": [
+      "makadam",
+      "geotextil",
+      "filterlager"
+    ],
+    "sources": [
+      "PORD",
+      "ISOD"
+    ],
+    "image": "lager",
+    "cta": "Boka hembesök",
+    "status": "draft"
+  },
+  {
+    "category": "Produkt",
+    "slug": "grundisolering-kallare",
+    "title": "Utvändig isolering av källarväggar",
+    "intent": "Förklara fukt- och värmeaspekter.",
+    "outline": [
+      "Värmeflöde och kalla ytor",
+      "Material och konstruktion",
+      "Överkant och sockel",
+      "Invändig isolering och risker",
+      "Fuktuppföljning"
+    ],
+    "services": [
+      "fuktskydd",
+      "kallardranering",
+      "dranering"
+    ],
+    "glossaryIds": [
+      "varmeisolering",
+      "koldbrygga",
+      "sockel"
+    ],
+    "sources": [
+      "BOV",
+      "PORD",
+      "ISOD"
+    ],
+    "image": "skivor",
+    "cta": "Boka hembesök",
+    "status": "draft"
+  },
+  {
+    "category": "Produkt",
+    "slug": "stenkista-eller-kassetter",
+    "title": "Stenkista eller dagvattenkassetter?",
+    "intent": "Jämför volym, mark och åtkomst.",
+    "outline": [
+      "Fördröjning kontra infiltration",
+      "Jord och grundvatten",
+      "Volym, bräddning och inspektion",
+      "Livscykel och skötsel",
+      "Kontroll med kommun/NSVA"
+    ],
+    "services": [
+      "stenkista",
+      "dagvatten",
+      "tomtdranering"
+    ],
+    "glossaryIds": [
+      "stenkista",
+      "dagvattenkassett",
+      "braddning"
+    ],
+    "sources": [
+      "SGU",
+      "SGUV",
+      "HBD"
+    ],
+    "image": "magasin",
+    "cta": "Boka hembesök",
+    "status": "draft"
+  },
+  {
+    "category": "Produkt",
+    "slug": "pumpbrunn-eller-sjalvfall",
+    "title": "Pumpbrunn eller självfall för dräneringsvatten?",
+    "intent": "Beskriv när pump kan behövas.",
+    "outline": [
+      "Utloppets nivå",
+      "Dämningsnivå",
+      "Pump och larm",
+      "Strömavbrott och underhåll",
+      "Fackmässig dimensionering"
+    ],
+    "services": [
+      "dagvatten",
+      "oversvamningsskydd",
+      "dranering",
+      "va-arbeten"
+    ],
+    "glossaryIds": [
+      "pumpbrunn",
+      "sjalvfall",
+      "damning"
+    ],
+    "sources": [
+      "NSVAP",
+      "NSVA"
+    ],
+    "image": "dagvatten",
+    "cta": "Boka hembesök",
+    "status": "draft"
+  },
+  {
+    "category": "Produkt",
+    "slug": "backventil-aterstromning",
+    "title": "Backventil och återströmningsskydd: vad gör de?",
+    "intent": "Förklara begränsningar och kontrollbehov.",
+    "outline": [
+      "Så uppstår baktryck",
+      "Separat kontra kombinerat nät",
+      "Backventilens begränsningar",
+      "Skötsel och ansvar",
+      "När VVS-firma behövs"
+    ],
+    "services": [
+      "oversvamningsskydd",
+      "va-arbeten",
+      "dagvatten"
+    ],
+    "glossaryIds": [
+      "backventil",
+      "aterstromning",
+      "kombinerat-ledningsnat"
+    ],
+    "sources": [
+      "NSVAP"
+    ],
+    "image": "skyfall",
+    "cta": "Boka hembesök",
+    "status": "draft"
+  },
+  {
+    "category": "Pris och ROT",
+    "slug": "vad-kostar-dranering",
+    "title": "Vad kostar dränering i Helsingborg?",
+    "intent": "Ge transparent prislogik, inte påhittad marknadsstatistik.",
+    "outline": [
+      "Omkrets, djup och åtkomst",
+      "Arbete, maskin, material och massor",
+      "Återställning och tillägg",
+      "Illustrativ kalkyl före/efter ROT",
+      "Boka hembesök för exakt offert"
+    ],
+    "services": [
+      "dranering",
+      "markarbeten",
+      "tradgardsanlaggning"
+    ],
+    "glossaryIds": [
+      "fast-pris",
+      "rot-avdrag",
+      "ata-arbete"
+    ],
+    "sources": [
+      "KOV",
+      "ROT",
+      "ROT2"
+    ],
+    "image": "process",
+    "cta": "Boka hembesök",
+    "status": "draft"
+  },
+  {
+    "category": "Pris och ROT",
+    "slug": "pris-per-meter-dranering",
+    "title": "Dränering per löpmeter: vad ingår i priset?",
+    "intent": "Visa varför meterpris inte räcker.",
+    "outline": [
+      "Mät husets omkrets",
+      "Djup och hörn",
+      "Grundmur och tillägg",
+      "Jämför pris per moment",
+      "Frågor att ställa om moms och ROT"
+    ],
+    "services": [
+      "dranering",
+      "fuktskydd",
+      "markarbeten"
+    ],
+    "glossaryIds": [
+      "lopmeter",
+      "fast-pris",
+      "schakt"
+    ],
+    "sources": [
+      "KOV",
+      "ROT"
+    ],
+    "image": "grundsektion",
+    "cta": "Boka hembesök",
+    "status": "draft"
+  },
+  {
+    "category": "Pris och ROT",
+    "slug": "rotavdrag-dranering",
+    "title": "ROT-avdrag vid dränering: villkor och räkneexempel",
+    "intent": "Redovisa årtal och behörighet korrekt.",
+    "outline": [
+      "Vilka arbeten kan omfattas?",
+      "Ägande och bostad",
+      "Arbetskostnad kontra maskin/material",
+      "Räkneexempel 2026",
+      "Ansökan och ansvar om avdrag nekas"
+    ],
+    "services": [
+      "dranering",
+      "kallardranering",
+      "va-arbeten"
+    ],
+    "glossaryIds": [
+      "rot-avdrag",
+      "f-skatt",
+      "arbetskostnad"
+    ],
+    "sources": [
+      "ROT",
+      "ROT2"
+    ],
+    "image": "process",
+    "cta": "Boka hembesök",
+    "status": "draft"
+  },
+  {
+    "category": "Pris och ROT",
+    "slug": "jamfora-draneringsofferter",
+    "title": "Så jämför du offerter för dränering",
+    "intent": "Gör kunden trygg inför avtal.",
+    "outline": [
+      "Samma omfattning i offerterna",
+      "System och material",
+      "Maskin, massor och återställning",
+      "Prisform och ändringar",
+      "Garanti och kontrollplan"
+    ],
+    "services": [
+      "dranering",
+      "fuktskydd",
+      "dagvatten"
+    ],
+    "glossaryIds": [
+      "offert",
+      "fast-pris",
+      "ata-arbete"
+    ],
+    "sources": [
+      "KOV",
+      "ROT"
+    ],
+    "image": "process",
+    "cta": "Boka hembesök",
+    "status": "draft"
+  },
+  {
+    "category": "Pris och ROT",
+    "slug": "garanti-dranering",
+    "title": "Garanti på dränering: vad ska ingå?",
+    "intent": "Skilj avtalad garanti från lagstadgade rättigheter.",
+    "outline": [
+      "Vad garantin gäller",
+      "Undantag och underhåll",
+      "Produktgaranti kontra utförande",
+      "Dokumentation och reklamation",
+      "Kontrollera villkor innan start"
+    ],
+    "services": [
+      "dranering",
+      "fuktskydd"
+    ],
+    "glossaryIds": [
+      "garanti",
+      "reklamation",
+      "slutkontroll"
+    ],
+    "sources": [
+      "KOV",
+      "KOV2"
+    ],
+    "image": "process",
+    "cta": "Boka hembesök",
+    "status": "draft"
+  },
+  {
+    "category": "Pris och ROT",
+    "slug": "forsakring-fuktskada",
+    "title": "Täcker försäkringen fukt eller översvämning i källaren?",
+    "intent": "Undvik generella täckningslöften.",
+    "outline": [
+      "Plötslig skada kontra långvarig fukt",
+      "Läs försäkringsvillkor",
+      "Dokumentera utan att riskera säkerheten",
+      "Kontakta försäkringsbolag och NSVA",
+      "Förebyggande entreprenad"
+    ],
+    "services": [
+      "oversvamningsskydd",
+      "dranering",
+      "dagvatten"
+    ],
+    "glossaryIds": [
+      "fuktskada",
+      "skyfall",
+      "aterstromning"
+    ],
+    "sources": [
+      "NSVA",
+      "KOV"
+    ],
+    "image": "skyfall",
+    "cta": "Boka hembesök",
+    "status": "draft"
+  },
+  {
+    "category": "DIY",
+    "slug": "kontrollera-marklutning",
+    "title": "DIY: kontrollera marklutningen runt huset",
+    "intent": "Enkel säker observation från marknivå.",
+    "outline": [
+      "Gå runt huset efter regn",
+      "Hitta bakfall och lågpunkter",
+      "Använd enkel nivåkontroll",
+      "Fotografera vattenvägar",
+      "När ska markentreprenör anlitas?"
+    ],
+    "services": [
+      "tomtplanering",
+      "dagvatten",
+      "dranering"
+    ],
+    "glossaryIds": [
+      "bakfall",
+      "lagpunkt",
+      "avrinningsvag"
+    ],
+    "sources": [
+      "NSVAP"
+    ],
+    "image": "tomtlutning",
+    "cta": "Boka hembesök",
+    "status": "draft"
+  },
+  {
+    "category": "DIY",
+    "slug": "rensa-stupror-och-brunnar",
+    "title": "DIY: håll stuprör och dagvattenbrunnar fria",
+    "intent": "Säker skötsel från tillgänglig plats.",
+    "outline": [
+      "Visuell kontroll utan höjdarbete",
+      "Löv och skräp vid tillgängligt inlopp",
+      "Tecken på stopp",
+      "Undvik att gå ner i brunnar",
+      "Ring fackman vid återkommande stopp"
+    ],
+    "services": [
+      "dagvatten",
+      "va-arbeten"
+    ],
+    "glossaryIds": [
+      "stupror",
+      "dagvattenbrunn",
+      "sandfang"
+    ],
+    "sources": [
+      "NSVAP"
+    ],
+    "image": "dagvatten",
+    "cta": "Boka hembesök",
+    "status": "draft"
+  },
+  {
+    "category": "DIY",
+    "slug": "mata-luftfuktighet",
+    "title": "DIY: följ luftfuktigheten i källaren",
+    "intent": "Visa loggning och mätningens gränser.",
+    "outline": [
+      "Placera hygrometer",
+      "Logga temperatur och RF över tid",
+      "Jämför väder och lukt",
+      "Fukt i luft är inte fukt i vägg",
+      "När behövs mätning i konstruktion?"
+    ],
+    "services": [
+      "kallardranering",
+      "fuktskydd",
+      "dranering"
+    ],
+    "glossaryIds": [
+      "hygrometer",
+      "relativ-luftfuktighet",
+      "daggpunkt"
+    ],
+    "sources": [
+      "BOV"
+    ],
+    "image": "fukt",
+    "cta": "Boka hembesök",
+    "status": "draft"
+  },
+  {
+    "category": "DIY",
+    "slug": "forbered-skyfall",
+    "title": "DIY: förbered huset inför skyfall",
+    "intent": "Prioritera förebyggande och akut säkerhet.",
+    "outline": [
+      "Kontrollera prognos och vattenvägar",
+      "Flytta känsliga saker i tid",
+      "Rensa åtkomliga inlopp",
+      "Säker avskärmning utan grannskada",
+      "Undvik vatten med elrisk och kontakta rätt aktör"
+    ],
+    "services": [
+      "oversvamningsskydd",
+      "dagvatten",
+      "tomtplanering"
+    ],
+    "glossaryIds": [
+      "skyfall",
+      "avrinningsvag",
+      "lagpunkt"
+    ],
+    "sources": [
+      "NSVAP",
+      "HBG",
+      "SMHI"
+    ],
+    "image": "skyfall",
+    "cta": "Boka hembesök",
+    "status": "draft"
+  },
+  {
+    "category": "DIY",
+    "slug": "inspektera-dranering",
+    "title": "DIY: fem kontroller av dräneringen utan att gräva",
+    "intent": "Låt kund observera utan riskfyllda ingrepp.",
+    "outline": [
+      "Dokumentera historik",
+      "Se efter fuktfläckar",
+      "Observera åtkomlig brunn från marknivå",
+      "Kontrollera stuprör och markfall",
+      "Boka bedömning vid återkommande problem"
+    ],
+    "services": [
+      "dranering",
+      "dagvatten",
+      "kallardranering"
+    ],
+    "glossaryIds": [
+      "spolbrunn",
+      "grundmur",
+      "draneringssystem"
+    ],
+    "sources": [
+      "BOV",
+      "NSVAP"
+    ],
+    "image": "grundsektion",
+    "cta": "Boka hembesök",
+    "status": "draft"
+  },
+  {
+    "category": "DIY",
+    "slug": "skydda-kallare-forvaring",
+    "title": "DIY: förvara saker säkrare i en fuktig källare",
+    "intent": "Tillfällig skadebegränsning utan falsk trygghet.",
+    "outline": [
+      "Undvik fuktkänsligt material",
+      "Håll avstånd till kalla ytor",
+      "Följ luftfuktighet",
+      "Kontrollera efter regn",
+      "Utred orsaken innan permanent inredning"
+    ],
+    "services": [
+      "kallardranering",
+      "dranering",
+      "fuktskydd"
+    ],
+    "glossaryIds": [
+      "kondens",
+      "fuktskada",
+      "hygrometer"
+    ],
+    "sources": [
+      "BOV"
+    ],
+    "image": "fukt",
+    "cta": "Boka hembesök",
+    "status": "draft"
+  },
+  {
+    "category": "DIY",
+    "slug": "underhall-marksten",
+    "title": "DIY: förebygg sättningar och vattenpölar i marksten",
+    "intent": "Skötsel och tidig observation.",
+    "outline": [
+      "Kontrollera fall och fogar",
+      "Rensa ytan skonsamt",
+      "Notera återkommande rörelser",
+      "Undvik att dölja större sättningar",
+      "När underbyggnad måste göras om"
+    ],
+    "services": [
+      "stensattning",
+      "uppfarter",
+      "dagvatten"
+    ],
+    "glossaryIds": [
+      "sattning",
+      "fog",
+      "barlager"
+    ],
+    "sources": [
+      "NSVAP",
+      "SGI"
+    ],
+    "image": "marksten",
+    "cta": "Boka hembesök",
+    "status": "draft"
+  },
+  {
+    "category": "DIY",
+    "slug": "kontrollera-stodmur",
+    "title": "DIY: kontrollera stödmuren utan att belasta den",
+    "intent": "Känn igen varningssignaler på säkert avstånd.",
+    "outline": [
+      "Lutning, bukter och sprickor",
+      "Vattenutlopp",
+      "Dokumentera förändring",
+      "Avspärra vid instabilitet",
+      "Kontakta specialist innan ingrepp"
+    ],
+    "services": [
+      "stodmurar",
+      "markforstarkning",
+      "dagvatten"
+    ],
+    "glossaryIds": [
+      "jordtryck",
+      "stodmur",
+      "erosion"
+    ],
+    "sources": [
+      "SGI"
+    ],
+    "image": "stodmur",
+    "cta": "Boka hembesök",
+    "status": "draft"
+  },
+  {
+    "category": "DIY",
+    "slug": "forbered-hembesok",
+    "title": "Checklista: förbered hembesök inför dränering",
+    "intent": "Gör platsbesöket effektivt.",
+    "outline": [
+      "Fotografier och symptomlogg",
+      "Ritningar och tidigare arbeten",
+      "Kända ledningar och brunnar",
+      "Prioriteringar för återställning",
+      "Frågor om pris, garanti och ROT"
+    ],
+    "services": [
+      "dranering",
+      "dagvatten",
+      "markarbeten"
+    ],
+    "glossaryIds": [
+      "offert",
+      "ledningsanvisning",
+      "garanti"
+    ],
+    "sources": [
+      "KOV",
+      "LED",
+      "ROT"
+    ],
+    "image": "process",
+    "cta": "Boka hembesök",
+    "status": "draft"
+  },
+  {
+    "category": "DIY",
+    "slug": "skotsel-efter-dranering",
+    "title": "DIY: skötsel efter färdig dränering",
+    "intent": "Underhåll och uppföljning över tid.",
+    "outline": [
+      "Spara ritning och foton",
+      "Kontrollera markfall och stuprör",
+      "Håll åtkomliga brunnar fria",
+      "Följ fukt över tid",
+      "Rapportera avvikelse till entreprenör"
+    ],
+    "services": [
+      "dranering",
+      "dagvatten",
+      "tradgardsanlaggning"
+    ],
+    "glossaryIds": [
+      "egenkontroll",
+      "slutkontroll",
+      "spolbrunn"
+    ],
+    "sources": [
+      "BOV",
+      "NSVAP",
+      "KOV2"
+    ],
+    "image": "process",
+    "cta": "Boka hembesök",
+    "status": "draft"
+  },
+  {
+    "category": "Lokalt",
+    "slug": "markforhallanden-helsingborg",
+    "title": "Markförhållanden i Helsingborg: jord, grundvatten och dränering",
+    "intent": "Ge lokalt underbyggd planeringskunskap.",
+    "outline": [
+      "SGU-kartor och osäkerhet",
+      "Jordarter och genomsläpplighet",
+      "Kust, nivåer och vattenvägar",
+      "Så undersöks en fastighet",
+      "Exempel på orter utan risketiketter"
+    ],
+    "services": [
+      "dranering",
+      "tomtdranering",
+      "markarbeten",
+      "markforstarkning"
+    ],
+    "glossaryIds": [
+      "moranlera",
+      "genomslapplighet",
+      "grundvatten"
+    ],
+    "sources": [
+      "SGU",
+      "SGUV",
+      "HBA"
+    ],
+    "image": "tomtlutning",
+    "cta": "Boka hembesök",
+    "status": "draft"
+  },
+  {
+    "category": "Lokalt",
+    "slug": "skyfall-helsingborg",
+    "title": "Skyfall och översvämningar i Helsingborg: vad kan villaägare göra?",
+    "intent": "Koppla till stadens modell och NSVA.",
+    "outline": [
+      "Så läses riskmodellen",
+      "Hav, lågpunkter och skyfallsstråk",
+      "Fastighetens ansvar",
+      "Rätt kontakt vid skada",
+      "Långsiktiga markåtgärder"
+    ],
+    "services": [
+      "oversvamningsskydd",
+      "dagvatten",
+      "dranering"
+    ],
+    "glossaryIds": [
+      "aterkomsttid",
+      "skyfall",
+      "lagpunkt"
+    ],
+    "sources": [
+      "HBG",
+      "NSVA",
+      "NSVAP"
+    ],
+    "image": "skyfall",
+    "cta": "Boka hembesök",
+    "status": "draft"
+  },
+  {
+    "category": "Lokalt",
+    "slug": "dagvatten-nsva-helsingborg",
+    "title": "Dagvatten i Helsingborg: vad ansvarar NSVA och fastighetsägaren för?",
+    "intent": "Redovisa ansvar och anslutning utan generella lov.",
+    "outline": [
+      "Tre typer av vatten",
+      "Förbindelsepunkt och fastighet",
+      "Kontrollera ledningssystem",
+      "Felanmälan till rätt aktör",
+      "Planering av nya privata ledningar"
+    ],
+    "services": [
+      "dagvatten",
+      "va-arbeten",
+      "stenkista",
+      "dranering"
+    ],
+    "glossaryIds": [
+      "forbindelsepunkt",
+      "servisledning",
+      "dagvatten"
+    ],
+    "sources": [
+      "HBV",
+      "NSVA",
+      "HBD"
+    ],
+    "image": "dagvatten",
+    "cta": "Boka hembesök",
+    "status": "draft"
+  },
+  {
+    "category": "Lokalt",
+    "slug": "dranera-hus-raa-ramlosa",
+    "title": "Dränera hus i Råå och Ramlösa: frågor att ta med till hembesöket",
+    "intent": "Anpassa planering utan att tillskriva alla hus samma risk.",
+    "outline": [
+      "Olika hustyper och åtkomst",
+      "Närhet till vatten bedöms med karta",
+      "Kontrollera marknivå och källare",
+      "Dagvatten och lokala regler",
+      "Återställning och offert"
+    ],
+    "services": [
+      "dranering",
+      "kallardranering",
+      "dagvatten"
+    ],
+    "glossaryIds": [
+      "grundmur",
+      "markfukt",
+      "skyfall"
+    ],
+    "sources": [
+      "HBA",
+      "HBG",
+      "SGU"
+    ],
+    "image": "grundsektion",
+    "cta": "Boka hembesök",
+    "status": "draft"
+  },
+  {
+    "category": "Lokalt",
+    "slug": "dranering-odakra-paarp",
+    "title": "Dränering i Ödåkra och Påarp: jord och tomtplanering",
+    "intent": "Koppla byarnas olika förutsättningar till undersökning.",
+    "outline": [
+      "Variera mellan fastigheter",
+      "SGU och markobservation",
+      "Tomtens lågpunkter",
+      "Åtkomst och masshantering",
+      "Planera hembesök"
+    ],
+    "services": [
+      "dranering",
+      "tomtdranering",
+      "tomtplanering"
+    ],
+    "glossaryIds": [
+      "genomslapplighet",
+      "schakt",
+      "lagpunkt"
+    ],
+    "sources": [
+      "HBA",
+      "SGU",
+      "NSVAP"
+    ],
+    "image": "tomtlutning",
+    "cta": "Boka hembesök",
+    "status": "draft"
+  },
+  {
+    "category": "Lokalt",
+    "slug": "marklov-ledningskollen-helsingborg",
+    "title": "Behövs marklov och ledningsanvisning vid dränering i Helsingborg?",
+    "intent": "Gör tillstånd och säkerhet begripliga.",
+    "outline": [
+      "Kontakta kommunen vid nivåändring",
+      "Skillnad privat mark och allmän plats",
+      "Ledningskollen och egna ledningar",
+      "Avledning och VA-frågor",
+      "Ansvar före byggstart"
+    ],
+    "services": [
+      "dranering",
+      "markarbeten",
+      "va-arbeten",
+      "tomtplanering"
+    ],
+    "glossaryIds": [
+      "marklov",
+      "ledningsanvisning",
+      "servisledning"
+    ],
+    "sources": [
+      "HBL",
+      "LED",
+      "HBV"
+    ],
+    "image": "schakt",
+    "cta": "Boka hembesök",
+    "status": "draft"
+  }
+]

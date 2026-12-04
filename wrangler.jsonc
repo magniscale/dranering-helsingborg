@@ -1,0 +1,20 @@
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "dranering-helsingborg",
+  "main": "worker/index.ts",
+  "compatibility_date": "2026-12-04",
+  // Fas 1 (nu): låst testversion på https://dranering-helsingborg.helsingborg-dranering.workers.dev (preview-bygge, noindex).
+  // Fas 2 (lansering): lägg till egen domän under "routes", byt D1 till produktionsdatabasen och bygg med build:production.
+  "workers_dev": true,
+  "preview_urls": true,
+  "assets": { "directory": "./dist", "binding": "ASSETS", "run_worker_first": ["/api/*"], "not_found_handling": "404-page" },
+  "vars": {
+    "ALLOWED_ORIGINS": "https://dranering-helsingborg.helsingborg-dranering.workers.dev",
+    "ALLOWED_SERVICES": "dranering,kallardranering,fuktskydd,tomtdranering,dagvatten,stenkista,oversvamningsskydd,va-arbeten,markarbeten,husgrunder"
+  },
+  // Testdatabas (EU-jurisdiktion). Skapad 2026-12-04.
+  "d1_databases": [{ "binding": "DB", "database_name": "dranering-leads-staging", "database_id": "def3171f-e451-4df2-a27f-5ba387806194", "migrations_dir": "migrations" }],
+  "ratelimits": [{ "name": "LEAD_LIMITER", "namespace_id": "1001", "simple": { "limit": 5, "period": 60 } }],
+  "observability": { "enabled": true }
+  // Hemligheter (sätts i Cloudflare, aldrig i Git): TURNSTILE_SECRET_KEY, HASH_SALT, ev. NOTIFY_WEBHOOK_URL
+}

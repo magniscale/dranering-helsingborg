@@ -1,0 +1,10 @@
+---
+import { getCollection } from "astro:content"; import Base from "../../layouts/Base.astro"; import { isLive } from "../../lib/site";
+const all = (await getCollection("services")).filter((s) => isLive(s.data.status));
+const core = all.filter((s) => s.data.core), more = all.filter((s) => !s.data.core);
+---
+<Base title="Tjänster – dränering, dagvatten och markarbeten i Helsingborg" description="Översikt över tjänster inom dränering, fuktskydd, dagvatten och markarbeten i Helsingborg. Välj tjänst och boka hembesök." crumbs={[{name:"Start",href:"/"},{name:"Tjänster"}]}>
+<div class="wrap"><h1>Tjänster i Helsingborg</h1><p>Dränering och fukt står i centrum. Dagvatten och markarbeten kompletterar när vattnet behöver ledas bort på rätt sätt.</p>
+<h2>Dränering, fukt och dagvatten</h2><div class="grid">{core.map((s) => <div class="card"><a class="stretch" href={`/tjanster/${s.data.slug}/`}><h3>{s.data.title}</h3><p>{s.data.intro}</p></a></div>)}</div>
+{more.length > 0 && <><h2>Mark och anläggning</h2><div class="grid">{more.map((s) => <div class="card"><a class="stretch" href={`/tjanster/${s.data.slug}/`}><h3>{s.data.title}</h3><p>{s.data.intro}</p></a></div>)}</div></>}</div>
+</Base>

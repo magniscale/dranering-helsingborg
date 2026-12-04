@@ -1,0 +1,858 @@
+[
+  {
+    "slug": "dranering",
+    "name": "Dränering av husgrund",
+    "intro": "Skydda grundmuren mot markrelaterad fukt med en lösning anpassad till huset.",
+    "symptoms": "Källarlukt, saltutfällningar, fuktiga väggar, vatten efter regn.",
+    "headings": [
+      "Vad är dränering?",
+      "Tecken på att huset behöver dräneras",
+      "När är annan åtgärd bättre?",
+      "Systemets delar och material",
+      "Så går arbetet till",
+      "Pris, ROT och tidsplan",
+      "Garanti och återställning"
+    ],
+    "steps": [
+      "Hembesök och fuktbild",
+      "Ledningar och riskbedömning",
+      "Etappvis schakt",
+      "Kontroll och förberedelse av grundmur",
+      "Dräneringsrör och utvändigt fuktskydd",
+      "Kontroll före återfyllning",
+      "Återställning och överlämning"
+    ],
+    "faq": [
+      {
+        "question": "Måste hela huset grävas upp?",
+        "answer": "Nej, omfattningen avgörs av systemets skick och orsaken."
+      },
+      {
+        "question": "Försvinner all källarlukt?",
+        "answer": "Inte säkert, eftersom ventilation, golvfukt och andra skador kan bidra."
+      },
+      {
+        "question": "Kan jag bo kvar?",
+        "answer": "Ofta, men tillträde, buller och säkerhet planeras individuellt."
+      }
+    ],
+    "relatedServices": [
+      "fuktskydd",
+      "dagvatten",
+      "markarbeten",
+      "tomtplanering"
+    ],
+    "sources": [
+      "BOV",
+      "PORD",
+      "ISOD",
+      "ROT",
+      "KOV"
+    ],
+    "image": "grundsektion",
+    "status": "draft"
+  },
+  {
+    "slug": "kallardranering",
+    "name": "Källardränering",
+    "intro": "Utred och minska fuktbelastningen på källarväggar.",
+    "symptoms": "Puts släpper, väggar luktar, fukt vid golv.",
+    "headings": [
+      "Fukt i källare",
+      "Vägg eller golv?",
+      "Fuktutredning före renovering",
+      "Utvändig isolering",
+      "När kan ytskikt återställas?"
+    ],
+    "steps": [
+      "Inspektera väggar och golv",
+      "Bedöm fuktkällor",
+      "Planera åtkomst",
+      "Åtgärda utvändigt",
+      "Mät och följ upp innan inredning"
+    ],
+    "faq": [
+      {
+        "question": "Kan jag måla direkt?",
+        "answer": "Vänta tills materialens fuktförhållanden och lämpligt ytskikt bedömts."
+      },
+      {
+        "question": "Hjälper avfuktare?",
+        "answer": "Den kan minska luftfuktigheten men löser inte vattenbelastning utifrån."
+      }
+    ],
+    "relatedServices": [
+      "dranering",
+      "fuktskydd",
+      "dagvatten"
+    ],
+    "sources": [
+      "BOV",
+      "PORD",
+      "ISOD"
+    ],
+    "image": "grundsektion",
+    "status": "draft"
+  },
+  {
+    "slug": "fuktskydd",
+    "name": "Fuktskydd och grundisolering",
+    "intro": "Anpassa väggens fuktskydd och isolering till konstruktionen.",
+    "symptoms": "Kalla källarväggar, avflagning, kondens, åldrat skydd.",
+    "headings": [
+      "Fuktskydd kontra dränering",
+      "Pordrän och Isodrän",
+      "Täta och dränerande lösningar",
+      "Anslutningar och sockel",
+      "Kontroll och dokumentation"
+    ],
+    "steps": [
+      "Kontrollera underlag",
+      "Välj system med projektör/leverantör",
+      "Förbered mur",
+      "Montera enligt systemanvisning",
+      "Skydda överkant och dokumentera"
+    ],
+    "faq": [
+      {
+        "question": "Är tjockast skiva bäst?",
+        "answer": "Nej, konstruktion, fukt, last och isoleringsbehov styr."
+      },
+      {
+        "question": "Kan man blanda system?",
+        "answer": "Kontrollera kompatibilitet och leverantörens anvisning."
+      }
+    ],
+    "relatedServices": [
+      "dranering",
+      "kallardranering",
+      "husgrunder"
+    ],
+    "sources": [
+      "BOV",
+      "PORD",
+      "ISOD"
+    ],
+    "image": "skivor",
+    "status": "draft"
+  },
+  {
+    "slug": "tomtdranering",
+    "name": "Tomtdränering",
+    "intro": "Minska stående vatten på tomten efter bedömning av avrinning och jord.",
+    "symptoms": "Blöt gräsmatta, vattenpölar, lerig mark.",
+    "headings": [
+      "Varför är tomten blöt?",
+      "Marklutning och jordarter",
+      "Dräneringsstråk",
+      "Utlopp och ansvar",
+      "Återställning"
+    ],
+    "steps": [
+      "Kartlägg lågpunkter",
+      "Undersök jord och utlopp",
+      "Planera avvattning",
+      "Installera och kontrollera",
+      "Återställ mark"
+    ],
+    "faq": [
+      {
+        "question": "Kan jag leda vattnet till grannen?",
+        "answer": "Nej, utforma lösningen så att andra inte skadas."
+      },
+      {
+        "question": "Räcker en stenkista?",
+        "answer": "Bara om infiltration och placering är lämpliga."
+      }
+    ],
+    "relatedServices": [
+      "dagvatten",
+      "tomtplanering",
+      "markarbeten"
+    ],
+    "sources": [
+      "SGU",
+      "NSVAP",
+      "HBD"
+    ],
+    "image": "tomtlutning",
+    "status": "draft"
+  },
+  {
+    "slug": "dagvatten",
+    "name": "Dagvattenhantering",
+    "intro": "Led regn- och smältvatten till rätt mottagare utan att belasta grunden.",
+    "symptoms": "Stuprör svämmar över, pölar vid fasad, vatten i garagenedfart.",
+    "headings": [
+      "Dagvatten, dräneringsvatten och spillvatten",
+      "Stuprör och ledningar",
+      "Brunnar och magasin",
+      "Kommunala regler",
+      "Skyfall och underhåll"
+    ],
+    "steps": [
+      "Inspektera avrinning",
+      "Kontrollera anslutning med NSVA",
+      "Dimensionera lösning",
+      "Installera separata ledningar där tillåtet",
+      "Funktionskontroll"
+    ],
+    "faq": [
+      {
+        "question": "Får dagvatten gå till avloppet?",
+        "answer": "Kontrollera fastighetens system och NSVA:s krav."
+      },
+      {
+        "question": "Kan dränering ensam stoppa skyfall?",
+        "answer": "Nej, markytor och kapacitet måste också bedömas."
+      }
+    ],
+    "relatedServices": [
+      "dranering",
+      "tomtdranering",
+      "stenkista",
+      "va-arbeten",
+      "oversvamningsskydd"
+    ],
+    "sources": [
+      "NSVA",
+      "NSVAP",
+      "NSVAO",
+      "HBD"
+    ],
+    "image": "dagvatten",
+    "status": "draft"
+  },
+  {
+    "slug": "stenkista",
+    "name": "Stenkista och dagvattenmagasin",
+    "intro": "Utred om infiltration eller fördröjning passar fastigheten.",
+    "symptoms": "Överbelastat utlopp, vatten på uppfart, dålig avrinning.",
+    "headings": [
+      "Infiltration eller fördröjning?",
+      "Stenkista mot kassetter",
+      "Jordens genomsläpplighet",
+      "Placering och bräddning",
+      "Skötsel"
+    ],
+    "steps": [
+      "Kontrollera grundvatten och jord",
+      "Stäm av regler",
+      "Dimensionera med säkerhetsavstånd",
+      "Installera inlopp och inspektion",
+      "Dokumentera bräddväg"
+    ],
+    "faq": [
+      {
+        "question": "Kan man installera i tät lera?",
+        "answer": "Ofta krävs annan lösning eller särskild dimensionering."
+      },
+      {
+        "question": "Hur stor ska den vara?",
+        "answer": "Beror på yta, regn, jord, utlopp och lokala krav."
+      }
+    ],
+    "relatedServices": [
+      "dagvatten",
+      "tomtdranering",
+      "oversvamningsskydd"
+    ],
+    "sources": [
+      "SGU",
+      "SGUV",
+      "HBD",
+      "NSVAP"
+    ],
+    "image": "magasin",
+    "status": "draft"
+  },
+  {
+    "slug": "oversvamningsskydd",
+    "name": "Översvämningsskydd och skyfall",
+    "intro": "Identifiera vattenvägar och minska sårbarheten med anpassade åtgärder.",
+    "symptoms": "Vatten vid källartrappa, garage eller entré, återströmning.",
+    "headings": [
+      "Vatten från mark, ledning eller hav?",
+      "Skyfallskarta",
+      "Höjdsättning och barriärer",
+      "Pumpning och återströmning",
+      "Akuta kontaktvägar"
+    ],
+    "steps": [
+      "Kartlägg risk och ansvar",
+      "Kontakta NSVA vid VA-fråga",
+      "Projektera ytor och pump/avledning",
+      "Utför",
+      "Testa och planera underhåll"
+    ],
+    "faq": [
+      {
+        "question": "Vem ringer jag akut?",
+        "answer": "Vid fara för liv ring 112, kontakta försäkring och NSVA vid relevant översvämning."
+      },
+      {
+        "question": "Kan en backventil lösa allt?",
+        "answer": "Nej, den är en del av en bedömd VA-lösning."
+      }
+    ],
+    "relatedServices": [
+      "dagvatten",
+      "dranering",
+      "tomtplanering",
+      "va-arbeten"
+    ],
+    "sources": [
+      "HBG",
+      "NSVA",
+      "NSVAP"
+    ],
+    "image": "skyfall",
+    "status": "draft"
+  },
+  {
+    "slug": "va-arbeten",
+    "name": "VA-arbeten och ledningsschakt",
+    "intro": "Planera säkra arbeten för vatten, spillvatten och dagvatten.",
+    "symptoms": "Stopp, trasiga ledningar, felkoppling, återkommande läckage.",
+    "headings": [
+      "VA och ansvar",
+      "Ledningsanvisning",
+      "Byte av ledningar",
+      "Anslutning och samordning",
+      "Provning"
+    ],
+    "steps": [
+      "Utred ledningar",
+      "Ledningskollen",
+      "Kontrollera tillstånd och fackkompetens",
+      "Schakta och lägg ledning",
+      "Provning och återställning"
+    ],
+    "faq": [
+      {
+        "question": "Vem äger servisledningen?",
+        "answer": "Kontrollera förbindelsepunkten och VA-huvudmannens besked."
+      },
+      {
+        "question": "Måste allt bytas samtidigt?",
+        "answer": "Bedöm skick och samordningsnytta."
+      }
+    ],
+    "relatedServices": [
+      "dagvatten",
+      "markarbeten",
+      "ledningsarbeten"
+    ],
+    "sources": [
+      "NSVA",
+      "HBV",
+      "LED"
+    ],
+    "image": "dagvatten",
+    "status": "draft"
+  },
+  {
+    "slug": "markarbeten",
+    "name": "Markarbeten och schaktning",
+    "intro": "Förbered mark säkert inför byggnation, vattenlösningar och utemiljö.",
+    "symptoms": "Ojämn eller instabil mark, behov av schakt för ny konstruktion.",
+    "headings": [
+      "Vad ingår?",
+      "Schakt och massor",
+      "Säkerhet och ledningar",
+      "Bärighet och packning",
+      "Kostnad och återställning"
+    ],
+    "steps": [
+      "Besiktiga plats",
+      "Sök ledningar och tillstånd",
+      "Planera schakt och massor",
+      "Utför med rätt maskin och skydd",
+      "Kontrollera nivåer och lämna över"
+    ],
+    "faq": [
+      {
+        "question": "Hur nära huset kan man gräva?",
+        "answer": "Bedöms efter grund och mark, schakt får inte underminera grunden."
+      },
+      {
+        "question": "Vad händer med massorna?",
+        "answer": "Sorteras och hanteras utifrån kvalitet och regler."
+      }
+    ],
+    "relatedServices": [
+      "dranering",
+      "husgrunder",
+      "tomtplanering",
+      "markforstarkning"
+    ],
+    "sources": [
+      "LED",
+      "AV",
+      "NV",
+      "SGI"
+    ],
+    "image": "schakt",
+    "status": "draft"
+  },
+  {
+    "slug": "husgrunder",
+    "name": "Husgrunder och grundläggning",
+    "intro": "Förbered en stabil, fuktsäker grund utifrån konstruktörens krav.",
+    "symptoms": "Nybyggnad, tillbyggnad, garage eller sättningsrisk.",
+    "headings": [
+      "Grundtyper",
+      "Platta på mark",
+      "Bärlager och kapillärbrytning",
+      "Isolering och radonskydd",
+      "Kontroll inför gjutning"
+    ],
+    "steps": [
+      "Geoteknisk bedömning",
+      "Projektering",
+      "Schakt",
+      "Bärlager och packning",
+      "Ledningar och isolering",
+      "Kontroll inför gjutning"
+    ],
+    "faq": [
+      {
+        "question": "Kan man bygga på lera?",
+        "answer": "Kräver bedömning av bärighet och sättningar."
+      },
+      {
+        "question": "Vad ingår i grundofferten?",
+        "answer": "Specificera mark, ledningar, isolering, gjutning och gränsdragning."
+      }
+    ],
+    "relatedServices": [
+      "markarbeten",
+      "markforstarkning",
+      "garagegrund",
+      "fuktskydd"
+    ],
+    "sources": [
+      "SGI",
+      "SGU",
+      "BOV"
+    ],
+    "image": "platta",
+    "status": "draft"
+  },
+  {
+    "slug": "garagegrund",
+    "name": "Garagegrund och tillbyggnad",
+    "intro": "Planera grund och avvattning före byggstart.",
+    "symptoms": "Ny garagebyggnad, låg garageinfart, tillbyggnad.",
+    "headings": [
+      "Grundtyp",
+      "Marknivåer och dränering",
+      "Garageinfart",
+      "Bygglov och projektgräns",
+      "Pris"
+    ],
+    "steps": [
+      "Kontrollera ritning och tillstånd",
+      "Schakta",
+      "Bygg underlag",
+      "Förbered ledningar",
+      "Kontrollera innan nästa entreprenad"
+    ],
+    "faq": [
+      {
+        "question": "Behövs dränering runt garage?",
+        "answer": "Beror på grundtyp och vattenbelastning."
+      },
+      {
+        "question": "Måste gammal grund tas bort?",
+        "answer": "Bedöms utifrån konstruktion och skick."
+      }
+    ],
+    "relatedServices": [
+      "husgrunder",
+      "markarbeten",
+      "dagvatten",
+      "uppfarter"
+    ],
+    "sources": [
+      "HBL",
+      "BOV",
+      "SGI"
+    ],
+    "image": "platta",
+    "status": "draft"
+  },
+  {
+    "slug": "tomtplanering",
+    "name": "Tomtplanering och finplanering",
+    "intro": "Skapa fungerande höjder, tillgängliga ytor och naturlig avrinning.",
+    "symptoms": "Mark lutar mot huset, svårskött slänt, ojämn gräsmatta.",
+    "headings": [
+      "Grov- och finplanering",
+      "Höjdsättning",
+      "Jord och massor",
+      "Tillstånd",
+      "Så återställs tomten"
+    ],
+    "steps": [
+      "Mät höjder",
+      "Planera vattenvägar",
+      "Flytta och forma massor",
+      "Packa där det behövs",
+      "Lägg matjord och återställ"
+    ],
+    "faq": [
+      {
+        "question": "Kan all mark göras plan?",
+        "answer": "Nivåer och avrinning behöver fungera, ibland krävs stödmur."
+      },
+      {
+        "question": "Kan jag behöva marklov?",
+        "answer": "Kontakta kommunen om planerad nivåändring."
+      }
+    ],
+    "relatedServices": [
+      "tomtdranering",
+      "markarbeten",
+      "stodmurar",
+      "tradgardsanlaggning"
+    ],
+    "sources": [
+      "HBL",
+      "NSVAP",
+      "SGU"
+    ],
+    "image": "tomtlutning",
+    "status": "draft"
+  },
+  {
+    "slug": "stensattning",
+    "name": "Stensättning och marksten",
+    "intro": "Anlägg hållbara gångar, entréer och uteplatser med rätt underbyggnad.",
+    "symptoms": "Sättningar, vickande plattor, vattenpölar.",
+    "headings": [
+      "Materialval",
+      "Underbyggnad",
+      "Kantstöd",
+      "Fall och avvattning",
+      "Underhåll"
+    ],
+    "steps": [
+      "Planera nivåer",
+      "Schakta",
+      "Bygg och packa lager",
+      "Lägg sten och kantstöd",
+      "Kontrollera fall och fogar"
+    ],
+    "faq": [
+      {
+        "question": "Varför sjunker markstenen?",
+        "answer": "Underlag, packning, vatten eller belastning kan bidra."
+      },
+      {
+        "question": "Kan gammal sten återbrukas?",
+        "answer": "Ja om den är hel och passar lösningen."
+      }
+    ],
+    "relatedServices": [
+      "uppfarter",
+      "tomtplanering",
+      "dagvatten"
+    ],
+    "sources": [
+      "SGU",
+      "NSVAP"
+    ],
+    "image": "marksten",
+    "status": "draft"
+  },
+  {
+    "slug": "stodmurar",
+    "name": "Stödmurar och terrassering",
+    "intro": "Håll tillbaka jord med dimensionerad konstruktion och vattenavledning.",
+    "symptoms": "Lutande mur, sprickor, jordtryck, erosion.",
+    "headings": [
+      "Stödmur kontra trädgårdsmur",
+      "Jordtryck",
+      "Dränering bakom mur",
+      "Dimensionering och lov",
+      "Underhåll"
+    ],
+    "steps": [
+      "Bedöm jord och last",
+      "Kontrollera lov",
+      "Projektera grund och mur",
+      "Installera dränering",
+      "Kontrollera och återfyll"
+    ],
+    "faq": [
+      {
+        "question": "Kan jag räta upp en lutande mur?",
+        "answer": "Utred stabilitet först, undvik arbete intill instabil mur."
+      },
+      {
+        "question": "Behövs bygglov?",
+        "answer": "Beror på utformning, plats och regler, fråga kommunen."
+      }
+    ],
+    "relatedServices": [
+      "tomtplanering",
+      "markforstarkning",
+      "dagvatten"
+    ],
+    "sources": [
+      "SGI",
+      "HBL"
+    ],
+    "image": "stodmur",
+    "status": "draft"
+  },
+  {
+    "slug": "uppfarter",
+    "name": "Uppfarter och parkeringar",
+    "intro": "Bygg en körbar yta som tål lasten och leder bort vatten.",
+    "symptoms": "Spårbildning, tjällyft, vatten vid garage.",
+    "headings": [
+      "Grus, marksten och asfalt",
+      "Bärlager",
+      "Fall",
+      "Avvattningsränna",
+      "Kostnad och underhåll"
+    ],
+    "steps": [
+      "Bedöm trafiklast",
+      "Planera höjder",
+      "Schakta",
+      "Packa bärlager",
+      "Lägg ytskikt och kontrollera avrinning"
+    ],
+    "faq": [
+      {
+        "question": "Vad är billigast?",
+        "answer": "Jämför hela konstruktionen och underhållet, inte enbart ytskiktet."
+      },
+      {
+        "question": "Kan vattnet ledas ut på gatan?",
+        "answer": "Kontrollera kommunens krav och undvik att skapa problem."
+      }
+    ],
+    "relatedServices": [
+      "stensattning",
+      "dagvatten",
+      "tomtplanering"
+    ],
+    "sources": [
+      "NSVAP",
+      "HBD"
+    ],
+    "image": "marksten",
+    "status": "draft"
+  },
+  {
+    "slug": "tradgardsanlaggning",
+    "name": "Trädgårdsanläggning och återställning",
+    "intro": "Återställ eller utveckla grönytor efter markarbete.",
+    "symptoms": "Skadad gräsmatta, hård jord, blöta planteringar.",
+    "headings": [
+      "Återställning efter dränering",
+      "Matjord och växtbädd",
+      "Gräsmatta",
+      "Skydda ledningar och fuktskydd",
+      "Skötsel"
+    ],
+    "steps": [
+      "Dokumentera befintligt",
+      "Planera material",
+      "Justera mark",
+      "Lägg matjord och gräs",
+      "Lämna skötselråd"
+    ],
+    "faq": [
+      {
+        "question": "Måste hela trädgården göras om?",
+        "answer": "Nej, omfattning avtalas efter arbetszon och transporter."
+      },
+      {
+        "question": "När får jag plantera?",
+        "answer": "Efter slutlig nivå och hänsyn till ledningar och grund."
+      }
+    ],
+    "relatedServices": [
+      "dranering",
+      "tomtplanering",
+      "stensattning"
+    ],
+    "sources": [
+      "BOV",
+      "NSVAP"
+    ],
+    "image": "tomtlutning",
+    "status": "draft"
+  },
+  {
+    "slug": "poolgravning",
+    "name": "Poolgrävning",
+    "intro": "Förbered poolplats med rätt stabilitet, grundvattenhantering och åtkomst.",
+    "symptoms": "Planerad pool, hög vattennivå eller trång tomt.",
+    "headings": [
+      "Markbedömning",
+      "Grundvatten och upplyftning",
+      "Schakt",
+      "Massor",
+      "Poolgrund och återställning"
+    ],
+    "steps": [
+      "Kontrollera poolleverantörens krav",
+      "Ledningsanvisning",
+      "Riskbedöm schakt",
+      "Schakta och förbered botten",
+      "Överlämna till poolinstallatör"
+    ],
+    "faq": [
+      {
+        "question": "Kan pool installeras på alla tomter?",
+        "answer": "Beror på jord, vatten, åtkomst och konstruktion."
+      },
+      {
+        "question": "Ingår poolen?",
+        "answer": "Specificera vem som ansvarar för pool och installation."
+      }
+    ],
+    "relatedServices": [
+      "markarbeten",
+      "husgrunder",
+      "dagvatten"
+    ],
+    "sources": [
+      "SGU",
+      "SGUV",
+      "LED"
+    ],
+    "image": "schakt",
+    "status": "draft"
+  },
+  {
+    "slug": "markforstarkning",
+    "name": "Markförstärkning och sättningar",
+    "intro": "Utred markens stabilitet innan åtgärd väljs.",
+    "symptoms": "Sprickor, sjunkande mark, lutning, återkommande sättningar.",
+    "headings": [
+      "Vad orsakar sättningar?",
+      "Geoteknisk utredning",
+      "Materialbyte och packning",
+      "Specialistmetoder",
+      "Kontroll"
+    ],
+    "steps": [
+      "Avgränsa risk",
+      "Anlita geotekniker vid behov",
+      "Välj projekterad metod",
+      "Utför med kontroll",
+      "Följ upp rörelser"
+    ],
+    "faq": [
+      {
+        "question": "Kan man bara fylla igen sättningen?",
+        "answer": "Inte utan att bedöma bakomliggande orsak."
+      },
+      {
+        "question": "Kan dränering orsaka rörelser?",
+        "answer": "Förändrade vattenförhållanden kan påverka vissa jordar."
+      }
+    ],
+    "relatedServices": [
+      "markarbeten",
+      "husgrunder",
+      "stodmurar"
+    ],
+    "sources": [
+      "SGI",
+      "SGU",
+      "SGUV"
+    ],
+    "image": "schakt",
+    "status": "draft"
+  },
+  {
+    "slug": "ledningsarbeten",
+    "name": "Kabel- och ledningsarbeten",
+    "intro": "Utför markförberedelser för ledningar med samordnad fackkompetens.",
+    "symptoms": "Ny el, fiber, belysning eller laddpunkt.",
+    "headings": [
+      "Ledningsanvisning",
+      "Schakt och skyddsrör",
+      "Samordning med installatör",
+      "Återfyllning",
+      "Dokumentation"
+    ],
+    "steps": [
+      "Kontakta ledningsägare",
+      "Planera sträckning",
+      "Schakta säkert",
+      "Förlägg enligt ansvarig installatör",
+      "Dokumentera"
+    ],
+    "faq": [
+      {
+        "question": "Får en markentreprenör koppla el?",
+        "answer": "Elinstallation ska utföras av behörigt registrerat elinstallationsföretag där krav gäller."
+      },
+      {
+        "question": "Kan ledningar läggas i samma schakt?",
+        "answer": "Samordna avstånd och krav med ledningsägare."
+      }
+    ],
+    "relatedServices": [
+      "markarbeten",
+      "va-arbeten"
+    ],
+    "sources": [
+      "LED",
+      "AV"
+    ],
+    "image": "schakt",
+    "status": "draft"
+  },
+  {
+    "slug": "bergarbeten",
+    "name": "Bergschakt och rivning",
+    "intro": "Hantera berg eller befintliga konstruktioner med rätt specialistkompetens.",
+    "symptoms": "Berg i schakt, gammal betong, hinder i mark.",
+    "headings": [
+      "Berg eller block?",
+      "Metodval",
+      "Risker och omgivning",
+      "Tillstånd",
+      "Masshantering"
+    ],
+    "steps": [
+      "Inventera hinder",
+      "Bedöm vibrationer och konstruktion",
+      "Anlita behörig specialist vid behov",
+      "Utför kontrollerat",
+      "Transportera och återställ"
+    ],
+    "faq": [
+      {
+        "question": "Kan allt berg spräckas utan risk?",
+        "answer": "Nej, omgivning och metod måste bedömas."
+      },
+      {
+        "question": "Ingår bortforsling?",
+        "answer": "Specificera massor och mottagare."
+      }
+    ],
+    "relatedServices": [
+      "markarbeten",
+      "husgrunder",
+      "markforstarkning"
+    ],
+    "sources": [
+      "AV",
+      "SGI",
+      "NV"
+    ],
+    "image": "schakt",
+    "status": "draft"
+  }
+]

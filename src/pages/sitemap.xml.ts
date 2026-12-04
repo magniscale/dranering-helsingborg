@@ -1,0 +1,10 @@
+import { getCollection } from "astro:content"; import { MODE, indexable, company } from "../lib/site"; import areas from "../data/areas.json";
+export async function GET({ site }: { site: URL }) {
+  const urls = ["/"]; if (MODE === "production") {
+    urls.push("/tjanster/", "/guider/", "/ordbok/", "/pris/", "/garanti/", "/om-oss/", "/kontakt/");
+    for (const s of await getCollection("services")) if (indexable(s.data.status)) urls.push(`/tjanster/${s.data.slug}/`);
+    for (const g of await getCollection("guides")) if (indexable(g.data.status)) urls.push(`/guider/${g.data.slug}/`);
+    for (const a of areas) if (company.verifiedCoverage.includes(a.slug)) urls.push(`/omraden/${a.slug}/`);
+  }
+  return new Response(`<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">${urls.map((u) => `<url><loc>${site.origin}${u}</loc></url>`).join("")}</urlset>`, { headers: { "content-type": "application/xml" } });
+}
