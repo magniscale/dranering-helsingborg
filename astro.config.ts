@@ -5,7 +5,7 @@ import { rehypeGlossary } from "./src/lib/annotate.ts";
 
 const glossary = JSON.parse(readFileSync(new URL("./src/data/glossary.json", import.meta.url), "utf8"));
 export default defineConfig({
-  site: process.env.SITE_URL ?? "https://draneringhelsingborg.se",   // domän ej verifierad
+  site: process.env.SITE_URL ?? "https://xn--drneringhelsingborg-hwb.se",   // dräneringhelsingborg.se (IDN/punycode)
   output: "static",
   trailingSlash: "always",
   build: { format: "directory", inlineStylesheets: "always" },

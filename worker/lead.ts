@@ -5,7 +5,7 @@ export interface Env {
   DB?: D1Like;
   LEAD_LIMITER?: { limit(o: { key: string }): Promise<{ success: boolean }> };
   TURNSTILE_SECRET_KEY?: string;
-  ALLOWED_ORIGINS?: string;      // kommaseparerad, t.ex. https://draneringhelsingborg.se
+  ALLOWED_ORIGINS?: string;      // kommaseparerad, t.ex. https://xn--drneringhelsingborg-hwb.se (dräneringhelsingborg.se)
   ALLOWED_SERVICES?: string;     // kommaseparerad lista med tjänst-slugs
   NOTIFY_WEBHOOK_URL?: string;   // valfri; ersätts av godkänd e-postleverantör
   HASH_SALT?: string;

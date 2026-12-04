@@ -41,9 +41,9 @@ Läs `RAPPORT.md` för verifierat/ej verifierat och `KOMPLETTERINGSLISTA.md` fö
 Varje push till `main` bygger och laddar upp på nytt. Andra grenar får en egen preview-adress.
 
 ### Fas 2 – lansering på egen domän
-1. Lägg till domänen i Cloudflare och byt namnservrar hos registraren.
+1. Domänen **dräneringhelsingborg.se** finns som zon i Cloudflare. Tekniskt namn (punycode): `xn--drneringhelsingborg-hwb.se`. Ange namnservrarna `aleena.ns.cloudflare.com` och `chip.ns.cloudflare.com` hos registraren.
 2. Skapa produktionsdatabasen (`dranering-leads`, EU) och byt `database_id`. Kör `npx wrangler d1 migrations apply dranering-leads --remote`.
-3. Lägg till domänen i `routes` (`{ "pattern": "<domän>", "custom_domain": true }`), i `ALLOWED_ORIGINS`, i `site` i `astro.config.ts` och i Turnstile-widgetens domänlista.
+3. Lägg till `{ "pattern": "xn--drneringhelsingborg-hwb.se", "custom_domain": true }` (och `www.` om den ska användas) i `routes`, och `https://xn--drneringhelsingborg-hwb.se` i `ALLOWED_ORIGINS`. Webbläsare skickar Origin i punycode. `site` och Turnstile är redan inställda på domänen.
 4. Byt build command till `LAUNCH_DOMAIN_APPROVED=1 npm run build:production`. Bygget stoppar tills alla grindar är gröna.
 5. CSP: byt från `Report-Only` till skarp. HSTS först efter verifierad HTTPS.
 
