@@ -1,0 +1,115 @@
+---
+import Base from "../layouts/Base.astro"; import PageHero from "../components/PageHero.astro"; import Faq from "../components/Faq.astro"; import InlineCta from "../components/InlineCta.astro"; import CTA from "../components/CTA.astro";
+import data from "../data/products.json"; import brands from "../data/brands.json";
+type P = { id: string; retailer: string; title: string; variant: string; brand: string | null; url: string; img: string | null; cat: string; desc: string };
+const products = data.products as P[]; const cats = data.cats as Record<string, string>;
+const order = ["ror", "delar", "brunn", "markavlopp", "fuktskydd", "duk", "ranna", "stupror", "inomhus"];
+const slug = (c: string) => `kat-${c}`;
+const otherBrands = [...new Set(products.map((p) => p.brand).filter((b): b is string => !!b))].filter((b) => !brands.some((x) => x.name.toLowerCase().startsWith(b.toLowerCase()))).sort();
+const faq = [
+  { q: "Vad behöver jag köpa för att dränera runt huset?", a: "En komplett husdränering består i regel av dräneringsrör, spolbrunnar, böjar och kopplingar, markduk eller fiberduk, dränerande material som makadam, fuktskydd för grundmuren (till exempel en fuktskyddsmatta) samt tätt markavloppsrör från brunnarna till utloppet. Till det kommer eventuell isolering, en pumpbrunn om utloppet ligger högre än dräneringen och material för återställning." },
+  { q: "Hur mycket dräneringsrör behöver jag?", a: "Räkna husets omkrets och lägg till cirka 10 procent för spill, kapning och anslutningar. Avståndet från dräneringen till utloppet – dagvattenledning, stenkista eller dike – läggs till som tätt markavloppsrör. Ett hus på 10 × 12 meter har en omkrets på 44 meter och behöver alltså runt 49 meter dräneringsrör, plus ledningen till utloppet." },
+  { q: "Vilken dimension på dräneringsröret ska jag välja?", a: "För husdränering runt villor används ofta rör med ytterdiameter 110 mm, medan klenare dimensioner som 58–92 mm är vanliga för tomtdränering och kortare sträckor. Välj samma system och dimension på rör, brunnar och kopplingar, eller använd övergångar. Vid stora vattenmängder eller långa sträckor bör dimensionen bestämmas vid projektering." },
+  { q: "Hur många spolbrunnar behövs?", a: "Brunnarna placeras så att hela ledningen kan spolas och kontrolleras, i praktiken ofta vid husets hörn där ledningen byter riktning. Ett rektangulärt hus får därför vanligtvis fyra spolbrunnar, eller färre om ledningen dras runt hörnen med böjar och brunnarna placeras så att alla sträckor ändå nås." },
+  { q: "Behövs både markduk och makadam?", a: "Ja, oftast. Makadammen runt röret låter vattnet rinna fram till röret, och markduken skiljer det dränerande lagret från omgivande jord så att finmaterial inte slammar igen dräneringen. Utan duk kan särskilt lerjord sätta igen dräneringen i förtid." },
+  { q: "Hur mycket fuktskyddsmatta ska jag köpa?", a: "Multiplicera husets omkrets med grundmurens höjd från grundsulan upp till strax ovan marknivå, och lägg till cirka 10 procent för skarvar, hörn och överlapp. Ett hus med 44 meters omkrets och 2,2 meter hög källarvägg behöver ungefär 44 × 2,4 × 1,1 ≈ 116 m². Följ tillverkarens anvisning om överlapp och avslutningslist." },
+  { q: "Kan jag dränera huset själv?", a: "Det går, men det är ett tungt jobb som kräver maskin, säker schaktning nära huset och kunskap om fall, fuktskydd och utlopp. Beställ alltid ledningsanvisning innan du gräver. ROT-avdrag gäller bara arbete som utförs av ett företag, inte material du köper och lägger själv." },
+  { q: "Säljer Dränering Helsingborg produkterna?", a: "Nej. Vi samarbetar med Byggmax och K-Bygg för att visa produkterna här, men du köper dem själv direkt hos återförsäljaren. Pris, lagerstatus, leverans och reklamation hanteras av butiken. Länkarna innehåller en spårningskod som visar att du kommer från vår webbplats. Vill du att vi gör hela jobbet ingår material i vår offert." },
+  { q: "Varför visas inga priser?", a: "Priser, kampanjer och lagerstatus ändras ofta och kan skilja sig mellan butiker. Därför visar vi bara produkten och länkar direkt till återförsäljaren, där du ser aktuellt pris." },
+];
+const schema = [{ "@context": "https://schema.org", "@type": "FAQPage", mainEntity: faq.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })) }];
+---
+<Base title="Dräneringsprodukter – rör, brunnar och fuktskydd" description={`${products.length} produkter för dränering, dagvatten och fuktskydd hos Byggmax och K-Bygg. Räkna ut vad och hur mycket du behöver, och läs om de vanligaste varumärkena.`} status="approved" schema={schema} crumbs={[{name:"Helsingborg",href:"/"},{name:"Produkter"}]}>
+<PageHero title="Produkter för dränering och fuktskydd" lead={`${products.length} produkter från Byggmax och K-Bygg: dräneringsrör, brunnar, kopplingar, markrännor, markduk och fuktskydd. Räkna ut vad du behöver och klicka dig vidare till butiken.`} image="husgrund"
+  tiles={[{label:"Så mycket behöver du köpa",href:"#berakna"},{label:"Alla produkter",href:"#produkter"},{label:"Varumärken",href:"#varumarken"},{label:"Frågor och svar",href:"#faq"}]} />
+
+<div class="band paper" style="padding-top:48px"><div class="wrap">
+<div class="note warn" role="note"><p style="margin:0"><strong>Samarbete:</strong> Vi samarbetar med Byggmax och K-Bygg för att tillhandahålla produkterna på den här sidan. Du köper själv direkt hos återförsäljarna, som ansvarar för pris, leverans och reklamation. Länkarna till butikerna innehåller en spårningskod.</p></div>
+
+<article class="prose">
+<h2 id="berakna">Så vet du vad och hur mycket du ska köpa</h2>
+<p>Allt utgår från husets omkrets och grundmurens höjd. Mät husets längd och bredd längs grunden, ta reda på hur djupt grunden går och var vattnet ska ledas ut. Sedan räknar du så här:</p>
+<ul>
+<li><strong>Dräneringsrör:</strong> omkretsen + cirka 10 procent för kapning och anslutningar.</li>
+<li><strong>Markavloppsrör (tätt):</strong> sträckan från dräneringen till utloppet, alltså dagvattenledning, stenkista eller dike.</li>
+<li><strong>Spolbrunnar:</strong> så att hela ledningen kan spolas, ofta en per hörn.</li>
+<li><strong>Böjar, grenrör och muffar:</strong> en böj per riktningsändring som inte går via en brunn, ett grenrör per stuprör eller sidoledning, och muffar vid skarvar.</li>
+<li><strong>Fuktskyddsmatta:</strong> omkretsen × grundmurens höjd + 10 procent för överlapp.</li>
+<li><strong>Markduk:</strong> omkretsen × cirka 1,5–2 meter, så att duken kan läggas runt det dränerande lagret.</li>
+<li><strong>Makadam (till exempel 16–32 mm):</strong> cirka 0,1–0,15 m³ per meter runt röret. Mer om källarväggen återfylls med dränerande material.</li>
+</ul>
+</article>
+
+<section class="calc-tool" aria-labelledby="h-kalk">
+<h3 id="h-kalk">Räkna ut materialåtgången</h3>
+<form id="mcalc" class="fgrid" onsubmit="return false">
+<div><label for="mL">Husets längd (m)</label><input id="mL" type="number" inputmode="decimal" min="1" max="100" step="0.1" value="12"></div>
+<div><label for="mB">Husets bredd (m)</label><input id="mB" type="number" inputmode="decimal" min="1" max="100" step="0.1" value="10"></div>
+<div><label for="mH">Grundmurens höjd (m)</label><input id="mH" type="number" inputmode="decimal" min="0.2" max="4" step="0.1" value="2.2"><p class="meta">Källare ofta 2–2,5 m, krypgrund och platta 0,4–1 m.</p></div>
+<div><label for="mU">Ledning till utloppet (m)</label><input id="mU" type="number" inputmode="decimal" min="0" max="200" step="1" value="10"></div>
+<div><label for="mK">Antal hörn</label><input id="mK" type="number" inputmode="numeric" min="4" max="20" step="1" value="4"></div>
+</form>
+<table class="calc-out"><caption>Ungefärlig materialåtgång</caption><tbody>
+<tr><th scope="row">Husets omkrets</th><td class="n" id="oO">44 m</td></tr>
+<tr><th scope="row">Dräneringsrör</th><td class="n" id="oR">49 m</td></tr>
+<tr><th scope="row">Markavloppsrör till utlopp</th><td class="n" id="oU">10 m</td></tr>
+<tr><th scope="row">Spolbrunnar</th><td class="n" id="oS">4 st</td></tr>
+<tr><th scope="row">Fuktskyddsmatta</th><td class="n" id="oF">117 m²</td></tr>
+<tr><th scope="row">Markduk</th><td class="n" id="oM">88 m²</td></tr>
+<tr><th scope="row">Makadam runt röret</th><td class="n" id="oK">5,3–7,9 m³</td></tr>
+</tbody></table>
+<p class="meta">Beräkningen är en grov uppskattning för ett rektangulärt hus och ersätter inte projektering. Dimension, fall, utloppets höjd och mängden återfyllning beror på huset och marken.</p>
+</section>
+
+<InlineCta variant="offert" />
+
+<h2 id="produkter">Alla produkter</h2>
+<div class="pfilter" role="group" aria-label="Filtrera produkter">
+<label for="pq">Sök produkt</label><input id="pq" type="search" placeholder="t.ex. 110, spolbrunn, markduk" autocomplete="off">
+<div class="pf-row"><span class="meta">Butik:</span> <button type="button" class="chip on" data-shop="">Alla</button><button type="button" class="chip" data-shop="Byggmax">Byggmax</button><button type="button" class="chip" data-shop="K-Bygg">K-Bygg</button></div>
+<p class="meta" id="pcount" aria-live="polite">{products.length} produkter</p>
+</div>
+<nav aria-label="Produktkategorier"><ul class="chips" style="margin:8px 0 0">{order.map((c) => <li><a href={`#${slug(c)}`}>{cats[c]}</a></li>)}</ul></nav>
+{order.map((c) => { const list = products.filter((p) => p.cat === c); return list.length > 0 && <section class="pcat" aria-labelledby={slug(c)}>
+<h3 id={slug(c)}>{cats[c]} <span class="meta">({list.length})</span></h3>
+<div class="pgrid">{list.map((p) => <article class="pcard" data-shop={p.retailer} data-q={`${p.title} ${p.variant} ${p.brand ?? ""}`.toLowerCase()}>
+  <div class="pimg">{p.img && <img src={p.img} alt={`${p.title}${p.variant ? `, ${p.variant}` : ""}`} width="320" height="240" loading="lazy" decoding="async" referrerpolicy="no-referrer" />}</div>
+  <p class="pmeta"><span class={`shop shop-${p.retailer === "Byggmax" ? "bm" : "kb"}`}>{p.retailer}</span>{p.brand && <span>{p.brand}</span>}</p>
+  <h4>{p.title}</h4>{p.variant && <p class="pvar">{p.variant}</p>}
+  <p class="pdesc">{p.desc}</p>
+  <a class="btn sec pbtn" href={p.url} rel="sponsored nofollow noopener" target="_blank">Se produkten hos {p.retailer}<span class="visually-hidden"> (öppnas i ny flik)</span></a>
+</article>)}</div></section>; })}
+<p class="meta" style="margin-top:24px">Produktnamn och bilder kommer från Byggmax och K-Bygg och hämtades {data.fetched}. Sortimentet ändras – kontrollera pris, storlek och lagerstatus hos butiken. Beskrivningarna är våra egna och generella för produkttypen.</p>
+
+<h2 id="varumarken">Välkända varumärken för dränering och fuktskydd</h2>
+<p>Det här är några av de tillverkare och varumärken som du ofta möter när du köper dräneringsrör, brunnar, markrännor och fuktskydd.</p>
+<div class="bgrid">{brands.map((b) => <article class="bcard"><div class="bmark" aria-hidden="true">{b.name.slice(0, 1)}</div><div>
+<h3>{b.name}</h3>{b.origin && <p class="meta">{b.origin}</p>}<p>{b.text}</p><p><strong>Produkter:</strong> {b.products}</p>{b.url && <p><a href={b.url} rel="nofollow noopener">{b.url.replace(/^https?:\/\/(www\.)?/, "").replace(/\/$/, "")}</a></p>}</div></article>)}</div>
+{otherBrands.length > 0 && <p>I sortimentet finns också produkter från {otherBrands.join(", ")}.</p>}
+<p class="meta">Varumärkena tillhör respektive ägare. Vi har inget samarbete med tillverkarna.</p>
+
+<h2 id="faq">Frågor och svar om dräneringsprodukter</h2>
+<Faq items={faq} />
+<div class="actions" style="margin-top:32px"><CTA service="dranering" label="Boka hembesök" /></div>
+</div></div>
+<script>
+const num = (id: string) => Math.max(0, parseFloat((document.getElementById(id) as HTMLInputElement).value.replace(",", ".")) || 0);
+const f1 = (n: number) => n.toLocaleString("sv-SE", { maximumFractionDigits: 1 });
+const set = (id: string, t: string) => { (document.getElementById(id) as HTMLElement).textContent = t; };
+function calc() {
+  const O = 2 * (num("mL") + num("mB")), H = num("mH");
+  set("oO", `${f1(O)} m`); set("oR", `${Math.ceil(O * 1.1)} m`); set("oU", `${Math.ceil(num("mU"))} m`); set("oS", `${Math.max(2, Math.round(num("mK")))} st`);
+  set("oF", `${Math.ceil(O * (H + 0.2) * 1.1)} m²`); set("oM", `${Math.ceil(O * 1.8 * 1.1)} m²`); set("oK", `${f1(O * 0.1 * 1.2)}–${f1(O * 0.15 * 1.2)} m³`);
+}
+document.getElementById("mcalc")!.addEventListener("input", calc); calc();
+const cards = [...document.querySelectorAll<HTMLElement>(".pcard")]; const q = document.getElementById("pq") as HTMLInputElement; let shop = "";
+function filter() {
+  const t = q.value.trim().toLowerCase(); let n = 0;
+  cards.forEach((c) => { const ok = (!shop || c.dataset.shop === shop) && (!t || c.dataset.q!.includes(t)); c.hidden = !ok; if (ok) n++; });
+  document.querySelectorAll<HTMLElement>(".pcat").forEach((s) => { s.hidden = !s.querySelector(".pcard:not([hidden])"); });
+  set("pcount", `${n} produkter`);
+}
+q.addEventListener("input", filter);
+document.querySelectorAll<HTMLButtonElement>("[data-shop]").forEach((b) => { if (b.tagName !== "BUTTON") return; b.addEventListener("click", () => { shop = b.dataset.shop!; document.querySelectorAll("button[data-shop]").forEach((x) => x.classList.toggle("on", x === b)); filter(); }); });
+</script>
+</Base>

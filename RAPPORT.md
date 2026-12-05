@@ -119,3 +119,14 @@ node scripts/qa/e2e.mjs && node scripts/qa/scan320.mjs
 
 - **Om oss och sidfoten:** nytt avsnitt "Vi samarbetar med lokala specialister" (lokala mark- och anläggningsföretag, offert utan kostnad). Texten står också i sidfoten efter raden om MagniScale Consulting AB.
 - **Väder:** `GET /api/weather/<slug>/` i Workern hämtar SMHI:s öppna punktprognos (snow1g, CC BY 4.0), cachar 15 minuter och returnerar temperatur, väderbeskrivning, regnflagga, nederbörd mm/h, nederbörd kommande 24 h och luftfuktighet. Komponenten `Weather.astro` visar det med ikon på alla 15 ortsidor. Inga personuppgifter skickas till SMHI; webbläsaren pratar bara med den egna domänen. Enhetstester i `test/weather.test.ts`.
+
+## 2026-12-05: Produktsida /produkter/
+
+- 163 produkter (74 från Byggmax, 89 från K-Bygg) hämtade 2026-12-05 ur kategorierna "Dränering & fuktisolering" och "Dränering". Rådata i `data-src/produkter/`, byggs med `python3 scripts/build_products.py` till `src/data/products.json`.
+- Titel och bild kommer från återförsäljaren (bilderna länkas från deras CDN, ingen kopia på vår server). Beskrivningarna är egna, per produkttyp. Inga priser visas.
+- Länkar: `rel="sponsored nofollow noopener"`, ny flik, med `?utm_source=Dr%C3%A4neringhelsingborg-magniscale-affiliate`.
+- Samarbetsruta högst upp, materialkalkylator, sök och butiksfilter, nio varumärken med verifierad bakgrund, nio frågor och svar (FAQPage-schema).
+- Inga logotyper: varumärkena visas med namn och en bokstav. Logotyper läggs in först när ägaren har fått tillstånd eller pressmaterial från respektive tillverkare.
+- CSP (report-only) tillåter bilder från cdn.byggmax.se och public.keskofiles.com.
+- Lighthouse: 100/100/96/100 på mobil och dator. Ingen horisontell scroll vid 320 px.
+- Att bekräfta: att avtalen med Byggmax och K-Bygg tillåter att deras produktbilder visas. Sortimentet uppdateras inte automatiskt – kör hämtningen och skriptet igen vid behov.
