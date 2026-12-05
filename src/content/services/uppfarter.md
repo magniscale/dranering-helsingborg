@@ -3,7 +3,7 @@ title: "Uppfarter och parkeringar"
 slug: "uppfarter"
 seoTitle: "Uppfarter och parkeringar i Helsingborg"
 description: "Uppfart eller parkering som tål last och leder bort vatten: val mellan grus, marksten och asfalt, bärlager, fall, ränna samt faktorer som styr kostnad i Helsingborg."
-intro: "Bygg en körbar yta som tål lasten och leder bort vatten."
+intro: "Vi bygger uppfarter och parkeringar i Helsingborg – i grus, marksten eller asfalt, med rätt bärlager och fall."
 symptoms: "Spårbildning, tjällyft, vatten vid garage."
 steps: ["Bedöm trafiklast", "Planera höjder", "Schakta", "Packa bärlager", "Lägg ytskikt och kontrollera avrinning"]
 faq: [{"q": "Vad kostar uppfarter och parkeringar i Helsingborg?", "a": "Priset för uppfarter och parkeringar i Helsingborg beror på omfattning, åtkomst, markförhållanden, material och återställning. Efter ett kostnadsfritt hembesök får du en skriftlig offert med fast pris."}, {"q": "Vad är billigast: grus, marksten eller asfalt?", "a": "Jämför hela konstruktionen och underhållet över tid, inte bara ytskiktet. Underbyggnad, schakt och avvattning kostar ofta lika mycket oavsett vilket ytskikt du väljer."}, {"q": "Kan vattnet ledas ut på gatan i Helsingborg?", "a": "Det kan vara förbjudet eller kräva tillstånd. Kontrollera kommunens och NSVA:s krav innan du bestämmer, och undvik att skapa problem för grannar eller gatan."}, {"q": "Varför får min uppfart spår?", "a": "Ofta för att bärlagret är för tunt, dåligt packat eller blandat med finare jord, så att ytan ger efter under last. Vatten förvärrar problemet."}, {"q": "Kan tjäle skada en uppfart?", "a": "Ja, vatten i marken som fryser kan lyfta och spräcka ytan. En underbyggnad som släpper igenom vatten minskar risken, men platsens förutsättningar avgör."}]
@@ -15,6 +15,19 @@ reviewer: "Markentreprenör, Dränering Helsingborg"
 reviewedAt: "2026-12-05"
 status: "approved"
 ---
+## Därför väljer du oss för uppfarter och parkeringar i Helsingborg
+
+Vi är specialister på uppfarter och parkeringsytor för bostäder, bostadsrättsföreningar och företag. Vi dimensionerar bärlagret efter trafiken, leder bort vattnet från huset och väljer ytskikt efter din budget och ditt utseende, så att ytan tål både tunga fordon och tjäle.
+
+Alla i vårt team är utbildade för att hantera alla delar av uppfarter och parkeringar, och vi garanterar att arbetet utförs professionellt, till konkurrenskraftiga priser och enligt rådande branschstandard.
+
+- **Kostnadsfritt hembesök** där vi bedömer förutsättningarna på plats.
+- **Fast pris** i en skriftlig offert – inga överraskningar.
+- **Garanti 10–15 år** beroende på arbete och material.
+- **En kontakt hela vägen** – vi projektleder med egna maskiner och certifierade underentreprenörer med ID06 och Säker Vatten-behörighet.
+
+Välj oss som det pålitliga valet för uppfarter och parkeringar i Helsingborg. [Boka ett kostnadsfritt hembesök](/boka-hembesok/) så återkommer vi inom 48 timmar.
+
 ## Grus, marksten och asfalt
 
 Grus, marksten och asfalt är de vanligaste ytskikten på en uppfart eller parkering, och de skiljer sig åt på flera sätt. Grus är enkelt och släpper igenom vatten, men kräver komplettering och kan ge spår. Marksten är hållbar, går att laga plats för plats och kan läggas i mönster, men är beroende av en välgjord underbyggnad. Asfalt ger en sammanhängande yta men är tätare och kräver rätt fall och avvattning.

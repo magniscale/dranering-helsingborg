@@ -3,7 +3,7 @@ title: "Markarbeten och schaktning"
 slug: "markarbeten"
 seoTitle: "Markarbeten och schaktning i Helsingborg"
 description: "Markarbeten och schaktning i Helsingborg: vad som ingår, massor, ledningar och säkerhet, bärighet och packning samt återställning. Boka hembesök."
-intro: "Förbered mark säkert inför byggnation, vattenlösningar och utemiljö."
+intro: "Vi utför markarbeten och schaktning i Helsingborg – inför husbygge, dränering, ledningar och ny utemiljö."
 symptoms: "Ojämn eller instabil mark, behov av schakt för ny konstruktion."
 steps: ["Besiktiga plats", "Sök ledningar och tillstånd", "Planera schakt och massor", "Utför med rätt maskin och skydd", "Kontrollera nivåer och lämna över"]
 faq: [{"q": "Vad kostar markarbeten och schaktning i Helsingborg?", "a": "Priset för markarbeten och schaktning i Helsingborg beror på omfattning, åtkomst, markförhållanden, material och återställning. Efter ett kostnadsfritt hembesök får du en skriftlig offert med fast pris."}, {"q": "Hur nära huset kan man gräva?", "a": "Det beror på grundens typ och djup samt markens beskaffenhet. Schakt får inte underminera grunden, så avståndet och metoden ska bedömas av fackkunnig innan arbetet börjar."}, {"q": "Vad händer med massorna?", "a": "De sorteras och hanteras utifrån kvalitet och regler. Rena massor kan ibland återanvändas på tomten, medan annat måste köras bort och tas om hand på godkänd mottagningsplats."}, {"q": "Behöver jag bygglov eller marklov för schakt i Helsingborg?", "a": "Det beror på vad som ska göras och var. Större ändringar av marknivå kan kräva marklov. Fråga kommunens bygglovsavdelning innan du börjar."}, {"q": "Kan man schakta när marken är frusen?", "a": "Det går ibland, men tjäle påverkar både arbetet och packningen. Vad som är lämpligt avgörs av väder, markens beskaffenhet och vilket arbete det gäller."}]
@@ -15,6 +15,19 @@ reviewer: "Markentreprenör, Dränering Helsingborg"
 reviewedAt: "2026-12-05"
 status: "approved"
 ---
+## Därför väljer du oss för markarbeten och schaktning i Helsingborg
+
+Vi är specialister på markarbeten och schaktning för privatpersoner, byggherrar och företag. Med egna maskiner och erfarna maskinförare schaktar vi säkert nära byggnader och ledningar, tar hand om massorna och lämnar en väl förberedd yta för nästa steg i projektet.
+
+Alla i vårt team är utbildade för att hantera alla delar av markarbeten och schaktning, och vi garanterar att arbetet utförs professionellt, till konkurrenskraftiga priser och enligt rådande branschstandard.
+
+- **Kostnadsfritt hembesök** där vi bedömer förutsättningarna på plats.
+- **Fast pris** i en skriftlig offert – inga överraskningar.
+- **Garanti 10–15 år** beroende på arbete och material.
+- **En kontakt hela vägen** – vi projektleder med egna maskiner och certifierade underentreprenörer med ID06 och Säker Vatten-behörighet.
+
+Välj oss som det pålitliga valet för markarbeten och schaktning i Helsingborg. [Boka ett kostnadsfritt hembesök](/boka-hembesok/?tjanst=markarbeten) så återkommer vi inom 48 timmar.
+
 ## Vad ingår?
 
 Markarbeten är ett brett begrepp. Det handlar om att förbereda, forma och återställa mark: schaktning, bortforsling eller tillförsel av massor, återfyllning, packning, nivåjustering och ytskikt. Arbetena är ofta en del av något större, som dränering, en ny uppfart, en grundläggning eller nya ledningar.

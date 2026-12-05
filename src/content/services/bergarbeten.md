@@ -3,7 +3,7 @@ title: "Bergschakt och rivning"
 slug: "bergarbeten"
 seoTitle: "Bergschakt och rivning i Helsingborg: risker och metod"
 description: "Berg, block eller gammal betong i schaktet? Bergschakt och rivning i Helsingborg: metodval, risker, tillstånd, masshantering och när specialist behövs."
-intro: "Hantera berg eller befintliga konstruktioner med rätt specialistkompetens."
+intro: "Vi utför bergschakt och rivning i Helsingborg – med rätt metod och specialister för varje moment."
 symptoms: "Berg i schakt, gammal betong, hinder i mark."
 steps: ["Inventera hinder", "Bedöm vibrationer och konstruktion", "Anlita behörig specialist vid behov", "Utför kontrollerat", "Transportera och återställ"]
 faq: [{"q": "Vad kostar bergschakt och rivning i Helsingborg?", "a": "Priset för bergschakt och rivning i Helsingborg beror på omfattning, åtkomst, markförhållanden, material och återställning. Efter ett kostnadsfritt hembesök får du en skriftlig offert med fast pris."}, {"q": "Kan allt berg spräckas utan risk?", "a": "Nej. Omgivning, avstånd till byggnader och ledningar samt metod måste bedömas först. Arbete med sprängning ska göras av behörig specialist."}, {"q": "Ingår bortforsling av massor?", "a": "Det ska framgå av offerten. Specificera vilka massor det gäller och vem som tar emot dem, eftersom berg, betong och jord hanteras olika."}, {"q": "Hur vet jag om det är berg eller bara en stor sten?", "a": "Det går sällan att avgöra på ytan. Provgrävning eller undersökning behövs för att avgöra om det är fast berg eller ett block, och det påverkar metod och omfattning."}, {"q": "Behövs tillstånd för bergarbeten och rivning i Helsingborg?", "a": "Det kan behövas, beroende på åtgärd och plats. Kontakta Helsingborgs stad innan du planerar, så får du besked om vilka regler som gäller."}]
@@ -15,6 +15,19 @@ reviewer: "Markentreprenör, Dränering Helsingborg"
 reviewedAt: "2026-12-05"
 status: "approved"
 ---
+## Därför väljer du oss för bergschakt och rivning i Helsingborg
+
+Vi är specialister på bergschakt, spettning och rivning av gamla konstruktioner i mark för bostäder och kommersiella projekt. Vi väljer metod efter berg och omgivning, tar in certifierade specialister där det krävs och tar hand om massorna, så att projektet kan fortsätta tryggt och utan överraskningar.
+
+Alla i vårt team är utbildade för att hantera alla delar av bergschakt och rivning, och vi garanterar att arbetet utförs professionellt, till konkurrenskraftiga priser och enligt rådande branschstandard.
+
+- **Kostnadsfritt hembesök** där vi bedömer förutsättningarna på plats.
+- **Fast pris** i en skriftlig offert – inga överraskningar.
+- **Garanti 10–15 år** beroende på arbete och material.
+- **En kontakt hela vägen** – vi projektleder med egna maskiner och certifierade underentreprenörer med ID06 och Säker Vatten-behörighet.
+
+Välj oss som det pålitliga valet för bergschakt och rivning i Helsingborg. [Boka ett kostnadsfritt hembesök](/boka-hembesok/) så återkommer vi inom 48 timmar.
+
 ## Berg eller block?
 
 Stöter man på något hårt i schaktet är det första att ta reda på vad det är. Fast berg är en del av berggrunden och kan sträcka sig långt ned och åt sidorna. Ett block är en lös sten som ligger i jorden, ibland stor, men som i regel går att lyfta undan eller bryta. Det som ser likadant ut på ytan kan alltså kräva helt olika arbete.

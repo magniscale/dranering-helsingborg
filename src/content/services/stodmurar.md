@@ -3,7 +3,7 @@ title: "Stödmurar och terrassering"
 slug: "stodmurar"
 seoTitle: "Stödmurar och terrassering i Helsingborg"
 description: "Stödmurar och terrassering i Helsingborg: jordtryck, dränering bakom muren, dimensionering och lov. Konstruktören bedömer, vi går igenom upplägget."
-intro: "Håll tillbaka jord med dimensionerad konstruktion och vattenavledning."
+intro: "Vi bygger stödmurar och terrasserar tomter i Helsingborg – dimensionerat, dränerat och snyggt."
 symptoms: "Lutande mur, sprickor, jordtryck, erosion."
 steps: ["Bedöm jord och last", "Kontrollera lov", "Projektera grund och mur", "Installera dränering", "Kontrollera och återfyll"]
 faq: [{"q": "Vad kostar stödmurar och terrassering i Helsingborg?", "a": "Priset för stödmurar och terrassering i Helsingborg beror på omfattning, åtkomst, markförhållanden, material och återställning. Efter ett kostnadsfritt hembesök får du en skriftlig offert med fast pris."}, {"q": "Kan jag räta upp en lutande mur?", "a": "Utred först varför den lutar. En mur som rör sig kan vara instabil, och arbete intill den kan vara farligt. Låt en konstruktör bedöma innan något görs."}, {"q": "Behövs bygglov för en stödmur i Helsingborg?", "a": "Det beror på murens utformning, placering och de regler som gäller på platsen. Fråga Helsingborgs stad innan du planerar, eftersom kraven varierar."}, {"q": "Varför behövs dränering bakom en mur?", "a": "Vatten som samlas bakom muren ökar belastningen och kan ge frostskador. Därför ska vatten kunna ledas bort, enligt projekteringen."}, {"q": "Kan en stödmur byggas utan konstruktör?", "a": "Mindre murar kan ibland byggas utan, men ju högre mur och ju mer last, desto större skäl att låta en konstruktör bedöma. Vid osäkerhet ska bedömningen göras innan bygget."}]
@@ -15,6 +15,19 @@ reviewer: "Markentreprenör, Dränering Helsingborg"
 reviewedAt: "2026-12-05"
 status: "approved"
 ---
+## Därför väljer du oss för stödmurar och terrassering i Helsingborg
+
+Vi är specialister på stödmurar och terrassering för villor, bostadsrättsföreningar och verksamheter. Vi bygger enligt konstruktörens dimensionering, dränerar bakom muren så att jordtrycket inte ökar och skapar nivåer som gör sluttande tomter användbara.
+
+Alla i vårt team är utbildade för att hantera alla delar av stödmurar och terrassering, och vi garanterar att arbetet utförs professionellt, till konkurrenskraftiga priser och enligt rådande branschstandard.
+
+- **Kostnadsfritt hembesök** där vi bedömer förutsättningarna på plats.
+- **Fast pris** i en skriftlig offert – inga överraskningar.
+- **Garanti 10–15 år** beroende på arbete och material.
+- **En kontakt hela vägen** – vi projektleder med egna maskiner och certifierade underentreprenörer med ID06 och Säker Vatten-behörighet.
+
+Välj oss som det pålitliga valet för stödmurar och terrassering i Helsingborg. [Boka ett kostnadsfritt hembesök](/boka-hembesok/) så återkommer vi inom 48 timmar.
+
 ## Stödmur kontra trädgårdsmur
 
 En trädgårdsmur markerar en kant, skapar en rabatt eller avgränsar en yta, men bär inte någon nämnvärd jordlast. En stödmur har en annan uppgift: den håller tillbaka jord, och ibland laster från hus, väg eller upplag. Skillnaden är avgörande, eftersom en mur som byggs som trädgårdsmur men ändå får ta jordtryck kan vara underdimensionerad och riskera att falla.

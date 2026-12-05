@@ -3,7 +3,7 @@ title: "Garagegrund och tillbyggnad"
 slug: "garagegrund"
 seoTitle: "Garagegrund och tillbyggnad i Helsingborg"
 description: "Garagegrund och tillbyggnad: grundtyp, marknivåer, dränering och garageinfart. Så planerar du avvattningen före byggstart, och vad som avgör pris i Helsingborg."
-intro: "Planera grund och avvattning före byggstart."
+intro: "Vi bygger grunder för garage och tillbyggnader i Helsingborg – med rätt marknivåer och avvattning från start."
 symptoms: "Ny garagebyggnad, låg garageinfart, tillbyggnad."
 steps: ["Kontrollera ritning och tillstånd", "Schakta", "Bygg underlag", "Förbered ledningar", "Kontrollera innan nästa entreprenad"]
 faq: [{"q": "Vad kostar garagegrund och tillbyggnad i Helsingborg?", "a": "Priset för garagegrund och tillbyggnad i Helsingborg beror på omfattning, åtkomst, markförhållanden, material och återställning. Efter ett kostnadsfritt hembesök får du en skriftlig offert med fast pris."}, {"q": "Behövs dränering runt garage?", "a": "Det beror på grundtyp, hur marken ligger och hur mycket vatten som når byggnaden. Ett uppvärmt garage med golv under marknivå har andra behov än en uppställd platta med fall bort från väggarna."}, {"q": "Måste gammal grund tas bort vid en tillbyggnad?", "a": "Inte alltid. Det bedöms utifrån den befintliga grundens konstruktion och skick samt hur den nya delen ska kopplas till den. Ritningar och en besiktning på plats ger underlag."}, {"q": "Vem ansvarar för bygglov och ritningar i Helsingborg?", "a": "Byggherren, alltså du som fastighetsägare, ansvarar för att nödvändiga tillstånd finns. Gränsen mellan markentreprenad, husbyggare och eventuell konstruktör bör skrivas ned innan arbetet börjar."}, {"q": "Kan garageinfarten bli en källa till vatten mot byggnaden?", "a": "Ja, om infarten lutar mot porten och inget leder bort ytvattnet. Höjdsättning och en avvattningsränna kan behövas, och detaljerna avgörs av platsens förutsättningar."}]
@@ -15,6 +15,19 @@ reviewer: "Markentreprenör, Dränering Helsingborg"
 reviewedAt: "2026-12-05"
 status: "approved"
 ---
+## Därför väljer du oss för garagegrund och tillbyggnad i Helsingborg
+
+Vi är specialister på grunder för garage, carportar och tillbyggnader till bostäder och verksamheter. Vi planerar marknivåer, dränering och garageinfart tillsammans med grunden, så att vatten leds bort från både den nya och den befintliga byggnaden.
+
+Alla i vårt team är utbildade för att hantera alla delar av garagegrund och tillbyggnad, och vi garanterar att arbetet utförs professionellt, till konkurrenskraftiga priser och enligt rådande branschstandard.
+
+- **Kostnadsfritt hembesök** där vi bedömer förutsättningarna på plats.
+- **Fast pris** i en skriftlig offert – inga överraskningar.
+- **Garanti 10–15 år** beroende på arbete och material.
+- **En kontakt hela vägen** – vi projektleder med egna maskiner och certifierade underentreprenörer med ID06 och Säker Vatten-behörighet.
+
+Välj oss som det pålitliga valet för garagegrund och tillbyggnad i Helsingborg. [Boka ett kostnadsfritt hembesök](/boka-hembesok/) så återkommer vi inom 48 timmar.
+
 ## Grundtyp
 
 Ett garage eller en tillbyggnad vilar oftast på en platta på mark, plintar med sockel eller en kantförstärkt platta. Valet påverkar hur vatten och markfukt ska hanteras, eftersom grunden avgör var byggnadens kritiska delar hamnar i förhållande till terrängen. En platta på mark ligger nära markytan och är känslig för att vatten samlas intill kanten. En grund med frostfritt djup och sockel kan ge större marginal, men kräver mer schakt.

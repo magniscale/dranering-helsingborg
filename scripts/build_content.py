@@ -6,6 +6,25 @@ R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 J = lambda p: json.load(open(f"{R}/{p}", encoding="utf-8"))
 guides, services = J("data-src/guides.json"), J("data-src/services.json")
 reviews = J("data-src/reviews.json") if os.path.exists(f"{R}/data-src/reviews.json") else {}
+offers = J("data-src/offers.json") if os.path.exists(f"{R}/data-src/offers.json") else {}
+FORM_SERVICES = {"dranering","kallardranering","fuktskydd","tomtdranering","dagvatten","stenkista","oversvamningsskydd","va-arbeten","markarbeten","husgrunder"}
+ROT_SERVICES = {"dranering","kallardranering","fuktskydd","va-arbeten","tomtdranering","dagvatten","husgrunder"}
+
+def offer_md(slug, name):
+    """Säljande inledning (ägarens ton, 2026-12-05) före faktatexten."""
+    o = offers.get(slug)
+    if not o: return ""
+    c = o["close"]; href = f"/boka-hembesok/?tjanst={slug}" if slug in FORM_SERVICES else "/boka-hembesok/"
+    bullets = ["**Kostnadsfritt hembesök** där vi bedömer förutsättningarna på plats.",
+               "**Fast pris** i en skriftlig offert – inga överraskningar."]
+    if slug in ROT_SERVICES: bullets.append("**Vi sköter ROT-avdraget** åt dig när villkoren är uppfyllda.")
+    bullets += ["**Garanti 10–15 år** beroende på arbete och material.",
+                "**En kontakt hela vägen** – vi projektleder med egna maskiner och certifierade underentreprenörer med ID06 och Säker Vatten-behörighet."]
+    return (f"## Därför väljer du oss för {c} i Helsingborg\n\n{o['offer']}\n\n"
+            f"Alla i vårt team är utbildade för att hantera alla delar av {c}, och vi garanterar att arbetet utförs professionellt, "
+            f"till konkurrenskraftiga priser och enligt rådande branschstandard.\n\n"
+            + "\n".join(f"- {b}" for b in bullets) +
+            f"\n\nVälj oss som det pålitliga valet för {c} i Helsingborg. [Boka ett kostnadsfritt hembesök]({href}) så återkommer vi inom 48 timmar.\n\n")
 
 def split(path):
     t = open(path, encoding="utf-8").read()
@@ -46,9 +65,9 @@ for s in services:
     if not os.path.exists(p): missing.append(s["slug"]); continue
     fm, body = split(p)
     out = {"title": s["name"], "slug": s["slug"], "seoTitle": fm["seoTitle"], "description": fm["description"],
-           "intro": s["intro"], "symptoms": s["symptoms"], "steps": s["steps"], "faq": fm["faq"],
+           "intro": offers.get(s["slug"], {}).get("intro", s["intro"]), "symptoms": s["symptoms"], "steps": s["steps"], "faq": fm["faq"],
            "relatedServices": s["relatedServices"], "sources": s["sources"], "image": s["image"],
            "core": s["slug"] in ("dranering","kallardranering","fuktskydd","tomtdranering","dagvatten","stenkista","oversvamningsskydd","va-arbeten","markarbeten","husgrunder"),
            "reviewer": reviews.get(s["slug"], {}).get("reviewer"), "reviewedAt": reviews.get(s["slug"], {}).get("reviewedAt"), "status": reviews.get(s["slug"], {}).get("status", "draft")}
-    write("services", s["slug"], out, body)
+    write("services", s["slug"], out, offer_md(s["slug"], s["name"]) + body)
 print("Genererat. Saknar text för:", ", ".join(missing) or "inget")

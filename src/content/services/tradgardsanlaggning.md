@@ -3,7 +3,7 @@ title: "Trädgårdsanläggning och återställning"
 slug: "tradgardsanlaggning"
 seoTitle: "Trädgårdsanläggning och återställning i Helsingborg"
 description: "Trädgårdsanläggning och återställning i Helsingborg efter markarbete: matjord, växtbädd, gräsmatta och skötsel, med hänsyn till ledningar och nivåer."
-intro: "Återställ eller utveckla grönytor efter markarbete."
+intro: "Vi anlägger och återställer trädgårdar i Helsingborg – efter dränering, markarbeten eller när du vill skapa något nytt."
 symptoms: "Skadad gräsmatta, hård jord, blöta planteringar."
 steps: ["Dokumentera befintligt", "Planera material", "Justera mark", "Lägg matjord och gräs", "Lämna skötselråd"]
 faq: [{"q": "Vad kostar trädgårdsanläggning och återställning i Helsingborg?", "a": "Priset för trädgårdsanläggning och återställning i Helsingborg beror på omfattning, åtkomst, markförhållanden, material och återställning. Efter ett kostnadsfritt hembesök får du en skriftlig offert med fast pris."}, {"q": "Måste hela trädgården göras om efter ett markarbete?", "a": "Nej. Hur stor yta som berörs beror på var arbetet utfördes, hur maskiner och transporter tog sig fram och hur marken ser ut. Omfattningen går vi igenom vid hembesöket och skriver in i offerten."}, {"q": "När kan jag plantera efter ett markarbete?", "a": "Först när slutlig marknivå är satt och du vet var ledningar och fuktskydd ligger. Planteringar som placeras för nära grunden eller ovanpå ledningar kan bli i vägen vid framtida arbete."}, {"q": "Kan nya planteringar skada husgrunden?", "a": "Stora träd och buskar nära huset kan påverka markfukten, och rötter kan ibland komma in i eller trycka på ledningar. Därför bör placering och växtval avgöras i samband med att marknivåerna planeras."}, {"q": "Är trädgårdsarbete berättigat till ROT-avdrag?", "a": "Inte automatiskt. Det beror på vilket arbetsmoment det gäller och om villkoren är uppfyllda. Kontrollera alltid aktuella regler hos Skatteverket innan du räknar med avdraget."}]
@@ -15,6 +15,19 @@ reviewer: "Markentreprenör, Dränering Helsingborg"
 reviewedAt: "2026-12-05"
 status: "approved"
 ---
+## Därför väljer du oss för trädgårdsanläggning och återställning i Helsingborg
+
+Vi är specialister på trädgårdsanläggning och återställning efter markarbeten för villor, bostadsrättsföreningar och verksamheter. Vi lägger rätt matjord, anlägger gräsmatta och växtbäddar och placerar planteringar så att de inte skadar ledningar eller husgrund.
+
+Alla i vårt team är utbildade för att hantera alla delar av trädgårdsanläggning och återställning, och vi garanterar att arbetet utförs professionellt, till konkurrenskraftiga priser och enligt rådande branschstandard.
+
+- **Kostnadsfritt hembesök** där vi bedömer förutsättningarna på plats.
+- **Fast pris** i en skriftlig offert – inga överraskningar.
+- **Garanti 10–15 år** beroende på arbete och material.
+- **En kontakt hela vägen** – vi projektleder med egna maskiner och certifierade underentreprenörer med ID06 och Säker Vatten-behörighet.
+
+Välj oss som det pålitliga valet för trädgårdsanläggning och återställning i Helsingborg. [Boka ett kostnadsfritt hembesök](/boka-hembesok/) så återkommer vi inom 48 timmar.
+
 ## Återställning efter dränering
 
 Ett markarbete lämnar nästan alltid spår i trädgården. Schakt, maskinkörning, upplag av massor och tillfälliga vägar kan ha packat jorden eller förstört gräsmatta och planteringar. Återställningen handlar därför om mer än att så gräs på en bar yta. Den ska ge marken rätt nivåer och rätt egenskaper så att vatten fortsätter att rinna från huset och inte stannar i nya svackor.

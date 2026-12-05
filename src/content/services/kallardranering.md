@@ -3,7 +3,7 @@ title: "Källardränering"
 slug: "kallardranering"
 seoTitle: "Källardränering i Helsingborg – fukt, utredning, åtgärd"
 description: "Källardränering och fuktutredning i Helsingborg: skilj vägg- från golvfukt, planera utvändig åtgärd och avgör när ytskikt kan återställas. Boka hembesök."
-intro: "Utred och minska fuktbelastningen på källarväggar."
+intro: "Vi löser fuktproblem i källare i Helsingborg – med utredning, dränering och rätt åtgärd för just ditt hus."
 symptoms: "Puts släpper, väggar luktar, fukt vid golv."
 steps: ["Inspektera väggar och golv", "Bedöm fuktkällor", "Planera åtkomst", "Åtgärda utvändigt", "Mät och följ upp innan inredning"]
 faq: [{"q": "Vad kostar källardränering i Helsingborg?", "a": "Priset för källardränering i Helsingborg beror på omfattning, åtkomst, markförhållanden, material och återställning. Efter ett kostnadsfritt hembesök får du en skriftlig offert med fast pris. Vi sköter ROT-avdraget åt dig när villkoren är uppfyllda."}, {"q": "Kan jag måla källarväggen direkt?", "a": "Vänta. Först ska fuktförhållandena bedömas och ett lämpligt ytskikt väljas. Färg på en fuktig vägg kan flagna eller släppa och dölja problemet."}, {"q": "Hjälper en avfuktare?", "a": "Den kan sänka luftfuktigheten och göra det behagligare, men den tar inte bort vattenbelastningen utifrån. Använd den som komplement, inte som ersättning för en utredd åtgärd."}, {"q": "Hur vet jag om fukten kommer från vägg eller golv?", "a": "Det syns ofta på var skadorna sitter och när de uppstår, men säker bedömning kräver mätning och ibland provtagning. Fuktmätning på plats ger bättre svar än att gissa."}, {"q": "Kan jag få ROT-avdrag för källardränering i Helsingborg?", "a": "Det kan vara möjligt när villkoren är uppfyllda, men avgörs av vilka moment som utförs. Kontrollera aktuella regler hos Skatteverket."}]
@@ -15,6 +15,20 @@ reviewer: "Markentreprenör, Dränering Helsingborg"
 reviewedAt: "2026-12-05"
 status: "approved"
 ---
+## Därför väljer du oss för källardränering i Helsingborg
+
+Vi är specialister på källardränering och fuktsäkra källare i bostäder och kommersiella lokaler. Vi tar reda på varifrån fukten kommer, om den tränger in genom väggen eller golvet, och åtgärdar orsaken i stället för symtomen – så att källaren går att använda och renovera igen.
+
+Alla i vårt team är utbildade för att hantera alla delar av källardränering, och vi garanterar att arbetet utförs professionellt, till konkurrenskraftiga priser och enligt rådande branschstandard.
+
+- **Kostnadsfritt hembesök** där vi bedömer förutsättningarna på plats.
+- **Fast pris** i en skriftlig offert – inga överraskningar.
+- **Vi sköter ROT-avdraget** åt dig när villkoren är uppfyllda.
+- **Garanti 10–15 år** beroende på arbete och material.
+- **En kontakt hela vägen** – vi projektleder med egna maskiner och certifierade underentreprenörer med ID06 och Säker Vatten-behörighet.
+
+Välj oss som det pålitliga valet för källardränering i Helsingborg. [Boka ett kostnadsfritt hembesök](/boka-hembesok/?tjanst=kallardranering) så återkommer vi inom 48 timmar.
+
 ## Fukt i källare
 
 Fuktig källare är en av de vanligaste orsakerna till att husägare börjar fundera på dränering. Symptomen är välkända: instängd lukt, puts som släpper, mörka fläckar vid golvet och ibland vatten på golvet efter regn.

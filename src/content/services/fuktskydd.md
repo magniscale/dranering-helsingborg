@@ -3,7 +3,7 @@ title: "Fuktskydd och grundisolering"
 slug: "fuktskydd"
 seoTitle: "Fuktskydd och grundisolering i Helsingborg"
 description: "Fuktskydd och grundisolering för källarvägg i Helsingborg: skillnaden mot dränering, Pordrän och Isodrän, anslutningar och kontroll. Boka hembesök."
-intro: "Anpassa väggens fuktskydd och isolering till konstruktionen."
+intro: "Vi utför fuktskydd och grundisolering i Helsingborg – utvändigt, fackmässigt och anpassat till husets konstruktion."
 symptoms: "Kalla källarväggar, avflagning, kondens, åldrat skydd."
 steps: ["Kontrollera underlag", "Välj system med projektör/leverantör", "Förbered mur", "Montera enligt systemanvisning", "Skydda överkant och dokumentera"]
 faq: [{"q": "Vad kostar fuktskydd och grundisolering i Helsingborg?", "a": "Priset för fuktskydd och grundisolering i Helsingborg beror på omfattning, åtkomst, markförhållanden, material och återställning. Efter ett kostnadsfritt hembesök får du en skriftlig offert med fast pris. Vi sköter ROT-avdraget åt dig när villkoren är uppfyllda."}, {"q": "Är den tjockaste skivan alltid bäst?", "a": "Nej. Konstruktion, fuktbelastning, markens tryck mot väggen och behovet av isolering styr valet. En tjockare skiva ger inte automatiskt ett bättre resultat om anslutningar och avslut är fel."}, {"q": "Kan man blanda produkter från olika system?", "a": "Det beror på kompatibilitet. Kontrollera alltid tillverkarens anvisning innan delar från olika system kombineras, eftersom skydd, skiva och avslut är tänkta att fungera tillsammans."}, {"q": "Ersätter fuktskydd dränering?", "a": "Nej, de löser olika uppgifter. Fuktskyddet skyddar väggen medan dräneringen minskar vattenbelastningen mot den. I många hus behövs båda, men en bedömning på plats avgör."}, {"q": "Behöver jag isolera grunden samtidigt?", "a": "Inte alltid. Om väggen friläggs är det ett tillfälle att se över isolering, men beslutet beror på hur källaren används, konstruktionen och vad som är praktiskt möjligt."}]
@@ -15,6 +15,20 @@ reviewer: "Markentreprenör, Dränering Helsingborg"
 reviewedAt: "2026-12-05"
 status: "approved"
 ---
+## Därför väljer du oss för fuktskydd och grundisolering i Helsingborg
+
+Vi är specialister på utvändigt fuktskydd och grundisolering för villor, flerbostadshus och kommersiella byggnader. Vi väljer system efter grundmurens material och skick, monterar enligt tillverkarens anvisningar och kombinerar fuktskyddet med dränering där det behövs, för en varmare och torrare grund.
+
+Alla i vårt team är utbildade för att hantera alla delar av fuktskydd och grundisolering, och vi garanterar att arbetet utförs professionellt, till konkurrenskraftiga priser och enligt rådande branschstandard.
+
+- **Kostnadsfritt hembesök** där vi bedömer förutsättningarna på plats.
+- **Fast pris** i en skriftlig offert – inga överraskningar.
+- **Vi sköter ROT-avdraget** åt dig när villkoren är uppfyllda.
+- **Garanti 10–15 år** beroende på arbete och material.
+- **En kontakt hela vägen** – vi projektleder med egna maskiner och certifierade underentreprenörer med ID06 och Säker Vatten-behörighet.
+
+Välj oss som det pålitliga valet för fuktskydd och grundisolering i Helsingborg. [Boka ett kostnadsfritt hembesök](/boka-hembesok/?tjanst=fuktskydd) så återkommer vi inom 48 timmar.
+
 ## Fuktskydd kontra dränering
 
 Fuktskydd och dränering nämns ofta i samma mening, men de gör olika saker. Fuktskyddet sitter på själva väggen och hindrar eller bromsar fukt från att tränga in i konstruktionen. Dräneringen sköter vattnet runt huset så att trycket mot väggen minskar. Ett bra skydd på en vägg som ständigt står i vatten får en hårdare belastning än det är tänkt för.

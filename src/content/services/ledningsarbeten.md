@@ -3,7 +3,7 @@ title: "Kabel- och ledningsarbeten"
 slug: "ledningsarbeten"
 seoTitle: "Kabel- och ledningsarbeten i Helsingborg: schakt"
 description: "Markarbete för el, fiber, belysning och laddpunkt: ledningsanvisning, schakt och skyddsrör, samordning med installatör, återfyllning och dokumentation i Helsingborg."
-intro: "Utför markförberedelser för ledningar med samordnad fackkompetens."
+intro: "Vi utför kabel- och ledningsarbeten i Helsingborg – schakt, skyddsrör och samordning med installatörer."
 symptoms: "Ny el, fiber, belysning eller laddpunkt."
 steps: ["Kontakta ledningsägare", "Planera sträckning", "Schakta säkert", "Förlägg enligt ansvarig installatör", "Dokumentera"]
 faq: [{"q": "Vad kostar kabel- och ledningsarbeten i Helsingborg?", "a": "Priset för kabel- och ledningsarbeten i Helsingborg beror på omfattning, åtkomst, markförhållanden, material och återställning. Efter ett kostnadsfritt hembesök får du en skriftlig offert med fast pris."}, {"q": "Får en markentreprenör koppla el?", "a": "Nej, inte av sig själv. Elinstallation ska utföras av ett behörigt registrerat elinstallationsföretag där krav gäller. Markarbetet förbereder, men installationen är en annan sak."}, {"q": "Kan flera ledningar läggas i samma schakt?", "a": "Ibland, men avstånd och krav måste samordnas med ledningsägare och ansvarig installatör. Olika ledningar har olika regler, så det går inte att avgöra generellt."}, {"q": "Måste jag kontrollera ledningar innan schakt i Helsingborg?", "a": "Ja. Ledningsanvisning via Ledningskollen ska göras före grävning, så att du vet var befintliga ledningar ligger."}, {"q": "Vem bestämmer var ledningen ska ligga?", "a": "Det beror på ledningstyp. Ansvarig installatör eller ledningsägare anger krav på sträckning och skydd, och markarbetet utförs därefter."}]
@@ -15,6 +15,19 @@ reviewer: "Markentreprenör, Dränering Helsingborg"
 reviewedAt: "2026-12-05"
 status: "approved"
 ---
+## Därför väljer du oss för kabel- och ledningsarbeten i Helsingborg
+
+Vi är specialister på schakt för el, fiber, vatten och avlopp till bostäder och verksamheter. Vi beställer ledningsanvisning, lägger skyddsrör och kablar på rätt djup och samordnar med behöriga installatörer som gör inkopplingen, så att du får en kontakt för hela jobbet.
+
+Alla i vårt team är utbildade för att hantera alla delar av kabel- och ledningsarbeten, och vi garanterar att arbetet utförs professionellt, till konkurrenskraftiga priser och enligt rådande branschstandard.
+
+- **Kostnadsfritt hembesök** där vi bedömer förutsättningarna på plats.
+- **Fast pris** i en skriftlig offert – inga överraskningar.
+- **Garanti 10–15 år** beroende på arbete och material.
+- **En kontakt hela vägen** – vi projektleder med egna maskiner och certifierade underentreprenörer med ID06 och Säker Vatten-behörighet.
+
+Välj oss som det pålitliga valet för kabel- och ledningsarbeten i Helsingborg. [Boka ett kostnadsfritt hembesök](/boka-hembesok/) så återkommer vi inom 48 timmar.
+
 ## Ledningsanvisning
 
 Allt arbete i mark börjar med att ta reda på vad som redan ligger där. Ledningskollen är tjänsten för ledningsanvisning, och den används för att få besked från ledningsägare om var kablar och rör finns. Svaret ska finnas innan grävningen börjar, inte efter. En skadad el- eller fiberledning kan innebära fara, avbrott och höga kostnader, och ansvaret för skadan kan bli stort.

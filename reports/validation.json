@@ -1,10 +1,12 @@
 {
-  "generatedAt": "2026-12-05T10:08:23.316Z",
+  "generatedAt": "2026-12-05T10:18:29.604Z",
   "counts": {
     "services": 20,
     "guides": 50,
     "glossary": 235
   },
   "errors": [],
-  "blockers": []
+  "blockers": [
+    "Domän, DNS och Cloudflare Access ej godkända (sätt LAUNCH_DOMAIN_APPROVED=1 när klart)"
+  ]
 }

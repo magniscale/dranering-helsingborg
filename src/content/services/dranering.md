@@ -3,7 +3,7 @@ title: "Dränering av husgrund"
 slug: "dranering"
 seoTitle: "Dränering Helsingborg – husgrund, process och ROT"
 description: "Dränering av husgrund i Helsingborg: när det behövs, hur arbetet går till, vad som påverkar priset och när en annan åtgärd är bättre. Boka hembesök."
-intro: "Skydda grundmuren mot markrelaterad fukt med en lösning anpassad till huset."
+intro: "Vi dränerar husgrunder i Helsingborg – för villor, radhus, bostadsrättsföreningar och kommersiella fastigheter."
 symptoms: "Källarlukt, saltutfällningar, fuktiga väggar, vatten efter regn."
 steps: ["Hembesök och fuktbild", "Ledningar och riskbedömning", "Etappvis schakt", "Kontroll och förberedelse av grundmur", "Dräneringsrör och utvändigt fuktskydd", "Kontroll före återfyllning", "Återställning och överlämning"]
 faq: [{"q": "Vad kostar dränering av husgrund i Helsingborg?", "a": "Priset för dränering av husgrund i Helsingborg beror på omfattning, åtkomst, markförhållanden, material och återställning. Efter ett kostnadsfritt hembesök får du en skriftlig offert med fast pris. Vi sköter ROT-avdraget åt dig när villkoren är uppfyllda."}, {"q": "Måste hela huset grävas upp?", "a": "Nej. Omfattningen avgörs av dräneringssystemets skick, husets konstruktion och orsaken till fuktproblemet. Ibland räcker en eller två sidor, ibland behövs hela huset."}, {"q": "Försvinner all källarlukt efter dränering?", "a": "Inte säkert. Ventilation, fukt i golvet, gamla fuktskador och förvarade saker kan också ge lukt. Dräneringen minskar vattenbelastningen mot grundmuren men är sällan hela förklaringen."}, {"q": "Kan jag bo kvar under arbetet?", "a": "Ofta, men det planeras från fall till fall. Tillträde till huset, buller, avstängda ledningar och säkerhet runt schakten avgör hur vardagen påverkas."}, {"q": "Kan jag få ROT-avdrag för dränering i Helsingborg?", "a": "Dränering av en berättigad bostad kan omfattas, men det beror på person, ägande, arbetsmoment och betalning. Kontrollera aktuella regler hos Skatteverket."}]
@@ -15,6 +15,20 @@ reviewer: "Markentreprenör, Dränering Helsingborg"
 reviewedAt: "2026-12-05"
 status: "approved"
 ---
+## Därför väljer du oss för dränering av husgrund i Helsingborg
+
+Vi är specialister på dränering av husgrunder för både bostäder och kommersiella lokaler. Från hembesök och fuktbedömning till schakt, nytt fuktskydd, dräneringsrör och återställd trädgård tar vi ansvar för hela kedjan, så att grundmuren blir torr och skyddad i många år framåt.
+
+Alla i vårt team är utbildade för att hantera alla delar av dränering av husgrund, och vi garanterar att arbetet utförs professionellt, till konkurrenskraftiga priser och enligt rådande branschstandard.
+
+- **Kostnadsfritt hembesök** där vi bedömer förutsättningarna på plats.
+- **Fast pris** i en skriftlig offert – inga överraskningar.
+- **Vi sköter ROT-avdraget** åt dig när villkoren är uppfyllda.
+- **Garanti 10–15 år** beroende på arbete och material.
+- **En kontakt hela vägen** – vi projektleder med egna maskiner och certifierade underentreprenörer med ID06 och Säker Vatten-behörighet.
+
+Välj oss som det pålitliga valet för dränering av husgrund i Helsingborg. [Boka ett kostnadsfritt hembesök](/boka-hembesok/?tjanst=dranering) så återkommer vi inom 48 timmar.
+
 ## Vad är dränering?
 
 Dränering innebär att vatten leds bort från husets grundmur och från marken närmast huset. Den klassiska lösningen är ett dräneringsrör som läggs runt grunden, omgivet av ett dränerande material, så att vatten som rör sig i jorden samlas upp och förs till ett utlopp. Till det hör ofta ett utvändigt fuktskydd på muren och en markyta som lutar bort från huset.

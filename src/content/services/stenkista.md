@@ -3,7 +3,7 @@ title: "Stenkista och dagvattenmagasin"
 slug: "stenkista"
 seoTitle: "Stenkista och dagvattenmagasin i Helsingborg"
 description: "Stenkista eller dagvattenmagasin i Helsingborg? Så bedöms infiltration, fördröjning, jordens genomsläpplighet, placering och bräddning. Boka hembesök."
-intro: "Utred om infiltration eller fördröjning passar fastigheten."
+intro: "Vi anlägger stenkistor och dagvattenmagasin i Helsingborg – dimensionerade efter din tomt och jord."
 symptoms: "Överbelastat utlopp, vatten på uppfart, dålig avrinning."
 steps: ["Kontrollera grundvatten och jord", "Stäm av regler", "Dimensionera med säkerhetsavstånd", "Installera inlopp och inspektion", "Dokumentera bräddväg"]
 faq: [{"q": "Vad kostar stenkista och dagvattenmagasin i Helsingborg?", "a": "Priset för stenkista och dagvattenmagasin i Helsingborg beror på omfattning, åtkomst, markförhållanden, material och återställning. Efter ett kostnadsfritt hembesök får du en skriftlig offert med fast pris."}, {"q": "Kan man installera en stenkista i tät lera i Helsingborg?", "a": "Det är ofta olämpligt, eftersom vattnet inte hinner sjunka undan. Då krävs vanligen en annan lösning eller särskild dimensionering, till exempel fördröjning med kontrollerat utlopp."}, {"q": "Hur stor ska en stenkista vara?", "a": "Det beror på hur stor yta som avvattnas, regnets intensitet, jordens genomsläpplighet, utloppet och lokala krav. Storleken ska beräknas, inte uppskattas."}, {"q": "Hur nära huset får den ligga?", "a": "Tillräckligt långt bort för att inte belasta grunden. Säkerhetsavståndet beror på jord, grundläggning och konstruktion och bestäms vid bedömning på plats."}, {"q": "Behöver en stenkista skötas?", "a": "Ja. Inloppet och eventuella brunnar bör kontrolleras och rensas så att finmaterial inte täpper igen systemet. Utan skötsel kan funktionen försämras med tiden."}]
@@ -15,6 +15,19 @@ reviewer: "Markentreprenör, Dränering Helsingborg"
 reviewedAt: "2026-12-05"
 status: "approved"
 ---
+## Därför väljer du oss för stenkista och dagvattenmagasin i Helsingborg
+
+Vi är specialister på stenkistor, infiltration och dagvattenmagasin för villor, bostadsrättsföreningar och verksamheter. Vi bedömer jordens förmåga att ta emot vatten, väljer mellan stenkista och kassetter och placerar magasinet på rätt avstånd från huset, så att det fungerar även vid kraftigt regn.
+
+Alla i vårt team är utbildade för att hantera alla delar av stenkista och dagvattenmagasin, och vi garanterar att arbetet utförs professionellt, till konkurrenskraftiga priser och enligt rådande branschstandard.
+
+- **Kostnadsfritt hembesök** där vi bedömer förutsättningarna på plats.
+- **Fast pris** i en skriftlig offert – inga överraskningar.
+- **Garanti 10–15 år** beroende på arbete och material.
+- **En kontakt hela vägen** – vi projektleder med egna maskiner och certifierade underentreprenörer med ID06 och Säker Vatten-behörighet.
+
+Välj oss som det pålitliga valet för stenkista och dagvattenmagasin i Helsingborg. [Boka ett kostnadsfritt hembesök](/boka-hembesok/?tjanst=stenkista) så återkommer vi inom 48 timmar.
+
 ## Infiltration eller fördröjning?
 
 En stenkista eller ett dagvattenmagasin tar emot regnvatten och släpper ut det i en långsammare takt än den som det kommer in. Det finns två grundprinciper. Vid infiltration sjunker vattnet ned i marken. Vid fördröjning samlas vattnet i magasinet och leds sedan vidare, till exempel via en strypt utloppsledning, i en lugnare takt.

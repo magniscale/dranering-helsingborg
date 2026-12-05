@@ -3,7 +3,7 @@ title: "Poolgrävning"
 slug: "poolgravning"
 seoTitle: "Poolgrävning i Helsingborg: markbedömning och schakt"
 description: "Poolgrävning i Helsingborg kräver bedömning av jord, grundvatten, ledningar och åtkomst. Läs vad som avgör om tomten passar och hur schakten förbereds."
-intro: "Förbered poolplats med rätt stabilitet, grundvattenhantering och åtkomst."
+intro: "Vi gräver för pool i Helsingborg – med markbedömning, säker schakt och hantering av grundvatten."
 symptoms: "Planerad pool, hög vattennivå eller trång tomt."
 steps: ["Kontrollera poolleverantörens krav", "Ledningsanvisning", "Riskbedöm schakt", "Schakta och förbered botten", "Överlämna till poolinstallatör"]
 faq: [{"q": "Vad kostar poolgrävning i Helsingborg?", "a": "Priset för poolgrävning i Helsingborg beror på omfattning, åtkomst, markförhållanden, material och återställning. Efter ett kostnadsfritt hembesök får du en skriftlig offert med fast pris."}, {"q": "Kan en pool installeras på alla tomter i Helsingborg?", "a": "Nej, det beror på jord, vattenförhållanden, åtkomst för maskiner och på poolens konstruktion. En bedömning av just din tomt behövs innan beslut fattas."}, {"q": "Ingår själva poolen i arbetet?", "a": "Det måste framgå av offerten. Poolgrävning och poolinstallation kan vara olika uppdrag med olika ansvariga, så klargör i förväg vem som ansvarar för vad."}, {"q": "Kan hög grundvattennivå vara ett problem för en pool?", "a": "Ja, vatten i marken kan påverka både schaktet och en tom pool. Vad som behövs beror på poolens typ och leverantörens krav, så låt dem ange vilka förutsättningar som gäller."}, {"q": "Måste ledningar kontrolleras innan grävning?", "a": "Ja. Ledningsanvisning via Ledningskollen ska göras före schakt, så att du vet var el, fiber, vatten och avlopp ligger."}]
@@ -15,6 +15,19 @@ reviewer: "Markentreprenör, Dränering Helsingborg"
 reviewedAt: "2026-12-05"
 status: "approved"
 ---
+## Därför väljer du oss för poolgrävning i Helsingborg
+
+Vi är specialister på poolgrävning för privatpersoner och anläggningar. Vi bedömer jord och grundvatten, kontrollerar ledningar, schaktar och bygger en stabil bädd enligt poolleverantörens anvisningar, så att poolen står rätt och inte lyfts av grundvattnet.
+
+Alla i vårt team är utbildade för att hantera alla delar av poolgrävning, och vi garanterar att arbetet utförs professionellt, till konkurrenskraftiga priser och enligt rådande branschstandard.
+
+- **Kostnadsfritt hembesök** där vi bedömer förutsättningarna på plats.
+- **Fast pris** i en skriftlig offert – inga överraskningar.
+- **Garanti 10–15 år** beroende på arbete och material.
+- **En kontakt hela vägen** – vi projektleder med egna maskiner och certifierade underentreprenörer med ID06 och Säker Vatten-behörighet.
+
+Välj oss som det pålitliga valet för poolgrävning i Helsingborg. [Boka ett kostnadsfritt hembesök](/boka-hembesok/) så återkommer vi inom 48 timmar.
+
 ## Markbedömning
 
 Innan en pool grävs ut behöver du veta vad marken består av och hur den uppför sig. Lera, sand, morän och fyllnadsmassor beter sig olika när de schaktas, och det påverkar både hur sidorna håller och hur botten kan förberedas. Du kan få en första fingervisning i SGU:s kartvisare för jordarter, men den visar översiktligt och kan inte avgöra läget på just din tomt. Vad som faktiskt finns under gräsmattan kan bara bedömas på plats, ibland med hjälp av provgrävning eller geoteknisk undersökning.

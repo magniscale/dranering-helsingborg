@@ -3,7 +3,7 @@ title: "Husgrunder och grundläggning"
 slug: "husgrunder"
 seoTitle: "Husgrunder och grundläggning i Helsingborg"
 description: "Husgrund och grundläggning i Helsingborg: grundtyper, platta på mark, bärlager, kapillärbrytning, isolering, radonskydd och kontroll före gjutning."
-intro: "Förbered en stabil, fuktsäker grund utifrån konstruktörens krav."
+intro: "Vi bygger husgrunder i Helsingborg – stabila, fuktsäkra och utförda enligt konstruktörens handlingar."
 symptoms: "Nybyggnad, tillbyggnad, garage eller sättningsrisk."
 steps: ["Geoteknisk bedömning", "Projektering", "Schakt", "Bärlager och packning", "Ledningar och isolering", "Kontroll inför gjutning"]
 faq: [{"q": "Vad kostar husgrunder och grundläggning i Helsingborg?", "a": "Priset för husgrunder och grundläggning i Helsingborg beror på omfattning, åtkomst, markförhållanden, material och återställning. Efter ett kostnadsfritt hembesök får du en skriftlig offert med fast pris. Vi sköter ROT-avdraget åt dig när villkoren är uppfyllda."}, {"q": "Kan man bygga på lera i Helsingborg?", "a": "Det kräver en bedömning av bärighet och sättningar. Lera kan sätta sig över tid, så geoteknisk bedömning och konstruktörens krav styr vilken grundläggning som är lämplig."}, {"q": "Vad bör ingå i en grundoffert?", "a": "Specificera mark, ledningar, isolering, gjutning och gränsdragning. Skriv ner vad som ingår, vem som ansvarar för vad och hur avvikelser hanteras."}, {"q": "Behöver jag en konstruktör?", "a": "För nybyggnad och många tillbyggnader krävs konstruktionsunderlag, och bygglovs- eller anmälningskrav kan gälla. Fråga kommunens byggavdelning vad som krävs för just ditt projekt."}, {"q": "Behövs radonskydd?", "a": "Radon bedöms i varje projekt, och krav finns i byggreglerna. Vilka åtgärder som behövs avgörs av projektering och markens förutsättningar, inte av antaganden."}]
@@ -15,6 +15,20 @@ reviewer: "Markentreprenör, Dränering Helsingborg"
 reviewedAt: "2026-12-05"
 status: "approved"
 ---
+## Därför väljer du oss för husgrunder och grundläggning i Helsingborg
+
+Vi är specialister på grundläggning för villor, tillbyggnader och kommersiella byggnader. Vi förbereder marken, bygger bärlager och kapillärbrytande skikt, lägger dränering och gjuter platta på mark eller bygger krypgrund enligt konstruktörens handlingar – så att huset står stadigt och torrt.
+
+Alla i vårt team är utbildade för att hantera alla delar av husgrunder och grundläggning, och vi garanterar att arbetet utförs professionellt, till konkurrenskraftiga priser och enligt rådande branschstandard.
+
+- **Kostnadsfritt hembesök** där vi bedömer förutsättningarna på plats.
+- **Fast pris** i en skriftlig offert – inga överraskningar.
+- **Vi sköter ROT-avdraget** åt dig när villkoren är uppfyllda.
+- **Garanti 10–15 år** beroende på arbete och material.
+- **En kontakt hela vägen** – vi projektleder med egna maskiner och certifierade underentreprenörer med ID06 och Säker Vatten-behörighet.
+
+Välj oss som det pålitliga valet för husgrunder och grundläggning i Helsingborg. [Boka ett kostnadsfritt hembesök](/boka-hembesok/?tjanst=husgrunder) så återkommer vi inom 48 timmar.
+
 ## Grundtyper
 
 Husets grund överför byggnadens vikt till marken och skyddar mot fukt och köld. Vanliga grundtyper i småhus är platta på mark, torpargrund, kryprumsgrund och källare med bärande grundmur. Valet beror på marken, husets konstruktion, hur man vill använda utrymmet och vilka krav som gäller.

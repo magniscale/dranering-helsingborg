@@ -3,7 +3,7 @@ title: "Dagvattenhantering"
 slug: "dagvatten"
 seoTitle: "Dagvattenhantering i Helsingborg – stuprör och brunnar"
 description: "Dagvattenhantering i Helsingborg: skillnaden mellan dagvatten, dräneringsvatten och spillvatten, stuprör, brunnar, NSVA:s regler och skyfall. Boka hembesök."
-intro: "Led regn- och smältvatten till rätt mottagare utan att belasta grunden."
+intro: "Vi bygger dagvattenlösningar i Helsingborg – stuprör, ledningar, brunnar och magasin som leder bort regnvattnet."
 symptoms: "Stuprör svämmar över, pölar vid fasad, vatten i garagenedfart."
 steps: ["Inspektera avrinning", "Kontrollera anslutning med NSVA", "Dimensionera lösning", "Installera separata ledningar där tillåtet", "Funktionskontroll"]
 faq: [{"q": "Vad kostar dagvattenhantering i Helsingborg?", "a": "Priset för dagvattenhantering i Helsingborg beror på omfattning, åtkomst, markförhållanden, material och återställning. Efter ett kostnadsfritt hembesök får du en skriftlig offert med fast pris. Vi sköter ROT-avdraget åt dig när villkoren är uppfyllda."}, {"q": "Får dagvatten gå till avloppet i Helsingborg?", "a": "Det beror på hur fastighetens och kommunens system är uppbyggda. Kontrollera fastighetens ledningar och NSVA:s krav innan du kopplar något, eftersom felkopplat regnvatten kan överbelasta spillvattennätet."}, {"q": "Kan dränering ensam stoppa skyfall?", "a": "Nej. Vid skyfall måste markytor, avrinningsvägar och ledningskapacitet också bedömas. Dränering skyddar främst grunden mot vatten i jorden, inte mot stora mängder vatten på ytan."}, {"q": "Vem ansvarar för dagvattnet på min tomt?", "a": "Som fastighetsägare ansvarar du i regel för vattnet inom fastigheten fram till förbindelsepunkten, men detaljerna beror på hur anslutningen ser ut. Fråga NSVA om vad som gäller för din fastighet."}, {"q": "Behöver jag tillstånd för att ändra dagvattenhanteringen i Helsingborg?", "a": "Det kan bero på vad som ändras och var vattnet leds. Kontakta NSVA och kommunen innan du ändrar en anslutning eller släpper ut vatten på ett nytt ställe."}]
@@ -15,6 +15,20 @@ reviewer: "Markentreprenör, Dränering Helsingborg"
 reviewedAt: "2026-12-05"
 status: "approved"
 ---
+## Därför väljer du oss för dagvattenhantering i Helsingborg
+
+Vi är specialister på dagvattenhantering för bostäder och kommersiella fastigheter. Vi kartlägger var takvatten och ytvatten tar vägen, åtgärdar felkopplingar och bygger ledningar, brunnar och magasin som avlastar husgrunden och följer NSVA:s och kommunens krav.
+
+Alla i vårt team är utbildade för att hantera alla delar av dagvattenhantering, och vi garanterar att arbetet utförs professionellt, till konkurrenskraftiga priser och enligt rådande branschstandard.
+
+- **Kostnadsfritt hembesök** där vi bedömer förutsättningarna på plats.
+- **Fast pris** i en skriftlig offert – inga överraskningar.
+- **Vi sköter ROT-avdraget** åt dig när villkoren är uppfyllda.
+- **Garanti 10–15 år** beroende på arbete och material.
+- **En kontakt hela vägen** – vi projektleder med egna maskiner och certifierade underentreprenörer med ID06 och Säker Vatten-behörighet.
+
+Välj oss som det pålitliga valet för dagvattenhantering i Helsingborg. [Boka ett kostnadsfritt hembesök](/boka-hembesok/?tjanst=dagvatten) så återkommer vi inom 48 timmar.
+
 ## Dagvatten, dräneringsvatten och spillvatten
 
 Tre sorters vatten hamnar ofta i samma diskussion men ska hållas isär. Dagvatten är regn- och smältvatten som rinner av från tak, uppfarter och marken. Dräneringsvatten är det vatten som samlas upp av dräneringsledningen runt grunden. Spillvatten kommer från toalett, dusch, disk och tvätt.

@@ -3,7 +3,7 @@ title: "Stensättning och marksten"
 slug: "stensattning"
 seoTitle: "Stensättning och marksten i Helsingborg"
 description: "Stensättning och marksten i Helsingborg: materialval, underbyggnad, kantstöd, fall och underhåll. Därför sjunker sten och så blir uteplatsen hållbar."
-intro: "Anlägg hållbara gångar, entréer och uteplatser med rätt underbyggnad."
+intro: "Vi lägger marksten och stensättningar i Helsingborg – gångar, entréer och uteplatser som håller formen."
 symptoms: "Sättningar, vickande plattor, vattenpölar."
 steps: ["Planera nivåer", "Schakta", "Bygg och packa lager", "Lägg sten och kantstöd", "Kontrollera fall och fogar"]
 faq: [{"q": "Vad kostar stensättning och marksten i Helsingborg?", "a": "Priset för stensättning och marksten i Helsingborg beror på omfattning, åtkomst, markförhållanden, material och återställning. Efter ett kostnadsfritt hembesök får du en skriftlig offert med fast pris."}, {"q": "Varför sjunker markstenen?", "a": "Orsaken ligger ofta under ytan: otillräcklig packning, ett bärlager som blandats med finare jord, vatten som spolar bort material, eller större belastning än ytan byggdes för. Ofta samverkar flera orsaker."}, {"q": "Kan gammal sten återbrukas?", "a": "Ja, om stenarna är hela och passar den nya lösningen i format och tjocklek. Underbyggnaden behöver oftast göras om för att resultatet ska hålla."}, {"q": "Behövs avvattning på en stensatt yta?", "a": "Ytan behöver fall bort från byggnader. Ibland räcker fallet, ibland behövs ränna eller brunn. Det beror på vattenmängd och var vattnet kan ta vägen."}, {"q": "Hur ofta behöver marksten underhållas?", "a": "Det beror på läge och belastning. Fogsand kan behöva fyllas på och enstaka stenar riktas. Kontrollera ytan efter vinter och efter kraftigt regn."}]
@@ -15,6 +15,19 @@ reviewer: "Markentreprenör, Dränering Helsingborg"
 reviewedAt: "2026-12-05"
 status: "approved"
 ---
+## Därför väljer du oss för stensättning och marksten i Helsingborg
+
+Vi är specialister på stensättning och marksten för bostäder och kommersiella miljöer. Vi bygger rätt underbyggnad, sätter kantstöd och lägger fall som leder bort vattnet, så att ytan inte sjunker, spricker eller samlar pölar.
+
+Alla i vårt team är utbildade för att hantera alla delar av stensättning och marksten, och vi garanterar att arbetet utförs professionellt, till konkurrenskraftiga priser och enligt rådande branschstandard.
+
+- **Kostnadsfritt hembesök** där vi bedömer förutsättningarna på plats.
+- **Fast pris** i en skriftlig offert – inga överraskningar.
+- **Garanti 10–15 år** beroende på arbete och material.
+- **En kontakt hela vägen** – vi projektleder med egna maskiner och certifierade underentreprenörer med ID06 och Säker Vatten-behörighet.
+
+Välj oss som det pålitliga valet för stensättning och marksten i Helsingborg. [Boka ett kostnadsfritt hembesök](/boka-hembesok/) så återkommer vi inom 48 timmar.
+
 ## Materialval
 
 Betongsten, natursten och plattor har olika egenskaper, och valet påverkar både utseende och skötsel. Betongmarksten är jämn och lätt att få att passa. Natursten som granit eller gatsten är hållbar men kan vara svårare att lägga jämnt. Stora plattor ser ofta lugna ut men kräver ett mycket jämnt underlag och tål punktlaster sämre.

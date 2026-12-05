@@ -3,7 +3,7 @@ title: "Översvämningsskydd och skyfall"
 slug: "oversvamningsskydd"
 seoTitle: "Översvämningsskydd och skyfall i Helsingborg"
 description: "Översvämningsskydd vid skyfall i Helsingborg: skilj vatten från mark, ledning och hav, läs skyfallskartor, höjdsätt, pumpa och undvik återströmning."
-intro: "Identifiera vattenvägar och minska sårbarheten med anpassade åtgärder."
+intro: "Vi skyddar hus och fastigheter i Helsingborg mot skyfall och översvämning."
 symptoms: "Vatten vid källartrappa, garage eller entré, återströmning."
 steps: ["Kartlägg risk och ansvar", "Kontakta NSVA vid VA-fråga", "Projektera ytor och pump/avledning", "Utför", "Testa och planera underhåll"]
 faq: [{"q": "Vad kostar översvämningsskydd och skyfall i Helsingborg?", "a": "Priset för översvämningsskydd och skyfall i Helsingborg beror på omfattning, åtkomst, markförhållanden, material och återställning. Efter ett kostnadsfritt hembesök får du en skriftlig offert med fast pris."}, {"q": "Vem ringer jag vid en akut översvämning?", "a": "Vid fara för liv ring 112. Kontakta ditt försäkringsbolag, och NSVA om översvämningen kan höra ihop med det allmänna VA-nätet."}, {"q": "Kan en backventil lösa allt?", "a": "Nej. En backventil kan hindra att vatten tar sig tillbaka i en ledning, men den är en del av en bedömd VA-lösning och behöver kontrolleras och skötas. Den hjälper inte mot vatten som kommer ovanifrån."}, {"q": "Hjälper dränering mot översvämning?", "a": "Bara delvis. Dränering minskar trycket i marken mot grunden, men vid skyfall rinner mycket vatten på ytan. Då är höjdsättning, avledning och ledningskapacitet minst lika viktiga."}, {"q": "Kan jag se om min tomt i Helsingborg är utsatt?", "a": "Helsingborgs digitala översvämningsmodell ger en översiktlig bild av hur vatten kan röra sig vid kraftiga regn. Den är ett underlag, inte en garanti, och bör kompletteras med egna iakttagelser."}]
@@ -15,6 +15,19 @@ reviewer: "Markentreprenör, Dränering Helsingborg"
 reviewedAt: "2026-12-05"
 status: "approved"
 ---
+## Därför väljer du oss för översvämningsskydd i Helsingborg
+
+Vi är specialister på översvämningsskydd för bostäder och kommersiella lokaler. Vi går igenom hur vatten kan nå huset – från marken, ledningarna eller havet – och bygger åtgärder som höjdsättning, avledning, backventiler och barriärer som minskar risken för skador vid nästa skyfall.
+
+Alla i vårt team är utbildade för att hantera alla delar av översvämningsskydd, och vi garanterar att arbetet utförs professionellt, till konkurrenskraftiga priser och enligt rådande branschstandard.
+
+- **Kostnadsfritt hembesök** där vi bedömer förutsättningarna på plats.
+- **Fast pris** i en skriftlig offert – inga överraskningar.
+- **Garanti 10–15 år** beroende på arbete och material.
+- **En kontakt hela vägen** – vi projektleder med egna maskiner och certifierade underentreprenörer med ID06 och Säker Vatten-behörighet.
+
+Välj oss som det pålitliga valet för översvämningsskydd i Helsingborg. [Boka ett kostnadsfritt hembesök](/boka-hembesok/?tjanst=oversvamningsskydd) så återkommer vi inom 48 timmar.
+
 ## Vatten från mark, ledning eller hav?
 
 Översvämning är ett samlingsord för flera olika händelser, och rätt åtgärd beror på varifrån vattnet kommer. Det kan komma ovanifrån som regn som rinner över markytan, underifrån som grundvatten som stiger, från ledningar som är fulla eller trasiga, eller från havet vid högt vattenstånd. Helsingborg ligger vid Öresund, så havsvatten är en möjlig källa i vissa lägen, men för en enskild fastighet måste det utredas och inte antas.

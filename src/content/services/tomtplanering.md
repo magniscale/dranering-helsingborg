@@ -3,7 +3,7 @@ title: "Tomtplanering och finplanering"
 slug: "tomtplanering"
 seoTitle: "Tomtplanering och finplanering i Helsingborg"
 description: "Tomtplanering i Helsingborg handlar om höjder, avrinning och användbara ytor. Läs om grov- och finplanering, massor, tillstånd och vad som styr priset."
-intro: "Skapa fungerande höjder, tillgängliga ytor och naturlig avrinning."
+intro: "Vi planerar och formar tomter i Helsingborg – rätt höjder, användbara ytor och vatten som rinner bort."
 symptoms: "Mark lutar mot huset, svårskött slänt, ojämn gräsmatta."
 steps: ["Mät höjder", "Planera vattenvägar", "Flytta och forma massor", "Packa där det behövs", "Lägg matjord och återställ"]
 faq: [{"q": "Vad kostar tomtplanering och finplanering i Helsingborg?", "a": "Priset för tomtplanering och finplanering i Helsingborg beror på omfattning, åtkomst, markförhållanden, material och återställning. Efter ett kostnadsfritt hembesök får du en skriftlig offert med fast pris."}, {"q": "Kan all mark göras plan?", "a": "Nej, inte alltid. Nivåer och avrinning behöver fungera, och vid större höjdskillnader kan en stödmur eller terrassering behövas för att hålla jorden på plats."}, {"q": "Kan jag behöva marklov i Helsingborg?", "a": "Det kan hända. Marklov kan krävas för vissa ändringar av marknivån beroende på detaljplan och omfattning. Kontakta Helsingborgs stad innan du planerar nivåändringar."}, {"q": "Vad är skillnaden mellan grov- och finplanering?", "a": "Grovplanering formar de stora linjerna, med schakt, fyllning och fall. Finplanering justerar ytan inför gräs, plantering eller beläggning."}, {"q": "Kan jag återanvända jorden på tomten?", "a": "Ofta kan matjord sparas och läggas tillbaka, men den bör vara fri från oönskat material. Massor som ska fraktas bort eller tas emot behöver hanteras enligt gällande regler."}]
@@ -15,6 +15,19 @@ reviewer: "Markentreprenör, Dränering Helsingborg"
 reviewedAt: "2026-12-05"
 status: "approved"
 ---
+## Därför väljer du oss för tomtplanering i Helsingborg
+
+Vi är specialister på tomtplanering och finplanering för villor, bostadsrättsföreningar och företag. Vi sätter höjder, flyttar och återanvänder massor och skapar fall bort från huset, så att tomten blir lätt att använda, enkel att sköta och torr efter regn.
+
+Alla i vårt team är utbildade för att hantera alla delar av tomtplanering, och vi garanterar att arbetet utförs professionellt, till konkurrenskraftiga priser och enligt rådande branschstandard.
+
+- **Kostnadsfritt hembesök** där vi bedömer förutsättningarna på plats.
+- **Fast pris** i en skriftlig offert – inga överraskningar.
+- **Garanti 10–15 år** beroende på arbete och material.
+- **En kontakt hela vägen** – vi projektleder med egna maskiner och certifierade underentreprenörer med ID06 och Säker Vatten-behörighet.
+
+Välj oss som det pålitliga valet för tomtplanering i Helsingborg. [Boka ett kostnadsfritt hembesök](/boka-hembesok/) så återkommer vi inom 48 timmar.
+
 ## Grov- och finplanering
 
 Tomtplanering betyder att forma marken så att den fungerar: ytor ska gå att använda, vatten ska rinna bort från huset och höjderna ska hänga ihop med entréer, garage och trädgård. Arbetet delas ofta i två steg.

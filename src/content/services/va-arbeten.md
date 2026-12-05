@@ -3,7 +3,7 @@ title: "VA-arbeten och ledningsschakt"
 slug: "va-arbeten"
 seoTitle: "VA-arbeten och ledningsschakt i Helsingborg"
 description: "VA-arbeten i Helsingborg: ansvar mellan fastighetsägare och NSVA, ledningsanvisning via Ledningskollen, byte av ledningar och provning. Boka hembesök."
-intro: "Planera säkra arbeten för vatten, spillvatten och dagvatten."
+intro: "Vi utför VA-arbeten och ledningsschakt i Helsingborg – från servisledning till anslutning."
 symptoms: "Stopp, trasiga ledningar, felkoppling, återkommande läckage."
 steps: ["Utred ledningar", "Ledningskollen", "Kontrollera tillstånd och fackkompetens", "Schakta och lägg ledning", "Provning och återställning"]
 faq: [{"q": "Vad kostar vA-arbeten och ledningsschakt i Helsingborg?", "a": "Priset för vA-arbeten och ledningsschakt i Helsingborg beror på omfattning, åtkomst, markförhållanden, material och återställning. Efter ett kostnadsfritt hembesök får du en skriftlig offert med fast pris. Vi sköter ROT-avdraget åt dig när villkoren är uppfyllda."}, {"q": "Vem äger servisledningen i Helsingborg?", "a": "Det beror på var förbindelsepunkten ligger. Kontrollera förbindelsepunkten och be NSVA om besked, eftersom ansvaret skiljer sig åt mellan fastighetens egna ledningar och det allmänna nätet."}, {"q": "Måste alla ledningar bytas samtidigt?", "a": "Inte nödvändigtvis. Bedöm skick, ålder och nyttan av att samordna, eftersom det ofta är praktiskt att åtgärda flera delar när marken ändå är öppen."}, {"q": "Måste jag kontrollera ledningar innan någon schaktar?", "a": "Ja. Ledningsanvisning görs via Ledningskollen innan grävning, så att ledningar inte skadas. Det gäller även om arbetet är litet."}, {"q": "Kan jag byta en ledning själv?", "a": "Rören kan ligga nära grund och andra ledningar, och arbeten på anslutningar bör utföras av fackkunniga. Gör inga ändringar på egen hand i ledningar som ansluter till det allmänna nätet."}]
@@ -15,6 +15,20 @@ reviewer: "Markentreprenör, Dränering Helsingborg"
 reviewedAt: "2026-12-05"
 status: "approved"
 ---
+## Därför väljer du oss för VA-arbeten i Helsingborg
+
+Vi är specialister på VA-arbeten för villor, bostadsrättsföreningar och kommersiella fastigheter. Vi beställer ledningsanvisning, schaktar säkert och byter eller lägger nya ledningar för vatten, spillvatten och dagvatten, i samordning med NSVA och behöriga installatörer.
+
+Alla i vårt team är utbildade för att hantera alla delar av VA-arbeten, och vi garanterar att arbetet utförs professionellt, till konkurrenskraftiga priser och enligt rådande branschstandard.
+
+- **Kostnadsfritt hembesök** där vi bedömer förutsättningarna på plats.
+- **Fast pris** i en skriftlig offert – inga överraskningar.
+- **Vi sköter ROT-avdraget** åt dig när villkoren är uppfyllda.
+- **Garanti 10–15 år** beroende på arbete och material.
+- **En kontakt hela vägen** – vi projektleder med egna maskiner och certifierade underentreprenörer med ID06 och Säker Vatten-behörighet.
+
+Välj oss som det pålitliga valet för VA-arbeten i Helsingborg. [Boka ett kostnadsfritt hembesök](/boka-hembesok/?tjanst=va-arbeten) så återkommer vi inom 48 timmar.
+
 ## VA och ansvar
 
 VA står för vatten och avlopp. På en villatomt finns ofta flera ledningar: vattenledning, spillvattenledning och ibland ledningar för dagvatten och dränering. Ansvaret för dem delas mellan fastighetsägaren och VA-huvudmannen, som i Helsingborg är NSVA.

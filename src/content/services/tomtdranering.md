@@ -3,7 +3,7 @@ title: "Tomtdränering"
 slug: "tomtdranering"
 seoTitle: "Tomtdränering i Helsingborg – blöt tomt och pölar"
 description: "Blöt tomt eller stående vatten i Helsingborg? Så kartläggs lågpunkter, jord, dräneringsstråk och utlopp innan åtgärd väljs. Boka hembesök för bedömning."
-intro: "Minska stående vatten på tomten efter bedömning av avrinning och jord."
+intro: "Vi dränerar blöta tomter och gräsmattor i Helsingborg – så att vattnet rinner dit det ska."
 symptoms: "Blöt gräsmatta, vattenpölar, lerig mark."
 steps: ["Kartlägg lågpunkter", "Undersök jord och utlopp", "Planera avvattning", "Installera och kontrollera", "Återställ mark"]
 faq: [{"q": "Vad kostar tomtdränering i Helsingborg?", "a": "Priset för tomtdränering i Helsingborg beror på omfattning, åtkomst, markförhållanden, material och återställning. Efter ett kostnadsfritt hembesök får du en skriftlig offert med fast pris. Vi sköter ROT-avdraget åt dig när villkoren är uppfyllda."}, {"q": "Får jag leda vattnet till grannen i Helsingborg?", "a": "Nej. En lösning ska utformas så att andra fastigheter inte skadas eller får mer vatten än tidigare. Utloppet måste ha ett tillåtet mål, och frågan bör stämmas av innan arbetet börjar."}, {"q": "Räcker det med en stenkista?", "a": "Bara om marken kan ta emot vattnet och placeringen är lämplig. I tät jord eller vid högt grundvatten kan en stenkista bli full och ge nya problem i stället för att lösa det gamla."}, {"q": "Hjälper det att jämna ut gräsmattan?", "a": "Ibland. Om pölarna beror på ojämn yta kan justerad marklutning vara en enklare åtgärd än ledningar. Om vattnet beror på tät jord behövs oftast mer än ytjustering."}, {"q": "Kan tomtdränering ske vintertid?", "a": "Det beror på tjäle, markens bärighet och vilka arbeten som ingår. Planeringen kan ofta göras under vintern även om själva schaktningen väntar."}]
@@ -15,6 +15,20 @@ reviewer: "Markentreprenör, Dränering Helsingborg"
 reviewedAt: "2026-12-05"
 status: "approved"
 ---
+## Därför väljer du oss för tomtdränering i Helsingborg
+
+Vi är specialister på tomtdränering för privatpersoner, bostadsrättsföreningar och företag. Vi läser av tomtens lutning, jordart och lågpunkter och bygger en lösning med dräneringsstråk, ytavledning eller magasin som tar hand om vattnet – utan att problemet flyttas till grannen.
+
+Alla i vårt team är utbildade för att hantera alla delar av tomtdränering, och vi garanterar att arbetet utförs professionellt, till konkurrenskraftiga priser och enligt rådande branschstandard.
+
+- **Kostnadsfritt hembesök** där vi bedömer förutsättningarna på plats.
+- **Fast pris** i en skriftlig offert – inga överraskningar.
+- **Vi sköter ROT-avdraget** åt dig när villkoren är uppfyllda.
+- **Garanti 10–15 år** beroende på arbete och material.
+- **En kontakt hela vägen** – vi projektleder med egna maskiner och certifierade underentreprenörer med ID06 och Säker Vatten-behörighet.
+
+Välj oss som det pålitliga valet för tomtdränering i Helsingborg. [Boka ett kostnadsfritt hembesök](/boka-hembesok/?tjanst=tomtdranering) så återkommer vi inom 48 timmar.
+
 ## Varför är tomten blöt?
 
 En blöt tomt har sällan en enda orsak. Vanligast är en kombination av tät jord, otillräcklig marklutning, mark som tar emot vatten från omgivningen och hårdgjorda ytor som skickar regnvatten mot gräsytan. Ibland spelar även stuprör som mynnar på marken, en igensatt äldre ledning eller att intilliggande mark ligger högre och leder vatten in på tomten.

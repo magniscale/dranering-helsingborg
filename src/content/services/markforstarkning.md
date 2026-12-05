@@ -3,7 +3,7 @@ title: "Markförstärkning och sättningar"
 slug: "markforstarkning"
 seoTitle: "Markförstärkning och sättningar i Helsingborg"
 description: "Sättningar, sprickor eller sjunkande mark i Helsingborg? Läs om orsaker, geoteknisk utredning, materialbyte och när en konstruktör behöver bedöma."
-intro: "Utred markens stabilitet innan åtgärd väljs."
+intro: "Vi åtgärdar sättningar och förstärker mark i Helsingborg – efter utredning av orsaken."
 symptoms: "Sprickor, sjunkande mark, lutning, återkommande sättningar."
 steps: ["Avgränsa risk", "Anlita geotekniker vid behov", "Välj projekterad metod", "Utför med kontroll", "Följ upp rörelser"]
 faq: [{"q": "Vad kostar markförstärkning och sättningar i Helsingborg?", "a": "Priset för markförstärkning och sättningar i Helsingborg beror på omfattning, åtkomst, markförhållanden, material och återställning. Efter ett kostnadsfritt hembesök får du en skriftlig offert med fast pris."}, {"q": "Kan man bara fylla igen en sättning?", "a": "Inte utan att först förstå orsaken. Fylls en sättning igen utan att orsaken åtgärdas kan marken fortsätta röra sig, och problemet kommer tillbaka."}, {"q": "Kan dränering orsaka rörelser i marken?", "a": "Förändrade vattenförhållanden kan påverka vissa jordar. Därför bör en dränering planeras med hänsyn till jordart och grundläggning, och vid osäkerhet bör en geotekniker bedöma."}, {"q": "Vem bedömer om marken behöver förstärkas?", "a": "Det är en konstruktör eller geotekniker som ska göra bedömningen. En entreprenör kan utföra arbetet, men metoden ska projekteras av någon med rätt kompetens."}, {"q": "Är en spricka i grunden alltid ett tecken på sättning?", "a": "Nej. Sprickor kan ha flera orsaker, bland annat krympning, temperatur och rörelser i marken. Det går inte att avgöra på distans, så låt en fackman titta på dem."}, {"q": "Hur vet jag om rörelsen pågår?", "a": "Genom att följa upp över tid, till exempel med datummärkta foton och mätpunkter. En fackman kan ange hur uppföljningen bör göras."}]
@@ -15,6 +15,19 @@ reviewer: "Markentreprenör, Dränering Helsingborg"
 reviewedAt: "2026-12-05"
 status: "approved"
 ---
+## Därför väljer du oss för markförstärkning i Helsingborg
+
+Vi är specialister på markförstärkning och sättningsskador för bostäder och kommersiella fastigheter. Vi tar reda på varför marken rör sig, samordnar geoteknisk utredning och konstruktör vid behov och utför materialbyte, packning eller förstärkning som stoppar problemet vid källan.
+
+Alla i vårt team är utbildade för att hantera alla delar av markförstärkning, och vi garanterar att arbetet utförs professionellt, till konkurrenskraftiga priser och enligt rådande branschstandard.
+
+- **Kostnadsfritt hembesök** där vi bedömer förutsättningarna på plats.
+- **Fast pris** i en skriftlig offert – inga överraskningar.
+- **Garanti 10–15 år** beroende på arbete och material.
+- **En kontakt hela vägen** – vi projektleder med egna maskiner och certifierade underentreprenörer med ID06 och Säker Vatten-behörighet.
+
+Välj oss som det pålitliga valet för markförstärkning i Helsingborg. [Boka ett kostnadsfritt hembesök](/boka-hembesok/) så återkommer vi inom 48 timmar.
+
 ## Vad orsakar sättningar?
 
 Mark sjunker eller rör sig av flera skäl, och det gäller att skilja på dem. Vanliga orsaker är att jorden har packats ihop under last, att organiskt material som torv eller matjord bryts ned, att vatten har förts bort eller förts till marken, att fyllning inte har packats ordentligt eller att erosion har spolat bort jord. Även vibrationer och nya laster, som ett tillbygge, en uppfart eller en uppfylld yta, kan ge rörelser.
