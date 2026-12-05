@@ -3,19 +3,26 @@
   "name": "dranering-helsingborg",
   "main": "worker/index.ts",
   "compatibility_date": "2026-12-04",
-  // Fas 1 (nu): låst testversion på https://dranering-helsingborg.helsingborg-dranering.workers.dev (preview-bygge, noindex).
-  // Fas 2 (lansering): lägg till egen domän under "routes", byt D1 till produktionsdatabasen och bygg med build:production.
-  "workers_dev": true,
-  "preview_urls": true,
+  // Produktion: https://dräneringhelsingborg.se (punycode xn--drneringhelsingborg-hwb.se). www skickas vidare till apex i Workern.
+  // Byggs med: LAUNCH_DOMAIN_APPROVED=1 npm run build:production (Workers Builds).
+  "routes": [
+    { "pattern": "xn--drneringhelsingborg-hwb.se", "custom_domain": true },
+    { "pattern": "www.xn--drneringhelsingborg-hwb.se", "custom_domain": true }
+  ],
+  "workers_dev": false,
+  "preview_urls": true,   // preview-adresser för andra grenar, låsta med Cloudflare Access
   "assets": { "directory": "./dist", "binding": "ASSETS", "run_worker_first": ["/api/*"], "not_found_handling": "404-page" },
   "vars": {
-    "ALLOWED_ORIGINS": "https://dranering-helsingborg.helsingborg-dranering.workers.dev",
-    "ALLOWED_SERVICES": "dranering,kallardranering,fuktskydd,tomtdranering,dagvatten,stenkista,oversvamningsskydd,va-arbeten,markarbeten,husgrunder"
+    "ALLOWED_ORIGINS": "https://xn--drneringhelsingborg-hwb.se,https://www.xn--drneringhelsingborg-hwb.se",
+    "ALLOWED_SERVICES": "dranering,kallardranering,fuktskydd,tomtdranering,dagvatten,stenkista,oversvamningsskydd,va-arbeten,markarbeten,husgrunder",
+    "NOTIFY_TO": "draneringhelsingborg@magniscale.se",
+    "NOTIFY_FROM": "forfragan@xn--drneringhelsingborg-hwb.se"
   },
-  // Testdatabas (EU-jurisdiktion). Skapad 2026-12-04.
-  "d1_databases": [{ "binding": "DB", "database_name": "dranering-leads-staging", "database_id": "def3171f-e451-4df2-a27f-5ba387806194", "migrations_dir": "migrations" }],
+  // Produktionsdatabas (EU-jurisdiktion), skapad 2026-12-05. Testdatabasen dranering-leads-staging finns kvar.
+  "d1_databases": [{ "binding": "DB", "database_name": "dranering-leads", "database_id": "74601c9f-ff4d-483c-accf-31c0f5022727", "migrations_dir": "migrations" }],
   "ratelimits": [{ "name": "LEAD_LIMITER", "namespace_id": "1001", "simple": { "limit": 5, "period": 60 } }],
-  "triggers": { "crons": ["17 3 * * *"] },   // daglig gallring (12 mån) enligt integritetspolicyn
+  "send_email": [{ "name": "EMAIL" }],
+  "triggers": { "crons": ["17 3 * * *"] },   // gallring (12 mån) + nytt försök för aviseringar
   "observability": { "enabled": true }
-  // Hemligheter (sätts i Cloudflare, aldrig i Git): TURNSTILE_SECRET_KEY, HASH_SALT, ev. NOTIFY_WEBHOOK_URL
+  // Hemligheter (i Cloudflare, aldrig i Git): TURNSTILE_SECRET_KEY, HASH_SALT
 }

@@ -1,4 +1,5 @@
 import { normalize, validate } from "./validate.ts";
+import { notifyLead, type EmailBinding } from "./notify.ts";
 
 export interface Env {
   ASSETS: { fetch(r: Request): Promise<Response> };
@@ -7,7 +8,10 @@ export interface Env {
   TURNSTILE_SECRET_KEY?: string;
   ALLOWED_ORIGINS?: string;      // kommaseparerad, t.ex. https://xn--drneringhelsingborg-hwb.se (dräneringhelsingborg.se)
   ALLOWED_SERVICES?: string;     // kommaseparerad lista med tjänst-slugs
-  NOTIFY_WEBHOOK_URL?: string;   // valfri; ersätts av godkänd e-postleverantör
+  NOTIFY_WEBHOOK_URL?: string;   // valfri webhook
+  EMAIL?: EmailBinding;          // Cloudflare Email Service (send_email)
+  NOTIFY_TO?: string;            // mottagare av aviseringar
+  NOTIFY_FROM?: string;          // avsändare på domänen som är onboardad i Email Service
   HASH_SALT?: string;
 }
 export interface D1Like {
@@ -85,7 +89,10 @@ export async function handleLead(req: Request, env: Env, fetchFn: typeof fetch =
          VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, 0)`,
       ).bind(id, new Date().toISOString(), lead.service, lead.area, lead.propertyType, lead.description, lead.contactPref, lead.name, lead.phone, lead.email, lead.preferredTime).run();
       if (!res.success) throw new Error("insert_failed");
-      if (env.NOTIFY_WEBHOOK_URL) {
+      if (env.EMAIL && env.NOTIFY_TO && env.NOTIFY_FROM) {
+        const ok = await notifyLead(env.EMAIL, { id, created_at: new Date().toISOString(), service: lead.service, area: lead.area, property_type: lead.propertyType, description: lead.description, contact_pref: lead.contactPref, name: lead.name, phone: lead.phone, email: lead.email, preferred_time: lead.preferredTime }, env.NOTIFY_TO, env.NOTIFY_FROM);
+        if (ok) await env.DB.prepare("UPDATE leads SET notified = 1 WHERE id = ?").bind(id).run().catch(() => {});
+      } else if (env.NOTIFY_WEBHOOK_URL) {
         // Misslyckad avisering får aldrig förlora eller ångra en lagrad lead.
         try {
           const r = await fetchFn(env.NOTIFY_WEBHOOK_URL, { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ id, service: lead.service, area: lead.area }) });

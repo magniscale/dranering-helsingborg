@@ -72,3 +72,21 @@ test("routing: okänd API-route 404, assets går till ASSETS", async () => {
   assert.equal(await (await worker.fetch(new Request("https://example.test/"), env)).text(), "asset");
   assert.equal((await worker.fetch(new Request("https://example.test/api/lead"), env)).status, 405);
 });
+test("e-postavisering skickas och markerar lead som aviserad", async () => {
+  const sent: any[] = [];
+  const env = mkEnv({ EMAIL: { send: async (m: any) => { sent.push(m); return { messageId: "m1" }; } } as never, NOTIFY_TO: "agare@example.test", NOTIFY_FROM: "forfragan@example.test" });
+  const r = await handleLead(req(good), env, okTurnstile);
+  assert.equal(r.status, 201); assert.equal(sent.length, 1);
+  assert.equal(sent[0].to, "agare@example.test"); assert.match(sent[0].subject, /Ny förfrågan/); assert.ok(sent[0].text.includes(good.description));
+  const row = [...(env.DB as unknown as FakeDB).rows.values()][0]; assert.equal(row.notified, 1);
+});
+test("misslyckat e-postutskick ger ändå 201 och notified = 0", async () => {
+  const env = mkEnv({ EMAIL: { send: async () => { throw Object.assign(new Error("x"), { code: "E_DELIVERY_FAILED" }); } } as never, NOTIFY_TO: "a@example.test", NOTIFY_FROM: "b@example.test" });
+  const r = await handleLead(req(good), env, okTurnstile);
+  assert.equal(r.status, 201); const row = [...(env.DB as unknown as FakeDB).rows.values()][0]; assert.equal(row.notified, 0);
+});
+test("e-posttexten escapar HTML", async () => {
+  const { buildLeadEmail } = await import("../worker/notify.ts");
+  const m = buildLeadEmail({ id: "abc", created_at: "2026-12-05", service: "dranering", area: "Råå", property_type: "villa", description: "<script>x</script>", contact_pref: "valfritt", name: "A & B" }, "t@x.se", "f@x.se");
+  assert.ok(!m.html.includes("<script>")); assert.ok(m.html.includes("A &amp; B"));
+});

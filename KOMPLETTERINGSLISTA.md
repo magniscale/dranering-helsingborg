@@ -11,10 +11,8 @@
 - Personuppgiftsansvarig: bolaget. Lagringstid 12 månader (automatisk gallring varje natt). Delas med underentreprenörer och Cloudflare.
 - Statistik: Cloudflare Web Analytics (utan kakor). Grafisk profil (färger liknande HIF) godkänd av ägaren; inget samarbete.
 
-## Kvar före lansering
-- **Adress** (lagen 2002:562 om elektronisk handel 8 §): ägaren har valt att inte visa adress – beslut behövs. Produktionsbygget stoppar tills `company.address` är satt.
-- **ID06 / Säker Vatten**: oklart om bolaget har någon av dem – nämns inte förrän det är bekräftat.
-- **Domän**: byt namnservrar för dräneringhelsingborg.se till aleena.ns.cloudflare.com och chip.ns.cloudflare.com.
-- **E-postavisering av förfrågningar** till draneringhelsingborg@magniscale.se: byggs när domänen är aktiv (Cloudflare Email Service kräver verifierad avsändardomän).
+## Kvar
+- **Adress** (lagen 2002:562 om elektronisk handel 8 §): läggs in när postboxen i Helsingborg är öppnad (ägarbeslut 2026-12-05). Varning i bygget, inte blockerare.
+- **E-postavisering**: klicka på verifieringslänken som Cloudflare skickat till draneringhelsingborg@magniscale.se (kontot får bara skicka till verifierade mottagare).
 - Web Analytics-token inlagd 2026-12-05 (laddas endast i produktionsbygget).
 - Valfritt: F-skatt, momsregistreringsnummer och ansvarsförsäkring kan visas på Om oss när de är bekräftade.

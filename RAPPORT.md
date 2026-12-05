@@ -58,6 +58,12 @@ SEO-poängen är 66–69 på alla sidor. Det enda underkända SEO-testet är `is
 - 320 px: 0 av 98 sidor har horisontell scroll.
 - Lighthouse 13.7 på startsida, tjänst, guide, ordbok och bokning: **prestanda, tillgänglighet och best practices 100** på mobil och desktop, CLS 0. SEO-avdraget gäller bara avsiktlig noindex.
 
+## Lansering på dräneringhelsingborg.se (5 dec 2026)
+- Zonen är aktiv (Cloudflares namnservrar). Workern har egna domäner för apex och www. www skickas vidare till apex med 301 via en zonregel. Always Use HTTPS är på och lägsta TLS-version är 1.2.
+- Produktionsdatabasen `dranering-leads` (EU) är skapad, och testdatabasen finns kvar. Workers Builds bygger med `LAUNCH_DOMAIN_APPROVED=1 npm run build:production`.
+- E-postavisering via Cloudflare Email Service skickas från forfragan@ på domänen till draneringhelsingborg@magniscale.se. SPF, DKIM och DMARC är satta. Misslyckade aviseringar får ett nytt försök i nattkörningen. Tester: 25/25.
+- En SVG-karta över Helsingborgs kommun med orterna finns längst ner på alla sidor (8 kB, inga kakor).
+
 ## Ägaruppgifter och godkännande (5 dec 2026)
 - `company.json` är ifyllt med bolag, org.nr (kontrollerat), e-post, svarstid, kostnadsfritt hembesök, fast pris, ROT, garanti 10–15 år, granskare och alla 10 orter.
 - Alla 20 tjänster, 50 guider och 235 begrepp har status `approved` med granskare och datum (ägarens godkännande). Utkastmärkningarna är borta.
