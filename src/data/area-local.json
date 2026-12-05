@@ -48,6 +48,18 @@
    "how": "Felanmäl till Höganäs kommun via webbplatsen, där kontaktuppgifter och felanmälan finns.",
    "va": "kommunen",
    "lov": "Höganäs kommun"
+  },
+  "Malmö": {
+   "name": "Malmö stad",
+   "url": "https://malmo.se/",
+   "phone": "040-34 10 00",
+   "email": "malmostad@malmo.se",
+   "how": "Felanmäl via Malmö stads e-tjänst för stadsmiljön eller ring kontaktcentret (vardagar 8–17). Akuta fel kvällar och helger: ring samma nummer och be att bli kopplad till jouren.",
+   "va": "VA SYD",
+   "lov": "Malmö stad",
+   "vaName": "VA SYD",
+   "vaUrl": "https://www.vasyd.se/",
+   "vaPhone": "040-635 10 00"
   }
  },
  "orter": {
@@ -654,6 +666,47 @@
     "materials": 43000,
     "transport": 18000,
     "restoration": 14000
+   }
+  },
+  "malmo": {
+   "kommun": "Malmö",
+   "postnr": "211–218 (gatuadresser), Oxie 238 3x",
+   "postnrNote": "Gatuadresser i Malmö har postnummer som börjar på 21. Oxie har postnummer som börjar på 238.",
+   "soil": [
+    "Malmö är en platt stad på moränlera. Berggrunden består av kalksten på skiftande djup – kalk bröts länge vid Limhamn och Klagshamn – och ovanpå ligger enligt SGU oftast 5–15 meter jordlager, tunnast kring Limhamn. Lerrik morän släpper igenom vatten långsamt, så vatten blir lätt stående mot husgrunder och på tomter.",
+    "Den 31 augusti 2014 föll mer än 100 millimeter regn över Malmö på några timmar. Ledningsnätet blev överbelastat och omkring 2 200 källare översvämmades enligt SMHI. Malmö stad beskriver själv staden som särskilt sårbar för skyfall på grund av den platta topografin och de många hårdgjorda ytorna."
+   ],
+   "tips": "I Malmö räcker det sällan med dränering. Kontrollera också att golvbrunnen har skydd mot återströmning och att marken lutar bort från huset – det var den vägen vattnet kom in i många källare 2014.",
+   "resources": [
+    [
+     "/malmo/dranering/",
+     "Dränering av husgrund i Malmö"
+    ],
+    [
+     "/malmo/kallardranering/",
+     "Källardränering i Malmö"
+    ],
+    [
+     "/malmo/oversvamningsskydd/",
+     "Översvämningsskydd och skyfall i Malmö"
+    ],
+    [
+     "/guider/backventil-aterstromning/",
+     "Backventil mot återströmning"
+    ],
+    [
+     "/guider/forbered-skyfall/",
+     "Förbered huset för skyfall"
+    ]
+   ],
+   "calc": {
+    "title": "1930-talsvilla med källare i Malmö",
+    "desc": "Villa med källare och 42 meter grundmur på moränlera. Vatten i källaren vid kraftiga regn. Ny dränering, fuktskydd, backventil på avloppet och pumpbrunn med larm.",
+    "work": 108000,
+    "machine": 32000,
+    "materials": 51000,
+    "transport": 19000,
+    "restoration": 15000
    }
   }
  }

@@ -3,13 +3,13 @@
 import areas from "../data/areas.json"; import maps from "../data/maps.json"; import { MODE, company } from "../lib/site";
 const live = areas.filter((a) => MODE === "preview" || company.verifiedCoverage.includes(a.slug));
 const [w, h] = (maps as Record<string, number[]>)._overview;
-const hbg = live.filter((a) => a.group !== "Grannkommuner"), grann = live.filter((a) => a.group === "Grannkommuner");
+const hbg = live.filter((a) => a.group !== "Grannkommuner" && a.group !== "Malmö"), grann = live.filter((a) => a.group === "Grannkommuner" || a.group === "Malmö");
 ---
 <section class="band ice areamap" aria-labelledby="h-karta"><div class="wrap split">
   <div>
     <p class="eyebrow">Område</p>
-    <h2 id="h-karta">Vi arbetar i hela Helsingborg och grannkommunerna</h2>
-    <p>Dränering, dagvatten och markarbeten i hela Helsingborgs kommun – från Hittarp och Allerum i norr till Rydebäck och Gantofta i söder – och i Höganäs, Ängelholm, Åstorp, Bjuv och Landskrona. Hembesöket är kostnadsfritt.</p>
+    <h2 id="h-karta">Vi arbetar i Helsingborg, grannkommunerna och Malmö</h2>
+    <p>Dränering, dagvatten och markarbeten i hela Helsingborgs kommun – från Hittarp och Allerum i norr till Rydebäck och Gantofta i söder – och i Höganäs, Ängelholm, Åstorp, Bjuv, Landskrona och Malmö. Hembesöket är kostnadsfritt.</p>
     <ul class="chips" style="margin-top:16px">{hbg.map((a) => <li><a href={`/omraden/${a.slug}/`}>{a.name}</a></li>)}</ul>
     {grann.length > 0 && <ul class="chips" style="margin-top:8px" aria-label="Grannkommuner">{grann.map((a) => <li><a href={`/omraden/${a.slug}/`}>{a.name}</a></li>)}</ul>}
     <div class="actions"><a class="btn" href="/boka-hembesok/">Boka hembesök</a><a class="more" href="/omraden/">Alla områden</a></div>

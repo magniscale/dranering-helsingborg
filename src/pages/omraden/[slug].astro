@@ -3,7 +3,7 @@ import { getCollection } from "astro:content";
 import Base from "../../layouts/Base.astro"; import CTA from "../../components/CTA.astro"; import PageHero from "../../components/PageHero.astro";
 import Card from "../../components/Card.astro"; import Faq from "../../components/Faq.astro"; import Photo from "../../components/Photo.astro"; import InlineCta from "../../components/InlineCta.astro"; import Weather from "../../components/Weather.astro";
 import areas from "../../data/areas.json"; import content from "../../data/area-content.json"; import pagePhotos from "../../data/page-photos.json"; import localData from "../../data/area-local.json"; import maps from "../../data/maps.json";
-import { MODE, company, srcMap, fmtKr } from "../../lib/site";
+import { MODE, company, srcMap, fmtKr, isLive } from "../../lib/site";
 export function getStaticPaths() { return areas.filter((a) => MODE === "preview" || company.verifiedCoverage.includes(a.slug)).map((a) => ({ params: { slug: a.slug }, props: { a } })); }
 type C = { lead: string; intro: string[]; local: string; faq: { q: string; a: string }; near: string[] };
 const { a } = Astro.props; const c = (content as unknown as Record<string, C>)[a.slug]; const n = a.name;
@@ -11,7 +11,7 @@ const guides = await getCollection("guides");
 const gl = a.guides.map((id: string) => guides.find((g) => g.data.slug === id)).filter(Boolean);
 const status = company.verifiedCoverage.includes(a.slug) ? "approved" : "draft";
 const near = c.near.map((s) => areas.find((x) => x.slug === s)).filter(Boolean) as typeof areas;
-type K = { name: string; url: string; phone?: string; email?: string; how: string; va: string; lov: string };
+type K = { name: string; url: string; phone?: string; email?: string; how: string; va: string; lov: string; vaName?: string; vaUrl?: string; vaPhone?: string };
 type Lc = { kommun: string; postnr: string; postnrNote?: string; soil: string[]; tips: string; resources: [string, string][]; calc: { title: string; desc: string; work: number; machine: number; materials: number; transport: number; restoration: number } };
 const L = (localData as unknown as { orter: Record<string, Lc>; kommuner: Record<string, K> }).orter[a.slug];
 const K = (localData as unknown as { kommuner: Record<string, K> }).kommuner[L.kommun];
@@ -21,6 +21,7 @@ const map = (maps as Record<string, number[]>)[a.slug];
 const cc = L.calc; const total = cc.work + cc.machine + cc.materials + cc.transport + cc.restoration;
 const rot = Math.min(Math.round(cc.work * 0.3), 50000); const net = total - rot;
 const tel = (t: string) => "tel:+46" + t.replace(/\D/g, "").replace(/^0/, "");
+const localSvc = a.slug === "malmo" ? (await getCollection("services")).filter((x: any) => isLive(x.data.status)) : [];
 const photo = (pagePhotos as Record<string, string[]>)[`/omraden/${a.slug}/`]?.[0];
 const url = `/omraden/${a.slug}/`;
 const faq = [
@@ -57,7 +58,7 @@ const steps = [
 {c.intro.map((p) => <p>{p}</p>)}
 <p>Vi är markentreprenörer och dräneringsspecialister i Helsingborg och tar uppdrag i hela {n}{!inHbg && <> och övriga {K.name}</>} – åt villaägare, bostadsrättsföreningar och företag. Alla i vårt team är utbildade för att hantera alla delar av en dränering, och vi garanterar att arbetet utförs professionellt, till konkurrenskraftiga priser och enligt rådande branschstandard.</p>
 
-<div class="note facts"><p><strong>{n}</strong> i {kommunText}</p><dl><div><dt>Postnummer</dt><dd>{L.postnr}</dd></div><div><dt>Kommun</dt><dd>{L.kommun}</dd></div><div><dt>Vatten och avlopp</dt><dd>{K.va === "NSVA" ? "NSVA (Nordvästra Skånes Vatten och Avlopp)" : K.name}</dd></div><div><dt>Hembesök</dt><dd>Kostnadsfritt</dd></div></dl>{L.postnrNote && <p class="meta">{L.postnrNote}</p>}</div>
+<div class="note facts"><p><strong>{n}</strong> i {kommunText}</p><dl><div><dt>Postnummer</dt><dd>{L.postnr}</dd></div><div><dt>Kommun</dt><dd>{L.kommun}</dd></div><div><dt>Vatten och avlopp</dt><dd>{K.va === "NSVA" ? "NSVA (Nordvästra Skånes Vatten och Avlopp)" : K.vaName ?? K.name}</dd></div><div><dt>Hembesök</dt><dd>Kostnadsfritt</dd></div></dl>{L.postnrNote && <p class="meta">{L.postnrNote}</p>}</div>
 <Weather slug={a.slug} name={n} />
 <p>Regnar det? Gå gärna ut och se var vattnet samlas runt huset och vart stuprören leder det – det är värdefullt underlag inför hembesöket.</p>
 
@@ -120,7 +121,7 @@ const steps = [
 <p>Vatten som står på gatan, en igensatt dagvattenbrunn eller en översvämmad gång- och cykelväg är inte fastighetsägarens ansvar. Så här gör du i {n}:</p>
 <ul>
 <li><strong>Gata, park eller igensatt dagvattenbrunn:</strong> {K.how} Webbplats: <a href={K.url} rel="noopener">{K.url.replace(/^https?:\/\/(www\.)?/, "").replace(/\/$/, "")}</a>{K.phone && <>, telefon <a href={tel(K.phone)}>{K.phone}</a></>}{K.email && <>, e-post <a href={`mailto:${K.email}`}>{K.email}</a></>}.</li>
-{K.va === "NSVA" ? <li><strong>Översvämning från avloppet, vatten- eller avloppsläcka:</strong> kontakta NSVA, som sköter vatten och avlopp i {L.kommun}. Kundservice <a href="tel:+46104909700">010-490 97 00</a> vardagar 8.00–16.30, akut felanmälan övrig tid till jouren på <a href="tel:+46104909800">010-490 98 00</a>. Läs mer på <a href="https://www.nsva.se/" rel="noopener">nsva.se</a>.</li> : <li><strong>Översvämning från avloppet, vatten- eller avloppsläcka:</strong> kontakta {K.name}, som ansvarar för det allmänna vatten- och avloppsnätet.</li>}
+{K.vaName ? <li><strong>Översvämning från avloppet, vatten- eller avloppsläcka:</strong> kontakta {K.vaName}, som ansvarar för ledningsnätet för vatten och avlopp i {L.kommun}. Växel <a href={tel(K.vaPhone!)}>{K.vaPhone}</a>, mer information och felanmälan på <a href={K.vaUrl} rel="noopener">{K.vaUrl!.replace(/^https?:\/\/(www\.)?/, "").replace(/\/$/, "")}</a>.</li> : K.va === "NSVA" ? <li><strong>Översvämning från avloppet, vatten- eller avloppsläcka:</strong> kontakta NSVA, som sköter vatten och avlopp i {L.kommun}. Kundservice <a href="tel:+46104909700">010-490 97 00</a> vardagar 8.00–16.30, akut felanmälan övrig tid till jouren på <a href="tel:+46104909800">010-490 98 00</a>. Läs mer på <a href="https://www.nsva.se/" rel="noopener">nsva.se</a>.</li> : <li><strong>Översvämning från avloppet, vatten- eller avloppsläcka:</strong> kontakta {K.name}, som ansvarar för det allmänna vatten- och avloppsnätet.</li>}
 <li><strong>Fara för liv, hälsa eller egendom:</strong> ring 112.</li>
 </ul>
 <p>Har vattnet nått in i ditt hus? Anmäl skadan till ditt försäkringsbolag och dokumentera med bilder. Läs vår guide om <a href="/guider/forsakring-fuktskada/">försäkring vid fuktskada</a> – och boka gärna ett hembesök så hjälper vi dig att skydda huset inför nästa regn.</p>
@@ -138,7 +139,7 @@ const steps = [
 </article></div></div>
 
 <section class="band" aria-labelledby="h-tj"><div class="wrap"><p class="eyebrow">Tjänster och guider</p><h2 id="h-tj" style="margin-top:0">Fler tjänster i {n}</h2>
-<div class="grid"><Card symbol href="/tjanster/dranering/" title={`Dränering av husgrund i ${n}`} more="Utforska tjänsten" /><Card symbol href="/tjanster/kallardranering/" title={`Källardränering i ${n}`} more="Utforska tjänsten" /><Card symbol href="/tjanster/tomtdranering/" title={`Tomtdränering i ${n}`} more="Utforska tjänsten" /><Card symbol href="/tjanster/dagvatten/" title={`Dagvatten i ${n}`} more="Utforska tjänsten" />{gl.map((g: any) => <Card href={`/guider/${g.data.slug}/`} title={g.data.title} text={g.data.description} more="Läs guiden" />)}</div>
+{a.slug === "malmo" ? <div class="grid">{localSvc.map((x: any) => <Card symbol href={`/malmo/${x.data.slug}/`} title={`${x.data.title} i Malmö`} more="Utforska tjänsten" />)}</div> : <div class="grid"><Card symbol href="/tjanster/dranering/" title={`Dränering av husgrund i ${n}`} more="Utforska tjänsten" /><Card symbol href="/tjanster/kallardranering/" title={`Källardränering i ${n}`} more="Utforska tjänsten" /><Card symbol href="/tjanster/tomtdranering/" title={`Tomtdränering i ${n}`} more="Utforska tjänsten" /><Card symbol href="/tjanster/dagvatten/" title={`Dagvatten i ${n}`} more="Utforska tjänsten" />{gl.map((g: any) => <Card href={`/guider/${g.data.slug}/`} title={g.data.title} text={g.data.description} more="Läs guiden" />)}</div>}
 {near.length > 0 && <p style="margin-top:24px">Vi arbetar också i närliggande {near.map((x, i) => <>{i ? (i === near.length - 1 ? " och " : ", ") : ""}<a href={`/omraden/${x.slug}/`}>{x.name}</a></>)}.</p>}
 </div></section>
 <section class="band ink" aria-labelledby="hembesok"><div class="wrap"><p class="eyebrow">Kontakt</p><h2 id="hembesok">Boka kostnadsfritt hembesök i {n}</h2><p class="lead">Berätta kort om ditt hus så återkommer vi inom 48 timmar. Orten är förifylld i formuläret, och förfrågan förpliktar inte till något.</p><div class="actions"><CTA service="dranering" area={n} label="Boka hembesök" /><CTA service="dranering" area={n} label="Begär kostnadsfri offert" sec /></div></div></section>

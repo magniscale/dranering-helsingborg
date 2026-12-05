@@ -1,0 +1,165 @@
+{
+ "_note": "Lokala tjänstesidor för Malmö (/malmo/<tjänst>/). Fakta: SMHI (skyfallet 31 augusti 2014, cirka 2 200 översvämmade källare), Malmö stad (skyfallsanpassning, felanmälan, kontaktcenter 040-34 10 00), VA SYD (ansvarar för ledningsnätet, växel 040-635 10 00), Länsstyrelsen Skåne (kalkberggrund), SGU (moränlera, jordtäcke 5–15 m). Kontrollerat 2026-12-05.",
+ "services": {
+  "dranering": {
+   "intro": "Vi dränerar husgrunder i Malmö – villor i Bunkeflostrand, Limhamn, Husie och Oxie, radhus och äldre hus i innerstaden. Malmös lerrika mark och platta topografi gör att vatten gärna blir stående mot grunden, och en dränering som har gjort sitt märks snabbt som fukt, lukt och saltutfällningar.",
+   "local": "Malmös villor står till stor del på moränlera, som släpper igenom vatten långsamt. Därför lägger vi dräneringsröret i ett ordentligt lager makadam inlindat i markduk, så att leran inte slammar igen systemet. Vi kontrollerar också höjden på utloppet mot VA SYD:s ledning – i en platt stad är fallet ofta det som avgör om dräneringen fungerar.",
+   "faq": {
+    "q": "Hur ofta behöver man dränera om ett hus i Malmö?",
+    "a": "En dränering från 1950–70-talen har ofta passerat sin livslängd, särskilt i lerjord där rören slammar igen. Typiska tecken är fukt och saltutfällningar på källarväggen, unken lukt eller vatten i källaren efter regn. Vi bedömer skicket vid ett kostnadsfritt hembesök, ofta med en provgrop och kontroll av spolbrunnarna."
+   }
+  },
+  "kallardranering": {
+   "intro": "Källardränering i Malmö för hus med fuktiga eller blöta källare. Vid skyfallet den 31 augusti 2014 översvämmades omkring 2 200 källare i Malmö – och många källare tar in fukt även vid vanligt regn när dränering och fuktskydd är uttjänta.",
+   "local": "I Malmö kombinerar vi ofta källardräneringen med skydd mot återströmning från ledningsnätet, eftersom vatten som tränger in vid skyfall ofta kommer via golvbrunnen och inte genom väggen. Vi går igenom båda vägarna vid hembesöket så att källaren skyddas både mot markfukt och mot överbelastade ledningar.",
+   "faq": {
+    "q": "Räcker det med dränering för att skydda källaren i Malmö vid skyfall?",
+    "a": "Inte alltid. Dräneringen tar hand om markvatten runt grunden, men vid skyfall kan vatten tryckas upp genom golvbrunnen när ledningsnätet är fullt. Därför behövs ofta också backventil eller pumpbrunn. Vi bedömer vilket skydd ditt hus behöver."
+   }
+  },
+  "tomtdranering": {
+   "intro": "Tomtdränering i Malmö för blöta gräsmattor, vattensamlingar och trädgårdar som aldrig torkar upp. Malmö är platt, och på lerjord har vattnet ofta ingenstans att ta vägen förrän det leds bort.",
+   "local": "Moränleran som dominerar i Malmö gör att regnvatten blir stående i dagar. Vi lägger dräneringsledningar med fall mot en brunn, dagvattenanslutning eller ett magasin och planerar höjderna så att vattnet rinner bort från huset. På tomter nära kusten kontrollerar vi också grundvattennivån.",
+   "faq": {
+    "q": "Varför blir gräsmattan i Malmö så blöt efter regn?",
+    "a": "Ofta beror det på lerjord som släpper igenom vatten långsamt, i kombination med en platt tomt där vattnet inte har något fall. Ibland bidrar stuprör som släpper vattnet på marken. En tomtdränering med rätt fall och utlopp löser problemet."
+   }
+  },
+  "dagvatten": {
+   "intro": "Dagvattenhantering i Malmö – vi leder bort takvatten och ytvatten från villor och fastigheter. Malmö stad konstaterar själv att staden är särskilt sårbar för skyfall på grund av sin platta topografi och många hårdgjorda ytor.",
+   "local": "I Malmö ansvarar VA SYD för det allmänna ledningsnätet, medan ledningarna på din tomt är ditt ansvar. Vi bygger om dagvattenledningar och stuprörsanslutningar, lägger in spolbrunnar och kan avlasta nätet med fördröjning på tomten där det fungerar. Ändringar i anslutningen till VA SYD:s ledningar stämmer vi av med VA SYD.",
+   "faq": {
+    "q": "Får jag koppla bort stuprören från dagvattenledningen i Malmö?",
+    "a": "Att leda takvatten till ett magasin eller en rabatt på tomten kan avlasta ledningsnätet vid skyfall, men vattnet måste ledas minst några meter från husgrunden och får inte rinna mot grannen. Kontakta VA SYD om du ändrar anslutningen till deras ledning. Vi hjälper dig att välja en säker lösning."
+   }
+  },
+  "fuktskydd": {
+   "intro": "Fuktskydd och grundisolering i Malmö för källare och grunder som tar in fukt utifrån. Ett utvändigt fuktskydd hindrar markfukten från att nå muren och låter väggen torka ut.",
+   "local": "Många äldre hus i Malmö har källarväggar av tegel eller betong som aldrig fått ett modernt fuktskydd. Vi rengör muren, sätter dränerande skiva eller isolering och avslutar korrekt i överkant. I Malmös lerjord gör vi alltid fuktskyddet tillsammans med en fungerande dränering.",
+   "faq": {
+    "q": "Behövs isolering på källarväggen i Malmö?",
+    "a": "Utvändig isolering gör källarväggen varmare och torrare, vilket minskar risken för kondens och mögel. Den är särskilt värdefull om källaren används som bostadsyta. Vi bedömer om isolering lönar sig för ditt hus."
+   }
+  },
+  "oversvamningsskydd": {
+   "intro": "Översvämningsskydd för villor och fastigheter i Malmö. Den 31 augusti 2014 föll mer än 100 millimeter regn över Malmö på några timmar, och skyfallet Arvid blev en av de dyraste översvämningarna i Sverige.",
+   "local": "Malmö stad och VA SYD bygger sedan skyfallet 2014 om staden för att klara kraftiga regn, men det egna huset behöver också skydd. Vi höjdsätter marken så att vatten rinner bort från huset, installerar backventil och pumpbrunn och säkrar källartrappor, ljusgravar och garageinfarter.",
+   "faq": {
+    "q": "Vad gör jag för att skydda huset i Malmö mot nästa skyfall?",
+    "a": "Se till att marken lutar bort från huset, att golvbrunnen har backventil och att källartrappa och ljusgravar har avvattning. En fungerande dränering och ett utlopp som klarar stora flöden är också viktiga. Vi går igenom huset och föreslår åtgärder i rätt ordning."
+   }
+  },
+  "stenkista": {
+   "intro": "Stenkistor och dagvattenmagasin i Malmö för dig som vill ta hand om takvatten på den egna tomten. Ett magasin fördröjer vattnet och avlastar ledningsnätet vid kraftiga regn.",
+   "local": "Malmös lerjord släpper igenom vatten långsamt, så en klassisk stenkista som ska infiltrera vattnet fungerar inte överallt. Ofta blir ett fördröjningsmagasin med bräddavlopp till dagvattenledningen en bättre lösning. Vi bedömer marken innan vi rekommenderar typ och storlek.",
+   "faq": {
+    "q": "Fungerar en stenkista på lerjord i Malmö?",
+    "a": "Bara delvis. Lera tar emot vatten långsamt, så en stenkista blir lätt full. Med ett magasin som har bräddavlopp till ledningsnätet får du fördröjning vid skyfall utan att magasinet svämmar över. Vi testar marken innan vi föreslår lösning."
+   }
+  },
+  "husgrunder": {
+   "intro": "Husgrunder och grundläggning i Malmö för nybyggen, tillbyggnader och attefallshus. Rätt grund börjar med marken – och i Malmö betyder det oftast moränlera ovanpå kalkberggrund.",
+   "local": "Berggrunden i Malmö är kalksten på varierande djup, och ovanpå ligger enligt SGU oftast 5–15 meter jordlager, tunnast kring Limhamn. Vi schaktar bort matjord och lös jord, bygger upp ett packat bärlager och anpassar grundläggningen efter geotekniken och konstruktörens ritningar.",
+   "faq": {
+    "q": "Behövs geoteknisk undersökning för en ny grund i Malmö?",
+    "a": "För större byggnader och vid osäker mark behövs ofta en geoteknisk undersökning, och kommunen kan kräva det i bygglovet. För mindre byggnader räcker ibland en provgrop. Vi utför grunden efter konstruktörens handlingar och hjälper dig att avgöra vad som behövs."
+   }
+  },
+  "garagegrund": {
+   "intro": "Garagegrund och grund för tillbyggnad i Malmö – platta på mark med rätt bärlager, isolering och avvattning. Vi tar uppdrag i hela Malmö, från villakvarteren i Fosie och Husie till Limhamn och Bunkeflostrand.",
+   "local": "I Malmö planerar vi garageplattan så att den ligger högt nog mot omgivande mark, med fall från porten och en ränna eller brunn vid infarten. Det minskar risken för vatten i garaget vid skyfall.",
+   "faq": {
+    "q": "Hur skyddar jag garaget i Malmö mot vatten vid skyfall?",
+    "a": "Garageplattan bör ligga högre än marken utanför, och infarten ska luta från porten. En markränna framför porten kopplad till dagvattenledning eller magasin fångar vattnet. Vi planerar höjderna innan vi gjuter."
+   }
+  },
+  "markarbeten": {
+   "intro": "Markarbeten och schaktning i Malmö – schakt för grunder, ledningar och tillbyggnader, bortforsling av massor och utjämning. Vi har egna maskiner och tar både små och stora uppdrag.",
+   "local": "I Malmös täta villakvarter är det ofta trångt. Vi väljer maskinstorlek efter åtkomsten, skyddar grannens tomt och planerar transporterna så att schaktmassor inte blir liggande längre än nödvändigt. Innan vi gräver beställer vi ledningsanvisning så att kablar och ledningar inte skadas.",
+   "faq": {
+    "q": "Behöver man ledningsanvisning innan man gräver i Malmö?",
+    "a": "Ja. Det finns el-, tele-, fiber-, fjärrvärme- och VA-ledningar i marken, och vissa ligger på privat tomt. Ledningsanvisning beställs kostnadsfritt via Ledningskollen. Vi sköter det före varje schakt."
+   }
+  },
+  "markforstarkning": {
+   "intro": "Markförstärkning och åtgärder mot sättningar i Malmö – för uppfarter, altaner, plattor och marksten som har sjunkit. Sättningar beror oftast på lös fyllning eller otillräckligt bärlager.",
+   "local": "Lerjord som torkar ut och sväller igen kan ge rörelser under ytor och lätta konstruktioner. Vi gräver upp den sjunkna ytan, byter ut lös jord mot krossmaterial i packade lager och lägger tillbaka ytan med rätt fall.",
+   "faq": {
+    "q": "Varför sjunker uppfarten eller altanen i Malmö?",
+    "a": "Den vanligaste orsaken är ett för tunt eller dåligt packat bärlager, eller organisk jord som har lämnats kvar under ytan. Lera kan också röra sig när den torkar ut och blir blöt igen. Vi byter ut materialet och packar i lager."
+   }
+  },
+  "stodmurar": {
+   "intro": "Stödmurar och terrassering i Malmö för tomter med nivåskillnader, nedsänkta uteplatser och slänter mot grannen. Malmö är platt, men många tomter har ändå höjdskillnader vid källartrappor, garage och uteplatser.",
+   "local": "En stödmur i lerjord måste dräneras på baksidan, annars bygger vattentrycket upp och muren kan luta eller spricka. Vi lägger dränering och dränerande återfyllning bakom varje mur och leder vattnet till en brunn eller ledning.",
+   "faq": {
+    "q": "Behövs bygglov för en stödmur i Malmö?",
+    "a": "Det beror på murens höjd, var den står och vad detaljplanen säger. Murar nära tomtgräns eller högre murar kan kräva bygglov eller anmälan. Kontrollera med Malmö stads bygglovsavdelning innan arbetet startar – vi hjälper gärna till med underlaget."
+   }
+  },
+  "tomtplanering": {
+   "intro": "Tomtplanering och finplanering i Malmö – vi ger tomten rätt höjder och fall från huset, efter nybyggnad, dränering eller när trädgården ska göras om.",
+   "local": "På Malmös platta tomter avgör några centimeter om vattnet rinner bort från huset eller mot det. Vi mäter in höjderna och sätter marken med fall från grunden, ofta minst 1:20 de första metrarna, så att regnvatten leds bort innan det når fasaden.",
+   "faq": {
+    "q": "Hur mycket ska marken luta från huset?",
+    "a": "En vanlig rekommendation är cirka 1:20, alltså 15 centimeter på de första 3 metrarna från huset. På platta tomter i Malmö kan det krävas att marken fylls upp eller att en ränndal leder bort vattnet. Vi mäter och planerar på plats."
+   }
+  },
+  "tradgardsanlaggning": {
+   "intro": "Trädgårdsanläggning och återställning i Malmö – ny gräsmatta, planteringsytor, gångar och kantsten efter dränering, schakt eller när trädgården ska förnyas.",
+   "local": "Efter ett dräneringsjobb i Malmö återställer vi trädgården med ny matjord, rullgräs eller sådd gräsmatta, grusgångar och planteringsytor. Vi planerar höjderna så att den nya trädgården leder vattnet bort från huset.",
+   "faq": {
+    "q": "Ingår återställning av trädgården när ni dränerar i Malmö?",
+    "a": "Återställningen anges alltid som en egen post i offerten, så att du ser vad som ingår, från enkel utjämning till ny gräsmatta och gångar. Du väljer nivå."
+   }
+  },
+  "uppfarter": {
+   "intro": "Uppfarter och parkeringsytor i Malmö – marksten, grus eller asfalt på ett bärlager som klarar bilar. En ny uppfart är ett bra tillfälle att samtidigt lösa avvattningen vid garaget och entrén.",
+   "local": "En uppfart som lutar mot huset leder vatten rakt in i garaget vid skyfall. I Malmö lägger vi alltid uppfarten med fall från huset och kompletterar med ränndal eller markränna där det behövs.",
+   "faq": {
+    "q": "Hur tjockt bärlager behöver en uppfart i Malmö?",
+    "a": "Det beror på belastningen och undergrunden. På lerjord behövs ofta ett tjockare bärlager av krossmaterial än på sand, och i vissa fall en markduk mot leran. Vi dimensionerar efter tomten."
+   }
+  },
+  "stensattning": {
+   "intro": "Stensättning och marksten i Malmö – gårdsplaner, gångar, uteplatser och kantsten med rätt bärlager och fall. En stensatt yta som är rätt byggd håller sig plan i många år.",
+   "local": "Vi bygger bärlagret efter Malmös lerjord, lägger stenen med fall från huset och leder vattnet till brunn, ränndal eller grönyta. Sättningar och pölar beror nästan alltid på bärlagret, inte på stenen.",
+   "faq": {
+    "q": "Varför blir det pölar på min stensatta yta i Malmö?",
+    "a": "Pölar beror ofta på att bärlagret har satt sig eller att ytan saknar fall. På lerjord krävs ett tillräckligt tjockt och väl packat bärlager. Vi kan lyfta stenen, bygga om bärlagret och lägga tillbaka den med rätt fall."
+   }
+  },
+  "poolgravning": {
+   "intro": "Poolgrävning i Malmö – schakt, bortforsling av massor, bärlager och återfyllning för nedgrävda pooler. Vi planerar arbetet så att trädgården påverkas så lite som möjligt.",
+   "local": "I Malmö kontrollerar vi grundvattennivån och jordarten innan vi gräver. I lerjord och på kustnära tomter kan schaktet behöva dräneras eller pumpas, och poolens omgivning behöver dränering så att vatten inte trycker mot konstruktionen.",
+   "faq": {
+    "q": "Behövs bygglov för en pool i Malmö?",
+    "a": "En nedgrävd pool kräver oftast inte bygglov, men tillhörande murar, tak eller byggnader kan göra det, och detaljplanen kan begränsa vad som får byggas nära tomtgränsen. Kontrollera med Malmö stad innan du beställer."
+   }
+  },
+  "bergarbeten": {
+   "intro": "Rivning och schakt i hårda massor i Malmö – vi river gamla trappor, murar och betongplattor och forslar bort massorna. Kalkberggrunden ligger på varierande djup i Malmö, och i vissa områden kan schakt nå hårdare material.",
+   "local": "Vid rivning i Malmö sorterar vi betong, tegel och jord och lämnar materialet till godkänd mottagning. Arbetet planeras så att grannar och gatumiljö påverkas så lite som möjligt.",
+   "faq": {
+    "q": "Kan ni riva en gammal betongtrappa eller mur i Malmö?",
+    "a": "Ja. Vi river med maskin eller handverktyg beroende på åtkomst, forslar bort massorna och förbereder för ny trappa, entré eller mur. Du får ett fast pris efter hembesöket."
+   }
+  },
+  "ledningsarbeten": {
+   "intro": "Kabel- och ledningsschakt i Malmö för el till garage och laddbox, fiber, belysning och tomrör. Vi gräver, lägger kabelskydd och återställer marken.",
+   "local": "Innan vi gräver i Malmö beställer vi ledningsanvisning så att befintliga kablar och ledningar inte skadas. Själva elinstallationen görs av behörig elektriker, och vi samordnar så att schaktet ligger öppet så kort tid som möjligt.",
+   "faq": {
+    "q": "Hur djupt ska en elkabel ligga på tomten?",
+    "a": "Djup och utförande bestäms av kabeltyp och placering, och markkabel läggs ofta i kabelskydd med markeringsnät ovanför. Behörig elektriker anger hur kabeln ska ligga, och vi gräver efter det."
+   }
+  },
+  "va-arbeten": {
+   "intro": "VA-arbeten i Malmö – byte av servisledningar, spillvatten- och dagvattenledningar på tomten och anslutning till VA SYD:s förbindelsepunkt. Gamla ledningar av betong eller lergods spricker och kan släppa in rötter.",
+   "local": "I Malmö ansvarar VA SYD för ledningsnätet fram till förbindelsepunkten, och fastighetsägaren för ledningarna på tomten. Vid nya eller ändrade anslutningar till VA SYD:s ledningar ska en servisanmälan göras. Vi sköter schaktet och ledningsbytet och samordnar med VA SYD.",
+   "faq": {
+    "q": "Vem ansvarar för avloppsledningen på min tomt i Malmö?",
+    "a": "Fastighetsägaren ansvarar för ledningarna inne på tomten fram till förbindelsepunkten, som oftast ligger strax utanför tomtgränsen. VA SYD ansvarar för ledningsnätet därifrån. Vi kan filma, byta och laga ledningarna på tomten."
+   }
+  }
+ }
+}

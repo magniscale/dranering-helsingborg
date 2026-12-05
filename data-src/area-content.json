@@ -254,5 +254,22 @@
    "hittarp-larod",
    "allerum"
   ]
+ },
+ "malmo": {
+  "lead": "Dränering och markarbeten i Malmö – för villor, radhus och äldre hus i en platt stad som har lärt sig vad skyfall kostar. Kostnadsfritt hembesök, fast pris och vi sköter ROT-avdraget.",
+  "intro": [
+   "Vi tar uppdrag i hela Malmö: i villaområden som Limhamn, Bunkeflostrand, Husie, Fosie och Oxie, i radhusområden och bland äldre hus närmare centrum. Alla våra 20 tjänster finns också i Malmö.",
+   "Malmös lerjord och platta topografi gör att vatten blir stående mot grunden. Fukt i källaren, saltutfällningar, unken lukt eller vatten vid kraftiga regn är tecken på att dräneringen eller skyddet mot återströmning inte räcker."
+  ],
+  "local": "I Malmö går vi igenom både markvattnet och ledningsnätet: dräneringens skick och fall, höjden på utloppet mot VA SYD:s ledning, skyddet mot återströmning och hur marken lutar runt huset.",
+  "faq": {
+   "q": "Tar ni uppdrag i Malmö fast ni utgår från Helsingborg?",
+   "a": "Ja. Vi tar uppdrag i hela Malmö, och hembesöket är kostnadsfritt även här. Arbetet utförs med egna maskiner och av certifierade underentreprenörer som har ID06 och Säker Vatten."
+  },
+  "near": [
+   "landskrona",
+   "gantofta",
+   "rydeback"
+  ]
  }
 }

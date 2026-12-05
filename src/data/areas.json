@@ -13,5 +13,6 @@
  {"slug": "bjuv", "name": "Bjuv", "group": "Grannkommuner", "sources": ["SGU", "NSVA"], "focus": "Gruvort med erfarenhet av skyfall: planera dagvatten och utlopp för kraftiga regn.", "guides": ["forbered-skyfall", "backventil-aterstromning"]},
  {"slug": "astorp", "name": "Åstorp", "group": "Grannkommuner", "sources": ["SGU", "NSVA"], "focus": "Slätt möter ås: fånga vatten från högre mark innan det når huset.", "guides": ["vatten-mot-husgrund", "blot-grasmatta"]},
  {"slug": "angelholm", "name": "Ängelholm", "group": "Grannkommuner", "sources": ["SGU"], "focus": "Sand, lera och högt grundvatten nära Rönne å: djup och utlopp avgörs av grundvattennivån.", "guides": ["pordran-eller-isodran", "hur-gar-dranering-till"]},
- {"slug": "hoganas", "name": "Höganäs", "group": "Grannkommuner", "sources": ["SGU"], "focus": "Lera och kust: använd kommunens skyfallskartering och planera ytvattnets väg.", "guides": ["fuktiga-kallarvaggar", "stenkista-eller-kassetter"]}
+ {"slug": "hoganas", "name": "Höganäs", "group": "Grannkommuner", "sources": ["SGU"], "focus": "Lera och kust: använd kommunens skyfallskartering och planera ytvattnets väg.", "guides": ["fuktiga-kallarvaggar", "stenkista-eller-kassetter"]},
+ {"slug": "malmo", "name": "Malmö", "group": "Malmö", "sources": ["SGU"], "focus": "Platt stad på moränlera med erfarenhet av skyfall: utlopp, fall och skydd mot återströmning avgör.", "guides": ["forbered-skyfall", "backventil-aterstromning"]}
 ]

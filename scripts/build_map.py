@@ -35,16 +35,18 @@ def render(names, title, W=760, pad=(0.06, 0.04), highlight=(), focus=None, labe
     path = lambda r: "M" + "L".join(f"{x} {y}" for x, y in (P(*p) for p in r)) + "Z"
     out = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" role="img" {FONT}>', f"<title>{esc(title)}</title>",
            f'<rect width="{W}" height="{H}" fill="{SEA}"/>']
+    vis = {n for n in FEAT if not (bbox([n])[0] > X1 or bbox([n])[1] < X0 or bbox([n])[2] > Y1 or bbox([n])[3] < Y0)}
     for n, f in FEAT.items():  # land
+        if n not in vis: continue
         hi = n in highlight
         out.append(f'<path d="{"".join(path(r) for r in rings(f["geometry"]))}" fill="{"#FFFFFF" if hi else LAND}" stroke="{INK if hi else LINE}" stroke-width="{2.4 if hi else 1.2}" stroke-linejoin="round"/>')
     # kommunnamn för grannar som inte är markerade
     for n, f in FEAT.items():
-        if n in highlight: continue
+        if n in highlight or n not in vis: continue
         a, b, c, d = bbox([n]); x, y = P((a + b) / 2, (c + d) / 2)
         if 30 < x < W - 30 and 20 < y < H - 10 and not (x > W - 200 and y > H - 50):
             out.append(f'<text x="{x}" y="{y}" font-size="13" fill="{MUTED}" text-anchor="middle">{n}</text>')
-    for slon, slat in ((12.6, 55.95), (12.5, 56.1)):
+    for slon, slat in ((12.6, 55.95), (12.5, 56.1), (12.86, 55.6)):
         sx, sy = P(slon, slat)
         if 60 < sx < W - 60 and 30 < sy < H - 30: break
     else: sx = -1

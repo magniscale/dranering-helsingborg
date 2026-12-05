@@ -138,3 +138,11 @@ node scripts/qa/e2e.mjs && node scripts/qa/scan320.mjs
 - **/vader/:** aktuellt väder, prognos timme för timme de närmaste 12 timmarna och en statusruta som ändras beroende på läget: "det regnar nu", "regn väntas" eller "uppehåll". Därefter en checklista för att hitta läckor och fel (utomhus, inomhus, dagen efter, säkerhet), länkar till guider och fyra frågor och svar (FAQPage).
 - API:t `/api/weather/<slug>/` returnerar nu också `hours` (12 timmar). Cachenyckeln är bytt till v2. Ikonerna och hämtningen delas i `src/scripts/wx.ts`.
 - **Tester:** 28/28 enhetstester, 43/44 webbläsartester (samma lokala beacon-fel som tidigare), 0 sidor med horisontell scroll. Lighthouse /vader/ 100/100/96/100.
+
+## 2026-12-06: Malmö – ortsida och 20 lokala tjänstesidor
+
+- **/omraden/malmo/:** postnummer (21x xx, Oxie 238 3x), marken (moränlera på kalkberggrund, jordtäcke 5–15 m enligt SGU), skyfallet 31 augusti 2014 (omkring 2 200 översvämmade källare enligt SMHI), egen karta, väder, räkneexempel, felanmälan till Malmö stad (040-34 10 00, jour via samma nummer) och VA SYD (040-635 10 00). Länkar till alla 20 Malmö-tjänster.
+- **/malmo/<tjänst>/ (20 sidor):** egen Malmö-ingress, lokala förutsättningar och en unik FAQ-fråga per tjänst (`src/data/malmo-services.json`). Sidorna har också erbjudande, process, väder för Malmö, pris och ROT, ett fiktivt räkneexempel, felanmälan, fyra frågor och svar (FAQPage) och Service-schema med `areaServed` Malmö. Helsingborgssidornas brödtext återanvänds inte, för att undvika dubblettinnehåll.
+- Kommunpolygoner för Malmö med grannar har lagts till från samma källa. Kartorna ritar bara kommuner inom bilden. Sitemap, områdessidan och sidfotskartan har uppdaterats.
+- **Tester:** 28/28 enhetstester, 43/44 webbläsartester (samma lokala beacon-fel som tidigare), 0 sidor med horisontell scroll, Lighthouse /malmo/dranering/ och /omraden/malmo/ 100/100/96/100. 127 sidor, 0 trasiga länkar.
+- **Att bekräfta:** VA SYD:s jour- och felanmälningsnummer kunde inte kontrolleras (vasyd.se svarade inte), så bara växeln visas. Bekräfta också att ni vill köra Malmö under varumärket "Dränering Helsingborg".
