@@ -104,3 +104,13 @@ npx wrangler dev -c wrangler.dev.jsonc --port 8787        # starta om efter varj
 # i annan terminal (kräver Chrome + npm i -D playwright-core lighthouse):
 node scripts/qa/e2e.mjs && node scripts/qa/scan320.mjs
 ```
+
+## 2026-12-05: Lokalt innehåll, fem nya orter, ordbokspopup, fler räkneexempel
+
+- **Ortsidor (15 st):** faktaruta med postnummer, kommun och VA-huvudman; avsnitt om mark och jordarter per ort; tips; karta där orten är markerad (`public/kartor/<slug>.svg`); lokala guider och tjänster; unikt fiktivt räkneexempel med ROT 30 % (högst 50 000 kr/person); avsnitt om felanmälan vid översvämning på offentlig plats (kommunen, NSVA eller kommunens VA, 112). Data i `src/data/area-local.json` med källor i `_note`.
+- **Nya orter:** Landskrona, Bjuv, Åstorp, Ängelholm, Höganäs (grupp "Grannkommuner"), med i `verifiedCoverage`, översiktskartan och sidfotskartan.
+- **Kartor:** `scripts/build_map.py` ritar översikten och 15 ortskartor; mått i `src/data/maps.json`.
+- **Ordbok:** ordet och bilden öppnar en popup (`<dialog>`) med stor bild och definition; på dator ligger bilden (220 px) bredvid texten.
+- **Exempel:** 23 fiktiva kalkyler – minst en per tjänst – i fyra grupper (`src/data/examples-services.json`). Sidan är fortsatt `noindex` (status draft).
+- **Att verifiera av ägaren:** postnummerintervallen (sammanställda från GeoNames, cybo, worldpostalcodes, hitta.se – PostNord har bytt nummer i delar av Helsingborg), telefonnumren till Landskrona (0418-47 00 00) och Ängelholm (0431-870 00) samt att Ängelholm och Höganäs sköter VA i egen regi. Bjuv och Höganäs saknar telefonnummer – bara länk till kommunens webbplats.
+- **Tester:** validering 0 fel, 25/25 enhetstester, 43/44 webbläsartester (enda felet är Web Analytics-beaconens CORS-fel från localhost, inte i produktion), 0 sidor med horisontell scroll vid 320 px, Lighthouse ortsida 100/100/96/100 (BP 96 = beaconen lokalt).

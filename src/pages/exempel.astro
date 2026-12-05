@@ -1,11 +1,38 @@
 ---
-import Base from "../layouts/Base.astro"; import CTA from "../components/CTA.astro"; import examples from "../data/examples.json"; import { fmtKr, imgInfo } from "../lib/site";
-const names: Record<string,string> = { "case-1": "Källarvägg och ny dränering", "case-2": "Vatten på tomten", "case-3": "Garageinfart och dagvatten" };
+import Base from "../layouts/Base.astro"; import CTA from "../components/CTA.astro"; import InlineCta from "../components/InlineCta.astro";
+import examples from "../data/examples.json"; import perService from "../data/examples-services.json"; import services from "../data/services.json";
+import { fmtKr, imgInfo } from "../lib/site";
+type Cost = { work: number; machine: number; materials: number; transport: number; restoration: number; total: number; illustrativeROT?: number; illustrativeNet?: number };
+type Ex = { id: string; title: string; desc?: string; image: string; service: string; costSEKInclVAT: Cost; assumptions?: string };
+const names: Record<string, string> = { "case-1": "Källarvägg och ny dränering", "case-2": "Vatten på tomten", "case-3": "Garageinfart och dagvatten" };
+const base: Ex[] = (examples as any[]).map((e) => ({ ...e, title: names[e.id] }));
+const svc = new Map((services as any[]).map((s) => [s.slug, s]));
+const all: Ex[] = [...base, ...(perService as Ex[])];
+const groups: [string, string[]][] = [
+  ["Dränering och fukt", ["dranering", "kallardranering", "tomtdranering", "fuktskydd"]],
+  ["Dagvatten, skyfall och VA", ["dagvatten", "stenkista", "oversvamningsskydd", "va-arbeten", "ledningsarbeten"]],
+  ["Grund och markarbeten", ["husgrunder", "garagegrund", "markarbeten", "markforstarkning", "poolgravning", "bergarbeten"]],
+  ["Tomt, sten och trädgård", ["stensattning", "uppfarter", "stodmurar", "tomtplanering", "tradgardsanlaggning"]],
+];
+const svcName = (s: string) => svc.get(s)?.title ?? svc.get(s)?.name ?? s;
 ---
-<Base title="Fiktiva räkneexempel för dränering och dagvatten" description="Tre konstruerade räkneexempel som visar hur en kalkyl kan se ut. De är inte utförda arbeten, inte kundprojekt och inte marknadspriser." status="draft" crumbs={[{name:"Helsingborg",href:"/"},{name:"Exempel"}]}>
-<div class="wrap" style="padding-bottom:72px"><h1>Illustrativa exempel</h1><p class="lead">Tre fiktiva scenarier som visar hur en kalkyl kan byggas upp.</p><div class="note warn"><span class="badge">FIKTIVT</span> Alla tre exempel är konstruerade för att förklara kalkylstrukturen. De är inte utförda arbeten, inte kundprojekt och inte marknadspriser. Verkliga referenser visas på <a href="/referenser/">referenser</a> först när de är dokumenterade.</div>
-<div class="grid">{examples.map((e: any) => { const c = e.costSEKInclVAT; return <section class="card"><p style="margin:0 0 8px"><span class="badge">Fiktivt exempel</span></p><h2 style="margin:0 0 16px;font-size:24px;line-height:30px">{names[e.id]}</h2>
-<img src={`/illustrations/${e.image}.svg`} alt={imgInfo(e.image)?.alt ?? ""} width="400" height="250" loading="lazy" /><p class="meta">{e.label}. Kr inkl. moms.</p>
-<table><tbody>{[["Arbete",c.work],["Maskin",c.machine],["Material",c.materials],["Transport/massor",c.transport],["Återställning",c.restoration],["Totalt före ev. ROT",c.total]].map(([k,v]) => <tr><th scope="row">{k}</th><td class="n">{fmtKr(v as number)}</td></tr>)}{c.illustrativeROT ? <tr><th scope="row">Illustrativt ROT</th><td class="n">{fmtKr(c.illustrativeROT)}</td></tr> : <tr><th scope="row">ROT</th><td class="n">Ej antaget</td></tr>}</tbody></table>
-{e.assumptions && <p class="meta">{e.assumptions}</p>}</section>; })}</div><div class="actions"><CTA /></div></div>
+<Base title="Räkneexempel för dränering och markarbeten" description="Fiktiva räkneexempel för dränering, dagvatten, grund, stödmurar, uppfarter och fler markarbeten. Så byggs en kalkyl upp – med och utan ROT." status="draft" crumbs={[{name:"Helsingborg",href:"/"},{name:"Exempel"}]}>
+<div class="wrap" style="padding-bottom:72px"><h1>Illustrativa räkneexempel</h1>
+<p class="lead">{all.length} fiktiva exempel – minst ett för varje tjänst – som visar hur en kalkyl för dränering och markarbeten kan byggas upp: arbete, maskiner, material, transporter och återställning.</p>
+<div class="note warn"><span class="badge">FIKTIVT</span> Alla exempel är konstruerade för att förklara kalkylstrukturen. De är inte utförda arbeten, inte kundprojekt och inte marknadspriser – ditt pris beror på huset, marken och åtkomsten. Du får alltid ett fast pris i en skriftlig offert efter ett kostnadsfritt hembesök.</div>
+<nav aria-label="Kategorier"><ul class="chips" style="margin:24px 0">{groups.map(([g]) => <li><a href={`#${g.toLowerCase().replace(/[^a-zåäö]+/g, "-")}`}>{g}</a></li>)}</ul></nav>
+{groups.map(([g, slugs], gi) => <section aria-labelledby={g.toLowerCase().replace(/[^a-zåäö]+/g, "-")}>
+<h2 id={g.toLowerCase().replace(/[^a-zåäö]+/g, "-")}>{g}</h2>
+<div class="grid exgrid">{all.filter((e) => slugs.includes(e.service)).map((e) => { const c = e.costSEKInclVAT; return <section class="card" id={e.id}><p style="margin:0 0 8px"><span class="badge">Fiktivt exempel</span> <span class="meta">{svcName(e.service)}</span></p><h3 style="margin:0 0 16px;font-size:22px;line-height:28px">{e.title}</h3>
+<img src={`/illustrations/${e.image}.svg`} alt={imgInfo(e.image)?.alt ?? ""} width="400" height="250" loading="lazy" decoding="async" />
+{e.desc && <p>{e.desc}</p>}<p class="meta">Kr inkl. moms.</p>
+<table><tbody>{[["Arbete",c.work],["Maskiner",c.machine],["Material",c.materials],["Transport och massor",c.transport],["Återställning",c.restoration],["Totalt före ev. ROT",c.total]].map(([k,v]) => <tr><th scope="row">{k}</th><td class="n">{fmtKr(v as number)}</td></tr>)}{c.illustrativeROT ? <><tr><th scope="row">Illustrativt ROT (30 % av arbetet)</th><td class="n">−{fmtKr(c.illustrativeROT)}</td></tr><tr><th scope="row">Att betala efter ROT</th><td class="n">{fmtKr(c.illustrativeNet ?? c.total - c.illustrativeROT)}</td></tr></> : <tr><th scope="row">ROT</th><td class="n">Ej antaget</td></tr>}</tbody></table>
+{e.assumptions && <p class="meta">{e.assumptions}</p>}
+<p style="margin:16px 0 0"><a class="more" href={`/tjanster/${e.service}/`}>Läs om {svcName(e.service).toLowerCase()}</a></p></section>; })}</div>
+{gi === 1 && <InlineCta variant="pris" />}{gi === 2 && <InlineCta variant="offert" />}
+</section>)}
+<h2>Så läser du exemplen</h2>
+<ul><li><strong>Arbete</strong> är den del som kan ge ROT-avdrag – 30 % av arbetskostnaden, högst 50 000 kr per person och år, när villkoren är uppfyllda och arbetet gäller din bostad.</li><li><strong>Maskiner, material och transporter</strong> ger inte ROT-avdrag.</li><li>Där det står <em>ROT ej antaget</em> har vi inte räknat med avdrag, till exempel för nyanläggning av uppfart eller trädgård. Vi går igenom vad som gäller för ditt jobb i offerten.</li></ul>
+<p>Läs mer om <a href="/pris/">pris och ROT</a> eller se <a href="/omraden/">räkneexempel för din ort</a>.</p>
+<div class="actions"><CTA /></div></div>
 </Base>

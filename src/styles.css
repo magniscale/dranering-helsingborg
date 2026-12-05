@@ -272,3 +272,21 @@ footer.site :focus-visible{outline-color:var(--white)}
 }
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 @media print{header.site,footer.site,.draftbar,.btn{display:none}}
+/* Ordbok: bild bredvid texten på dator, popup med stor bild */
+dl.terms .tbtn{all:unset;cursor:pointer;color:var(--ink);text-decoration:underline dotted var(--blue);text-underline-offset:4px;border-radius:4px}
+dl.terms .tbtn:hover{color:var(--blue)}dl.terms .tbtn:focus-visible,dl.terms .timg:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+dl.terms .timg{display:block;margin-top:10px;padding:0;border:1px solid var(--line);border-radius:8px;background:var(--ice);cursor:zoom-in;width:160px;line-height:0}
+dl.terms .timg img{width:100%;height:auto;border-radius:8px}
+@media (min-width:768px){dl.terms dd{display:grid;grid-template-columns:minmax(0,1fr) 220px;gap:24px;align-items:start}dl.terms .timg{margin-top:-28px;width:220px}}
+.gdlg{border:0;border-radius:12px;padding:0;max-width:min(720px,calc(100vw - 32px));width:100%;color:var(--ink);box-shadow:0 20px 60px rgba(19,45,69,.35)}
+.gdlg::backdrop{background:rgba(19,45,69,.6)}
+.gdlg-in{padding:24px;position:relative}.gdlg h2{margin:0 0 16px;padding-right:48px}.gdlg .eyebrow{margin:0 0 4px}
+.gdlg img{display:block;width:100%;height:auto;background:var(--ice);border-radius:8px;margin-bottom:16px}
+.gdlg-x{position:absolute;top:12px;right:12px;width:44px;height:44px;border:0;border-radius:50%;background:var(--ice);font-size:28px;line-height:1;cursor:pointer;color:var(--ink)}
+/* Ortsidor: fakta, karta, länklista, kalkyl */
+.note.facts dl{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px 24px;margin:12px 0 0}.note.facts dt{font-size:14px;color:var(--muted);font-weight:400}.note.facts dd{margin:0;font-weight:700}.note.facts p{margin:0}.note.facts .meta{margin-top:12px}
+.prose .mapfig.local{margin:32px 0}.prose .mapfig.local img{max-height:520px;background:var(--ice)}.prose .mapfig figcaption{font-size:14px;color:var(--muted);margin-top:8px}
+.linklist{list-style:none;padding:0;display:grid;gap:8px}.linklist a{display:flex;align-items:center;min-height:48px;padding:8px 16px;border:1px solid var(--line);border-radius:8px;background:var(--white);font-weight:700;text-decoration:none}.linklist a::after{content:"→";margin-left:auto;padding-left:12px;color:var(--blue)}.linklist a:hover{border-color:var(--blue)}
+.calc{border:1px solid var(--line);border-radius:12px;padding:20px;background:var(--white);margin:16px 0 24px}.calc tr.sum th,.calc tr.sum td{font-weight:700;border-bottom:2px solid var(--ink)}.calc table{margin:8px 0 16px}
+.exgrid{grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr))}.exgrid table{font-size:16px}.exgrid td.n{white-space:nowrap}
+.calc td.n{white-space:nowrap}

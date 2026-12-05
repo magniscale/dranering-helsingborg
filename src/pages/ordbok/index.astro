@@ -15,9 +15,11 @@ const cats = [...new Set(terms.map((t) => t.category))].sort(sv);
 <div id="gnone" class="empty" hidden><h2>Inga träffar</h2><p>Prova ett annat ord, en kortare sökning eller rensa filtret.</p></div>
 <nav aria-label="A till Ö"><ul class="alpha">{letters.map((l) => <li><a href={`#bokstav-${l}`}>{l}</a></li>)}</ul></nav>
 <div id="list">{letters.map((l) => <section data-letter={l} aria-labelledby={`bokstav-${l}`}><h2 id={`bokstav-${l}`}>{l}</h2><dl class="terms">{terms.filter((t) => letterOf(t.term) === l).map((t) => <div data-id={t.id} data-cat={t.category}>
- <dt id={t.id}>{t.term}{t.reviewStatus !== "approved" && <> <span class="badge" title="Ej fackgranskad">utkast</span></>}</dt>
- <dd>{t.definition}{t.aliases.length > 0 && <span class="meta"> Även: {t.aliases.join(", ")}.</span>}<br /><span class="meta">{t.category}</span>
- {imgInfo(t.image) && <img src={`/illustrations/${t.image}.svg`} alt={imgInfo(t.image)!.alt} width="100" height="70" loading="lazy" decoding="async" style="display:block;margin-top:8px;background:var(--ice);border-radius:6px" />}</dd></div>)}</dl></section>)}</div>
+ <dt id={t.id}><button type="button" class="tbtn" data-open aria-haspopup="dialog">{t.term}</button>{t.reviewStatus !== "approved" && <> <span class="badge" title="Ej fackgranskad">utkast</span></>}</dt>
+ <dd><div class="ttext"><span class="tdef">{t.definition}</span>{t.aliases.length > 0 && <span class="meta"> Även: {t.aliases.join(", ")}.</span>}<br /><span class="meta tcat">{t.category}</span></div>
+ {imgInfo(t.image) && <button type="button" class="timg" data-open aria-haspopup="dialog" aria-label={`Visa bilden för ${t.term} i större format`}><img src={`/illustrations/${t.image}.svg`} alt={imgInfo(t.image)!.alt} width="220" height="154" loading="lazy" decoding="async" /></button>}</dd></div>)}</dl></section>)}</div>
+<dialog id="gdlg" class="gdlg" aria-labelledby="gdt"><div class="gdlg-in"><form method="dialog"><button class="gdlg-x" aria-label="Stäng">×</button></form>
+<p class="eyebrow" id="gdc"></p><h2 id="gdt"></h2><img id="gdi" src="" alt="" width="640" height="448" /><p id="gdd"></p><p class="meta" id="gda"></p></div></dialog>
 <dl class="terms" id="ranked" hidden aria-label="Sökträffar sorterade efter relevans"></dl></div>
 <script>
 import { norm, rank } from "../../lib/text.ts";
@@ -35,6 +37,18 @@ async function run() {
   sections.forEach((s) => { s.hidden = searching || !s.querySelector("[data-id]:not([hidden])"); });
   (document.getElementById("gcount") as HTMLElement).textContent = `${n} begrepp`; (document.getElementById("gnone") as HTMLElement).hidden = n > 0;
 }
+const dlg = document.getElementById("gdlg") as HTMLDialogElement;
+document.getElementById("list")!.parentElement!.addEventListener("click", (ev) => {
+  const btn = (ev.target as HTMLElement).closest("[data-open]"); if (!btn) return;
+  const row = btn.closest<HTMLElement>("[data-id]")!; const img = row.querySelector<HTMLImageElement>(".timg img");
+  (document.getElementById("gdt") as HTMLElement).textContent = row.querySelector(".tbtn")!.textContent;
+  (document.getElementById("gdd") as HTMLElement).textContent = row.querySelector(".tdef")!.textContent;
+  (document.getElementById("gdc") as HTMLElement).textContent = row.querySelector(".tcat")!.textContent;
+  (document.getElementById("gda") as HTMLElement).textContent = img ? `Bild: ${img.alt}` : "";
+  const big = document.getElementById("gdi") as HTMLImageElement; big.hidden = !img; if (img) { big.src = img.src; big.alt = img.alt; }
+  dlg.showModal();
+});
+dlg.addEventListener("click", (ev) => { if (ev.target === dlg) dlg.close(); });
 q.addEventListener("focus", load, { once: true }); q.addEventListener("input", run); cat.addEventListener("change", run);
 document.getElementById("gform")!.addEventListener("reset", () => setTimeout(() => location.reload(), 0));
 void norm;

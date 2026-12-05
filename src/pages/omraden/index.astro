@@ -1,12 +1,15 @@
 ---
-import Base from "../../layouts/Base.astro"; import PageHero from "../../components/PageHero.astro"; import Card from "../../components/Card.astro"; import areas from "../../data/areas.json"; import { MODE, company } from "../../lib/site";
+import Base from "../../layouts/Base.astro"; import PageHero from "../../components/PageHero.astro"; import Card from "../../components/Card.astro"; import areas from "../../data/areas.json"; import { MODE, company } from "../../lib/site"; import localData from "../../data/area-local.json";
 const verified = new Set(company.verifiedCoverage);
 const live = areas.filter((a) => MODE === "preview" || verified.has(a.slug));
+const L = (localData as unknown as { orter: Record<string, { postnr: string }> }).orter;
+const hbg = live.filter((a) => a.group !== "Grannkommuner"), grann = live.filter((a) => a.group === "Grannkommuner");
 ---
-<Base title="Områden i Helsingborg – dränering och dagvatten" description="Orter och kommundelar i Helsingborg där vi kan hjälpa till med dränering och dagvatten. Sidor publiceras först när täckning är bekräftad." status={live.length ? "approved" : "draft"} crumbs={[{name:"Helsingborg",href:"/"},{name:"Områden"}]}>
-<PageHero title="Helsingborg med omnejd" lead="Sidorna beskriver hur du tar reda på markförhållanden och vattenvägar för din fastighet. Den faktiska serviceytan bekräftas av oss vid förfrågan." image="husgrund">
+<Base title="Områden i Helsingborg – dränering och dagvatten" description="Dränering och dagvatten i Helsingborgs kommun och i Höganäs, Ängelholm, Åstorp, Bjuv och Landskrona. Lokala markförhållanden, postnummer och räkneexempel." status={live.length ? "approved" : "draft"} crumbs={[{name:"Helsingborg",href:"/"},{name:"Områden"}]}>
+<PageHero title="Helsingborg med omnejd" lead="Vi arbetar i hela Helsingborgs kommun och i grannkommunerna Höganäs, Ängelholm, Åstorp, Bjuv och Landskrona. Varje ortsida beskriver markförhållanden, postnummer, ett räkneexempel och vart du vänder dig vid översvämning på offentlig plats." image="husgrund">
   {company.verifiedCoverage.length === 0 && <div class="note warn"><span class="badge">Utkast</span> Täckning är inte bekräftad. I produktion visas endast orter som ägaren markerat som verifierade.</div>}
 </PageHero>
-<section class="band paper" aria-labelledby="h-orter"><div class="wrap"><h2 id="h-orter" style="margin-top:0">Orter</h2>
-{live.length ? <div class="grid">{live.map((a) => <Card href={`/omraden/${a.slug}/`} title={`Dränering i ${a.name}`} text={a.group} more="Läs om orten" />)}</div> : <p>Orter visas när täckningen är bekräftad.</p>}</div></section>
+<section class="band paper" aria-labelledby="h-orter"><div class="wrap"><h2 id="h-orter" style="margin-top:0">Orter i Helsingborgs kommun</h2>
+{hbg.length ? <div class="grid">{hbg.map((a) => <Card href={`/omraden/${a.slug}/`} title={`Dränering i ${a.name}`} text={`${a.group} · postnummer ${L[a.slug]?.postnr ?? ""}`} more="Läs om orten" />)}</div> : <p>Orter visas när täckningen är bekräftad.</p>}
+{grann.length > 0 && <><h2 id="h-grann">Grannkommuner</h2><div class="grid">{grann.map((a) => <Card href={`/omraden/${a.slug}/`} title={`Dränering i ${a.name}`} text={`Postnummer ${L[a.slug]?.postnr ?? ""}`} more="Läs om orten" />)}</div></>}</div></section>
 </Base>

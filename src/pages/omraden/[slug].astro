@@ -2,8 +2,8 @@
 import { getCollection } from "astro:content";
 import Base from "../../layouts/Base.astro"; import CTA from "../../components/CTA.astro"; import PageHero from "../../components/PageHero.astro";
 import Card from "../../components/Card.astro"; import Faq from "../../components/Faq.astro"; import Photo from "../../components/Photo.astro"; import InlineCta from "../../components/InlineCta.astro";
-import areas from "../../data/areas.json"; import content from "../../data/area-content.json"; import pagePhotos from "../../data/page-photos.json";
-import { MODE, company, srcMap } from "../../lib/site";
+import areas from "../../data/areas.json"; import content from "../../data/area-content.json"; import pagePhotos from "../../data/page-photos.json"; import localData from "../../data/area-local.json"; import maps from "../../data/maps.json";
+import { MODE, company, srcMap, fmtKr } from "../../lib/site";
 export function getStaticPaths() { return areas.filter((a) => MODE === "preview" || company.verifiedCoverage.includes(a.slug)).map((a) => ({ params: { slug: a.slug }, props: { a } })); }
 type C = { lead: string; intro: string[]; local: string; faq: { q: string; a: string }; near: string[] };
 const { a } = Astro.props; const c = (content as unknown as Record<string, C>)[a.slug]; const n = a.name;
@@ -11,18 +11,28 @@ const guides = await getCollection("guides");
 const gl = a.guides.map((id: string) => guides.find((g) => g.data.slug === id)).filter(Boolean);
 const status = company.verifiedCoverage.includes(a.slug) ? "approved" : "draft";
 const near = c.near.map((s) => areas.find((x) => x.slug === s)).filter(Boolean) as typeof areas;
+type K = { name: string; url: string; phone?: string; email?: string; how: string; va: string; lov: string };
+type Lc = { kommun: string; postnr: string; postnrNote?: string; soil: string[]; tips: string; resources: [string, string][]; calc: { title: string; desc: string; work: number; machine: number; materials: number; transport: number; restoration: number } };
+const L = (localData as unknown as { orter: Record<string, Lc>; kommuner: Record<string, K> }).orter[a.slug];
+const K = (localData as unknown as { kommuner: Record<string, K> }).kommuner[L.kommun];
+const inHbg = L.kommun === "Helsingborg";
+const kommunText = inHbg ? "Helsingborgs kommun" : K.name;
+const map = (maps as Record<string, number[]>)[a.slug];
+const cc = L.calc; const total = cc.work + cc.machine + cc.materials + cc.transport + cc.restoration;
+const rot = Math.min(Math.round(cc.work * 0.3), 50000); const net = total - rot;
+const tel = (t: string) => "tel:+46" + t.replace(/\D/g, "").replace(/^0/, "");
 const photo = (pagePhotos as Record<string, string[]>)[`/omraden/${a.slug}/`]?.[0];
 const url = `/omraden/${a.slug}/`;
 const faq = [
   { q: `Vad kostar dränering i ${n}?`, a: `Priset för dränering i ${n} beror på husets omkrets, grunddjup, jordart, åtkomst för maskiner, material och hur mycket som ska återställas. Efter ett kostnadsfritt hembesök får du en skriftlig offert med fast pris, och vi sköter ROT-avdraget åt dig när villkoren är uppfyllda.` },
   c.faq,
   { q: `Hur lång tid tar en dränering av ett hus i ${n}?`, a: `För en vanlig villa tar själva arbetet ofta en till några veckor, beroende på husets storlek, djup, väder och hur mycket som ska återställas. Du får en tidsplan i offerten, och vi håller dig uppdaterad om något ändras.` },
-  { q: `Behövs bygglov eller marklov för dränering i ${n}?`, a: `En vanlig dränering kräver normalt inte bygglov, men marklov kan krävas om marknivåer ändras, beroende på detaljplan och läge. Beskedet ges av Helsingborgs stad. Vi hjälper dig att ta reda på vad som gäller och beställer alltid ledningsanvisning innan vi gräver.` },
+  { q: `Behövs bygglov eller marklov för dränering i ${n}?`, a: `En vanlig dränering kräver normalt inte bygglov, men marklov kan krävas om marknivåer ändras, beroende på detaljplan och läge. Beskedet ges av ${K.lov}. Vi hjälper dig att ta reda på vad som gäller och beställer alltid ledningsanvisning innan vi gräver.` },
   { q: `Kan jag få ROT-avdrag för dränering i ${n}?`, a: `Ja, arbetskostnaden för dränering av en bostad kan ge ROT-avdrag när villkoren är uppfyllda. Maskiner, material och transporter räknas inte som arbete. Vi sköter ansökan åt dig – du betalar bara din del.` },
-  { q: `Kommer ni ut på hembesök i ${n}?`, a: `Ja. Vi gör kostnadsfria hembesök i ${n} och i hela Helsingborgs kommun. Skicka en förfrågan så återkommer vi inom 48 timmar för att boka en tid.` },
+  { q: `Kommer ni ut på hembesök i ${n}?`, a: `Ja. Vi gör kostnadsfria hembesök i ${n} och i hela ${kommunText}. Skicka en förfrågan så återkommer vi inom 48 timmar för att boka en tid.` },
 ];
 const schema = [
-  { "@context": "https://schema.org", "@type": "Service", name: `Dränering i ${n}`, serviceType: "Dränering", provider: { "@type": "Organization", name: "Dränering Helsingborg", url: Astro.site!.origin + "/" }, areaServed: { "@type": "Place", name: `${n}, Helsingborg` }, url: Astro.site!.origin + url },
+  { "@context": "https://schema.org", "@type": "Service", name: `Dränering i ${n}`, serviceType: "Dränering", provider: { "@type": "Organization", name: "Dränering Helsingborg", url: Astro.site!.origin + "/" }, areaServed: { "@type": "Place", name: `${n}, ${kommunText}` }, postalCode: L.postnr, url: Astro.site!.origin + url },
   { "@context": "https://schema.org", "@type": "FAQPage", mainEntity: faq.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })) },
 ];
 const steps = [
@@ -38,14 +48,16 @@ const steps = [
 ---
 <Base title={`Dränering i ${n} | Dränering Helsingborg`} description={`Dränering i ${n}: kostnadsfritt hembesök, fast pris, garanti 10–15 år och vi sköter ROT. Så går arbetet till, från hembesök till återställd tomt.`} status={status} path={url} schema={schema} ctaService="dranering" crumbs={[{name:"Områden",href:"/omraden/"},{name:n}]}>
 <PageHero title={`Dränering i ${n}`} lead={c.lead} service="dranering" area={n} image="husgrund"
-  tiles={[{label:`Tecken på att huset i ${n} behöver dräneras`,href:"#tecken"},{label:"Så går dräneringen till",href:"#process"},{label:`Vad kostar dränering i ${n}?`,href:"#pris"}]}>
+  tiles={[{label:`Tecken på att huset i ${n} behöver dräneras`,href:"#tecken"},{label:"Så går dräneringen till",href:"#process"},{label:`Räkneexempel för ${n}`,href:"#rakneexempel"},{label:`Översvämning på offentlig plats i ${n}`,href:"#felanmalan"}]}>
   {status === "draft" && <div class="note warn"><span class="badge">Utkast</span> Täckning och lokala fakta är ännu inte bekräftade. Sidan är inte indexerbar.</div>}
 </PageHero>
 
 <div class="band paper" style="padding-top:56px"><div class="wrap"><article class="prose">
 <h2 id="om" style="margin-top:0">Dränering i {n} – lokal hjälp från hembesök till färdig tomt</h2>
 {c.intro.map((p) => <p>{p}</p>)}
-<p>Vi är markentreprenörer och dräneringsspecialister i Helsingborg och tar uppdrag i hela {n} – åt villaägare, bostadsrättsföreningar och företag. Alla i vårt team är utbildade för att hantera alla delar av en dränering, och vi garanterar att arbetet utförs professionellt, till konkurrenskraftiga priser och enligt rådande branschstandard.</p>
+<p>Vi är markentreprenörer och dräneringsspecialister i Helsingborg och tar uppdrag i hela {n}{!inHbg && <> och övriga {K.name}</>} – åt villaägare, bostadsrättsföreningar och företag. Alla i vårt team är utbildade för att hantera alla delar av en dränering, och vi garanterar att arbetet utförs professionellt, till konkurrenskraftiga priser och enligt rådande branschstandard.</p>
+
+<div class="note facts"><p><strong>{n}</strong> i {kommunText}</p><dl><div><dt>Postnummer</dt><dd>{L.postnr}</dd></div><div><dt>Kommun</dt><dd>{L.kommun}</dd></div><div><dt>Vatten och avlopp</dt><dd>{K.va === "NSVA" ? "NSVA (Nordvästra Skånes Vatten och Avlopp)" : K.name}</dd></div><div><dt>Hembesök</dt><dd>Kostnadsfritt</dd></div></dl>{L.postnrNote && <p class="meta">{L.postnrNote}</p>}</div>
 
 <h2 id="tecken">Tecken på att ditt hus i {n} behöver dräneras</h2>
 <p>Fukt i grunden smyger sig ofta på. Ju tidigare du agerar, desto mindre blir skadorna – och desto enklare blir åtgärden. Var uppmärksam på:</p>
@@ -56,13 +68,22 @@ const steps = [
 
 <h2 id="forutsattningar">Förutsättningarna för dränering i {n}</h2>
 <p>{c.local}</p>
-<h3>Mark och jordarter</h3>
-<p>Jordarten avgör hur snabbt vatten rinner undan och hur dräneringen ska byggas upp. I nordvästra Skåne varierar marken mellan och inom områden, så vi utgår alltid från din tomt. SGU:s jordartskarta ger en första bild, och vid hembesöket ser vi hur det faktiskt ser ut.</p>
+<h3>Mark och jordarter i {n}</h3>
+{L.soil.map((t) => <p>{t}</p>)}
+<p><strong>Tips för {n}:</strong> {L.tips}</p>
+<p>Vill du se jordarten för just din adress? Använd <a href="https://apps.sgu.se/kartvisare/kartvisare-jordarter-25-100.html" rel="noopener">SGU:s kartvisare för jordarter</a> – vid hembesöket ser vi sedan hur det faktiskt ser ut i marken.</p>
 <h3>Vatten, lågpunkter och dagvatten</h3>
 <p>Var samlas vattnet när det regnar? Vart leds takvattnet från stuprören? En dränering fungerar bara om vattnet har någonstans att ta vägen. Vi planerar utloppet – till dagvattenledning, stenkista eller magasin – efter vad som är tillåtet och fungerar för fastigheten. {a.focus}</p>
 <h3>Ledningar, åtkomst och säkerhet</h3>
 <p>Innan vi gräver i {n} beställer vi ledningsanvisning så att el, fiber, vatten och avlopp inte skadas. Vi planerar åtkomst för maskiner, var massorna ska ligga och hur schakten säkras nära huset.</p>
 <p class="meta">Underlag: {a.sources.map((id: string, i: number) => <>{i ? ", " : ""}{srcMap.get(id) ? <a href={srcMap.get(id)!.url} rel="noopener">{srcMap.get(id)!.name}</a> : id}</>)}.</p>
+
+<figure class="mapfig local"><img src={`/kartor/${a.slug}.svg`} width={map[0]} height={map[1]} loading="lazy" decoding="async" alt={`Karta över ${kommunText} där ${n} är markerat med en röd punkt.`} />
+<figcaption>{n} på kartan · postnummer {L.postnr}. Kommungräns: Valmyndigheten (förenklad). Orter: <a href="https://www.geonames.org/" rel="noopener">GeoNames</a> (CC BY 4.0).</figcaption></figure>
+
+<h2 id="resurser">Guider och tjänster för husägare i {n}</h2>
+<p>Utifrån markförhållandena och de vanligaste problemen i {n} har vi valt ut det här ur våra guider och tjänster:</p>
+<ul class="linklist">{L.resources.map(([h, t]) => <li><a href={h}>{t}</a></li>)}</ul>
 
 {photo && <Photo id={photo} />}
 
@@ -76,7 +97,31 @@ const steps = [
 <ul><li><strong>Husets omkrets och grunddjup</strong> – hur många meter som ska grävas och hur djupt.</li><li><strong>Åtkomst</strong> – altaner, plattor, trappor och utrymme för maskiner.</li><li><strong>Jord och massor</strong> – om massorna kan återanvändas eller behöver bytas.</li><li><strong>Fuktskydd och isolering</strong> – vilket system som passar grundmuren.</li><li><strong>Utlopp och dagvatten</strong> – brunnar, ledningar eller stenkista.</li><li><strong>Återställning</strong> – gräsmatta, planteringar och markbeläggning.</li></ul>
 <p><strong>ROT-avdrag:</strong> arbetskostnaden kan ge ROT-avdrag när villkoren är uppfyllda. Vi sköter ansökan åt dig, så att du bara betalar din del. Läs mer om <a href="/pris/">pris och ROT</a>.</p>
 
+<h2 id="rakneexempel">Räkneexempel: {cc.title.charAt(0).toLowerCase() + cc.title.slice(1)} i {n}</h2>
+<div class="calc"><p><span class="badge">Fiktivt exempel</span></p>
+<p>{cc.desc}</p>
+<table><caption>Kalkyl, kr inklusive moms</caption><tbody>
+<tr><th scope="row">Arbete</th><td class="n">{fmtKr(cc.work)}</td></tr>
+<tr><th scope="row">Maskiner</th><td class="n">{fmtKr(cc.machine)}</td></tr>
+<tr><th scope="row">Material</th><td class="n">{fmtKr(cc.materials)}</td></tr>
+<tr><th scope="row">Transport och massor</th><td class="n">{fmtKr(cc.transport)}</td></tr>
+<tr><th scope="row">Återställning</th><td class="n">{fmtKr(cc.restoration)}</td></tr>
+<tr class="sum"><th scope="row">Totalt före ROT</th><td class="n">{fmtKr(total)}</td></tr>
+<tr><th scope="row">ROT-avdrag, 30 % av arbetet</th><td class="n">−{fmtKr(rot)}</td></tr>
+<tr class="sum"><th scope="row">Att betala efter ROT</th><td class="n">{fmtKr(net)}</td></tr>
+</tbody></table>
+<p class="meta">Exemplet är konstruerat för att visa hur en kalkyl i {n} kan byggas upp. Det är inte ett utfört arbete och inte ett pris för ditt hus. ROT-avdraget är 30 % av arbetskostnaden, högst 50 000 kr per person och år, och förutsätter att villkoren är uppfyllda. Maskiner, material och transporter ger inte ROT. Ditt pris får du i en skriftlig offert efter hembesöket. Fler exempel finns bland våra <a href="/exempel/">räkneexempel</a>.</p></div>
+
 <InlineCta variant="offert" area={n} />
+
+<h2 id="felanmalan">Ser du översvämning på gata, i park eller annan offentlig plats i {n}?</h2>
+<p>Vatten som står på gatan, en igensatt dagvattenbrunn eller en översvämmad gång- och cykelväg är inte fastighetsägarens ansvar. Så här gör du i {n}:</p>
+<ul>
+<li><strong>Gata, park eller igensatt dagvattenbrunn:</strong> {K.how} Webbplats: <a href={K.url} rel="noopener">{K.url.replace(/^https?:\/\/(www\.)?/, "").replace(/\/$/, "")}</a>{K.phone && <>, telefon <a href={tel(K.phone)}>{K.phone}</a></>}{K.email && <>, e-post <a href={`mailto:${K.email}`}>{K.email}</a></>}.</li>
+{K.va === "NSVA" ? <li><strong>Översvämning från avloppet, vatten- eller avloppsläcka:</strong> kontakta NSVA, som sköter vatten och avlopp i {L.kommun}. Kundservice <a href="tel:+46104909700">010-490 97 00</a> vardagar 8.00–16.30, akut felanmälan övrig tid till jouren på <a href="tel:+46104909800">010-490 98 00</a>. Läs mer på <a href="https://www.nsva.se/" rel="noopener">nsva.se</a>.</li> : <li><strong>Översvämning från avloppet, vatten- eller avloppsläcka:</strong> kontakta {K.name}, som ansvarar för det allmänna vatten- och avloppsnätet.</li>}
+<li><strong>Fara för liv, hälsa eller egendom:</strong> ring 112.</li>
+</ul>
+<p>Har vattnet nått in i ditt hus? Anmäl skadan till ditt försäkringsbolag och dokumentera med bilder. Läs vår guide om <a href="/guider/forsakring-fuktskada/">försäkring vid fuktskada</a> – och boka gärna ett hembesök så hjälper vi dig att skydda huset inför nästa regn.</p>
 
 <h2 id="kunder">Vi hjälper villaägare, BRF och företag i {n}</h2>
 <h3>Villa och radhus</h3><p>Fuktig källare, blöt tomt eller gammal dränering? Vi tar hand om hela jobbet – från hembesök till återställd trädgård – med en kontaktperson genom hela projektet.</p>

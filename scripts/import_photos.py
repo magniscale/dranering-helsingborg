@@ -39,7 +39,8 @@ extra = {  # sidor utanför paketets koppling (valda manuellt efter motiv)
 }
 areas = json.load(open(f"{R}/src/data/areas.json", encoding="utf-8"))
 NEUTRAL = ["hangranna-tegelhus", "hangranna-trahus", "makadam-hogar", "draneringsror-gul-rulle", "gravmaskin-hack",
-           "minigravmaskin-slant", "hangranna-igenvuxen", "makadam-tumstock", "ror-utlopp-gras", "hus-krypgrund"]
+           "minigravmaskin-slant", "hangranna-igenvuxen", "makadam-tumstock", "ror-utlopp-gras", "hus-krypgrund",
+           "lera-torksprickor", "moran-narbild", "grushog-tomt", "tradgard-skane", "vatten-tomt-regn"]
 for a, pid in zip(areas, NEUTRAL): extra[f"/omraden/{a['slug']}/"] = [pid]
 
 KW = {"kallar": ["fukt", "kallare", "grund"], "fukt": ["fukt", "inspektion"], "salt": ["saltutfallning", "fukt"], "mogel": ["fukt"],

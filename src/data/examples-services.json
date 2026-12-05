@@ -1,0 +1,362 @@
+[
+ {
+  "id": "ex-dranering",
+  "service": "dranering",
+  "image": "grundsektion",
+  "title": "Radhus på platta – dränering av tre sidor",
+  "desc": "Gavelradhus med 28 meter grundkant. Ny dränering, isolerskiva, spolbrunnar och anslutning till befintlig dagvattenledning.",
+  "fictional": true,
+  "costSEKInclVAT": {
+   "work": 58000,
+   "machine": 17000,
+   "materials": 26000,
+   "transport": 9000,
+   "restoration": 10000,
+   "total": 120000,
+   "illustrativeROT": 17400,
+   "illustrativeNet": 102600
+  }
+ },
+ {
+  "id": "ex-kallardranering",
+  "service": "kallardranering",
+  "image": "husgrund",
+  "title": "Villa med källare och fuktig vägg mot gatan",
+  "desc": "1950-talsvilla med 40 meter källarvägg. Schakt till grundsulan, rengöring, fuktskydd med dränerande skiva, nytt dränrör och återställd trädgård.",
+  "fictional": true,
+  "costSEKInclVAT": {
+   "work": 98000,
+   "machine": 30000,
+   "materials": 44000,
+   "transport": 16000,
+   "restoration": 14000,
+   "total": 202000,
+   "illustrativeROT": 29400,
+   "illustrativeNet": 172600
+  }
+ },
+ {
+  "id": "ex-tomtdranering",
+  "service": "tomtdranering",
+  "image": "tomtlutning",
+  "title": "Blöt gräsmatta på lerjord",
+  "desc": "Trädgård på 300 m² där vatten blir stående efter regn. Dräneringsledningar i fiskbensmönster, makadam och markduk, utlopp till stenkista samt ny gräsmatta.",
+  "fictional": true,
+  "costSEKInclVAT": {
+   "work": 34000,
+   "machine": 12000,
+   "materials": 16000,
+   "transport": 6000,
+   "restoration": 14000,
+   "total": 82000,
+   "illustrativeROT": 10200,
+   "illustrativeNet": 71800
+  }
+ },
+ {
+  "id": "ex-dagvatten",
+  "service": "dagvatten",
+  "image": "dagvatten",
+  "title": "Stuprör kopplade till nytt magasin",
+  "desc": "Fyra stuprör som tidigare släppte vattnet vid grunden leds i nya ledningar till ett dagvattenmagasin av kassetter på tomten.",
+  "fictional": true,
+  "costSEKInclVAT": {
+   "work": 26000,
+   "machine": 9000,
+   "materials": 19000,
+   "transport": 4000,
+   "restoration": 6000,
+   "total": 64000,
+   "illustrativeROT": 7800,
+   "illustrativeNet": 56200
+  }
+ },
+ {
+  "id": "ex-fuktskydd",
+  "service": "fuktskydd",
+  "image": "skivor",
+  "title": "Utvändig isolering av källarvägg",
+  "desc": "Källarvägg på 32 meter som redan grävts fram: rengöring, utvändig isolering med dränerande skiva och ny återfyllning med dränerande material.",
+  "fictional": true,
+  "costSEKInclVAT": {
+   "work": 42000,
+   "machine": 8000,
+   "materials": 36000,
+   "transport": 5000,
+   "restoration": 4000,
+   "total": 95000,
+   "illustrativeROT": 12600,
+   "illustrativeNet": 82400
+  }
+ },
+ {
+  "id": "ex-husgrunder",
+  "service": "husgrunder",
+  "image": "platta",
+  "title": "Ny platta på mark för attefallshus",
+  "desc": "Grundläggning för ett attefallshus på 25 m²: schakt, packad bärlager, isolering, armering och gjuten platta med kantbalk.",
+  "fictional": true,
+  "costSEKInclVAT": {
+   "work": 38000,
+   "machine": 12000,
+   "materials": 41000,
+   "transport": 7000,
+   "restoration": 4000,
+   "total": 102000,
+   "illustrativeROT": 11400,
+   "illustrativeNet": 90600
+  }
+ },
+ {
+  "id": "ex-garagegrund",
+  "service": "garagegrund",
+  "image": "platta",
+  "title": "Grund för fristående garage",
+  "desc": "Platta på mark för ett garage på 36 m²: schakt, bärlager, isolering och gjutning, inklusive anslutning för stuprör och dränering runt plattan.",
+  "fictional": true,
+  "costSEKInclVAT": {
+   "work": 44000,
+   "machine": 15000,
+   "materials": 48000,
+   "transport": 9000,
+   "restoration": 6000,
+   "total": 122000,
+   "illustrativeROT": 0,
+   "illustrativeNet": 122000
+  }
+ },
+ {
+  "id": "ex-va-arbeten",
+  "service": "va-arbeten",
+  "image": "schakt",
+  "title": "Byte av servisledning till tomtgräns",
+  "desc": "Ny spillvatten- och vattenledning från huset till förbindelsepunkten, 18 meter schakt, ledningsbädd, återfyllning och återställning av gräs.",
+  "fictional": true,
+  "costSEKInclVAT": {
+   "work": 36000,
+   "machine": 14000,
+   "materials": 16000,
+   "transport": 6000,
+   "restoration": 8000,
+   "total": 80000,
+   "illustrativeROT": 10800,
+   "illustrativeNet": 69200
+  }
+ },
+ {
+  "id": "ex-ledningsarbeten",
+  "service": "ledningsarbeten",
+  "image": "schakt",
+  "title": "Kabelschakt för laddbox och belysning",
+  "desc": "Schakt på 25 meter för elkabel och tomrör från huset till garageinfarten. Elinstallationen görs av behörig elektriker.",
+  "fictional": true,
+  "costSEKInclVAT": {
+   "work": 16000,
+   "machine": 7000,
+   "materials": 4000,
+   "transport": 2000,
+   "restoration": 3000,
+   "total": 32000,
+   "illustrativeROT": 0,
+   "illustrativeNet": 32000
+  }
+ },
+ {
+  "id": "ex-markarbeten",
+  "service": "markarbeten",
+  "image": "schakt",
+  "title": "Schakt och bortforsling inför tillbyggnad",
+  "desc": "Avtäckning och schakt för en tillbyggnad på 30 m², bortforsling av 45 ton massor och utjämning inför grundläggning.",
+  "fictional": true,
+  "costSEKInclVAT": {
+   "work": 28000,
+   "machine": 18000,
+   "materials": 3000,
+   "transport": 16000,
+   "restoration": 0,
+   "total": 65000,
+   "illustrativeROT": 0,
+   "illustrativeNet": 65000
+  }
+ },
+ {
+  "id": "ex-markforstarkning",
+  "service": "markforstarkning",
+  "image": "lager",
+  "title": "Sättningar under altan och entré",
+  "desc": "Uppgrävning av sjunken entréyta, utskiftning av lös jord mot krossmaterial i lager, packning och återläggning av befintliga plattor.",
+  "fictional": true,
+  "costSEKInclVAT": {
+   "work": 26000,
+   "machine": 9000,
+   "materials": 9000,
+   "transport": 5000,
+   "restoration": 5000,
+   "total": 54000,
+   "illustrativeROT": 0,
+   "illustrativeNet": 54000
+  }
+ },
+ {
+  "id": "ex-oversvamningsskydd",
+  "service": "oversvamningsskydd",
+  "image": "skyfall",
+  "title": "Skydd mot skyfall för villa med källare",
+  "desc": "Höjdsättning av marken runt huset, ränndal vid garageinfarten, backventil på avloppet och pumpbrunn för källartrappan.",
+  "fictional": true,
+  "costSEKInclVAT": {
+   "work": 48000,
+   "machine": 14000,
+   "materials": 28000,
+   "transport": 7000,
+   "restoration": 9000,
+   "total": 106000,
+   "illustrativeROT": 0,
+   "illustrativeNet": 106000
+  }
+ },
+ {
+  "id": "ex-stenkista",
+  "service": "stenkista",
+  "image": "magasin",
+  "title": "Stenkista för takvatten",
+  "desc": "Stenkista på cirka 4 m³ med makadam och markduk, 12 meter ledning från stuprören och bräddavlopp. Förutsätter att jorden släpper igenom vatten.",
+  "fictional": true,
+  "costSEKInclVAT": {
+   "work": 18000,
+   "machine": 8000,
+   "materials": 9000,
+   "transport": 3000,
+   "restoration": 4000,
+   "total": 42000,
+   "illustrativeROT": 0,
+   "illustrativeNet": 42000
+  }
+ },
+ {
+  "id": "ex-stensattning",
+  "service": "stensattning",
+  "image": "marksten",
+  "title": "Ny gårdsplan med marksten",
+  "desc": "Gårdsplan på 60 m²: schakt, bärlager, sättsand och betongmarksten med fall från huset, samt kantstöd.",
+  "fictional": true,
+  "costSEKInclVAT": {
+   "work": 52000,
+   "machine": 14000,
+   "materials": 38000,
+   "transport": 9000,
+   "restoration": 0,
+   "total": 113000,
+   "illustrativeROT": 0,
+   "illustrativeNet": 113000
+  }
+ },
+ {
+  "id": "ex-stodmurar",
+  "service": "stodmurar",
+  "image": "stodmur",
+  "title": "Stödmur av betongblock i slänt",
+  "desc": "Stödmur på 14 meter och 0,8 meter höjd med dränering bakom muren, återfyllning och plantering av slänten ovanför.",
+  "fictional": true,
+  "costSEKInclVAT": {
+   "work": 42000,
+   "machine": 12000,
+   "materials": 34000,
+   "transport": 6000,
+   "restoration": 6000,
+   "total": 100000,
+   "illustrativeROT": 0,
+   "illustrativeNet": 100000
+  }
+ },
+ {
+  "id": "ex-tomtplanering",
+  "service": "tomtplanering",
+  "image": "tomtlutning",
+  "title": "Finplanering efter husbygge",
+  "desc": "Tomt på 450 m² som jämnas ut med fall från huset, matjord som sprids ut och förberedd yta för gräs och planteringar.",
+  "fictional": true,
+  "costSEKInclVAT": {
+   "work": 22000,
+   "machine": 10000,
+   "materials": 8000,
+   "transport": 4000,
+   "restoration": 6000,
+   "total": 50000,
+   "illustrativeROT": 0,
+   "illustrativeNet": 50000
+  }
+ },
+ {
+  "id": "ex-tradgardsanlaggning",
+  "service": "tradgardsanlaggning",
+  "image": "markyta",
+  "title": "Ny trädgård efter dränering",
+  "desc": "Återställning efter ett dräneringsjobb: ny gräsmatta som rullgräs, planteringsytor, grusgångar och kantsten.",
+  "fictional": true,
+  "costSEKInclVAT": {
+   "work": 24000,
+   "machine": 5000,
+   "materials": 22000,
+   "transport": 3000,
+   "restoration": 0,
+   "total": 54000,
+   "illustrativeROT": 0,
+   "illustrativeNet": 54000
+  }
+ },
+ {
+  "id": "ex-uppfarter",
+  "service": "uppfarter",
+  "image": "marksten",
+  "title": "Uppfart med plats för två bilar",
+  "desc": "Ny uppfart på 50 m² med bärlager för biltrafik, betongmarksten, ränndal mot dagvattenbrunn och kantstöd.",
+  "fictional": true,
+  "costSEKInclVAT": {
+   "work": 46000,
+   "machine": 15000,
+   "materials": 36000,
+   "transport": 9000,
+   "restoration": 0,
+   "total": 106000,
+   "illustrativeROT": 0,
+   "illustrativeNet": 106000
+  }
+ },
+ {
+  "id": "ex-poolgravning",
+  "service": "poolgravning",
+  "image": "schakt",
+  "title": "Schakt för nedgrävd pool",
+  "desc": "Schakt för en pool på 4 × 8 meter, bortforsling av massor, bärlager och avjämning inför poolbygget samt återfyllning runt bassängen.",
+  "fictional": true,
+  "costSEKInclVAT": {
+   "work": 38000,
+   "machine": 22000,
+   "materials": 12000,
+   "transport": 24000,
+   "restoration": 4000,
+   "total": 100000,
+   "illustrativeROT": 0,
+   "illustrativeNet": 100000
+  }
+ },
+ {
+  "id": "ex-bergarbeten",
+  "service": "bergarbeten",
+  "image": "schakt",
+  "title": "Rivning av gammal betongtrappa",
+  "desc": "Rivning av en betongtrappa och en kort mur, bortforsling av betong och förberedelse för ny entré.",
+  "fictional": true,
+  "costSEKInclVAT": {
+   "work": 18000,
+   "machine": 11000,
+   "materials": 1000,
+   "transport": 7000,
+   "restoration": 3000,
+   "total": 40000,
+   "illustrativeROT": 0,
+   "illustrativeNet": 40000
+  }
+ }
+]

@@ -1,0 +1,660 @@
+{
+ "_note": "Lokala uppgifter per ortsida. Postnummer: GeoNames (CC BY 4.0), worldpostalcodes.org, cybo och hitta.se, kontrollerade 2026-12-05; gränser följer inte alltid orten, kontrollera adressen hos PostNord. Felanmälan: NSVA:s broschyr om källaröversvämning (kundservice 010-490 97 00, jour 010-490 98 00, igensatta dagvattenbrunnar dagtid: kommunen), Helsingborgs stad (kontaktcenter 042-10 50 00, e-tjänsten Ett bättre Helsingborg), Åstorps kommun (042-640 00), Landskrona stad (0418-47 00 00), Ängelholms kommun (0431-870 00). Markuppgifter: SGU (jordarts- och grundvattenkartor, Helsingborg grundvatten 2014), Länsstyrelsen Skåne (kulturmiljöprogram), NSVA:s verksamhetsberättelser. Räkneexemplen är fiktiva.",
+ "kommuner": {
+  "Helsingborg": {
+   "name": "Helsingborgs stad",
+   "url": "https://helsingborg.se/",
+   "phone": "042-10 50 00",
+   "email": "kontaktcenter@helsingborg.se",
+   "how": "Felanmäl via Helsingborgs stads e-tjänst Ett bättre Helsingborg eller ring kontaktcentret.",
+   "va": "NSVA",
+   "lov": "Helsingborgs stad"
+  },
+  "Landskrona": {
+   "name": "Landskrona stad",
+   "url": "https://www.landskrona.se/",
+   "phone": "0418-47 00 00",
+   "how": "Felanmäl till Landskrona stad via webbplatsen eller ring kommunens växel.",
+   "va": "NSVA",
+   "lov": "Landskrona stad"
+  },
+  "Bjuv": {
+   "name": "Bjuvs kommun",
+   "url": "https://www.bjuv.se/",
+   "how": "Felanmäl till Bjuvs kommun via webbplatsen, där kontaktuppgifter och felanmälan finns.",
+   "va": "NSVA",
+   "lov": "Bjuvs kommun"
+  },
+  "Åstorp": {
+   "name": "Åstorps kommun",
+   "url": "https://www.astorp.se/",
+   "phone": "042-640 00",
+   "email": "kommun@astorp.se",
+   "how": "Felanmäl till Åstorps kommun via webbplatsen eller ring växeln och medborgarkontoret.",
+   "va": "NSVA",
+   "lov": "Åstorps kommun"
+  },
+  "Ängelholm": {
+   "name": "Ängelholms kommun",
+   "url": "https://www.engelholm.se/",
+   "phone": "0431-870 00",
+   "how": "Felanmäl till Ängelholms kommun via webbplatsen eller ring kommunens växel.",
+   "va": "kommunen",
+   "lov": "Ängelholms kommun"
+  },
+  "Höganäs": {
+   "name": "Höganäs kommun",
+   "url": "https://www.hoganas.se/",
+   "how": "Felanmäl till Höganäs kommun via webbplatsen, där kontaktuppgifter och felanmälan finns.",
+   "va": "kommunen",
+   "lov": "Höganäs kommun"
+  }
+ },
+ "orter": {
+  "raa": {
+   "kommun": "Helsingborg",
+   "postnr": "252 70–252 71",
+   "soil": [
+    "Råå ligger vid Rååns mynning i Öresund, söder om stadskärnan. Läget nära kust och å gör att marknivåerna är låga i delar av orten och att grundvattnet kan stå högt, särskilt nära vattnet.",
+    "Enligt SGU täcks stora delar av Helsingborgs kommun av lera, moränlera och lerig morän, med inslag av sandiga sediment. I ett kust- och ålandskap som Råå kan jordlagren skifta på korta avstånd, från sand nära stranden till tätare jord längre upp."
+   ],
+   "tips": "I lågt liggande lägen är det extra viktigt att utloppet fungerar även när marken är vattenmättad. Ofta behövs en pumpbrunn och backventil i stället för självfall.",
+   "resources": [
+    [
+     "/guider/dranera-hus-raa-ramlosa/",
+     "Dränera hus i Råå och Ramlösa"
+    ],
+    [
+     "/guider/skyfall-helsingborg/",
+     "Skyfall i Helsingborg – så skyddar du huset"
+    ],
+    [
+     "/guider/pumpbrunn-eller-sjalvfall/",
+     "Pumpbrunn eller självfall?"
+    ],
+    [
+     "/guider/backventil-aterstromning/",
+     "Backventil mot återströmning"
+    ],
+    [
+     "/tjanster/oversvamningsskydd/",
+     "Översvämningsskydd i Helsingborg"
+    ]
+   ],
+   "calc": {
+    "title": "1950-talsvilla med källare nära Råån",
+    "desc": "Villa med källare och 44 meter grundmur. Gammal dränering, fukt på källarväggarna och låg marknivå mot gatan. Ny dränering, fuktskydd, pumpbrunn med backventil och återställd gräsmatta.",
+    "work": 104000,
+    "machine": 31000,
+    "materials": 47000,
+    "transport": 18000,
+    "restoration": 14000
+   }
+  },
+  "ramlosa": {
+   "kommun": "Helsingborg",
+   "postnr": "253 60",
+   "soil": [
+    "Ramlösa är känt för sina källor – Ramlösa hälsobrunn växte fram kring källvatten som tränger fram vid landborgens fot. Det säger något om platsen: här rör sig grundvatten genom marken, och sluttningarna leder regnvatten ner mot bebyggelsen.",
+    "Jordlagren i Helsingborgsområdet domineras enligt SGU av lera, moränlera och lerig morän, med sand och grus i vissa lager. På en sluttande tomt i Ramlösa behöver dräneringen ofta kompletteras med åtgärder som fångar ytvatten på väg mot huset."
+   ],
+   "tips": "På tomter i slänt lönar det sig ofta att kombinera husdränering med ett avskärande dike eller en ränndal uppströms huset.",
+   "resources": [
+    [
+     "/guider/dranera-hus-raa-ramlosa/",
+     "Dränera hus i Råå och Ramlösa"
+    ],
+    [
+     "/guider/kontrollera-marklutning/",
+     "Kontrollera marklutningen runt huset"
+    ],
+    [
+     "/guider/vatten-mot-husgrund/",
+     "Vatten mot husgrunden"
+    ],
+    [
+     "/tjanster/tomtdranering/",
+     "Tomtdränering i Helsingborg"
+    ],
+    [
+     "/tjanster/stodmurar/",
+     "Stödmurar och terrassering"
+    ]
+   ],
+   "calc": {
+    "title": "Sluttningstomt med souterrängvåning",
+    "desc": "Souterrängvilla där regnvatten rinner ner mot husets bakre vägg. Ny dränering längs 30 meter grundmur, avskärande dränering i slänten och ny stödmur av betongblock.",
+    "work": 92000,
+    "machine": 28000,
+    "materials": 46000,
+    "transport": 15000,
+    "restoration": 12000
+   }
+  },
+  "odakra": {
+   "kommun": "Helsingborg",
+   "postnr": "260 35–260 37",
+   "soil": [
+    "Ödåkra ligger på slättlandet norr om Helsingborg, på väg mot Ängelholm. Här är det öppet jordbrukslandskap runt orten och tät villabebyggelse inne i samhället – många hus från 1960–80-talen när orten växte.",
+    "Moränlera och lerig morän är vanliga jordarter i den här delen av kommunen enligt SGU:s jordartskarta. Lerrik jord släpper igenom vatten långsamt, så regnvatten blir stående mot grunden om dräneringen är igensatt eller saknas."
+   ],
+   "tips": "I lerjord behövs dränerande material runt röret och en markduk som håller leran borta, annars sätter dräneringen igen.",
+   "resources": [
+    [
+     "/guider/dranering-odakra-paarp/",
+     "Dränering i Ödåkra och Påarp"
+    ],
+    [
+     "/guider/makadam-och-markduk/",
+     "Makadam och markduk – därför behövs båda"
+    ],
+    [
+     "/guider/hur-lange-haller-dranering/",
+     "Hur länge håller en dränering?"
+    ],
+    [
+     "/tjanster/dranering/",
+     "Dränering av husgrund i Helsingborg"
+    ],
+    [
+     "/tjanster/kallardranering/",
+     "Källardränering i Helsingborg"
+    ]
+   ],
+   "calc": {
+    "title": "Enplansvilla på platta från 1970-talet",
+    "desc": "Villa på platta med 48 meter grundkant. Dagvatten och regnvatten blir stående mot grunden i lerjorden. Ny dränering med isolerskiva, nya stuprörsanslutningar och återlagda marksten.",
+    "work": 84000,
+    "machine": 26000,
+    "materials": 39000,
+    "transport": 16000,
+    "restoration": 19000
+   }
+  },
+  "paarp": {
+   "kommun": "Helsingborg",
+   "postnr": "253 51–253 53",
+   "soil": [
+    "Påarp är en stationsort öster om Helsingborg med villor, radhus och äldre hus i ett lantligt läge. Runt orten breder åkermarken ut sig, och många tomter är stora.",
+    "Enligt SGU domineras marken i den här delen av kommunen av moränlera och lerig morän, och under leran finns på sina håll sand- och gruslager. Det gör att två grannfastigheter kan ha helt olika förutsättningar för hur vattnet rinner undan."
+   ],
+   "tips": "Saknas dagvattenledning i gatan kan en stenkista eller ett dagvattenmagasin på tomten vara lösningen – om jorden släpper igenom vatten.",
+   "resources": [
+    [
+     "/guider/dranering-odakra-paarp/",
+     "Dränering i Ödåkra och Påarp"
+    ],
+    [
+     "/guider/stenkista-eller-kassetter/",
+     "Stenkista eller kassetter?"
+    ],
+    [
+     "/guider/dagvatten-nsva-helsingborg/",
+     "Dagvatten och NSVA i Helsingborg"
+    ],
+    [
+     "/tjanster/stenkista/",
+     "Stenkista och dagvattenmagasin"
+    ],
+    [
+     "/tjanster/dranering/",
+     "Dränering av husgrund i Helsingborg"
+    ]
+   ],
+   "calc": {
+    "title": "1930-talshus med källare och stor tomt",
+    "desc": "Äldre hus med källare och 38 meter grundmur, ingen fungerande dränering och ingen dagvattenledning i gatan. Ny dränering, fuktskydd och en stenkista för takvattnet.",
+    "work": 96000,
+    "machine": 33000,
+    "materials": 45000,
+    "transport": 21000,
+    "restoration": 15000
+   }
+  },
+  "rydeback": {
+   "kommun": "Helsingborg",
+   "postnr": "257 30–257 34",
+   "soil": [
+    "Rydebäck är en av kommunens största stationsorter, längs kusten söder om Råå. Här finns många villor och radhus från 1970-talet och framåt, ofta på platta eller med krypgrund.",
+    "Kustnära mark i Helsingborgs kommun består enligt SGU ofta av sandiga sediment närmast havet och lera eller moränlera längre upp. Sand dränerar bra, men där lera tar över blir vatten lätt stående – och kraftiga skyfall kan överbelasta både tomt och ledningsnät."
+   ],
+   "tips": "Kontrollera stadens skyfallskartering för din adress innan du bestämmer marknivåer och utlopp. Höjdsättningen runt huset är ofta lika viktig som själva dräneringen.",
+   "resources": [
+    [
+     "/guider/skyfall-helsingborg/",
+     "Skyfall i Helsingborg"
+    ],
+    [
+     "/guider/forbered-skyfall/",
+     "Förbered huset för skyfall"
+    ],
+    [
+     "/guider/vatten-i-garaget/",
+     "Vatten i garaget"
+    ],
+    [
+     "/tjanster/oversvamningsskydd/",
+     "Översvämningsskydd och skyfall"
+    ],
+    [
+     "/tjanster/tomtplanering/",
+     "Tomtplanering och finplanering"
+    ]
+   ],
+   "calc": {
+    "title": "Radhus på platta med vatten vid entrén",
+    "desc": "Gavelradhus där vatten rinner mot entré och garage vid skyfall. Ny dränering längs 26 meter, höjdsättning av marken, ränndal och dagvattenbrunn vid garageinfarten.",
+    "work": 61000,
+    "machine": 19000,
+    "materials": 29000,
+    "transport": 11000,
+    "restoration": 16000
+   }
+  },
+  "hittarp-larod": {
+   "kommun": "Helsingborg",
+   "postnr": "254 81–254 82",
+   "soil": [
+    "Hittarp och Laröd ligger norr om Helsingborg mellan kusten och åkerlandskapet. Här finns allt från sekelskiftesvillor nära havet till nyare villakvarter, och landborgen fortsätter som en tydlig höjdrygg genom området.",
+    "Landborgen är en brant kant i landskapet som präglar hela Helsingborgs kust. Under den ligger lägre mark mot havet, och enligt SGU består jordlagren i kommunen främst av lera, moränlera och lerig morän med sandiga inslag. Tomter nedanför branten får ofta vatten från högre mark."
+   ],
+   "tips": "Äldre hus med källare av tegel eller natursten behöver ett fuktskydd som passar grundmuren – vi bedömer materialet innan vi väljer system.",
+   "resources": [
+    [
+     "/guider/markforhallanden-helsingborg/",
+     "Markförhållanden i Helsingborg"
+    ],
+    [
+     "/guider/fuktiga-kallarvaggar/",
+     "Fuktiga källarväggar"
+    ],
+    [
+     "/guider/knoppmatta-eller-dranerande-skiva/",
+     "Knoppmatta eller dränerande skiva?"
+    ],
+    [
+     "/tjanster/fuktskydd/",
+     "Fuktskydd och grundisolering"
+    ],
+    [
+     "/tjanster/kallardranering/",
+     "Källardränering i Helsingborg"
+    ]
+   ],
+   "calc": {
+    "title": "Sekelskiftesvilla med källare av tegel",
+    "desc": "Villa från omkring 1910 med 52 meter källarvägg av tegel och saltutfällningar på insidan. Ny dränering, skonsam rengöring, fuktskydd anpassat för tegel och återställning av trädgård och grusgångar.",
+    "work": 128000,
+    "machine": 36000,
+    "materials": 54000,
+    "transport": 22000,
+    "restoration": 24000
+   }
+  },
+  "barslov": {
+   "kommun": "Helsingborg",
+   "postnr": "253 75",
+   "soil": [
+    "Bårslöv är en by på landsbygden öster om Helsingborg, med gårdar, äldre hus och villor omgivna av jordbruksmark. Många fastigheter ligger fritt i landskapet och får vatten från omgivande åkrar.",
+    "Moränlera och lerig morän är vanliga jordarter i det här området enligt SGU. På landsbygden är det också vanligt att fastigheten ligger utanför verksamhetsområdet för dagvatten – då ska vattnet tas om hand på den egna tomten."
+   ],
+   "tips": "Ligger fastigheten utanför verksamhetsområdet för dagvatten behöver dräneringen ett eget utlopp: dike, stenkista eller magasin.",
+   "resources": [
+    [
+     "/guider/stenkista-eller-kassetter/",
+     "Stenkista eller kassetter?"
+    ],
+    [
+     "/guider/blot-grasmatta/",
+     "Blöt gräsmatta – orsaker och åtgärder"
+    ],
+    [
+     "/guider/dagvatten-nsva-helsingborg/",
+     "Dagvatten och NSVA i Helsingborg"
+    ],
+    [
+     "/tjanster/tomtdranering/",
+     "Tomtdränering i Helsingborg"
+    ],
+    [
+     "/tjanster/stenkista/",
+     "Stenkista och dagvattenmagasin"
+    ]
+   ],
+   "calc": {
+    "title": "Gårdshus med blöt tomt och egen stenkista",
+    "desc": "Äldre gårdshus med krypgrund och 40 meter grund. Vatten från åkern rinner in mot huset. Ny dränering, avskärande tomtdränering mot åkerkanten och en stenkista som utlopp.",
+    "work": 88000,
+    "machine": 32000,
+    "materials": 41000,
+    "transport": 19000,
+    "restoration": 10000
+   }
+  },
+  "gantofta": {
+   "kommun": "Helsingborg",
+   "postnr": "253 73",
+   "soil": [
+    "Gantofta ligger sydost om Helsingborg, nära Rååns dalgång. Byn har villor och äldre hus med trädgård i ett lantligt läge nära staden.",
+    "I en ådal varierar marknivåerna, och jordarterna skiftar mellan svämsediment nära vattnet och lera eller moränlera på högre mark, vilket SGU:s kartor visar. Vatten från sluttningarna söker sig ner mot dalgången – och mot husgrunder som ligger i vägen."
+   ],
+   "tips": "Nära en å kan grundvattnet stiga efter långvarigt regn. Då behövs ett utlopp som klarar höga vattennivåer, ofta med pump.",
+   "resources": [
+    [
+     "/guider/markforhallanden-helsingborg/",
+     "Markförhållanden i Helsingborg"
+    ],
+    [
+     "/guider/vatten-pa-kallargolvet/",
+     "Vatten på källargolvet"
+    ],
+    [
+     "/guider/pumpbrunn-eller-sjalvfall/",
+     "Pumpbrunn eller självfall?"
+    ],
+    [
+     "/tjanster/kallardranering/",
+     "Källardränering i Helsingborg"
+    ],
+    [
+     "/tjanster/dagvatten/",
+     "Dagvattenhantering i Helsingborg"
+    ]
+   ],
+   "calc": {
+    "title": "1960-talsvilla med vatten på källargolvet",
+    "desc": "Villa med källare och 42 meter grundmur i sluttning ner mot dalgången. Vatten på källargolvet vid kraftigt regn. Ny dränering, fuktskydd, pumpbrunn och ny dagvattenanslutning.",
+    "work": 101000,
+    "machine": 30000,
+    "materials": 49000,
+    "transport": 17000,
+    "restoration": 13000
+   }
+  },
+  "allerum": {
+   "kommun": "Helsingborg",
+   "postnr": "254 76",
+   "soil": [
+    "Allerum ligger på landsbygden norr om Helsingborg, med kyrkbyn, gårdar och villor utspridda i ett öppet jordbrukslandskap.",
+    "Enligt SGU:s jordartskarta är moränlera och lerig morän vanliga i norra delen av kommunen. Lerjordar håller kvar vattnet länge efter regn, och på flack mark är det lätt att vatten blir stående runt huset om marken inte lutar ut från grunden."
+   ],
+   "tips": "På flack mark är marklutningen avgörande – minst några centimeters fall per meter bort från huset de första metrarna.",
+   "resources": [
+    [
+     "/guider/kontrollera-marklutning/",
+     "Kontrollera marklutningen runt huset"
+    ],
+    [
+     "/guider/markforhallanden-helsingborg/",
+     "Markförhållanden i Helsingborg"
+    ],
+    [
+     "/guider/rensa-stupror-och-brunnar/",
+     "Rensa stuprör och brunnar"
+    ],
+    [
+     "/tjanster/dranering/",
+     "Dränering av husgrund i Helsingborg"
+    ],
+    [
+     "/tjanster/tradgardsanlaggning/",
+     "Trädgårdsanläggning och återställning"
+    ]
+   ],
+   "calc": {
+    "title": "1,5-plansvilla på flack lerjord",
+    "desc": "Villa med krypgrund och 46 meter grund på flack mark. Vatten blir stående längs husets långsida. Ny dränering, höjdsättning så att marken lutar ut från huset och nyanlagd gräsmatta.",
+    "work": 79000,
+    "machine": 27000,
+    "materials": 36000,
+    "transport": 15000,
+    "restoration": 21000
+   }
+  },
+  "morarp": {
+   "kommun": "Helsingborg",
+   "postnr": "253 54–253 56",
+   "soil": [
+    "Mörarp ligger i östra delen av Helsingborgs kommun, en stationsort med kyrka, villor och omgivande landsbygd.",
+    "Moränlera och lerig morän är vanliga i området enligt SGU, och under morän och lera förekommer på sina håll sand- och gruslager med grundvatten. Hur djupt grundvattnet står avgör hur djupt dräneringen ska läggas och vilket utlopp som fungerar."
+   ],
+   "tips": "Vid hembesöket provgräver vi ofta en grop vid grunden för att se jordlager och vattennivå innan vi bestämmer lösning.",
+   "resources": [
+    [
+     "/guider/markforhallanden-helsingborg/",
+     "Markförhållanden i Helsingborg"
+    ],
+    [
+     "/guider/nar-dranera-om/",
+     "När behöver man dränera om?"
+    ],
+    [
+     "/guider/jamfora-draneringsofferter/",
+     "Jämför dräneringsofferter rätt"
+    ],
+    [
+     "/tjanster/dranering/",
+     "Dränering av husgrund i Helsingborg"
+    ],
+    [
+     "/tjanster/husgrunder/",
+     "Husgrunder och grundläggning"
+    ]
+   ],
+   "calc": {
+    "title": "Villa med krypgrund och fukt i grunden",
+    "desc": "1950-talsvilla med krypgrund och 40 meter grund. Hög fuktighet i krypgrunden och gammal dränering av betongrör. Ny dränering, utvändig isolering och nya spolbrunnar.",
+    "work": 82000,
+    "machine": 26000,
+    "materials": 38000,
+    "transport": 14000,
+    "restoration": 12000
+   }
+  },
+  "landskrona": {
+   "kommun": "Landskrona",
+   "postnr": "261 30–261 76",
+   "postnrNote": "Postnumren gäller Landskrona stad med bland annat Borstahusen, Glumslöv, Häljarp och Asmundtorp.",
+   "soil": [
+    "Landskrona ligger vid Öresund söder om Helsingborg, med en flack kustslätt runt staden och åkermark inåt land. Stadens låga delar nära vattnet och de lerrika slättjordarna gör att vatten kan bli stående både på tomter och mot grunder.",
+    "Moränlera och lerig morän är vanliga jordarter i västra Skåne enligt SGU:s jordartskarta, och närmast kusten finns sandiga sediment. Där leran dominerar rinner vattnet undan långsamt, så dräneringens fall, material och utlopp måste vara rätt från början."
+   ],
+   "tips": "Nära kusten kan havsnivå och högt grundvatten påverka utloppet. Vi kontrollerar marknivåer och utloppets höjd innan vi väljer självfall eller pump.",
+   "resources": [
+    [
+     "/guider/vatten-mot-husgrund/",
+     "Vatten mot husgrunden"
+    ],
+    [
+     "/guider/fukt-i-kallargolv/",
+     "Fukt i källargolvet"
+    ],
+    [
+     "/guider/pumpbrunn-eller-sjalvfall/",
+     "Pumpbrunn eller självfall?"
+    ],
+    [
+     "/tjanster/dranering/",
+     "Dränering av husgrund"
+    ],
+    [
+     "/tjanster/oversvamningsskydd/",
+     "Översvämningsskydd och skyfall"
+    ]
+   ],
+   "calc": {
+    "title": "Stenhus med källare i centrala Landskrona",
+    "desc": "Äldre stenhus med källare och 36 meter grundmur mot gata och gård. Fuktig källare och saltutfällningar. Ny dränering, fuktskydd, backventil och återlagd gatsten på gården.",
+    "work": 112000,
+    "machine": 29000,
+    "materials": 44000,
+    "transport": 23000,
+    "restoration": 22000
+   }
+  },
+  "bjuv": {
+   "kommun": "Bjuv",
+   "postnr": "267 31–267 41",
+   "postnrNote": "Bjuvs tätort. Billesholm har postnummer 260 50.",
+   "soil": [
+    "Bjuv är ett gammalt gruvsamhälle. Skånes största stenkolsförande formation finns i området mellan Höganäs och Billesholm, och kolbrytningen formade både orterna och landskapet. Under jordlagren ligger sedimentär berggrund med sandsten, lerskiffer och kol.",
+    "I juni 2016 drabbades Bjuv av omfattande översvämningar. Kommunen och NSVA har sedan dess arbetat med en dagvattenplan och åtgärder som lyfts fram som exempel nationellt. För dig som husägare är lärdomen tydlig: dräneringen och dagvattnet på din egen tomt måste klara riktigt kraftiga regn."
+   ],
+   "tips": "Kontrollera var din tomt ligger i förhållande till lågpunkter och vägar där vatten samlas vid skyfall, och planera utloppet efter det.",
+   "resources": [
+    [
+     "/guider/forbered-skyfall/",
+     "Förbered huset för skyfall"
+    ],
+    [
+     "/guider/backventil-aterstromning/",
+     "Backventil mot återströmning"
+    ],
+    [
+     "/guider/vatten-pa-kallargolvet/",
+     "Vatten på källargolvet"
+    ],
+    [
+     "/tjanster/oversvamningsskydd/",
+     "Översvämningsskydd och skyfall"
+    ],
+    [
+     "/tjanster/dranering/",
+     "Dränering av husgrund"
+    ]
+   ],
+   "calc": {
+    "title": "Gruvarbetarbostad med källare och skyfallsrisk",
+    "desc": "Äldre parhus med källare och 30 meter grundmur nära en lågpunkt. Vatten trängde in vid skyfall. Ny dränering, fuktskydd, backventil, pumpbrunn och höjdsättning av marken.",
+    "work": 87000,
+    "machine": 25000,
+    "materials": 42000,
+    "transport": 14000,
+    "restoration": 11000
+   }
+  },
+  "astorp": {
+   "kommun": "Åstorp",
+   "postnr": "265 31–265 50",
+   "postnrNote": "Åstorps tätort och Nyvång. Kvidinge har 260 60 och Hyllinge 260 61.",
+   "soil": [
+    "Åstorp ligger i nordvästra Skåne nära Söderåsens nordvästra del, där slätten möter åsen. Hyllinge har liksom Bjuv en historia av kolbrytning, och berggrunden består här av sedimentära bergarter med sandsten, lera och kol.",
+    "Jordlagren skiftar mellan moränlera på slätten och mer sandiga och grusiga jordar närmare åsen. Enligt NSVA:s hållbarhetsredovisning för 2024 saknade Åstorps kommun då en handlingsplan för extrema skyfall – desto viktigare att den egna fastigheten är förberedd."
+   ],
+   "tips": "Vid åsen kan vatten från högre mark rinna mot husen. En avskärande dränering eller ränndal på tomtens högsida avlastar husdräneringen.",
+   "resources": [
+    [
+     "/guider/vatten-mot-husgrund/",
+     "Vatten mot husgrunden"
+    ],
+    [
+     "/guider/blot-grasmatta/",
+     "Blöt gräsmatta – orsaker och åtgärder"
+    ],
+    [
+     "/guider/forbered-skyfall/",
+     "Förbered huset för skyfall"
+    ],
+    [
+     "/tjanster/tomtdranering/",
+     "Tomtdränering"
+    ],
+    [
+     "/tjanster/dranering/",
+     "Dränering av husgrund"
+    ]
+   ],
+   "calc": {
+    "title": "Villa med vatten från grannens högre tomt",
+    "desc": "1980-talsvilla på platta med 44 meter grund. Vatten rinner från högre mark mot huset. Ny dränering, avskärande dränering mot tomtgränsen och ränndal längs uppfarten.",
+    "work": 76000,
+    "machine": 24000,
+    "materials": 37000,
+    "transport": 13000,
+    "restoration": 15000
+   }
+  },
+  "angelholm": {
+   "kommun": "Ängelholm",
+   "postnr": "262 31–262 74",
+   "postnrNote": "Ängelholms tätort. Omgivande orter som Strövelstorp, Hjärnarp och Vejbystrand har egna postnummer.",
+   "soil": [
+    "Ängelholm ligger där Rönne å rinner ut i Skälderviken. Runt staden finns flack kustslätt, och redan SGU:s gamla kartbeskrivningar nämner de stora områdena med svämsand och flygsand på östra sidan av Skälderviken.",
+    "Mellan Västra Ljungby och Ängelholm finns isälvsavlagringar med sand och grus enligt SGU, medan andra delar har lera och moränlera. Sandiga jordar dränerar bra men kan ha högt grundvatten, medan lerjordar håller kvar vattnet – samma stad kan alltså kräva helt olika lösningar."
+   ],
+   "tips": "I sandiga jordar nära ån och havet bestämmer grundvattennivån hur djupt det går att dränera med självfall. Vi kontrollerar nivån innan vi föreslår lösning.",
+   "resources": [
+    [
+     "/guider/pordran-eller-isodran/",
+     "Pordrän eller isodrän?"
+    ],
+    [
+     "/guider/hur-gar-dranering-till/",
+     "Så går en dränering till"
+    ],
+    [
+     "/guider/vad-kostar-dranering/",
+     "Vad kostar dränering?"
+    ],
+    [
+     "/tjanster/dranering/",
+     "Dränering av husgrund"
+    ],
+    [
+     "/tjanster/dagvatten/",
+     "Dagvattenhantering"
+    ]
+   ],
+   "calc": {
+    "title": "Villa på sandig mark nära Rönne å",
+    "desc": "1940-talsvilla med källare och 40 meter grundmur. Högt grundvatten vid vårflod och fukt i källaren. Ny dränering, fuktskydd med isolering och pumpbrunn med larm.",
+    "work": 98000,
+    "machine": 29000,
+    "materials": 50000,
+    "transport": 16000,
+    "restoration": 13000
+   }
+  },
+  "hoganas": {
+   "kommun": "Höganäs",
+   "postnr": "263 31–263 95",
+   "postnrNote": "Höganäs kommun med bland annat Viken, Jonstorp, Nyhamnsläge, Arild och Mölle.",
+   "soil": [
+    "Höganäs har gett namn åt den kol- och lerförande Höganäsformationen. Stenkol och lera bröts här i århundraden och lade grunden för stadens keramik- och industrihistoria. Kullaberg reser sig i nordväst, och kommunen har lång kust mot både Öresund och Skälderviken.",
+    "Lera, moränlera och sandiga jordar finns om vartannat i kommunen. Höganäs kommun har låtit göra en dagvatten- och skyfallskartering (DHI, 2023) som visar var vatten samlas vid kraftiga regn – ett bra underlag inför en dränering."
+   ],
+   "tips": "Titta på kommunens skyfallskartering för din adress innan hembesöket. Ligger huset i en lågpunkt planerar vi både dränering och ytvattnets väg bort från huset.",
+   "resources": [
+    [
+     "/guider/skyfall-helsingborg/",
+     "Skyfall – så skyddar du huset"
+    ],
+    [
+     "/guider/fuktiga-kallarvaggar/",
+     "Fuktiga källarväggar"
+    ],
+    [
+     "/guider/stenkista-eller-kassetter/",
+     "Stenkista eller kassetter?"
+    ],
+    [
+     "/tjanster/kallardranering/",
+     "Källardränering"
+    ],
+    [
+     "/tjanster/stenkista/",
+     "Stenkista och dagvattenmagasin"
+    ]
+   ],
+   "calc": {
+    "title": "Fiskeläge-hus med källare och lerig tomt",
+    "desc": "Äldre hus med källare och 34 meter grundmur i lerig mark. Fuktfläckar och unken lukt i källaren. Ny dränering, fuktskydd och en stenkista för takvattnet på tomten.",
+    "work": 94000,
+    "machine": 27000,
+    "materials": 43000,
+    "transport": 18000,
+    "restoration": 14000
+   }
+  }
+ }
+}

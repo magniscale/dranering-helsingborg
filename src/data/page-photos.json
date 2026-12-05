@@ -324,5 +324,20 @@
  "/tjanster/va-arbeten/": [
   "byggrop-villaomrade",
   "ledningsschakt-sandjord"
+ ],
+ "/omraden/landskrona/": [
+  "lera-torksprickor"
+ ],
+ "/omraden/bjuv/": [
+  "moran-narbild"
+ ],
+ "/omraden/astorp/": [
+  "grushog-tomt"
+ ],
+ "/omraden/angelholm/": [
+  "tradgard-skane"
+ ],
+ "/omraden/hoganas/": [
+  "vatten-tomt-regn"
  ]
 }

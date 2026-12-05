@@ -13,6 +13,6 @@ const c = examples[0].costSEKInclVAT as any;
 <InlineCta variant="pris" />
 <h2>Fiktivt räkneexempel</h2><div class="note warn"><span class="badge">FIKTIVT EXEMPEL – inte utfört arbete, inte marknadspris</span>
 <table><caption>Exempel A, belopp inkl. moms, konstruerad kalkyl</caption><tbody>{[["Arbete",c.work],["Maskin/utrustning",c.machine],["Material",c.materials],["Transport/massor",c.transport],["Återställning (separat)",c.restoration],["Totalt före ev. ROT",c.total],["Illustrativt ROT*",-c.illustrativeROT],["Totalt efter illustrativt ROT",c.illustrativeNet]].map(([k,v]) => <tr><th scope="row">{k}</th><td class="n">{fmtKr(v as number)}</td></tr>)}</tbody></table>
-<p class="meta">* {examples[0].assumptions} Två fler exempel finns på <a href="/exempel/">exempelsidan</a>.</p></div>
+<p class="meta">* {examples[0].assumptions} Fler exempel – ett för varje tjänst – finns bland våra <a href="/exempel/">räkneexempel</a>.</p></div>
 <p>Fördjupning: <a href="/guider/vad-kostar-dranering/">vad kostar dränering</a>, <a href="/guider/rotavdrag-dranering/">ROT vid dränering</a>, <a href="/guider/jamfora-draneringsofferter/">jämföra offerter</a>.</p><p><CTA service="dranering" /></p></article></div>
 </Base>
