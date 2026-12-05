@@ -1,11 +1,13 @@
 ---
-import Base from "../layouts/Base.astro"; import CTA from "../components/CTA.astro"; import { company } from "../lib/site";
+import Base from "../layouts/Base.astro"; import Photo from "../components/Photo.astro"; import InlineCta from "../components/InlineCta.astro"; import CTA from "../components/CTA.astro"; import { company } from "../lib/site";
 ---
 <Base title="Garanti på dränering – 10–15 år | Dränering Helsingborg" description="Garanti 10–15 år på dränering och markarbeten beroende på arbete och material. Garantitid, omfattning och undantag anges skriftligt i offerten." status="approved" crumbs={[{name:"Helsingborg",href:"/"},{name:"Garanti"}]}>
 <div class="wrap"><article class="prose"><h1>Garanti och uppföljning</h1>
 <p class="answer"><strong>Garanti 10–15 år</strong> beroende på arbete och material. Exakt garantitid, vad garantin omfattar och eventuella undantag står skriftligt i offerten.</p>
+<Photo id="rorkamera" />
 <h2>Vad garantin omfattar</h2><p>Garantin gäller det arbete och det material som ingår i offerten. Andra fuktkällor än den åtgärdade, till exempel kondens, läckande installationer eller bristande ventilation, kan ligga utanför arbetet. Det går vi igenom vid hembesöket.</p>
 <h2>Dina rättigheter</h2><p>Garantin gäller utöver dina rättigheter som konsument enligt lag. Konsumentverket har vägledning om <a href="https://www.konsumentverket.se/varor-och-tjanster/anlita-hantverkare/" rel="noopener">att anlita hantverkare</a>.</p>
+<InlineCta variant="hembesok" />
 <h2>Om något inte fungerar</h2><p>Mejla <a href={`mailto:${company.email}`}>{company.email}</a> och beskriv vad du har märkt. Vi svarar inom {company.responseTime}.</p>
 <p>Läs också <a href="/guider/garanti-dranering/">garanti på dränering: vad ska ingå</a>.</p>
 <div class="actions"><CTA service="dranering" /></div>

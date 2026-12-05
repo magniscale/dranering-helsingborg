@@ -2,7 +2,7 @@
 import { norm } from "./text.ts";
 export interface Term { id: string; term: string; aliases: string[] }
 type Node = { type: string; tagName?: string; value?: string; properties?: Record<string, unknown>; children?: Node[] };
-const SKIP = new Set(["a", "code", "pre", "button", "h1", "h2", "h3", "h4", "h5", "h6", "script", "style", "input", "textarea", "select"]);
+const SKIP = new Set(["figure", "aside", "a", "code", "pre", "button", "h1", "h2", "h3", "h4", "h5", "h6", "script", "style", "input", "textarea", "select"]);
 const isWord = (c: string | undefined) => !!c && /[\p{L}\p{N}]/u.test(c);
 
 export function annotateTree(tree: Node, terms: Term[], opts: { skipAliases?: Set<string> } = {}): string[] {

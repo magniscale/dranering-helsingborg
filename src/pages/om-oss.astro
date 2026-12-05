@@ -1,10 +1,11 @@
 ---
-import Base from "../layouts/Base.astro"; import CTA from "../components/CTA.astro"; import { company } from "../lib/site";
+import Base from "../layouts/Base.astro"; import Photo from "../components/Photo.astro"; import InlineCta from "../components/InlineCta.astro"; import CTA from "../components/CTA.astro"; import { company } from "../lib/site";
 ---
 <Base title="Om Dränering Helsingborg – markentreprenör och dräneringsspecialist" description="Dränering Helsingborg är markentreprenör och dräneringsspecialist i Helsingborg. Egna maskiner, certifierade underentreprenörer, fast pris och ROT-hantering." status="approved" crumbs={[{name:"Helsingborg",href:"/"},{name:"Om företaget"}]}>
 <div class="wrap"><article class="prose"><h1>Om Dränering Helsingborg</h1>
 <p class="lead">Vi är en markentreprenör och dräneringsspecialist i Helsingborg.</p>
 <p>Vi tar hand om hela uppdraget, från hembesök och fast pris till utfört arbete och ROT-avdrag. Vi har egna maskiner och de behörigheter som uppdragen kräver, och vi samarbetar med ett brett nätverk av certifierade underentreprenörer med över 20 års erfarenhet. Alla våra underentreprenörer har ID06 och Säker Vatten-behörighet. Du får rätt kompetens för just ditt jobb och ett konkurrenskraftigt fast pris.</p>
+<Photo id="minigravmaskin-kubota" />
 <h2>Så arbetar vi</h2>
 <ul><li><strong>Kostnadsfritt hembesök.</strong> Vi bedömer fuktbilden, grunden och vattnets väg på plats.</li>
 <li><strong>Fast pris.</strong> Du får en skriftlig offert med fast pris och tydlig omfattning.</li>
@@ -12,6 +13,8 @@ import Base from "../layouts/Base.astro"; import CTA from "../components/CTA.ast
 <li><strong>ID06 och Säker Vatten.</strong> Alla våra underentreprenörer har ID06 och Säker Vatten-behörighet.</li>
 <li><strong>Vi sköter ROT-avdraget</strong> åt dig när villkoren är uppfyllda.</li>
 <li><strong>Garanti 10–15 år</strong> beroende på arbete och material. Exakt garantitid står i offerten.</li></ul>
+<Photo id="gravlastare-villa" />
+<InlineCta variant="offert" />
 <h2>Företagsuppgifter</h2><p>Dränering Helsingborg drivs av {company.legalName}, org.nr {company.orgNumber}. E-post: <a href={`mailto:${company.email}`}>{company.email}</a>.</p>
 <div class="actions"><CTA service="dranering" /></div>
 </article></div></Base>

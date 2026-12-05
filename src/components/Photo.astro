@@ -1,0 +1,17 @@
+---
+// Licensierat illustrativt foto ur bildpaketet (samma markup som i guider/tjänster). Kreditering är obligatorisk.
+import photos from "../data/photos.json";
+import { srcset, fallback, isPortrait, SIZES_CONTENT, type Photo } from "../lib/enrich";
+const { id, sizes = SIZES_CONTENT, eager = false } = Astro.props as { id: string; sizes?: string; eager?: boolean };
+const p = (photos as Photo[]).find((x) => x.id === id);
+if (!p) throw new Error(`Okänt foto-id: ${id}`);
+const fb = fallback(p);
+---
+<figure class:list={["photo", { portrait: isPortrait(p) }]}>
+  <picture>
+    <source type="image/avif" srcset={srcset(p, "avif")} sizes={sizes} />
+    <source type="image/webp" srcset={srcset(p, "webp")} sizes={sizes} />
+    <img src={fb.file} width={fb.w} height={fb.h} alt={p.alt} loading={eager ? "eager" : "lazy"} decoding="async" style={`background-color:${p.color}`} />
+  </picture>
+  <figcaption>{p.caption} <small>Illustrativt foto, inte ett kundprojekt. Foto: {p.creator}, <a href={p.licenseUrl} rel="license noopener">{p.license}</a>, <a href={p.sourceUrl} rel="noopener">Wikimedia Commons</a>. <a href="/bildkallor/">Bildkällor</a>.</small></figcaption>
+</figure>

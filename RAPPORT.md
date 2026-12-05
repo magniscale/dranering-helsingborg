@@ -58,6 +58,13 @@ SEO-poängen är 66–69 på alla sidor. Det enda underkända SEO-testet är `is
 - 320 px: 0 av 98 sidor har horisontell scroll.
 - Lighthouse 13.7 på startsida, tjänst, guide, ordbok och bokning: **prestanda, tillgänglighet och best practices 100** på mobil och desktop, CLS 0. SEO-avdraget gäller bara avsiktlig noindex.
 
+## Foton och konverteringsrutor (5 dec 2026)
+- 96 licensierade foton ur bildpaketet (Wikimedia Commons: CC0, CC BY och CC BY-SA) i AVIF och WebP med 2–4 storlekar, 585 filer (42,8 MB). Alla laddas lazy, har width och height satta och bakgrund i bildens medelfärg.
+- Fotona finns på 85 sidor: två per tjänst och guide, inlagda mellan avsnitten via rehype-pluginen `src/lib/enrich.ts`, samt på startsidan, Pris, Om oss, Garanti, Företag och BRF och de tio orterna. Alt-texter kommer ur paketet. Varje foto bär texten "Illustrativt foto, inte ett kundprojekt" och kreditering. /bildkallor/ listar licens, källa och var fotot används.
+- Regler: högst 2 användningar per foto. Inga foton från andra namngivna orter (Lund, Ystad, Gotland, Gullbergsån). Ortssidorna har bara neutrala motiv. `validate.ts` kontrollerar alt-text, kreditering, filer och antal användningar.
+- Konverteringsrutor mellan avsnitten roteras: "Boka hembesök", "Begär kostnadsfri offert" och "Få prisförslag", med tjänsten förvald. Guider och tjänster har 1–2 rutor, Pris, Om oss, Garanti, startsidan och orterna har en.
+- Tester: 25/25, 44/44, 0 sidor med horisontell scroll vid 320 px. Lighthouse mobil 100/100/100 med CLS 0 på startsida, tjänst, guide och ort.
+
 ## Lansering på dräneringhelsingborg.se (5 dec 2026)
 - Zonen är aktiv (Cloudflares namnservrar). Workern har egna domäner för apex och www. www skickas vidare till apex med 301 via en zonregel. Always Use HTTPS är på och lägsta TLS-version är 1.2.
 - Produktionsdatabasen `dranering-leads` (EU) är skapad, och testdatabasen finns kvar. Workers Builds bygger med `LAUNCH_DOMAIN_APPROVED=1 npm run build:production`.

@@ -1,0 +1,14 @@
+---
+import Base from "../layouts/Base.astro";
+import photos from "../data/photos.json"; import pagePhotos from "../data/page-photos.json";
+const usedOn = new Map<string, string[]>();
+for (const [page, ids] of Object.entries(pagePhotos as Record<string, string[]>)) for (const id of ids) usedOn.set(id, [...(usedOn.get(id) ?? []), page]);
+const list = [...(photos as any[])].sort((a, b) => a.caption.localeCompare(b.caption, "sv"));
+---
+<Base title="Bildkällor och licenser – Dränering Helsingborg" description="Kreditering och licenser för fotografierna på Dränering Helsingborg. Alla foton är illustrativa och visar inte kundprojekt." status="approved" crumbs={[{name:"Helsingborg",href:"/"},{name:"Bildkällor"}]}>
+<div class="wrap"><article class="prose" style="max-width:none"><h1>Bildkällor</h1>
+<p class="lead">Fotografierna på webbplatsen är illustrativa och visar inte kundprojekt. De kommer från Wikimedia Commons under licenserna CC0, CC BY och CC BY-SA. Illustrationerna är framtagna för Dränering Helsingborg.</p>
+<p>Vi har omskalat bilderna till flera storlekar, tagit bort metadata och konverterat dem till AVIF och WebP. Inget innehåll i bilderna är ändrat. Våra bearbetade versioner av bilder under CC BY-SA delas under samma licens.</p>
+<div style="overflow-x:auto"><table><caption>{list.length} fotografier</caption><thead><tr><th scope="col">Motiv</th><th scope="col">Fotograf</th><th scope="col">Licens</th><th scope="col">Källa</th><th scope="col">Används på</th></tr></thead>
+<tbody>{list.map((p) => <tr><td>{p.caption}</td><td>{p.creator}</td><td><a href={p.licenseUrl} rel="license noopener">{p.license}</a></td><td><a href={p.sourceUrl} rel="noopener">{p.title}</a></td><td>{(usedOn.get(p.id) ?? []).map((u, i) => <>{i ? ", " : ""}<a href={u}>{u}</a></>)}</td></tr>)}</tbody></table></div>
+</article></div></Base>

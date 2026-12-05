@@ -1,0 +1,328 @@
+{
+ "/": [
+  "byggrop-bottenplatta"
+ ],
+ "/foretag-och-brf/": [
+  "regnbadd-blommor"
+ ],
+ "/garanti/": [
+  "rorkamera"
+ ],
+ "/guider/backventil-aterstromning/": [
+  "dagvattenbrunn-asfalt",
+  "ror-insida"
+ ],
+ "/guider/blot-grasmatta/": [
+  "stupror-ror-grund",
+  "dranror-grasmatta"
+ ],
+ "/guider/dagvatten-nsva-helsingborg/": [
+  "sandfang-lock",
+  "dagvattengaller-lov"
+ ],
+ "/guider/dranera-en-sida/": [
+  "schakt-slant",
+  "dike-rensning"
+ ],
+ "/guider/dranera-hus-raa-ramlosa/": [
+  "fuktskydd-grundmur",
+  "trahus-stupror-tradgard"
+ ],
+ "/guider/dranera-vinter/": [
+  "stupror-istapp",
+  "block-schakt"
+ ],
+ "/guider/dranering-eller-avfuktare/": [
+  "fuktmatare",
+  "fuktmatare-vagg"
+ ],
+ "/guider/dranering-fungerar-inte/": [
+  "flagande-puts-stupror",
+  "dranering-historiskt-dike"
+ ],
+ "/guider/dranering-odakra-paarp/": [
+  "lera-torksprickor",
+  "moran-narbild"
+ ],
+ "/guider/draneringsror/": [
+  "dranror-stupror-schakt",
+  "stupror-ror-grund"
+ ],
+ "/guider/forbered-hembesok/": [
+  "dranering-rundt-hus",
+  "kallarvagg-frilagd"
+ ],
+ "/guider/forbered-skyfall/": [
+  "skyfall-grand",
+  "dagvattenutlopp-flode"
+ ],
+ "/guider/forsakring-fuktskada/": [
+  "stenmur-fukt",
+  "sandsackar-kallarfonster"
+ ],
+ "/guider/fukt-i-kallargolv/": [
+  "kallarnedgang-vatten",
+  "fuktmatare"
+ ],
+ "/guider/fuktiga-kallarvaggar/": [
+  "horisontalsparr-tegel",
+  "saltutfallning-tegel"
+ ],
+ "/guider/garanti-dranering/": [
+  "igensatt-ror-dike",
+  "byggrop-villaomrade"
+ ],
+ "/guider/grundisolering-kallare/": [
+  "geokomposit",
+  "krypgrund-byggnation"
+ ],
+ "/guider/hur-gar-dranering-till/": [
+  "husstomme-tomt",
+  "ledningsschakt-spont"
+ ],
+ "/guider/hur-lang-tid-dranering/": [
+  "gravmaskin-schaktkant",
+  "gravmaskiner-grus"
+ ],
+ "/guider/hur-lange-haller-dranering/": [
+  "bottenplatta-isolering",
+  "grund-flyg"
+ ],
+ "/guider/inspektera-dranering/": [
+  "stupror-markanslutning",
+  "draneringsror-gul-rulle"
+ ],
+ "/guider/jamfora-draneringsofferter/": [
+  "byggrop-villa",
+  "byggrop-bottenplatta"
+ ],
+ "/guider/kallarrenovering-fore-dranering/": [
+  "byggrop-grusbotten",
+  "kallarisolering-ror"
+ ],
+ "/guider/knoppmatta-eller-dranerande-skiva/": [
+  "grundmur-isolering-packning",
+  "injektering-tegel"
+ ],
+ "/guider/kondens-eller-markfukt/": [
+  "fuktskada-vagg",
+  "ror-insida"
+ ],
+ "/guider/kontrollera-marklutning/": [
+  "gravmaskin-gras",
+  "minigravmaskin-kubota"
+ ],
+ "/guider/kontrollera-stodmur/": [
+  "grund-stodmur-flyg",
+  "bottenplatta-brunn"
+ ],
+ "/guider/makadam-och-markduk/": [
+  "markduk-sommar",
+  "singel-narbild"
+ ],
+ "/guider/markforhallanden-helsingborg/": [
+  "block-schakt",
+  "grundvattenror"
+ ],
+ "/guider/marklov-ledningskollen-helsingborg/": [
+  "minigravmaskin-villagata",
+  "schakt-slant"
+ ],
+ "/guider/mata-luftfuktighet/": [
+  "injektering-tegel",
+  "horisontalsparr-tegel"
+ ],
+ "/guider/mogel-i-kallaren/": [
+  "flagande-puts-stupror",
+  "fuktflack-fonsterbank"
+ ],
+ "/guider/nar-dranera-om/": [
+  "dranering-historiskt-dike",
+  "igensatt-ror-dike"
+ ],
+ "/guider/pordran-eller-isodran/": [
+  "fuktskydd-grundmur",
+  "krypgrund-byggnation"
+ ],
+ "/guider/pris-per-meter-dranering/": [
+  "rorbadd-schakt",
+  "ledningsschakt-sandjord"
+ ],
+ "/guider/pumpbrunn-eller-sjalvfall/": [
+  "dranror-utlopp-dike",
+  "dagvattenbrunn-schakt"
+ ],
+ "/guider/rensa-stupror-och-brunnar/": [
+  "hangranna-lovsil",
+  "dagvattengaller-lov"
+ ],
+ "/guider/rotavdrag-dranering/": [
+  "berg-sprangsten",
+  "borrigg-gravmaskin"
+ ],
+ "/guider/saltutfallningar/": [
+  "saltutfallning-betong",
+  "saltutfallning-tegel"
+ ],
+ "/guider/skotsel-efter-dranering/": [
+  "grasyta-aterstallning",
+  "hangranna-lovsil"
+ ],
+ "/guider/skydda-kallare-forvaring/": [
+  "fuktskada-vagg",
+  "saltutfallning-betong"
+ ],
+ "/guider/skyfall-helsingborg/": [
+  "skyfall-villa-tradgard",
+  "vatten-tomt-regn"
+ ],
+ "/guider/sprickor-grund-sattningar/": [
+  "bottenplatta-brunn",
+  "krypgrund-makadam"
+ ],
+ "/guider/stenkista-eller-kassetter/": [
+  "fordrojningsdamm",
+  "dagvattenkassetter"
+ ],
+ "/guider/underhall-marksten/": [
+  "markvibrator-marksten",
+  "markvibrator-galler"
+ ],
+ "/guider/unken-lukt-kallare/": [
+  "fuktflack-fonsterbank",
+  "fuktmatare-vagg"
+ ],
+ "/guider/vad-kostar-dranering/": [
+  "gravmaskin-gras",
+  "geokomposit"
+ ],
+ "/guider/vatten-i-garaget/": [
+  "sandfang-lock",
+  "dagvattenbrunn-asfalt"
+ ],
+ "/guider/vatten-mot-husgrund/": [
+  "stupror-planka",
+  "stupror-vattenstrale"
+ ],
+ "/guider/vatten-pa-kallargolvet/": [
+  "kallarnedgang-vatten",
+  "stupror-stankplatta"
+ ],
+ "/om-oss/": [
+  "minigravmaskin-kubota",
+  "gravlastare-villa"
+ ],
+ "/omraden/allerum/": [
+  "ror-utlopp-gras"
+ ],
+ "/omraden/barslov/": [
+  "hangranna-igenvuxen"
+ ],
+ "/omraden/gantofta/": [
+  "makadam-tumstock"
+ ],
+ "/omraden/hittarp-larod/": [
+  "minigravmaskin-slant"
+ ],
+ "/omraden/morarp/": [
+  "hus-krypgrund"
+ ],
+ "/omraden/odakra/": [
+  "makadam-hogar"
+ ],
+ "/omraden/paarp/": [
+  "draneringsror-gul-rulle"
+ ],
+ "/omraden/raa/": [
+  "hangranna-tegelhus"
+ ],
+ "/omraden/ramlosa/": [
+  "hangranna-trahus"
+ ],
+ "/omraden/rydeback/": [
+  "gravmaskin-hack"
+ ],
+ "/pris/": [
+  "jcb-tradgard"
+ ],
+ "/tjanster/bergarbeten/": [
+  "berg-sprangsten",
+  "borrigg-gravmaskin"
+ ],
+ "/tjanster/dagvatten/": [
+  "stupror-singel-brunn",
+  "dagvattenbrunn-schakt"
+ ],
+ "/tjanster/dranering/": [
+  "kallarvagg-frilagd",
+  "dranering-rundt-hus"
+ ],
+ "/tjanster/fuktskydd/": [
+  "bottenplatta-isolering",
+  "grundmur-isolering-packning"
+ ],
+ "/tjanster/garagegrund/": [
+  "byggrop-grusbotten",
+  "krypgrund-makadam"
+ ],
+ "/tjanster/husgrunder/": [
+  "grund-flyg",
+  "byggrop-villa"
+ ],
+ "/tjanster/kallardranering/": [
+  "stenmur-fukt",
+  "kallarisolering-ror"
+ ],
+ "/tjanster/ledningsarbeten/": [
+  "ledningsschakt-spont",
+  "rorbadd-schakt"
+ ],
+ "/tjanster/markarbeten/": [
+  "gravmaskin-schaktkant",
+  "gravmaskiner-grus"
+ ],
+ "/tjanster/markforstarkning/": [
+  "markvibrator-grus",
+  "grushog-tomt"
+ ],
+ "/tjanster/oversvamningsskydd/": [
+  "sandsackar-kallarfonster",
+  "dagvattenutlopp-flode"
+ ],
+ "/tjanster/poolgravning/": [
+  "minigravmaskin-slant",
+  "jcb-tradgard"
+ ],
+ "/tjanster/stenkista/": [
+  "makadam-infiltration",
+  "dagvattenkassetter"
+ ],
+ "/tjanster/stensattning/": [
+  "markvibrator-marksten",
+  "markvibrator-galler"
+ ],
+ "/tjanster/stodmurar/": [
+  "grund-stodmur-flyg",
+  "stodmur-skadad"
+ ],
+ "/tjanster/tomtdranering/": [
+  "dranror-stupror-schakt",
+  "dranror-grasmatta"
+ ],
+ "/tjanster/tomtplanering/": [
+  "tomt-markarbete-radhus",
+  "tradgard-skane"
+ ],
+ "/tjanster/tradgardsanlaggning/": [
+  "rullgras",
+  "grasyta-aterstallning"
+ ],
+ "/tjanster/uppfarter/": [
+  "markvibrator-grus",
+  "tomt-markarbete-radhus"
+ ],
+ "/tjanster/va-arbeten/": [
+  "byggrop-villaomrade",
+  "ledningsschakt-sandjord"
+ ]
+}

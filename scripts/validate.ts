@@ -50,6 +50,17 @@ for (const [kind, items] of [["guides", guides], ["services", services]] as cons
   }
 }
 for (const g of glossary) { if (!imgs.has(g.image)) err(`ordlista ${g.id}: okänd bild`); if (!g.definition) err(`ordlista ${g.id}: saknar definition`); }
+// Foton ur bildpaketet: alt-text, kreditering, licens, filer och högst 2 redaktionella användningar.
+const photosJ: any[] = J("src/data/photos.json"), pagePhotosJ: Record<string, string[]> = J("src/data/page-photos.json");
+const photoUse = new Map<string, number>();
+for (const ids of Object.values(pagePhotosJ)) for (const id of ids) photoUse.set(id, (photoUse.get(id) ?? 0) + 1);
+for (const ph of photosJ) {
+  if (!ph.alt || ph.alt.length < 15) err(`foto ${ph.id}: saknar alt-text`);
+  if (!ph.creator || !ph.license || !ph.licenseUrl || !ph.sourceUrl) err(`foto ${ph.id}: kreditering/licens saknas`);
+  for (const v of ph.variants) if (!existsSync(R + "public" + v.file)) err(`foto ${ph.id}: fil saknas ${v.file}`);
+  if ((photoUse.get(ph.id) ?? 0) > 2) err(`foto ${ph.id}: används ${photoUse.get(ph.id)} gånger (max 2)`);
+}
+for (const ids of Object.values(pagePhotosJ)) for (const id of ids) if (!photosJ.some((x) => x.id === id)) err(`okänt foto ${id}`);
 for (const i of manifest.illustrations) { if (!i.alt) err(`bild ${i.id}: saknar alt`); if (!existsSync(`${R}public/${i.file}`)) err(`bild ${i.id}: fil saknas`); }
 if (manifest.photoCandidates.some((p: any) => p.downloaded)) err("foton nedladdade utan licensbevis i manifestet");
 

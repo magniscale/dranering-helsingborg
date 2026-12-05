@@ -1,0 +1,11 @@
+---
+// Konverteringsruta mellan textavsnitt (samma utseende som i guider och tjänster).
+const V = {
+  hembesok: { h: "Boka ett kostnadsfritt hembesök", t: "Vi kommer ut, bedömer förutsättningarna på plats och ger dig ett fast pris. Vi svarar inom 48 timmar.", b: "Boka hembesök" },
+  offert: { h: "Begär en kostnadsfri offert", t: "Efter hembesöket får du en skriftlig offert med fast pris – helt utan förpliktelser. Vi sköter ROT-avdraget åt dig.", b: "Begär kostnadsfri offert" },
+  pris: { h: "Få ett prisförslag för ditt hus", t: "Berätta kort om fastigheten så återkommer vi inom 48 timmar med nästa steg mot ett fast pris. Garanti 10–15 år.", b: "Få prisförslag" },
+};
+const { variant = "hembesok", service = "dranering", area = "" } = Astro.props as { variant?: keyof typeof V; service?: string; area?: string };
+const c = V[variant]; const q = new URLSearchParams({ tjanst: service, ...(area ? { ort: area } : {}) });
+---
+<aside class="inline-cta" aria-label={c.h}><div><p class="inline-cta-h">{c.h}</p><p>{c.t}</p></div><div class="actions"><a class="btn" href={`/boka-hembesok/?${q}`}>{c.b}</a></div></aside>

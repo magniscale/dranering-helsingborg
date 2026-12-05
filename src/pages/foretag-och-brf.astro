@@ -1,10 +1,11 @@
 ---
-import Base from "../layouts/Base.astro"; import CTA from "../components/CTA.astro"; import { company } from "../lib/site";
+import Base from "../layouts/Base.astro"; import Photo from "../components/Photo.astro"; import CTA from "../components/CTA.astro"; import { company } from "../lib/site";
 ---
 <Base title="Dränering för företag och BRF i Helsingborg" description="Dränering, dagvatten och markarbeten för bostadsrättsföreningar, fastighetsägare och företag i Helsingborg. Platsbesök, fast pris och en kontakt genom hela projektet." status="approved" crumbs={[{name:"Helsingborg",href:"/"},{name:"Företag och BRF"}]}>
 <div class="wrap"><article class="prose"><h1>För företag och BRF</h1>
 <p class="lead">Vi tar uppdrag från bostadsrättsföreningar, fastighetsägare och företag i Helsingborg med omnejd.</p>
 <p>Vi börjar med ett kostnadsfritt platsbesök. Där går vi igenom ansvar, gränsdragning mot VA-huvudmannen, ledningsanvisning och vad som behövs som underlag för beslut eller upphandling. Du får en skriftlig offert med fast pris, och vi projektleder arbetet med egna maskiner och certifierade underentreprenörer.</p>
+<Photo id="regnbadd-blommor" />
 <p>Avtalsform och villkor anges i offerten.</p>
 <div class="actions"><CTA service="dagvatten" label="Begär platsbesök" /><a class="btn sec" href={`mailto:${company.email}`}>Mejla oss</a></div>
 </article></div></Base>

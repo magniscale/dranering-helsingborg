@@ -77,17 +77,17 @@
  {
   "name": "320 px utan horisontell scroll: /",
   "pass": true,
-  "info": "scrollWidth=320  (små tryckytor utanför löptext: 2)"
+  "info": "scrollWidth=320  (små tryckytor utanför löptext: 5)"
  },
  {
   "name": "320 px utan horisontell scroll: /tjanster/dranering/",
   "pass": true,
-  "info": "scrollWidth=320  (små tryckytor utanför löptext: 1)"
+  "info": "scrollWidth=320  (små tryckytor utanför löptext: 5)"
  },
  {
   "name": "320 px utan horisontell scroll: /guider/backventil-aterstromning/",
   "pass": true,
-  "info": "scrollWidth=320  (små tryckytor utanför löptext: 1)"
+  "info": "scrollWidth=320  (små tryckytor utanför löptext: 5)"
  },
  {
   "name": "320 px utan horisontell scroll: /ordbok/",
@@ -102,7 +102,7 @@
  {
   "name": "320 px utan horisontell scroll: /omraden/ramlosa/",
   "pass": true,
-  "info": "scrollWidth=320  (små tryckytor utanför löptext: 1)"
+  "info": "scrollWidth=320  (små tryckytor utanför löptext: 4)"
  },
  {
   "name": "320 px utan horisontell scroll: /guider/",

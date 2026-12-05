@@ -6,6 +6,8 @@ import PageHero from "../components/PageHero.astro";
 import Illustration from "../components/Illustration.astro";
 import Card from "../components/Card.astro";
 import Faq from "../components/Faq.astro";
+import Photo from "../components/Photo.astro";
+import InlineCta from "../components/InlineCta.astro";
 import { isLive, MODE, company } from "../lib/site";
 import examples from "../data/examples.json";
 import areas from "../data/areas.json";
@@ -63,6 +65,7 @@ const ex = examples[0];
     <li><strong>Arbete</strong><span>Egna maskiner och certifierade underentreprenörer. Vi projektleder.</span></li>
     <li><strong>Överlämning</strong><span>Återställning, genomgång, garanti och ROT-avdrag som vi sköter.</span></li>
   </ol>
+  <div class="prose"><Photo id="byggrop-bottenplatta" /></div>
 </div></section>
 
 <!-- 05 Ekonomi -->
@@ -73,6 +76,8 @@ const ex = examples[0];
   <div class="note warn"><span class="badge">Fiktivt exempel</span> <a href="/exempel/">Räkneexemplet</a> är en konstruerad kalkyl, inte ett utfört arbete och inte ett marknadspris ({ex.label}).</div>
   <div class="actions"><a class="btn sec" href="/pris/">Så räknas priset</a></div>
 </div></section>
+
+<section class="band" style="padding:0"><div class="wrap prose"><InlineCta variant="offert" /></div></section>
 
 <!-- 06 Tjänster -->
 <section class="band" aria-labelledby="h-tjanster"><div class="wrap">
