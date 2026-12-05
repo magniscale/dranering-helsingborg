@@ -1,7 +1,7 @@
 ---
 import { getCollection, render } from "astro:content";
 import Base from "../../layouts/Base.astro"; import CTA from "../../components/CTA.astro"; import Illustration from "../../components/Illustration.astro";
-import PageHero from "../../components/PageHero.astro"; import Faq from "../../components/Faq.astro"; import Card from "../../components/Card.astro";
+import PageHero from "../../components/PageHero.astro"; import Weather from "../../components/Weather.astro"; import Faq from "../../components/Faq.astro"; import Card from "../../components/Card.astro";
 import { isLive, srcMap, heroFor } from "../../lib/site";
 export async function getStaticPaths() {
   const all = await getCollection("services"); const guides = await getCollection("guides");
@@ -25,6 +25,7 @@ const schema = [{ "@context": "https://schema.org", "@type": "Service", name: `$
 <Content />
 <Illustration id={d.image} />
 <h2 id="process">Så går arbetet till i Helsingborg</h2><ol>{d.steps.map((x: string) => <li>{x}</li>)}</ol>
+<Weather slug="helsingborg" name="Helsingborg" link />
 <h2 id="pris">Pris, ROT och tidsplan i Helsingborg</h2>
 <p>Hembesöket är kostnadsfritt. Därefter får du en skriftlig offert med fast pris, där arbete, maskin, material, transport och återställning framgår, med moms för privatpersoner. {rotRelevant ? "ROT-avdrag kan gälla berättigad arbetskostnad när villkoren uppfylls; maskiner, material och resor räknas inte som arbete." : "Om ROT-avdrag kan gälla beror på vilka moment som utförs; kontrollera hos Skatteverket."} {rotRelevant && " Vi sköter ROT-ansökan åt dig."} Garantin är 10–15 år beroende på arbete och material; exakt garantitid anges i offerten. Läs mer under <a href="/pris/">pris och ROT</a> och <a href="/garanti/">garanti</a>.</p>
 <p>Vi projektleder uppdraget och är din kontakt hela vägen. Arbetet utförs med egna maskiner och av certifierade underentreprenörer.</p>

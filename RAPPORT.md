@@ -130,3 +130,11 @@ node scripts/qa/e2e.mjs && node scripts/qa/scan320.mjs
 - CSP (report-only) tillåter bilder från cdn.byggmax.se och public.keskofiles.com.
 - Lighthouse: 100/100/96/100 på mobil och dator. Ingen horisontell scroll vid 320 px.
 - Att bekräfta: att avtalen med Byggmax och K-Bygg tillåter att deras produktbilder visas. Sortimentet uppdateras inte automatiskt – kör hämtningen och skriptet igen vid behov.
+
+## 2026-12-05: Väderindikator och vädersida
+
+- **Sidhuvudet (alla sidor):** liten väderknapp längst till höger med ikon och temperatur för Helsingborg. Den länkar till `/vader/`. Om hämtningen misslyckas döljs knappen.
+- **Tjänstesidorna (20 st):** väderrutan för Helsingborg före prisavsnittet, med länk till vädersidan.
+- **/vader/:** aktuellt väder, prognos timme för timme de närmaste 12 timmarna och en statusruta som ändras beroende på läget: "det regnar nu", "regn väntas" eller "uppehåll". Därefter en checklista för att hitta läckor och fel (utomhus, inomhus, dagen efter, säkerhet), länkar till guider och fyra frågor och svar (FAQPage).
+- API:t `/api/weather/<slug>/` returnerar nu också `hours` (12 timmar). Cachenyckeln är bytt till v2. Ikonerna och hämtningen delas i `src/scripts/wx.ts`.
+- **Tester:** 28/28 enhetstester, 43/44 webbläsartester (samma lokala beacon-fel som tidigare), 0 sidor med horisontell scroll. Lighthouse /vader/ 100/100/96/100.

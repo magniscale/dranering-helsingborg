@@ -1,0 +1,14 @@
+---
+// Liten väderindikator längst till höger i sidhuvudet: Helsingborg just nu. Länkar till /vader/.
+---
+<a class="wxb" href="/vader/" data-wxb aria-label="Vädret i Helsingborg just nu"><span class="wxb-ico" aria-hidden="true"></span><span class="wxb-t">– °C</span></a>
+<script>
+import { getWeather, icon } from "../scripts/wx.ts";
+const a = document.querySelector<HTMLAnchorElement>("[data-wxb]");
+if (a) getWeather("helsingborg").then((w) => {
+  a.querySelector(".wxb-ico")!.innerHTML = icon(w.kind, 26, w.text);
+  const t = `${Math.round(w.temp)} °C`; a.querySelector(".wxb-t")!.textContent = t;
+  a.setAttribute("aria-label", `Vädret i Helsingborg: ${t}, ${w.text.toLowerCase()}${w.rain ? ", regnar" : ""}. Läs mer`);
+  a.title = `Helsingborg: ${t}, ${w.text.toLowerCase()}`; a.classList.toggle("is-rain", w.rain);
+}).catch(() => { a.hidden = true; });
+</script>

@@ -1,0 +1,67 @@
+---
+import Base from "../layouts/Base.astro"; import Weather from "../components/Weather.astro"; import InlineCta from "../components/InlineCta.astro"; import Faq from "../components/Faq.astro"; import CTA from "../components/CTA.astro";
+const faq = [
+  { q: "Varför är det bra att titta på huset när det regnar?", a: "Fel i hängrännor, stuprör, marklutning och dränering syns som tydligast när det regnar. Då ser du var vattnet faktiskt rinner, var det blir stående och om det tränger in. Samma fel kan vara nästan omöjliga att upptäcka en torr dag." },
+  { q: "Hur vet jag om dräneringen fungerar?", a: "Lyft locket på en spolbrunn ett par timmar efter ett kraftigt regn. Vattnet ska rinna undan och inte stå högt kvar i brunnen. Står vattnet kvar länge, eller är brunnen full av slam, kan ledningen eller utloppet vara igensatt. Fukt, lukt eller vatten i källaren efter regn är andra tecken på att dräneringen inte gör sitt jobb." },
+  { q: "Vem ska jag kontakta om gatan eller en dagvattenbrunn svämmar över?", a: "Igensatta dagvattenbrunnar och vatten på gator och i parker anmäler du till Helsingborgs stad, via e-tjänsten Ett bättre Helsingborg eller kontaktcentret på 042-10 50 00. Översvämning från avloppet anmäler du till NSVA på 010-490 97 00, eller till jouren på 010-490 98 00 utanför kontorstid. Vid fara för liv eller egendom ringer du 112." },
+  { q: "Var kommer väderuppgifterna ifrån?", a: "Uppgifterna kommer från SMHI:s öppna prognosdata för närmaste beräkningspunkt i Helsingborg och uppdateras ungefär var 15:e minut på sidan. Det är en prognos, inte en mätning vid ditt hus." },
+];
+const schema = [{ "@context": "https://schema.org", "@type": "FAQPage", mainEntity: faq.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })) }];
+---
+<Base title="Vädret i Helsingborg – och vad du ska kontrollera när det regnar" description="Aktuellt väder i Helsingborg från SMHI: temperatur, regn och luftfuktighet. Plus en checklista för att hitta läckor och fel på huset när det regnar." status="approved" schema={schema} crumbs={[{name:"Helsingborg",href:"/"},{name:"Vädret"}]}>
+<div class="band paper" style="padding-top:32px"><div class="wrap"><article class="prose">
+<h1>Vädret i Helsingborg just nu</h1>
+<p class="lead">Regnet är det bästa tillfället att se hur huset klarar vatten. Här ser du vädret i Helsingborg just nu – och vad du ska titta efter när det regnar.</p>
+<Weather slug="helsingborg" name="Helsingborg" level={2} />
+<section class="wxh" aria-labelledby="h-timmar"><h2 id="h-timmar">De närmaste timmarna</h2><ol class="wxh-list" id="wxh"><li class="meta">Hämtar prognos …</li></ol></section>
+
+<div class="note wxstate" id="wxstate"><p class="wxstate-h" id="wxstate-h">Så kontrollerar du huset när det regnar</p><p id="wxstate-t">Följ checklistan nedan nästa gång det regnar – gärna ett ordentligt regn.</p></div>
+
+<h2 id="checklista">Checklista: så upptäcker du läckor och fel när det regnar</h2>
+<p>Ta på dig regnkläderna och gå ett varv runt huset medan det regnar, och gå sedan ner i källaren eller kolla krypgrunden. Ta bilder på det du ser – de är värdefulla vid ett hembesök och om du behöver kontakta ditt försäkringsbolag.</p>
+<h3>Utomhus medan det regnar</h3>
+<ul>
+<li><strong>Hängrännor:</strong> rinner vattnet över kanten någonstans? Det betyder ofta att rännan är igensatt av löv eller lutar fel.</li>
+<li><strong>Stuprör:</strong> läcker det vid skarvarna, och leds vattnet bort från huset eller ner i en dagvattenanslutning? Ett stuprör som släpper vattnet rakt mot grunden är en vanlig orsak till fukt.</li>
+<li><strong>Vatten längs grunden:</strong> blir det pölar mot husväggen? Då lutar marken troligen mot huset, eller så tar dräneringen inte hand om vattnet.</li>
+<li><strong>Vatten som rinner mot huset:</strong> kommer det vatten från uppfarten, altanen eller grannens tomt? Då kan det behövas ränndal, markränna eller avskärande dränering.</li>
+<li><strong>Brunnar och markrännor:</strong> tar dagvattenbrunnen och markrännan emot vattnet, eller står det still ovanpå gallret?</li>
+<li><strong>Källarfönster och ljusgravar:</strong> samlas vatten i ljusgraven eller mot källarfönstret?</li>
+</ul>
+<h3>Inomhus under och efter regnet</h3>
+<ul>
+<li><strong>Källargolvet:</strong> titta efter vatten vid golvbrunnen, i hörnen och längs väggarnas nederkant.</li>
+<li><strong>Källarväggarna:</strong> mörka fuktfläckar, blåsor i färgen eller vita saltutfällningar som växer efter regn tyder på att vatten pressas mot muren.</li>
+<li><strong>Lukt:</strong> blir det mer unket eller jordigt i källaren efter regn?</li>
+<li><strong>Krypgrund och garage:</strong> lys in i krypgrunden och titta efter vatten på marken. Kolla också garagegolvet vid porten.</li>
+<li><strong>Golvbrunn som bubblar eller trycker upp vatten:</strong> då kan det vara överbelastning i ledningsnätet. Anmäl till NSVA och läs om <a href="/guider/backventil-aterstromning/">backventil mot återströmning</a>.</li>
+</ul>
+<h3>Dagen efter regnet</h3>
+<ul>
+<li><strong>Spolbrunnarna:</strong> lyft locket. Vattnet ska ha runnit undan. Står det kvar högt, eller är brunnen full av slam, kan dräneringen eller utloppet vara igensatt. Läs <a href="/guider/inspektera-dranering/">så inspekterar du dräneringen</a>.</li>
+<li><strong>Gräsmattan:</strong> är den fortfarande blöt och sank på samma ställen? Läs om <a href="/guider/blot-grasmatta/">blöt gräsmatta</a>.</li>
+<li><strong>Luftfuktigheten i källaren:</strong> mät med en fuktmätare några dagar i rad. Läs <a href="/guider/mata-luftfuktighet/">så mäter du luftfuktigheten</a>.</li>
+</ul>
+<h3>Säkerhet först</h3>
+<ul><li>Gå inte ut i åskväder.</li><li>Står det vatten i källaren nära eluttag eller elcentral – bryt strömmen innan du går in, och rör inte elektriska apparater som stått i vatten.</li><li>Vid fara för liv eller egendom: ring 112.</li><li>Vatten på gata, i park eller en igensatt dagvattenbrunn anmäler du till Helsingborgs stad, inte till oss. Översvämning från avloppet anmäler du till NSVA. Kontaktuppgifterna finns i frågorna nedan.</li></ul>
+
+<InlineCta variant="hembesok" />
+
+<h2>Läs mer</h2>
+<ul class="linklist"><li><a href="/guider/vatten-pa-kallargolvet/">Vatten på källargolvet – vad gör jag?</a></li><li><a href="/guider/rensa-stupror-och-brunnar/">Rensa stuprör och brunnar</a></li><li><a href="/guider/skyfall-helsingborg/">Skyfall i Helsingborg – så skyddar du huset</a></li><li><a href="/guider/kontrollera-marklutning/">Kontrollera marklutningen runt huset</a></li><li><a href="/tjanster/dranering/">Dränering av husgrund i Helsingborg</a></li></ul>
+
+<h2 id="faq">Vanliga frågor om väder och fukt</h2>
+<Faq items={faq} />
+<div class="actions" style="margin-top:32px"><CTA service="dranering" label="Boka hembesök" /></div>
+</article></div></div>
+<script>
+import { getWeather, icon, fmt, hhmm } from "../scripts/wx.ts";
+getWeather("helsingborg").then((w) => {
+  document.getElementById("wxh")!.innerHTML = (w.hours ?? []).map((h) => `<li><span class="wxh-t">${hhmm(h.time)}</span>${icon(h.kind, 32, h.text)}<span class="wxh-c">${Math.round(h.temp)}°</span><span class="wxh-p">${h.precipMm > 0 ? fmt(h.precipMm) + " mm" : "–"}</span></li>`).join("");
+  const box = document.getElementById("wxstate")!, hd = document.getElementById("wxstate-h")!, tx = document.getElementById("wxstate-t")!;
+  if (w.rain) { box.classList.add("is-rain"); hd.textContent = `Det regnar i Helsingborg just nu (${fmt(w.precipMm)} mm/h)`; tx.textContent = "Passa på! Det här är rätt tillfälle att gå runt huset och kontrollera stuprör, marklutning och källaren enligt checklistan nedan."; }
+  else if (w.precip24h > 0.5) { hd.textContent = `Uppehåll just nu – men ${fmt(w.precip24h)} mm regn väntas det närmaste dygnet`; tx.textContent = "Spara checklistan och gå runt huset när regnet kommer. Rensa gärna hängrännor och brunnar innan dess."; }
+  else { hd.textContent = "Uppehåll i Helsingborg just nu"; tx.textContent = "Spara checklistan till nästa ordentliga regn. Under uppehåll är det ett bra tillfälle att rensa hängrännor, stuprör och brunnar."; }
+}).catch(() => { document.getElementById("wxh")!.innerHTML = '<li class="meta">Prognosen kunde inte hämtas just nu.</li>'; });
+</script>
+</Base>
