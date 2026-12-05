@@ -4,6 +4,7 @@ import { MODE, indexable, company } from "../lib/site";
 import Breadcrumbs from "../components/Breadcrumbs.astro";
 import CTA from "../components/CTA.astro";
 import Logo from "../components/Logo.astro";
+import AreaMap from "../components/AreaMap.astro";
 const { title, description, status = "approved", path = Astro.url.pathname, crumbs, schema = [], noindex = false, glossary = false, ctaService = "" } = Astro.props;
 const canonical = new URL(path, Astro.site).href;
 const robots = noindex || !indexable(status) ? "noindex,nofollow" : "index,follow";
@@ -38,6 +39,7 @@ const isHere = (h: string) => here === h || (h !== "/" && here.startsWith(h));
 {crumbs && <Breadcrumbs items={crumbs} />}
 <slot />
 </main>
+<AreaMap />
 <footer class="site"><div class="wrap">
   <div class="cols">
     <div><Logo inverse /><p>Markentreprenör och dräneringsspecialist i Helsingborg. Kostnadsfritt hembesök, fast pris och vi sköter ROT-avdraget.</p><p><a href={`mailto:${company.email}`}>{company.email}</a></p></div>

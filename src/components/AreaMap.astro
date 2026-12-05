@@ -1,0 +1,16 @@
+---
+// Karta längst ner på alla sidor: hela Helsingborgs kommun och orterna där vi arbetar.
+import areas from "../data/areas.json"; import { MODE, company } from "../lib/site";
+const live = areas.filter((a) => MODE === "preview" || company.verifiedCoverage.includes(a.slug));
+---
+<section class="band ice areamap" aria-labelledby="h-karta"><div class="wrap split">
+  <div>
+    <p class="eyebrow">Område</p>
+    <h2 id="h-karta">Vi arbetar i hela Helsingborg</h2>
+    <p>Dränering, dagvatten och markarbeten i hela Helsingborgs kommun – från Hittarp och Allerum i norr till Rydebäck och Gantofta i söder. Hembesöket är kostnadsfritt.</p>
+    <ul class="chips" style="margin-top:16px">{live.map((a) => <li><a href={`/omraden/${a.slug}/`}>{a.name}</a></li>)}</ul>
+    <div class="actions"><a class="btn" href="/boka-hembesok/">Boka hembesök</a><a class="more" href="/omraden/">Alla områden</a></div>
+  </div>
+  <figure class="mapfig"><img src="/karta-helsingborg.svg" width="760" height="765" loading="lazy" decoding="async" alt="Karta över Helsingborgs kommun. Markerade orter: Helsingborg, Allerum, Ödåkra, Hittarp/Laröd, Mörarp, Påarp, Ramlösa, Bårslöv, Råå, Gantofta och Rydebäck." />
+  <figcaption>Kommungräns: Valmyndigheten (förenklad, via okfse/sweden-geojson). Orter: <a href="https://www.geonames.org/" rel="noopener">GeoNames</a> (CC BY 4.0) och Wikipedia.</figcaption></figure>
+</div></section>

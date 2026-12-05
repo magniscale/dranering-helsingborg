@@ -77,37 +77,37 @@
  {
   "name": "320 px utan horisontell scroll: /",
   "pass": true,
-  "info": "scrollWidth=320  (små tryckytor utanför löptext: 1)"
+  "info": "scrollWidth=320  (små tryckytor utanför löptext: 2)"
  },
  {
   "name": "320 px utan horisontell scroll: /tjanster/dranering/",
   "pass": true,
-  "info": "scrollWidth=320 "
+  "info": "scrollWidth=320  (små tryckytor utanför löptext: 1)"
  },
  {
   "name": "320 px utan horisontell scroll: /guider/backventil-aterstromning/",
   "pass": true,
-  "info": "scrollWidth=320 "
+  "info": "scrollWidth=320  (små tryckytor utanför löptext: 1)"
  },
  {
   "name": "320 px utan horisontell scroll: /ordbok/",
   "pass": true,
-  "info": "scrollWidth=320 "
+  "info": "scrollWidth=320  (små tryckytor utanför löptext: 1)"
  },
  {
   "name": "320 px utan horisontell scroll: /boka-hembesok/",
   "pass": true,
-  "info": "scrollWidth=320 "
+  "info": "scrollWidth=320  (små tryckytor utanför löptext: 1)"
  },
  {
   "name": "320 px utan horisontell scroll: /omraden/ramlosa/",
   "pass": true,
-  "info": "scrollWidth=320 "
+  "info": "scrollWidth=320  (små tryckytor utanför löptext: 1)"
  },
  {
   "name": "320 px utan horisontell scroll: /guider/",
   "pass": true,
-  "info": "scrollWidth=320 "
+  "info": "scrollWidth=320  (små tryckytor utanför löptext: 1)"
  },
  {
   "name": "Ordboken serverrenderar 235 begrepp",

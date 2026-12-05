@@ -56,7 +56,8 @@ if (manifest.photoCandidates.some((p: any) => p.downloaded)) err("foton nedladda
 // Lanseringsgrindar (blockerare, inte kodfel)
 const need = ["legalName", "orgNumber", "email", "visitFee", "warranty", "reviewer"]; // telefon och prisintervall visas medvetet inte (ägarbeslut 2026-12-05)
 for (const k of need) if (!company[k]) blockers.push(`company.json: ${k} ej bekräftat`);
-if (!company.address) blockers.push("company.json: address saknas – lagen (2002:562) om elektronisk handel 8 § kräver adress i etableringsstaten");
+const warnings: string[] = [];
+if (!company.address) warnings.push("company.json: address saknas – lagen (2002:562) om elektronisk handel 8 § kräver adress. Ägarbeslut 2026-12-05: läggs in när postboxen i Helsingborg är öppnad.");
 if (!services.some((s) => s.fm.status === "approved")) blockers.push("ingen tjänst har status approved");
 if (!guides.some((s) => s.fm.status === "approved")) blockers.push("ingen guide har status approved");
 if (!company.verifiedCoverage.length) blockers.push("ingen ort har verifierad täckning (ortssidor publiceras inte)");
@@ -72,6 +73,7 @@ if (process.env.LAUNCH_DOMAIN_APPROVED !== "1") blockers.push("Domän, DNS och C
 
 const report = { generatedAt: new Date().toISOString(), counts: { services: services.length, guides: guides.length, glossary: glossary.length }, errors, blockers };
 mkdirSync(R + "reports", { recursive: true }); writeFileSync(R + "reports/validation.json", JSON.stringify(report, null, 2));
+for (const w of warnings) console.log(" VARNING: " + w);
 console.log(`Validering: tjänster ${services.length}/20, guider ${guides.length}/50, ordlista ${glossary.length}/235, fel ${errors.length}, blockerare ${blockers.length}`);
 errors.forEach((e) => console.log(" FEL:", e));
 if (launch) { blockers.forEach((b) => console.log(" BLOCKERARE:", b)); }

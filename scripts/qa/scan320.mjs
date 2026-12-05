@@ -6,7 +6,7 @@ const p = await (await b.newContext({ viewport: { width: 320, height: 640 }, isM
 const bad = []; let small = 0;
 for (const path of pages) { await p.goto("http://127.0.0.1:8787" + path);
   const r = await p.evaluate(() => ({ sw: document.documentElement.scrollWidth, w: document.documentElement.clientWidth,
-    small: [...document.querySelectorAll("a,button,input,select")].filter((e) => { const r = e.getBoundingClientRect(); return r.height > 0 && r.height < 24 && !e.closest("p,li,dd,td,.crumbs,nav[aria-label=Brödsmulor]"); }).map((e) => e.textContent.trim().slice(0, 20)) }));
+    small: [...document.querySelectorAll("a,button,input,select")].filter((e) => { const r = e.getBoundingClientRect(); return r.height > 0 && r.height < 24 && !e.closest("p,li,dd,td,figcaption,.crumbs,nav[aria-label=Brödsmulor]"); }).map((e) => e.textContent.trim().slice(0, 20)) }));
   if (r.sw > r.w) bad.push(`${path} sw=${r.sw}`); if (r.small.length) { small++; if (small < 6) console.log("små:", path, r.small.slice(0, 4).join(" | ")); } }
 console.log(`Sidor: ${pages.length}, horisontell scroll: ${bad.length}`, bad.join(", "), `| sidor med små tryckytor: ${small}`);
 await b.close();

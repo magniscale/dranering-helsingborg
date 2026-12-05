@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T09:29:01.398Z",
+  "generatedAt": "2026-12-05T10:03:12.636Z",
   "counts": {
     "services": 20,
     "guides": 50,
@@ -7,7 +7,6 @@
   },
   "errors": [],
   "blockers": [
-    "company.json: address saknas – lagen (2002:562) om elektronisk handel 8 § kräver adress i etableringsstaten",
     "Domän, DNS och Cloudflare Access ej godkända (sätt LAUNCH_DOMAIN_APPROVED=1 när klart)"
   ]
 }

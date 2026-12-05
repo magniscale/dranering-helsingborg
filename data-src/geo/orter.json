@@ -1,0 +1,14 @@
+{"_source": "GeoNames via npm cities.json 1.1.67 (CC BY 4.0); Råå, Ramlösa (hälsobrunn) och Allerum från Wikipedia. Hittarp/Laröd markeras vid Hittarp.",
+ "orter": [
+  {"name": "Helsingborg", "lat": 56.04673, "lng": 12.69437, "main": true},
+  {"slug": "raa", "name": "Råå", "lat": 56.0, "lng": 12.73889},
+  {"slug": "ramlosa", "name": "Ramlösa", "lat": 56.02222, "lng": 12.74917},
+  {"slug": "odakra", "name": "Ödåkra", "lat": 56.10412, "lng": 12.7477},
+  {"slug": "paarp", "name": "Påarp", "lat": 56.03333, "lng": 12.81667},
+  {"slug": "rydeback", "name": "Rydebäck", "lat": 55.96667, "lng": 12.76667},
+  {"slug": "hittarp-larod", "name": "Hittarp/Laröd", "lat": 56.1, "lng": 12.63333},
+  {"slug": "barslov", "name": "Bårslöv", "lat": 56.0091, "lng": 12.8058},
+  {"slug": "gantofta", "name": "Gantofta", "lat": 55.98729, "lng": 12.80482},
+  {"slug": "allerum", "name": "Allerum", "lat": 56.117, "lng": 12.683},
+  {"slug": "morarp", "name": "Mörarp", "lat": 56.05749, "lng": 12.88018}
+ ]}

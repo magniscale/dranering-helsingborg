@@ -206,6 +206,8 @@ a.term:hover{color:var(--blue)}
 .draftbar{background:var(--ink);color:var(--white);font-size:14px;line-height:20px;padding:8px 0}
 .draftbar strong{font:700 12px/20px var(--mono);letter-spacing:.06em;text-transform:uppercase;margin-right:8px}
 
+.areamap .chips{gap:8px}.areamap .chips li::before{display:none}.areamap .chips a{display:inline-flex;align-items:center;min-height:44px;padding:0 14px;background:var(--white);border:1px solid var(--line);border-radius:999px;color:var(--ink);font-weight:700;font-size:15px;text-decoration:none}.areamap .chips a:hover{border-color:var(--blue);color:var(--blue)}
+.mapfig{margin:0}.mapfig img{border:0;border-radius:12px;background:var(--ice);max-height:560px;width:100%;object-fit:contain}.mapfig figcaption a{color:inherit}
 /* Sidfot */
 footer.site{background:var(--ink);color:var(--white);padding:56px 0 32px;margin-top:0}
 footer.site a{color:var(--white)}
