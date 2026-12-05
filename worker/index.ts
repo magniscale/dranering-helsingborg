@@ -1,12 +1,14 @@
 import { handleLead, type Env } from "./lead.ts";
+import { handleWeather } from "./weather.ts";
 import { purgeOldLeads, retryNotifications, RETENTION_MONTHS } from "./retention.ts";
 
 // Obs: exportera bara handlers härifrån (workerd tillåter inga andra namngivna exporter).
 export default {
-  async fetch(request: Request, env: Env): Promise<Response> {
+  async fetch(request: Request, env: Env, ctx?: ExecutionContext): Promise<Response> {
     const url = new URL(request.url);
     if (url.hostname.startsWith("www.")) { url.hostname = url.hostname.slice(4); return Response.redirect(url.toString(), 301); } // en kanonisk värd
     if (url.pathname === "/api/lead") return handleLead(request, env);
+    if (url.pathname.startsWith("/api/weather/") && request.method === "GET") return handleWeather(request, ctx);
     if (url.pathname.startsWith("/api/"))
       return new Response(JSON.stringify({ error: "not_found" }), { status: 404, headers: { "content-type": "application/json", "cache-control": "no-store" } });
     return env.ASSETS.fetch(request);

@@ -114,3 +114,8 @@ node scripts/qa/e2e.mjs && node scripts/qa/scan320.mjs
 - **Exempel:** 23 fiktiva kalkyler – minst en per tjänst – i fyra grupper (`src/data/examples-services.json`). Sidan är fortsatt `noindex` (status draft).
 - **Att verifiera av ägaren:** postnummerintervallen (sammanställda från GeoNames, cybo, worldpostalcodes, hitta.se – PostNord har bytt nummer i delar av Helsingborg), telefonnumren till Landskrona (0418-47 00 00) och Ängelholm (0431-870 00) samt att Ängelholm och Höganäs sköter VA i egen regi. Bjuv och Höganäs saknar telefonnummer – bara länk till kommunens webbplats.
 - **Tester:** validering 0 fel, 25/25 enhetstester, 43/44 webbläsartester (enda felet är Web Analytics-beaconens CORS-fel från localhost, inte i produktion), 0 sidor med horisontell scroll vid 320 px, Lighthouse ortsida 100/100/96/100 (BP 96 = beaconen lokalt).
+
+## 2026-12-05: Samarbetstext och väder på ortsidorna
+
+- **Om oss och sidfoten:** nytt avsnitt "Vi samarbetar med lokala specialister" (lokala mark- och anläggningsföretag, offert utan kostnad). Texten står också i sidfoten efter raden om MagniScale Consulting AB.
+- **Väder:** `GET /api/weather/<slug>/` i Workern hämtar SMHI:s öppna punktprognos (snow1g, CC BY 4.0), cachar 15 minuter och returnerar temperatur, väderbeskrivning, regnflagga, nederbörd mm/h, nederbörd kommande 24 h och luftfuktighet. Komponenten `Weather.astro` visar det med ikon på alla 15 ortsidor. Inga personuppgifter skickas till SMHI; webbläsaren pratar bara med den egna domänen. Enhetstester i `test/weather.test.ts`.

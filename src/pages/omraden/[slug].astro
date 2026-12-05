@@ -1,7 +1,7 @@
 ---
 import { getCollection } from "astro:content";
 import Base from "../../layouts/Base.astro"; import CTA from "../../components/CTA.astro"; import PageHero from "../../components/PageHero.astro";
-import Card from "../../components/Card.astro"; import Faq from "../../components/Faq.astro"; import Photo from "../../components/Photo.astro"; import InlineCta from "../../components/InlineCta.astro";
+import Card from "../../components/Card.astro"; import Faq from "../../components/Faq.astro"; import Photo from "../../components/Photo.astro"; import InlineCta from "../../components/InlineCta.astro"; import Weather from "../../components/Weather.astro";
 import areas from "../../data/areas.json"; import content from "../../data/area-content.json"; import pagePhotos from "../../data/page-photos.json"; import localData from "../../data/area-local.json"; import maps from "../../data/maps.json";
 import { MODE, company, srcMap, fmtKr } from "../../lib/site";
 export function getStaticPaths() { return areas.filter((a) => MODE === "preview" || company.verifiedCoverage.includes(a.slug)).map((a) => ({ params: { slug: a.slug }, props: { a } })); }
@@ -58,6 +58,8 @@ const steps = [
 <p>Vi är markentreprenörer och dräneringsspecialister i Helsingborg och tar uppdrag i hela {n}{!inHbg && <> och övriga {K.name}</>} – åt villaägare, bostadsrättsföreningar och företag. Alla i vårt team är utbildade för att hantera alla delar av en dränering, och vi garanterar att arbetet utförs professionellt, till konkurrenskraftiga priser och enligt rådande branschstandard.</p>
 
 <div class="note facts"><p><strong>{n}</strong> i {kommunText}</p><dl><div><dt>Postnummer</dt><dd>{L.postnr}</dd></div><div><dt>Kommun</dt><dd>{L.kommun}</dd></div><div><dt>Vatten och avlopp</dt><dd>{K.va === "NSVA" ? "NSVA (Nordvästra Skånes Vatten och Avlopp)" : K.name}</dd></div><div><dt>Hembesök</dt><dd>Kostnadsfritt</dd></div></dl>{L.postnrNote && <p class="meta">{L.postnrNote}</p>}</div>
+<Weather slug={a.slug} name={n} />
+<p>Regnar det? Gå gärna ut och se var vattnet samlas runt huset och vart stuprören leder det – det är värdefullt underlag inför hembesöket.</p>
 
 <h2 id="tecken">Tecken på att ditt hus i {n} behöver dräneras</h2>
 <p>Fukt i grunden smyger sig ofta på. Ju tidigare du agerar, desto mindre blir skadorna – och desto enklare blir åtgärden. Var uppmärksam på:</p>

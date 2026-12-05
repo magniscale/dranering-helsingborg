@@ -290,3 +290,9 @@ dl.terms .timg img{width:100%;height:auto;border-radius:8px}
 .calc{border:1px solid var(--line);border-radius:12px;padding:20px;background:var(--white);margin:16px 0 24px}.calc tr.sum th,.calc tr.sum td{font-weight:700;border-bottom:2px solid var(--ink)}.calc table{margin:8px 0 16px}
 .exgrid{grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr))}.exgrid table{font-size:16px}.exgrid td.n{white-space:nowrap}
 .calc td.n{white-space:nowrap}
+footer.site .footnote{color:#D5E2EA;font-size:14px;line-height:22px;max-width:100ch;margin:16px 0 0}footer.site .footnote a{color:#fff;font-weight:700}
+.wx{border:1px solid var(--line);border-radius:12px;background:var(--white);padding:16px 20px;margin:24px 0}.wx h3{margin:0 0 8px;font-size:20px;line-height:26px}
+.wx-row{display:flex;flex-wrap:wrap;align-items:center;gap:12px 20px;min-height:72px}.wx-ico{width:56px;height:56px;flex:none;border-radius:50%;background:var(--ice)}.wx-ico:has(svg){background:none}
+.wx-main p{margin:0}.wx-temp{font-size:32px;line-height:38px;font-weight:700}.wx-text{color:var(--muted);font-size:15px}
+.wx-facts{display:flex;flex-wrap:wrap;gap:8px 24px;margin:0 0 0 auto}.wx-facts dt{font-size:13px;color:var(--muted)}.wx-facts dd{margin:0;font-weight:700}
+.wx.is-rain{border-left:4px solid var(--blue)}.wx-src{margin:8px 0 0;font-size:13px}

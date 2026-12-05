@@ -1,0 +1,41 @@
+---
+// Aktuellt väder för orten. Hämtas i webbläsaren från /api/weather/<slug> (Workern frågar SMHI och cachar 15 min).
+const { slug, name } = Astro.props as { slug: string; name: string };
+---
+<section class="wx" data-wx={slug} aria-labelledby={`wx-${slug}`}>
+  <h3 id={`wx-${slug}`}>Vädret i {name} just nu</h3>
+  <div class="wx-row" aria-live="polite">
+    <span class="wx-ico" aria-hidden="true"></span>
+    <div class="wx-main"><p class="wx-temp">– °C</p><p class="wx-text">Hämtar väder från SMHI …</p></div>
+    <dl class="wx-facts"><div><dt>Nederbörd</dt><dd class="wx-rain">–</dd></div><div><dt>Kommande 24 h</dt><dd class="wx-24">–</dd></div><div><dt>Luftfuktighet</dt><dd class="wx-hum">–</dd></div></dl>
+  </div>
+  <p class="meta wx-src">Prognos från <a href="https://www.smhi.se/" rel="noopener">SMHI</a> (öppna data, CC BY 4.0) för närmaste beräkningspunkt.</p>
+</section>
+<script>
+const ICONS: Record<string, string> = {
+  sun: '<circle cx="24" cy="24" r="9" fill="#F5B301"/><g stroke="#F5B301" stroke-width="3" stroke-linecap="round"><path d="M24 4v6M24 38v6M4 24h6M38 24h6M9.9 9.9l4.2 4.2M33.9 33.9l4.2 4.2M9.9 38.1l4.2-4.2M33.9 14.1l4.2-4.2"/></g>',
+  partly: '<circle cx="18" cy="17" r="8" fill="#F5B301"/><path d="M16 38h20a8 8 0 0 0 0-16 11 11 0 0 0-21 3 6.5 6.5 0 0 0 1 13z" fill="#C9D6DE"/>',
+  cloud: '<path d="M13 36h23a9 9 0 0 0 0-18 12 12 0 0 0-23 3 7.5 7.5 0 0 0 0 15z" fill="#9FB3C2"/>',
+  fog: '<path d="M13 26h23a9 9 0 0 0 0-18 12 12 0 0 0-23 3 7.5 7.5 0 0 0 0 15z" fill="#C9D6DE"/><g stroke="#9FB3C2" stroke-width="3" stroke-linecap="round"><path d="M8 33h32M12 40h26"/></g>',
+  rain: '<path d="M13 28h23a9 9 0 0 0 0-18 12 12 0 0 0-23 3 7.5 7.5 0 0 0 0 15z" fill="#9FB3C2"/><g stroke="#006BB1" stroke-width="3" stroke-linecap="round"><path d="M16 33l-3 7M25 33l-3 7M34 33l-3 7"/></g>',
+  sleet: '<path d="M13 28h23a9 9 0 0 0 0-18 12 12 0 0 0-23 3 7.5 7.5 0 0 0 0 15z" fill="#9FB3C2"/><path d="M17 33l-3 7M33 33l-3 7" stroke="#006BB1" stroke-width="3" stroke-linecap="round"/><circle cx="24" cy="37" r="2.5" fill="#6B7F8E"/>',
+  snow: '<path d="M13 28h23a9 9 0 0 0 0-18 12 12 0 0 0-23 3 7.5 7.5 0 0 0 0 15z" fill="#9FB3C2"/><g fill="#6B7F8E"><circle cx="15" cy="37" r="2.5"/><circle cx="24" cy="40" r="2.5"/><circle cx="33" cy="37" r="2.5"/></g>',
+  thunder: '<path d="M13 28h23a9 9 0 0 0 0-18 12 12 0 0 0-23 3 7.5 7.5 0 0 0 0 15z" fill="#6B7F8E"/><path d="M25 28l-6 9h5l-3 8 9-11h-5l3-6z" fill="#F5B301"/>',
+};
+const fmt = (n: number) => n.toLocaleString("sv-SE", { minimumFractionDigits: 1, maximumFractionDigits: 1 });
+document.querySelectorAll<HTMLElement>("[data-wx]").forEach(async (el) => {
+  const q = (s: string) => el.querySelector<HTMLElement>(s)!;
+  try {
+    const r = await fetch(`/api/weather/${el.dataset.wx}/`); if (!r.ok) throw new Error();
+    const w = await r.json() as { time: string; temp: number; humidity: number; precipMm: number; precip24h: number; text: string; rain: boolean; kind: string };
+    q(".wx-ico").innerHTML = `<svg viewBox="0 0 48 48" width="56" height="56" role="img"><title>${w.text}</title>${ICONS[w.kind] ?? ICONS.cloud}</svg>`;
+    q(".wx-temp").textContent = `${fmt(w.temp)} °C`;
+    const t = new Date(w.time).toLocaleTimeString("sv-SE", { hour: "2-digit", minute: "2-digit", timeZone: "Europe/Stockholm" });
+    q(".wx-text").textContent = `${w.text} · prognos kl. ${t}`;
+    q(".wx-rain").textContent = w.rain ? `Regnar: ${fmt(w.precipMm)} mm/h` : "Uppehåll";
+    q(".wx-24").textContent = `${fmt(w.precip24h)} mm`;
+    q(".wx-hum").textContent = `${w.humidity} %`;
+    el.classList.toggle("is-rain", w.rain);
+  } catch { q(".wx-text").textContent = "Vädret kunde inte hämtas just nu. Se smhi.se."; }
+});
+</script>
