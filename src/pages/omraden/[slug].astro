@@ -7,7 +7,7 @@ const { a } = Astro.props; const guides = await getCollection("guides");
 const gl = a.guides.map((id: string) => guides.find((g) => g.data.slug === id)).filter(Boolean);
 const status = company.verifiedCoverage.includes(a.slug) ? "approved" : "draft";
 ---
-<Base title={`Dränering i ${a.name}, Helsingborg | Dränering Helsingborg`} description={`Dränering och dagvatten i ${a.name}: så tar du reda på jordart, vattenvägar och ledningar för din fastighet inför hembesök.`} status={status} crumbs={[{name:"Områden",href:"/omraden/"},{name:a.name}]}>
+<Base title={`Dränering i ${a.name} | Dränering Helsingborg`} description={`Dränering och dagvatten i ${a.name}: så tar du reda på jordart, vattenvägar och ledningar för din fastighet inför hembesök.`} status={status} crumbs={[{name:"Områden",href:"/omraden/"},{name:a.name}]}>
 <PageHero title={`Dränering i ${a.name}`} lead="Åtkomst till grunden, husets lågpunkter och dagvattenutlopp – så tar du reda på förutsättningarna inför ett hembesök." service="dranering" area={a.name} image="husgrund"
   tiles={[{label:"Huset och tomten",href:"#forutsattningar"},{label:"Dagvatten och utlopp",href:"#fragor"},{label:"Inför ditt hembesök",href:"#hembesok"}]}>
   {status === "draft" && <div class="note warn"><span class="badge">Utkast</span> Täckning och lokala fakta är ännu inte bekräftade. Sidan är inte indexerbar.</div>}
