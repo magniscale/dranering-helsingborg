@@ -15,11 +15,11 @@ cta: "Boka hembesök"
 faq: [{"q": "Isolerar en knoppmatta?", "a": "Nej, i första hand inte. Den är avsedd att skydda mot fukt och skapa en spalt där vatten kan ledas ned, inte att minska värmeförluster. Vill du isolera behövs ett material som är avsett för det."}, {"q": "Kan man kombinera knoppmatta och isolerskiva?", "a": "Det går ibland, men kombinationen ska vara avsedd för varandra. Fråga entreprenören hur lagren ska ligga och hur fukt släpps ut, och följ tillverkarnas anvisningar."}, {"q": "Behövs dräneringsrör om jag har dränerande skiva?", "a": "Oftast ja. Skivan leder vattnet nedåt, men det måste tas om hand vid grundens nederkant och ledas bort. Rör och utlopp hör normalt till helheten."}, {"q": "Varför får jag olika råd från olika firmor?", "a": "Bedömningar skiljer sig beroende på hur man tolkar grundens skick och risken för fukt. Be om att få skälen skriftligen så kan du jämföra resonemangen och inte bara produkterna."}]
 checklist: []
 relatedGuides: ["grundisolering-kallare", "pordran-eller-isodran"]
-author: "Redaktionen"
-reviewer: null
+author: "Dränering Helsingborg"
+reviewer: "Markentreprenör, Dränering Helsingborg"
 draftedAt: "2026-12-04"
-publishedAt: null
-status: "draft"
+publishedAt: "2026-12-05"
+status: "approved"
 ---
 ## Vad en knoppmatta gör
 

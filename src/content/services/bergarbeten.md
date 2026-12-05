@@ -11,9 +11,9 @@ relatedServices: ["markarbeten", "husgrunder", "markforstarkning"]
 sources: ["AV", "SGI", "NV"]
 image: "schakt"
 core: false
-reviewer: null
-reviewedAt: null
-status: "draft"
+reviewer: "Markentreprenör, Dränering Helsingborg"
+reviewedAt: "2026-12-05"
+status: "approved"
 ---
 ## Berg eller block?
 

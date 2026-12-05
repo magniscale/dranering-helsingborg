@@ -15,11 +15,11 @@ cta: "Boka hembesök"
 faq: [{"q": "Varför kan ni inte ange ett pris direkt?", "a": "För att kostnaden beror på husets utformning, markförhållanden och vad som ska återställas. Att ange ett pris utan att se objektet vore att gissa."}, {"q": "Vad påverkar kostnaden mest?", "a": "Ofta schaktdjup, åtkomst för maskin, hur mycket massor som ska transporteras bort eller köpas in, och omfattningen på återställning av trädgård, plattor eller uppfart."}, {"q": "Kan priset ändras under arbetet?", "a": "Om oförutsedda förhållanden dyker upp, till exempel ledningar eller dålig grund, kan tilläggsarbete bli aktuellt. Det ska hanteras som ÄTA-arbete och överenskommas innan det utförs."}, {"q": "Gäller ROT-avdrag för dränering?", "a": "I många fall, om villkoren uppfylls. Avdraget avser arbetskostnaden, inte material. Kontrollera aktuella regler hos Skatteverket."}]
 checklist: []
 relatedGuides: ["pris-per-meter-dranering", "dranera-vinter"]
-author: "Redaktionen"
-reviewer: null
+author: "Dränering Helsingborg"
+reviewer: "Markentreprenör, Dränering Helsingborg"
 draftedAt: "2026-12-04"
-publishedAt: null
-status: "draft"
+publishedAt: "2026-12-05"
+status: "approved"
 ---
 ## Omkrets, djup och åtkomst
 

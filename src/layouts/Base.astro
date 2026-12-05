@@ -10,6 +10,7 @@ const robots = noindex || !indexable(status) ? "noindex,nofollow" : "index,follo
 // Huvudmeny enligt guiden (s. 6). Pris nås från sidfot, startsida och tjänstesidor.
 const nav = [["Tjänster", "/tjanster/"], ["Guider", "/guider/"], ["Ordbok", "/ordbok/"], ["Områden", "/omraden/"], ["Referenser", "/referenser/"], ["Om oss", "/om-oss/"]];
 const here = Astro.url.pathname;
+const beacon = MODE === "production" ? import.meta.env.PUBLIC_CF_BEACON_TOKEN : undefined; // Cloudflare Web Analytics, utan kakor
 const isHere = (h: string) => here === h || (h !== "/" && here.startsWith(h));
 ---
 <!doctype html>
@@ -22,7 +23,7 @@ const isHere = (h: string) => here === h || (h !== "/" && here.startsWith(h));
 {schema.map((s: object) => <script type="application/ld+json" set:html={JSON.stringify(s)} />)}
 </head><body>
 <a class="skip" href="#main">Till innehållet</a>
-{MODE === "preview" && <div class="draftbar"><div class="wrap"><strong>Privat förhandsvisning</strong>Innehållet är utkast som ännu inte fackgranskats. Sidan är inte indexerbar.</div></div>}
+{MODE === "preview" && <div class="draftbar"><div class="wrap"><strong>Privat förhandsvisning</strong>Testversion bakom inloggning. Sidan är inte indexerbar.</div></div>}
 <header class="site"><div class="wrap bar">
   <Logo />
   <nav class="main" id="huvudmeny" aria-label="Huvudmeny">
@@ -39,14 +40,15 @@ const isHere = (h: string) => here === h || (h !== "/" && here.startsWith(h));
 </main>
 <footer class="site"><div class="wrap">
   <div class="cols">
-    <div><Logo inverse /><p>Dränering, dagvatten och markarbeten i Helsingborg. Uppgifter om företag, kontakt, garanti och pris publiceras när de är bekräftade.</p>{company.phone && <p>Telefon: <a href={`tel:${company.phone}`}>{company.phone}</a></p>}</div>
+    <div><Logo inverse /><p>Markentreprenör och dräneringsspecialist i Helsingborg. Kostnadsfritt hembesök, fast pris och vi sköter ROT-avdraget.</p><p><a href={`mailto:${company.email}`}>{company.email}</a></p></div>
     <div><h2>Tjänster</h2><ul><li><a href="/tjanster/dranering/">Dränering av husgrund</a></li><li><a href="/tjanster/kallardranering/">Källardränering</a></li><li><a href="/tjanster/fuktskydd/">Fuktskydd</a></li><li><a href="/tjanster/dagvatten/">Dagvatten</a></li><li><a href="/tjanster/">Alla tjänster</a></li></ul></div>
     <div><h2>Kunskap</h2><ul><li><a href="/guider/">Guider</a></li><li><a href="/ordbok/">Ordbok</a></li><li><a href="/pris/">Pris och ROT</a></li><li><a href="/garanti/">Garanti</a></li><li><a href="/exempel/">Illustrativa exempel</a></li></ul></div>
     <div><h2>Kontakt och besök</h2><ul><li><a href="/boka-hembesok/">Boka hembesök</a></li><li><a href="/kontakt/">Kontakta oss</a></li><li><a href="/foretag-och-brf/">Företag och BRF</a></li><li><a href="/om-oss/">Om oss</a></li><li><a href="/omraden/">Områden</a></li></ul></div>
   </div>
-  <div class="legal"><a href="/integritet/">Integritet</a><a href="/kakor/">Kakor</a><a href="/villkor/">Villkor</a></div>
+  <div class="legal"><a href="/integritet/">Integritet</a><a href="/kakor/">Kakor</a><a href="/villkor/">Villkor</a><span style="margin-left:auto;color:#D5E2EA;font-size:14px">Dränering Helsingborg drivs av {company.legalName}, org.nr {company.orgNumber}</span></div>
 </div></footer>
 {glossary && <div id="term-panel" role="dialog" aria-label="Termförklaring" hidden></div>}
 {glossary && <script src="../scripts/popover.ts"></script>}
 <script src="../scripts/menu.ts"></script>
+{beacon && <script is:inline defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon={JSON.stringify({ token: beacon })}></script>}
 </body></html>

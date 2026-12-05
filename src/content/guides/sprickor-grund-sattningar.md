@@ -15,11 +15,11 @@ cta: "Boka hembesök"
 faq: [{"q": "Är alla sprickor i husgrunden farliga?", "a": "Nej. Fina sprickor kan komma av att betong krymper när den torkar. Det som väcker oro är sprickor som växer över tid, som är breda eller som följer ett trappstegsmönster i murverk."}, {"q": "Hur kan jag se om en spricka rör sig?", "a": "Datera sprickan med penna och foto och mät med jämna mellanrum på samma ställe. Gipsmärken eller en tunn tejpremsa över sprickan kan visa om den rör sig. Resultatet bör ändå tolkas av en fackman."}, {"q": "Kan dränering stoppa sättningar?", "a": "Inte i sig. Dränering hanterar vatten vid grunden. Sättningar beror på marken under huset, och orsaken måste utredas av en geotekniker eller konstruktör innan åtgärd väljs."}, {"q": "Får jag gräva fram grunden själv för att titta?", "a": "Nej, schakt intill grund kan påverka stabiliteten. Låt en fackman bedöma hur och om det kan göras."}]
 checklist: []
 relatedGuides: ["makadam-och-markduk", "markforhallanden-helsingborg"]
-author: "Redaktionen"
-reviewer: null
+author: "Dränering Helsingborg"
+reviewer: "Markentreprenör, Dränering Helsingborg"
 draftedAt: "2026-12-04"
-publishedAt: null
-status: "draft"
+publishedAt: "2026-12-05"
+status: "approved"
 ---
 ## Gamla kontra nya sprickor
 En spricka berättar mer om sin ålder än om sin storlek. Gamla sprickor är ofta smutsiga, har rundade kanter och kan ha spindelväv eller färg som löper över dem. De har oftast stannat av sedan flera år. Nya sprickor har rena, vassa kanter, ljus betongyta inuti och kan ibland ha lösa små korn på marken under.

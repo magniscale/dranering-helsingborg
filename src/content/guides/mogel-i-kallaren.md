@@ -15,11 +15,11 @@ cta: "Boka hembesök"
 faq: [{"q": "Försvinner mögel om jag dränerar?", "a": "Nej, inte av sig självt. Dränering kan minska fukt från marken, vilket är en förutsättning för att materialen ska torka. Befintlig påväxt och angripna material måste ändå bedömas och vid behov saneras."}, {"q": "Kan jag torka bort mögel själv?", "a": "Mindre, ytliga fläckar på hårda ytor kan ibland rengöras, men större ytor, påväxt i material eller upprepade angrepp bör hanteras av fackman. Skydda dig med andningsskydd och handskar om du rengör."}, {"q": "Kan jag se på mögelfläcken vilken sort det är?", "a": "Nej, det går inte att artbestämma pålitligt med ögat eller med bilder. Du behöver inte veta arten för att förstå att fukten måste åtgärdas."}, {"q": "Är mögel i källaren farligt för hälsan?", "a": "Vi kan inte bedöma hälsoeffekter. Har du eller någon i hushållet besvär som du kopplar till inomhusmiljön bör du kontakta vården och, vid behov, kommunens miljöförvaltning."}]
 checklist: []
 relatedGuides: ["fuktiga-kallarvaggar", "kondens-eller-markfukt"]
-author: "Redaktionen"
-reviewer: null
+author: "Dränering Helsingborg"
+reviewer: "Markentreprenör, Dränering Helsingborg"
 draftedAt: "2026-12-04"
-publishedAt: null
-status: "draft"
+publishedAt: "2026-12-05"
+status: "approved"
 ---
 ## Mikrobiell tillväxt och fukt
 

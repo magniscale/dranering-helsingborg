@@ -15,11 +15,11 @@ cta: "Boka hembesök"
 faq: [{"q": "Hur skiljer jag kondens från markfukt?", "a": "Kondens uppträder oftast på kalla ytor när luften är fuktig, ofta under sommaren, och torkar när luften blir torrare. Markfukt följer mer nederbörd och finns även när luften är torr. Mätning över tid ger bättre svar än ögonmåttet."}, {"q": "Kan en avfuktare lösa kondens?", "a": "Ofta kan den minska kondens genom att sänka luftens fuktighet, men effekten beror på rum, läckage av fuktig luft och hur mycket fukt som tillförs. Den fungerar inte som lösning om fukten kommer från marken."}, {"q": "Vilken relativ luftfuktighet är för hög?", "a": "Det finns inget enskilt tal som passar alla lägen eftersom risken beror på temperatur, material och tid. Som riktlinje är långvarigt hög luftfuktighet i kalla utrymmen en riskfaktor, och värdena bör tolkas tillsammans med yttemperaturen."}, {"q": "Kan det vara både kondens och markfukt?", "a": "Ja, det är vanligt. Lite markfukt kan höja luftfuktigheten, och då ökar risken för kondens på kalla ytor. Därför är en samlad bedömning bättre än att välja en enda förklaring."}]
 checklist: []
 relatedGuides: ["fuktiga-kallarvaggar", "mogel-i-kallaren"]
-author: "Redaktionen"
-reviewer: null
+author: "Dränering Helsingborg"
+reviewer: "Markentreprenör, Dränering Helsingborg"
 draftedAt: "2026-12-04"
-publishedAt: null
-status: "draft"
+publishedAt: "2026-12-05"
+status: "approved"
 ---
 ## Temperatur och daggpunkt
 

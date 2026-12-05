@@ -11,9 +11,9 @@ relatedServices: ["markarbeten", "husgrunder", "dagvatten"]
 sources: ["SGU", "SGUV", "LED"]
 image: "schakt"
 core: false
-reviewer: null
-reviewedAt: null
-status: "draft"
+reviewer: "Markentreprenör, Dränering Helsingborg"
+reviewedAt: "2026-12-05"
+status: "approved"
 ---
 ## Markbedömning
 

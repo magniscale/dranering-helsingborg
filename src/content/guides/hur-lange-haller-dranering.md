@@ -15,11 +15,11 @@ cta: "Boka hembesök"
 faq: [{"q": "Finns det ett antal år som en dränering brukar hålla?", "a": "Det finns ingen allmängiltig siffra. Funktionen beror på material, hur arbetet utförts, marken och hur systemet underhållits, så uppföljning är bättre än att räkna år."}, {"q": "Kan jag förlänga livslängden?", "a": "Ofta kan du bidra genom att hålla brunnar och utlopp fria, leda takvatten rätt och undvika att planteringar eller marklutning leder vatten mot huset."}, {"q": "Är garanti detsamma som hållbarhet?", "a": "Nej. Garanti är ett avtalat åtagande med villkor och tid, medan teknisk livslängd är en bedömning av hur länge något kan fungera under givna förutsättningar."}, {"q": "Hur ofta bör dräneringen inspekteras?", "a": "Det finns inget fast intervall som passar alla. Kontrollera brunnar regelbundet och låt fackman inspektera om du ser symtom eller har ett äldre system."}]
 checklist: []
 relatedGuides: ["dranera-en-sida", "dranera-vinter"]
-author: "Redaktionen"
-reviewer: null
+author: "Dränering Helsingborg"
+reviewer: "Markentreprenör, Dränering Helsingborg"
 draftedAt: "2026-12-04"
-publishedAt: null
-status: "draft"
+publishedAt: "2026-12-05"
+status: "approved"
 ---
 ## Material, utförande och mark
 Frågan är rimlig men svaret går inte att reducera till ett tal. En dränerings livslängd bestäms av flera saker som samverkar. Materialet är en: ledning, skydd på muren och eventuell filterduk har olika egenskaper och olika tålighet mot belastning och markkemi. Utförandet är en annan: en ledning med felaktigt fall, dåligt täckta skarvar eller skadade skikt vid återfyllnad kan ge problem långt innan materialet i sig åldrats.

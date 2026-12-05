@@ -1,8 +1,11 @@
 ---
 import Base from "../layouts/Base.astro"; import CTA from "../components/CTA.astro"; import { company } from "../lib/site";
 ---
-<Base title="Kontakt – Dränering Helsingborg" description="Kontakta Dränering Helsingborg om dränering, fukt och dagvatten. Skicka en förfrågan om hembesök." status="draft" crumbs={[{name:"Helsingborg",href:"/"},{name:"Kontakt"}]}>
-<div class="wrap"><article class="prose"><h1>Kontakt</h1>
-<div class="note warn"><span class="badge">UTKAST</span> Telefon, e-post och öppettider är inte verifierade.</div>
-<p>Det snabbaste sättet är att <a href="/boka-hembesok/">skicka en förfrågan om hembesök</a>.</p>{company.phone && <p>Telefon: {company.phone}</p>}{company.email && <p>E-post: {company.email}</p>}
+<Base title="Kontakta Dränering Helsingborg" description="Kontakta Dränering Helsingborg om dränering, fukt och dagvatten. Mejla oss eller boka ett kostnadsfritt hembesök – vi svarar inom 48 timmar." status="approved" crumbs={[{name:"Helsingborg",href:"/"},{name:"Kontakt"}]}>
+<div class="wrap"><article class="prose"><h1>Kontakta oss</h1>
+<p class="lead">Snabbast är att skicka en förfrågan om kostnadsfritt hembesök. Vi svarar inom {company.responseTime}.</p>
+<div class="actions"><CTA service="dranering" /><a class="btn sec" href={`mailto:${company.email}`}>Mejla oss</a></div>
+<h2>E-post</h2><p><a href={`mailto:${company.email}`}>{company.email}</a></p>
+<h2>Område</h2><p>Helsingborg med omnejd, bland annat Råå, Ramlösa, Ödåkra, Påarp, Rydebäck, Hittarp/Laröd, Bårslöv, Gantofta, Allerum och Mörarp. Se <a href="/omraden/">alla områden</a>.</p>
+<h2>Företagsuppgifter</h2><p>Dränering Helsingborg drivs av {company.legalName}, org.nr {company.orgNumber}. E-post: <a href={`mailto:${company.email}`}>{company.email}</a>.</p>
 </article></div></Base>

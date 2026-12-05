@@ -11,9 +11,9 @@ relatedServices: ["markarbeten", "markforstarkning", "garagegrund", "fuktskydd"]
 sources: ["SGI", "SGU", "BOV"]
 image: "platta"
 core: true
-reviewer: null
-reviewedAt: null
-status: "draft"
+reviewer: "Markentreprenör, Dränering Helsingborg"
+reviewedAt: "2026-12-05"
+status: "approved"
 ---
 ## Grundtyper
 

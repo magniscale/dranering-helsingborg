@@ -15,11 +15,11 @@ cta: "Boka hembesök"
 faq: [{"q": "Är saltutfällningar farliga?", "a": "De är i sig inte detsamma som mikrobiell påväxt, men de visar att väggen har varit fuktig. Salterna kan också bryta ned puts och färg med tiden, så de bör tas på allvar."}, {"q": "Kan jag borsta eller tvätta bort dem?", "a": "Torrborstning är ett vanligt första steg. Om du tvättar med mycket vatten tillför du ny fukt, och salterna kommer ofta tillbaka om fuktkällan finns kvar."}, {"q": "Hur vet jag om det är salt eller mögel?", "a": "Salt är oftast kristallint och torrt och lätt att borsta av, medan påväxt oftare är fläckig, luddig eller mörk och kan ha lukt. Du kan inte alltid avgöra det med blotta ögat, och osäkra fall bör bedömas av fackman."}, {"q": "Löser dränering saltutfällningar?", "a": "Om fukten kommer från vatten i marken kan en utvändig åtgärd minska fukttransporten. Det går dock inte att lova att utfällningarna försvinner, och det beror på vad som orsakar fukten."}]
 checklist: []
 relatedGuides: ["fuktiga-kallarvaggar", "kondens-eller-markfukt"]
-author: "Redaktionen"
-reviewer: null
+author: "Dränering Helsingborg"
+reviewer: "Markentreprenör, Dränering Helsingborg"
 draftedAt: "2026-12-04"
-publishedAt: null
-status: "draft"
+publishedAt: "2026-12-05"
+status: "approved"
 ---
 ## Hur saltutfällningar bildas
 

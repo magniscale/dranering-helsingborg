@@ -15,11 +15,11 @@ cta: "Boka hembesök"
 faq: [{"q": "Varför bildas pölar på min marksten?", "a": "Oftast beror det på sättningar, för lite fall eller att vatten inte kan sjunka undan genom fogarna och underbyggnaden. Orsaken kan också vara en ledning eller ett stopp i en brunn nära ytan."}, {"q": "Kan jag fylla på sand i sänkan?", "a": "Några enstaka stenar som sjunkit kan ibland lyftas och justeras, men en större sänka som fylls i ytan kommer ofta tillbaka. Det löser inte orsaken i underbyggnaden."}, {"q": "Får jag använda högtryckstvätt?", "a": "Högtryck kan spola bort fogmaterial och därmed försämra ytans stabilitet. Använd det försiktigt, om alls, och komplettera med fogsand efteråt enligt det material som används."}, {"q": "Kan ogräs i fogarna skada marksten?", "a": "Ogräs och rötter kan med tiden lossa fogar och ge en ojämn yta. Rensa tidigt, och undvik kemikalier som riskerar att nå brunnar och dagvatten."}]
 checklist: []
 relatedGuides: ["forbered-hembesok", "forbered-skyfall"]
-author: "Redaktionen"
-reviewer: null
+author: "Dränering Helsingborg"
+reviewer: "Markentreprenör, Dränering Helsingborg"
 draftedAt: "2026-12-04"
-publishedAt: null
-status: "draft"
+publishedAt: "2026-12-05"
+status: "approved"
 ---
 ## Kontrollera fall och fogar
 

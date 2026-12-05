@@ -15,11 +15,11 @@ cta: "Boka hembesök"
 faq: [{"q": "Vilka saker bör inte förvaras i en fuktig källare?", "a": "Papper, fotografier, textilier, läder, elektronik, instrument och trä tar lätt skada. Förvara dem hellre på en torrare plats i huset tills orsaken till fukten är utredd."}, {"q": "Hjälper plastlådor?", "a": "Slutna lådor skyddar mot stänk och damm men släpper ibland inte ut fukt som redan finns i innehållet. Lägg inget fuktigt i en sluten låda, och kontrollera då och då att det inte bildats kondens inuti."}, {"q": "Är det bra att använda avfuktare?", "a": "En avfuktare kan sänka luftens fukt tillfälligt, men den löser inte orsaken och kan ge falsk trygghet. Den kräver tömning och el, och bör ses som en tillfällig åtgärd."}, {"q": "Kan jag bygga om källaren med hyllor på väggen?", "a": "Vänta tills du vet varför det är fuktigt. Fast inredning mot en fuktig vägg kan dölja problem, och att riva bort den senare kan bli dyrt. Fristående hyllor går att flytta."}]
 checklist: []
 relatedGuides: ["mata-luftfuktighet", "inspektera-dranering"]
-author: "Redaktionen"
-reviewer: null
+author: "Dränering Helsingborg"
+reviewer: "Markentreprenör, Dränering Helsingborg"
 draftedAt: "2026-12-04"
-publishedAt: null
-status: "draft"
+publishedAt: "2026-12-05"
+status: "approved"
 ---
 ## Undvik fuktkänsligt material
 

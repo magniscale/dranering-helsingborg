@@ -5,7 +5,7 @@ const live = areas.filter((a) => MODE === "preview" || verified.has(a.slug));
 ---
 <Base title="Områden i Helsingborg – dränering och dagvatten" description="Orter och kommundelar i Helsingborg där vi kan hjälpa till med dränering och dagvatten. Sidor publiceras först när täckning är bekräftad." status={live.length ? "approved" : "draft"} crumbs={[{name:"Helsingborg",href:"/"},{name:"Områden"}]}>
 <PageHero title="Helsingborg med omnejd" lead="Sidorna beskriver hur du tar reda på markförhållanden och vattenvägar för din fastighet. Den faktiska serviceytan bekräftas av oss vid förfrågan." image="husgrund">
-  {MODE === "preview" && <div class="note warn"><span class="badge">Utkast</span> Täckning är inte bekräftad. I produktion visas endast orter som ägaren markerat som verifierade.</div>}
+  {company.verifiedCoverage.length === 0 && <div class="note warn"><span class="badge">Utkast</span> Täckning är inte bekräftad. I produktion visas endast orter som ägaren markerat som verifierade.</div>}
 </PageHero>
 <section class="band paper" aria-labelledby="h-orter"><div class="wrap"><h2 id="h-orter" style="margin-top:0">Orter</h2>
 {live.length ? <div class="grid">{live.map((a) => <Card href={`/omraden/${a.slug}/`} title={`Dränering i ${a.name}`} text={a.group} more="Läs om orten" />)}</div> : <p>Orter visas när täckningen är bekräftad.</p>}</div></section>

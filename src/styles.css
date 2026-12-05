@@ -25,6 +25,7 @@ h2{font-size:36px;line-height:42px;margin:64px 0 16px}
 h3{font-size:24px;line-height:30px;margin:32px 0 8px}
 p{margin:0 0 16px}
 main p,main li,main dd{overflow-wrap:break-word}
+a[href^="mailto:"]{overflow-wrap:anywhere;word-break:break-word}
 .wrap{max-width:calc(var(--wrap) + 2*var(--gut));margin:0 auto;padding:0 var(--gut)}
 .lead{font-size:20px;line-height:30px;color:var(--muted);max-width:40em}
 .meta,figcaption{font-size:14px;line-height:20px;color:var(--muted)}

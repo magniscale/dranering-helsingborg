@@ -15,11 +15,11 @@ cta: "Boka hembesök"
 faq: [{"q": "Är hus i Råå mer utsatta än hus i Ramlösa?", "a": "Det går inte att säga generellt. Varje fastighet har egen grundläggning, jord, nivå och historik, och det är dem en bedömning ska bygga på."}, {"q": "Hur vet jag om närheten till vatten påverkar mitt hus?", "a": "Titta i SGU:s grundvattenkartvisare och i Helsingborgs stads digitala översvämningsmodell, och jämför med vad du ser på tomten. Kartorna ger ledtrådar men inget slutgiltigt svar."}, {"q": "Vad bör jag ha framme inför hembesöket?", "a": "Ritningar, uppgifter om tidigare åtgärder, foton av fuktsymtom och en lista över när och var du sett problem. Ju mer underlag, desto lättare att planera."}, {"q": "Kan dräneringen göras utan att trädgården förstörs?", "a": "Dränering kräver schakt längs grunden, så marken påverkas. Hur mycket beror på åtkomst, växtlighet och hur återställningen planeras, och det går att reda ut i förväg."}]
 checklist: []
 relatedGuides: ["dagvatten-nsva-helsingborg", "skyfall-helsingborg"]
-author: "Redaktionen"
-reviewer: null
+author: "Dränering Helsingborg"
+reviewer: "Markentreprenör, Dränering Helsingborg"
 draftedAt: "2026-12-04"
-publishedAt: null
-status: "draft"
+publishedAt: "2026-12-05"
+status: "approved"
 ---
 ## Olika hustyper och åtkomst
 Råå och Ramlösa har hus av olika ålder, storlek och byggnadssätt. Det betyder att dräneringens förutsättningar skiljer sig från hus till hus, och att samma ort inte ger samma lösning. Vi gör ingen gissning om vilka hus som har problem, utan utgår från det som syns och mäts på plats.

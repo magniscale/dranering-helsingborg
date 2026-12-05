@@ -15,11 +15,11 @@ cta: "Boka hembesök"
 faq: [{"q": "Hur ser jag om marken lutar fel?", "a": "Titta efter pölar eller blöt jord intill sockeln efter regn, och om vattnet rinner mot huset i stället för från det. En vattenpass på en rak lång list ger ett grovt stöd, men ett tydligt resultat kräver ofta mätning med riktig utrustning."}, {"q": "Räcker det att fylla på med jord vid huset?", "a": "Det kan hjälpa i enkla fall, men jord får inte läggas så att den ligger över sockelns underkant eller blockerar ventilation. Låt någon bedöma saken om du är osäker, särskilt vid fuktproblem i källaren."}, {"q": "När på året är det bäst att kontrollera?", "a": "Under ett ordentligt regn och strax efteråt, samt vid snösmältning. Då syns vattnets vägar tydligast, och du kan jämföra med hur det ser ut en torr dag."}, {"q": "Vad gör jag om vattnet leder mot grannens tomt?", "a": "Leda om vatten till grannen kan skapa tvist och skada. Ändra inte avrinningen själv utan att ha tänkt på grannfastigheten, och be en markentreprenör eller kommunen om råd först."}]
 checklist: []
 relatedGuides: ["forbered-hembesok", "forbered-skyfall"]
-author: "Redaktionen"
-reviewer: null
+author: "Dränering Helsingborg"
+reviewer: "Markentreprenör, Dränering Helsingborg"
 draftedAt: "2026-12-04"
-publishedAt: null
-status: "draft"
+publishedAt: "2026-12-05"
+status: "approved"
 ---
 ## Gå runt huset efter regn
 

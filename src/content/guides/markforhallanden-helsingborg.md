@@ -15,11 +15,11 @@ cta: "Boka hembesök"
 faq: [{"q": "Var hittar jag uppgifter om jorden på min tomt?", "a": "SGU:s jordkartvisare ger en översiktlig bild av jordarter, och grundvattenkartvisaren visar information om grundvatten. Båda är översiktliga och ersätter inte en undersökning på tomten."}, {"q": "Räcker en SGU-karta för att bestämma dräneringens utförande?", "a": "Nej. Kartorna är gjorda för översikt och har osäkerhet på tomtnivå. Utförandet bör grundas på fysisk undersökning, husets konstruktion och hur vattnet faktiskt rör sig på tomten."}, {"q": "Kan två hus nära varandra ha helt olika markförhållanden?", "a": "Ja, det är fullt möjligt. Jordlager, fyllnadsmassor, lutning och tidigare markarbeten kan variera över korta avstånd."}, {"q": "Behöver jag provgräva själv?", "a": "Nej, och du bör inte gräva nära husgrunden. Provtagning och schaktning nära grund är något fackmannen gör med rätt metod och säkerhet."}]
 checklist: []
 relatedGuides: ["dranering-odakra-paarp", "marklov-ledningskollen-helsingborg"]
-author: "Redaktionen"
-reviewer: null
+author: "Dränering Helsingborg"
+reviewer: "Markentreprenör, Dränering Helsingborg"
 draftedAt: "2026-12-04"
-publishedAt: null
-status: "draft"
+publishedAt: "2026-12-05"
+status: "approved"
 ---
 ## SGU-kartor och osäkerhet
 Sveriges geologiska undersökning, SGU, tillhandahåller kartvisare som är det naturliga första steget. Jordkartvisaren visar vilken jordart som förekommer vid markytan, och grundvattenkartvisaren samlar uppgifter om grundvatten. Du hittar dem genom att söka på SGU:s webbplats.

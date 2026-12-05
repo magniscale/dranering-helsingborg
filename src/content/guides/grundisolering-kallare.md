@@ -15,11 +15,11 @@ cta: "Boka hembesök"
 faq: [{"q": "Är utvändig isolering bättre än invändig?", "a": "Ofta är den fuktmässigt säkrare eftersom muren hålls varm och inte kyls av jorden. Den kräver dock schakt längs grunden och är därför större åtgärd. Invändig isolering kan i vissa fall leda till fuktproblem i väggen."}, {"q": "Löser isolering ett fuktigt källarproblem?", "a": "Inte i sig. Isolering bromsar värme, den ersätter inte dränering eller fuktskydd. Om vatten tränger in måste orsaken åtgärdas först."}, {"q": "Behöver man dränera om samtidigt?", "a": "Det är vanligt att kombinera, eftersom väggen ändå är frilagd vid utvändig isolering. Om dräneringen bör bytas avgörs av dess skick och ålder, inte av isoleringen."}, {"q": "Hur följer jag upp att väggen blir torr?", "a": "Genom mätning av relativ fuktighet och temperatur i rummet över tid, helst över flera säsonger, och genom att titta efter missfärgning, lukt eller kondens."}]
 checklist: []
 relatedGuides: ["pordran-eller-isodran", "knoppmatta-eller-dranerande-skiva"]
-author: "Redaktionen"
-reviewer: null
+author: "Dränering Helsingborg"
+reviewer: "Markentreprenör, Dränering Helsingborg"
 draftedAt: "2026-12-04"
-publishedAt: null
-status: "draft"
+publishedAt: "2026-12-05"
+status: "approved"
 ---
 ## Värmeflöde och kalla ytor
 

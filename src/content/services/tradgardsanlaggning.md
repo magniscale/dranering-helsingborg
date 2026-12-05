@@ -11,9 +11,9 @@ relatedServices: ["dranering", "tomtplanering", "stensattning"]
 sources: ["BOV", "NSVAP"]
 image: "tomtlutning"
 core: false
-reviewer: null
-reviewedAt: null
-status: "draft"
+reviewer: "Markentreprenör, Dränering Helsingborg"
+reviewedAt: "2026-12-05"
+status: "approved"
 ---
 ## Återställning efter dränering
 

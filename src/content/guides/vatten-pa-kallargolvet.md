@@ -15,11 +15,11 @@ cta: "Boka hembesök"
 faq: [{"q": "Ska jag stänga av strömmen när det står vatten i källaren?", "a": "Om vattnet når eluttag, apparater eller elcentral är det farligt att gå in. Bryt strömmen bara om du kan göra det utan att stå i vatten, annars ska du kontakta en elinstallatör eller räddningstjänsten via 112 vid akut fara."}, {"q": "Hur vet jag om det är avloppsvatten?", "a": "Lukt, missfärgat vatten och att det kommer upp ur golvbrunn eller toalett pekar mot återströmning från avloppet. Behandla vattnet som förorenat och kontakta NSVA eller en rörfirma."}, {"q": "Täcker hemförsäkringen vattenskadan?", "a": "Det beror på ditt försäkringsavtal och på hur skadan uppstod. Anmäl till försäkringsbolaget så tidigt som möjligt och fråga vad som gäller för just ditt fall."}, {"q": "Kan dränering förhindra att källaren blir översvämmad?", "a": "Dränering minskar belastningen från vatten i marken, men den skyddar inte mot återströmning eller ytvatten som rinner in vid kraftigt regn. Olika orsaker kräver olika åtgärder."}]
 checklist: []
 relatedGuides: ["pumpbrunn-eller-sjalvfall", "dranering-fungerar-inte"]
-author: "Redaktionen"
-reviewer: null
+author: "Dränering Helsingborg"
+reviewer: "Markentreprenör, Dränering Helsingborg"
 draftedAt: "2026-12-04"
-publishedAt: null
-status: "draft"
+publishedAt: "2026-12-05"
+status: "approved"
 ---
 ## Undvik el och förorenat vatten
 

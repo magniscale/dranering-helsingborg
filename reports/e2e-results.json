@@ -50,6 +50,31 @@
   "info": ""
  },
  {
+  "name": "Mobil: menyknapp synlig, huvudmeny dold",
+  "pass": true,
+  "info": ""
+ },
+ {
+  "name": "Meny öppnas med länkar i en kolumn och fokus på första länken",
+  "pass": true,
+  "info": ""
+ },
+ {
+  "name": "Öppen meny visar Stäng och Boka hembesök",
+  "pass": true,
+  "info": ""
+ },
+ {
+  "name": "Escape stänger menyn och fokus går tillbaka till menyknappen",
+  "pass": true,
+  "info": ""
+ },
+ {
+  "name": "Stäng × stänger menyn",
+  "pass": true,
+  "info": ""
+ },
+ {
   "name": "320 px utan horisontell scroll: /",
   "pass": true,
   "info": "scrollWidth=320  (små tryckytor utanför löptext: 1)"
@@ -67,7 +92,7 @@
  {
   "name": "320 px utan horisontell scroll: /ordbok/",
   "pass": true,
-  "info": "scrollWidth=320  (små tryckytor utanför löptext: 235)"
+  "info": "scrollWidth=320 "
  },
  {
   "name": "320 px utan horisontell scroll: /boka-hembesok/",
@@ -155,7 +180,27 @@
   "info": ""
  },
  {
-  "name": "HTML-validering stoppar tomt formulär",
+  "name": "Steg 1 stoppar tomma fält med textfel och markerad ram",
+  "pass": true,
+  "info": ""
+ },
+ {
+  "name": "Steg 2 är dolt tills steg 1 är ifyllt",
+  "pass": true,
+  "info": ""
+ },
+ {
+  "name": "Fortsätt till kontaktuppgifter visar steg 2 med fokus på namn",
+  "pass": true,
+  "info": ""
+ },
+ {
+  "name": "Ofullständig e-post ger fältfel",
+  "pass": true,
+  "info": ""
+ },
+ {
+  "name": "Tillbaka behåller ifyllda värden",
   "pass": true,
   "info": ""
  },

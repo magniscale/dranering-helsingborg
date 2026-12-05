@@ -11,9 +11,9 @@ relatedServices: ["dranering", "fuktskydd", "dagvatten"]
 sources: ["BOV", "PORD", "ISOD"]
 image: "grundsektion"
 core: true
-reviewer: null
-reviewedAt: null
-status: "draft"
+reviewer: "Markentreprenör, Dränering Helsingborg"
+reviewedAt: "2026-12-05"
+status: "approved"
 ---
 ## Fukt i källare
 

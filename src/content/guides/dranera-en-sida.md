@@ -15,11 +15,11 @@ cta: "Boka hembesök"
 faq: [{"q": "När kan det räcka att dränera en sida?", "a": "När fuktorsaken är tydligt avgränsad, till exempel ett lokalt problem med takavvattning eller marklutning på en sida, och resten av systemet bedöms fungera."}, {"q": "Kan vattnet bara flytta sig till andra sidan?", "a": "Ja, det kan hända om en ny del leder vatten mot en gammal del som inte klarar belastningen. Därför behöver hela flödet till utloppet bedömas."}, {"q": "Hur ansluts ny ledning till gammal?", "a": "Anslutningen måste vara tät och ha rätt höjdförhållande. Den bör kontrolleras och dokumenteras innan schaktet fylls igen, och gärna med kamerainspektion av den gamla delen."}, {"q": "Blir det billigare att dränera en sida?", "a": "Inte nödvändigtvis i förhållande till nyttan. Arbetsmoment som maskinuppställning och återställning finns ändå, och en senare etapp kan bli dyrare. Be om offert på båda alternativen."}]
 checklist: []
 relatedGuides: ["dranering-eller-avfuktare", "kallarrenovering-fore-dranering"]
-author: "Redaktionen"
-reviewer: null
+author: "Dränering Helsingborg"
+reviewer: "Markentreprenör, Dränering Helsingborg"
 draftedAt: "2026-12-04"
-publishedAt: null
-status: "draft"
+publishedAt: "2026-12-05"
+status: "approved"
 ---
 ## När lokal fukt är avgränsad
 Att dränera en sida kan vara rimligt när du med säkerhet vet att problemet inte sitter i hela huset. Typiska fall är en fuktskadad vägg som ligger mot en slänt, ett hörn där takvattnet samlas eller en sida där marken lutar in mot huset. Är symtomen begränsade till en del av byggnaden och övriga sidor är torra över tid kan en delåtgärd vara motiverad.

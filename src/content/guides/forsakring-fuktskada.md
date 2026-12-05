@@ -15,11 +15,11 @@ cta: "Boka hembesök"
 faq: [{"q": "Ersätter försäkringen fukt i källaren?", "a": "Det beror på villkoren och orsaken. Långvarig fukt som byggts upp över tid undantas ofta, medan en plötslig och oförutsedd skada kan omfattas. Bolaget gör bedömningen."}, {"q": "Täcks översvämning av skyfall?", "a": "Vissa villkor omfattar vatten som tränger in vid skyfall, andra begränsar eller undantar det. Läs ditt försäkringsbrev och fråga bolaget direkt."}, {"q": "Ska jag rädda saker innan jag anmäler?", "a": "Du bör begränsa skadan om det är säkert, men prioritera din säkerhet. Ta foton först och spara skadade föremål tills bolaget har gett besked."}, {"q": "Kan en dränering påverka försäkringen?", "a": "Förebyggande åtgärder kan minska risken för skada, men om och hur det påverkar villkor eller premie avgör bolaget. Fråga dem."}]
 checklist: []
 relatedGuides: ["jamfora-draneringsofferter", "pumpbrunn-eller-sjalvfall"]
-author: "Redaktionen"
-reviewer: null
+author: "Dränering Helsingborg"
+reviewer: "Markentreprenör, Dränering Helsingborg"
 draftedAt: "2026-12-04"
-publishedAt: null
-status: "draft"
+publishedAt: "2026-12-05"
+status: "approved"
 ---
 ## Plötslig skada kontra långvarig fukt
 

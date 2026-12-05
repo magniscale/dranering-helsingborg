@@ -15,11 +15,11 @@ cta: "Boka hembesök"
 faq: [{"q": "Hur stor lutning ska marken ha från huset?", "a": "Det finns tumregler, men rätt lutning beror på markens material, husets konstruktion och hur vatten ska ledas bort. Vi anger därför inga fasta tal här, utan hänvisar till projektering och branschens anvisningar."}, {"q": "Kan jag fylla på jord mot huset själv?", "a": "Det kan ändra vattnets väg och höja marknivån mot väggen på ett olämpligt sätt. Marknivå vid sockel och fuktskydd bör bedömas av fackman innan du fyller på eller gräver."}, {"q": "Hjälper det att lägga plattor eller asfalt mot huset?", "a": "Det beror på hur ytan är utformad. En hård yta med fall från huset kan leda bort vatten, men en yta utan fall eller med fall mot huset kan förvärra situationen."}, {"q": "Får jag leda vattnet till grannen?", "a": "Du bör inte leda vatten så att det skadar granne eller annan fastighet. Åtgärder som flyttar vatten över tomtgräns kan få rättsliga följder, så ta reda på vad som gäller innan du börjar."}]
 checklist: []
 relatedGuides: ["blot-grasmatta", "dranering-fungerar-inte"]
-author: "Redaktionen"
-reviewer: null
+author: "Dränering Helsingborg"
+reviewer: "Markentreprenör, Dränering Helsingborg"
 draftedAt: "2026-12-04"
-publishedAt: null
-status: "draft"
+publishedAt: "2026-12-05"
+status: "approved"
 ---
 ## Identifiera bakfall
 

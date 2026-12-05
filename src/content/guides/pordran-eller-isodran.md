@@ -15,11 +15,11 @@ cta: "Boka hembesök"
 faq: [{"q": "Är Pordrän bättre än Isodrän?", "a": "Det går inte att säga generellt. Båda är system för husgrunder, och lämpligheten avgörs av byggnadens förutsättningar och av hur systemet monteras. Be entreprenören motivera valet för just din grund."}, {"q": "Kan jag välja system själv och be om en offert på det?", "a": "Du kan ha en önskan, men en erfaren entreprenör bör bedöma om den passar grundens skick, markens egenskaper och planerad återfyllnad. Ett val som görs enbart på produktnamn kan missa vad huset egentligen behöver."}, {"q": "Vad ska stå i offerten om systemet?", "a": "Systemets namn, vilka delar som ingår, hur anslutningar och överkant löses och att arbetet utförs enligt tillverkarens monteringsanvisning. Oklara formuleringar är en anledning att fråga vidare."}, {"q": "Spelar skivornas utseende någon roll för resultatet?", "a": "Utseendet säger lite. Det som avgör är hur skivorna är avsedda att användas i systemet, hur de ansluter till dräneringsrör och filterlager och hur noggrant de monteras."}]
 checklist: []
 relatedGuides: ["grundisolering-kallare", "knoppmatta-eller-dranerande-skiva"]
-author: "Redaktionen"
-reviewer: null
+author: "Dränering Helsingborg"
+reviewer: "Markentreprenör, Dränering Helsingborg"
 draftedAt: "2026-12-04"
-publishedAt: null
-status: "draft"
+publishedAt: "2026-12-05"
+status: "approved"
 ---
 ## Systemprinciper
 

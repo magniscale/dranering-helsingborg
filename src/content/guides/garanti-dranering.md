@@ -15,11 +15,11 @@ cta: "Boka hembesök"
 faq: [{"q": "Är garanti och reklamationsrätt samma sak?", "a": "Nej. Garanti är ett avtalat åtagande från företaget. Reklamationsrätten följer av lag och finns även om ingen garanti utlovats."}, {"q": "Vad brukar garantier undanta?", "a": "Ofta skador som beror på bristande underhåll, ändringar som gjorts efter arbetet, onormala vattenmängder eller förhållanden som inte omfattades av uppdraget. Det måste stå i villkoren."}, {"q": "Gäller produktgarantin även utförandet?", "a": "Inte nödvändigtvis. En tillverkares produktgaranti rör produkten, medan utförandet hör till entreprenören. Fråga vad som gäller för respektive del."}, {"q": "Vad bör jag spara efter arbetet?", "a": "Avtal, offert, ändringar, kvitton, foton från arbetet, ritningar över rörens och brunnarnas läge och skötselanvisningar."}]
 checklist: []
 relatedGuides: ["jamfora-draneringsofferter", "pris-per-meter-dranering"]
-author: "Redaktionen"
-reviewer: null
+author: "Dränering Helsingborg"
+reviewer: "Markentreprenör, Dränering Helsingborg"
 draftedAt: "2026-12-04"
-publishedAt: null
-status: "draft"
+publishedAt: "2026-12-05"
+status: "approved"
 ---
 ## Vad garantin gäller
 

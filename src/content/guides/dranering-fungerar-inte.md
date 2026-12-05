@@ -15,11 +15,11 @@ cta: "Boka hembesök"
 faq: [{"q": "Hur länge kan det vara fuktigt efter en dränering?", "a": "Det beror på hur blöta konstruktionen och marken var och på årstid. Material som tagit åt sig mycket vatten kan behöva lång tid på sig att torka, och mätvärden bör följas över tid."}, {"q": "Hur vet jag om dräneringen fungerar?", "a": "Kontrollera att vatten rinner till brunnarna och bort från huset, och att ledningen och utloppet är fria. En spolning eller kameraundersökning kan visa mer."}, {"q": "Kan fukten komma från något annat än marken?", "a": "Ja. Läckande vattenledningar, kondens, regnvatten från tak och rännor eller fukt i golvet kan ge liknande symtom som markfukt."}, {"q": "Vad gör jag om jag tror att arbetet blivit fel?", "a": "Samla dokumentation, kontakta entreprenören skriftligt och be om en gemensam genomgång. Vid oenighet kan en oberoende besiktning vara ett bra nästa steg."}]
 checklist: []
 relatedGuides: ["fuktiga-kallarvaggar", "kondens-eller-markfukt"]
-author: "Redaktionen"
-reviewer: null
+author: "Dränering Helsingborg"
+reviewer: "Markentreprenör, Dränering Helsingborg"
 draftedAt: "2026-12-04"
-publishedAt: null
-status: "draft"
+publishedAt: "2026-12-05"
+status: "approved"
 ---
 ## Torktid och byggmaterial
 Att huset känns fuktigt direkt efter en dränering är inte ovanligt, och det betyder inte automatiskt att något är fel. Grundmur, golvbjälklag och material som varit blötlagda under lång tid släpper fukt långsamt. I en källare kan det ta mycket längre att torka ut än man tror, särskilt om väggar och golv har täta ytskikt.

@@ -15,11 +15,11 @@ cta: "Boka hembesök"
 faq: [{"q": "Är makadam och grus samma sak?", "a": "Nej. Makadam är krossad sten med kantiga korn i ett begränsat storleksintervall, medan grus ofta innehåller en blandning av stora och små korn och mer finmaterial. Blandningen påverkar hur snabbt vatten tar sig igenom lagret."}, {"q": "Behövs alltid markduk runt dräneringslagret?", "a": "Det beror på systemet och marken. I många lösningar används geotextil för att skilja jord från dränerande material, men vissa system har egen filterfunktion. Följ projekteringen och tillverkarens monteringsanvisning."}, {"q": "Kan en markduk sättas igen?", "a": "Ja, om mycket fint material följer med vattnet kan duken över tid täppas till. Risken beror på jordart, val av duk och hur noggrant lagren lagts, och är en anledning till att materialvalet ska anpassas till marken."}, {"q": "Kan jag lägga om makadamen runt huset själv?", "a": "Arbete intill grunden bör göras av fackman. Schakt nära grundmuren kan påverka stabiliteten, och fel lagerföljd kan försämra hela dräneringen."}]
 checklist: []
 relatedGuides: ["sprickor-grund-sattningar", "draneringsror"]
-author: "Redaktionen"
-reviewer: null
+author: "Dränering Helsingborg"
+reviewer: "Markentreprenör, Dränering Helsingborg"
 draftedAt: "2026-12-04"
-publishedAt: null
-status: "draft"
+publishedAt: "2026-12-05"
+status: "approved"
 ---
 ## Makadam kontra grus
 

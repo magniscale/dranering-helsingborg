@@ -15,11 +15,11 @@ cta: "Boka hembesök"
 faq: [{"q": "Vad är relativ luftfuktighet?", "a": "Det är hur mycket vattenånga luften håller i förhållande till vad den maximalt kan hålla vid just den temperaturen. Varm luft rymmer mer vattenånga än kall, så värdet ändras även om mängden vatten är densamma."}, {"q": "Var ska hygrometern stå?", "a": "Mitt i rummet på normal höjd, en bit från ytterväggar, golvbrunn och ventiler. Placeras den direkt mot en kall vägg visar den ofta ett förvrängt värde."}, {"q": "Räcker en billig hygrometer?", "a": "För att se förändringar över tid går det ofta bra, men enklare instrument kan avvika. Jämför gärna två och kalibrera enligt tillverkarens anvisning om det är möjligt."}, {"q": "Kan jag avgöra mögelrisk med en hygrometer?", "a": "Nej, inte på egen hand. Mögelrisk beror på ytans temperatur, materialet och tiden. Mätvärdena är en ledtråd, men bedömningen bör göras av en fackman."}]
 checklist: []
 relatedGuides: ["skydda-kallare-forvaring", "inspektera-dranering"]
-author: "Redaktionen"
-reviewer: null
+author: "Dränering Helsingborg"
+reviewer: "Markentreprenör, Dränering Helsingborg"
 draftedAt: "2026-12-04"
-publishedAt: null
-status: "draft"
+publishedAt: "2026-12-05"
+status: "approved"
 ---
 ## Placera hygrometer
 

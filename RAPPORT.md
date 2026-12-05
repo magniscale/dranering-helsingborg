@@ -58,6 +58,15 @@ SEO-poängen är 66–69 på alla sidor. Det enda underkända SEO-testet är `is
 - 320 px: 0 av 98 sidor har horisontell scroll.
 - Lighthouse 13.7 på startsida, tjänst, guide, ordbok och bokning: **prestanda, tillgänglighet och best practices 100** på mobil och desktop, CLS 0. SEO-avdraget gäller bara avsiktlig noindex.
 
+## Ägaruppgifter och godkännande (5 dec 2026)
+- `company.json` är ifyllt med bolag, org.nr (kontrollerat), e-post, svarstid, kostnadsfritt hembesök, fast pris, ROT, garanti 10–15 år, granskare och alla 10 orter.
+- Alla 20 tjänster, 50 guider och 235 begrepp har status `approved` med granskare och datum (ägarens godkännande). Utkastmärkningarna är borta.
+- Om oss, Kontakt, Pris, Garanti, Företag och BRF, Villkor, Integritet (fullständig), Kakor och Referenser är omskrivna. Organization-schema finns på startsidan, och bolagsuppgifterna står i sidfoten.
+- Daglig gallring av förfrågningar äldre än 12 månader (cron 03:17 UTC, `worker/retention.ts`, enhetstestad).
+- Cloudflare Web Analytics laddas bara i produktionsbygget när `PUBLIC_CF_BEACON_TOKEN` är satt. CSP är uppdaterad.
+- Tester: check 0 fel, **22/22** enhetstester, **44/44** webbläsartester, 0 sidor med horisontell scroll vid 320 px. Provbygge i produktionsläge: 97 sidor, 93 indexerbara (boka, tack, referenser och exempel är medvetet noindex), 88 i sitemap.
+- Lanseringsgrinden har 2 blockerare kvar: adress (lagkrav) och domän. Se KOMPLETTERINGSLISTA.md.
+
 ## Kvarstående blockerare före produktion (14, `node scripts/validate.ts --launch`)
 - `company.json`: juridiskt namn, org.nr, telefon, e-post, besöksavgift, garanti, prisintervall och fackgranskare saknas, eftersom ägaren inte har bekräftat dem.
 - Ingen tjänst, guide eller ort är `approved` (kräver fackgranskning och bekräftad täckning).

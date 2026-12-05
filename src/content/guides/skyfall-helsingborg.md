@@ -15,11 +15,11 @@ cta: "Boka hembesök"
 faq: [{"q": "Hur ser jag om min tomt påverkas vid skyfall?", "a": "Helsingborgs stad har en digital modell för översvämningsrisk. Sök fram din adress i den och tolka resultatet som ett underlag, inte ett löfte åt något håll."}, {"q": "Vad betyder återkomsttid?", "a": "Det är ett statistiskt mått på hur ofta ett regn av en viss storlek väntas inträffa i genomsnitt. Det betyder inte att regnet kommer med jämna mellanrum."}, {"q": "Vem ska jag kontakta om vatten tränger in i huset?", "a": "Kontakta ditt försäkringsbolag vid skada. Misstänker du fel på den allmänna VA-anläggningen kan du kontakta NSVA, som är VA-huvudman. Vid fara för liv ringer du 112."}, {"q": "Kan dränering stoppa översvämning vid skyfall?", "a": "Inte ensam. Dränering hanterar grundvatten och markfukt längs grunden, medan skyfall ofta handlar om ytvatten. Avledning av ytvatten och lågpunkter behöver ses över separat."}]
 checklist: []
 relatedGuides: ["dagvatten-nsva-helsingborg", "dranera-hus-raa-ramlosa"]
-author: "Redaktionen"
-reviewer: null
+author: "Dränering Helsingborg"
+reviewer: "Markentreprenör, Dränering Helsingborg"
 draftedAt: "2026-12-04"
-publishedAt: null
-status: "draft"
+publishedAt: "2026-12-05"
+status: "approved"
 ---
 ## Så läses riskmodellen
 Helsingborgs stad har en digital modell för översvämningsrisk. Den bygger på beräkningar av hur vatten kan röra sig över marken vid kraftigt regn, och finns tillgänglig via stadens webbplats. Sök fram din adress och titta på kartan över ditt kvarter.

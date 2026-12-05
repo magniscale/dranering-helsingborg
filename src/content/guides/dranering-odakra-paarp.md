@@ -15,11 +15,11 @@ cta: "Boka hembesök"
 faq: [{"q": "Är jorden i Ödåkra och Påarp likadan överallt?", "a": "Det går inte att säga. Jordarten kan skifta mellan tomter, och SGU:s kartor ger bara en översiktlig bild. Det är undersökning på plats som visar hur just din tomt ser ut."}, {"q": "Hur hittar jag lågpunkter på tomten?", "a": "Titta under och efter regn var vatten samlas, och kontrollera lutningen runt huset med enkla hjälpmedel. Fotografera och notera hur länge vattnet står kvar."}, {"q": "Vad händer med schaktmassorna vid dränering?", "a": "Det beror på massornas kvalitet och på vad som ska återanvändas. Fråga hur massor hanteras, om något ska köras bort och vad som ersätts med nytt material."}, {"q": "Behöver jag göra något före hembesöket?", "a": "Samla ritningar och foton, notera var och när du sett fukt eller vatten och se till att vi kan nå husets alla sidor."}]
 checklist: []
 relatedGuides: ["markforhallanden-helsingborg", "marklov-ledningskollen-helsingborg"]
-author: "Redaktionen"
-reviewer: null
+author: "Dränering Helsingborg"
+reviewer: "Markentreprenör, Dränering Helsingborg"
 draftedAt: "2026-12-04"
-publishedAt: null
-status: "draft"
+publishedAt: "2026-12-05"
+status: "approved"
 ---
 ## Variera mellan fastigheter
 Ödåkra och Påarp är områden med olika tomter, hus och omgivningar. Det är lätt att anta att närliggande tomter delar samma förutsättningar, men marken kan skifta över korta avstånd. Tidigare markarbeten, fyllnadsmassor, lutning och husets grundläggning bidrar alla.

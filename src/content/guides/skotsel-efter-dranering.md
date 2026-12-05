@@ -15,11 +15,11 @@ cta: "Boka hembesök"
 faq: [{"q": "Behöver en ny dränering skötas?", "a": "Ja, i viss mån. Systemet är ofta lågt underhåll, men brunnar, stuprör och markfall behöver kontrolleras. Dessutom bör du följa fukten, och spara dokumentationen."}, {"q": "Hur ofta bör jag kontrollera en spolbrunn?", "a": "Det beror på anläggningen och entreprenörens anvisning. Många tittar efter större regn och vid årstidsskiften. Följ de råd du fick i samband med arbetet."}, {"q": "Får jag plantera träd nära dräneringen?", "a": "Rötter kan växa mot och in i ledningar. Fråga entreprenören eller en fackman om lämpligt avstånd och val av växter innan du planterar nära ledningar och brunnar."}, {"q": "Vad ska jag göra om det blir fuktigt igen?", "a": "Dokumentera, kontrollera enkla orsaker som stuprör och markfall, och kontakta entreprenören. Vänta inte för länge, och gräv inte själv för att leta orsaken."}]
 checklist: []
 relatedGuides: ["forbered-hembesok", "inspektera-dranering"]
-author: "Redaktionen"
-reviewer: null
+author: "Dränering Helsingborg"
+reviewer: "Markentreprenör, Dränering Helsingborg"
 draftedAt: "2026-12-04"
-publishedAt: null
-status: "draft"
+publishedAt: "2026-12-05"
+status: "approved"
 ---
 ## Spara ritning och foton
 

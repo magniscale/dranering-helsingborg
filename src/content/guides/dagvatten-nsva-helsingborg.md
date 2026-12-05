@@ -15,11 +15,11 @@ cta: "Boka hembesök"
 faq: [{"q": "Vad är skillnaden mellan dagvatten och dräneringsvatten?", "a": "Dagvatten är regn- och smältvatten som rinner av tak och ytor. Dräneringsvatten är grundvatten och markvatten som samlas upp längs grunden. De kan hanteras olika och ska normalt inte blandas utan kontroll."}, {"q": "Var går gränsen mellan mitt ansvar och NSVA:s?", "a": "Det avgörs av förbindelsepunkten. Var den ligger för din fastighet ska du fråga NSVA om, eftersom det varierar och inte går att avgöra på distans."}, {"q": "Får jag koppla dräneringen till dagvattenledningen?", "a": "Det beror på hur fastigheten och ledningarna är ordnade och på vad som gäller lokalt. Kontrollera med NSVA innan du planerar en anslutning."}, {"q": "Vem ringer jag vid stopp i ledningen?", "a": "Ligger felet på tomten är det normalt ditt ansvar att åtgärda. Misstänker du fel i den allmänna anläggningen kontaktar du NSVA."}]
 checklist: []
 relatedGuides: ["dranera-hus-raa-ramlosa", "marklov-ledningskollen-helsingborg"]
-author: "Redaktionen"
-reviewer: null
+author: "Dränering Helsingborg"
+reviewer: "Markentreprenör, Dränering Helsingborg"
 draftedAt: "2026-12-04"
-publishedAt: null
-status: "draft"
+publishedAt: "2026-12-05"
+status: "approved"
 ---
 ## Tre typer av vatten
 På en villatomt rör det sig om tre olika slags vatten, och det lönar sig att hålla isär dem.

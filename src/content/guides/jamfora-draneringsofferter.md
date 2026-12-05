@@ -15,11 +15,11 @@ cta: "Boka hembesök"
 faq: [{"q": "Varför skiljer sig offerter för dränering så mycket?", "a": "Ofta beror det på att omfattningen skiljer sig, till exempel hur mycket som grävs, vilket system som väljs och om återställning ingår. Be alla att räkna på samma underlag."}, {"q": "Är fast pris alltid tryggast?", "a": "Fast pris ger förutsägbarhet, men bara för det som står i offerten. Fråga vad som händer vid oförutsedda förhållanden i marken, och hur tillägg prissätts."}, {"q": "Vad ska finnas med i en offert för dränering?", "a": "Omfattning och sträcka, system och material, maskin och transporter, återställning, prisform, tidplan, garanti, försäkring och hur ändringar hanteras. Saknas något, fråga efter det skriftligt."}, {"q": "Hur många offerter bör jag begära?", "a": "Det finns inget rätt antal. Två eller tre offerter på samma underlag ger oftast tillräcklig jämförelse, förutsatt att alla har sett platsen vid ett besök."}]
 checklist: []
 relatedGuides: ["forsakring-fuktskada", "garanti-dranering"]
-author: "Redaktionen"
-reviewer: null
+author: "Dränering Helsingborg"
+reviewer: "Markentreprenör, Dränering Helsingborg"
 draftedAt: "2026-12-04"
-publishedAt: null
-status: "draft"
+publishedAt: "2026-12-05"
+status: "approved"
 ---
 ## Samma omfattning i offerterna
 

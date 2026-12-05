@@ -54,12 +54,14 @@ for (const i of manifest.illustrations) { if (!i.alt) err(`bild ${i.id}: saknar 
 if (manifest.photoCandidates.some((p: any) => p.downloaded)) err("foton nedladdade utan licensbevis i manifestet");
 
 // Lanseringsgrindar (blockerare, inte kodfel)
-const need = ["legalName", "orgNumber", "phone", "email", "visitFee", "warranty", "priceRanges", "reviewer"];
+const need = ["legalName", "orgNumber", "email", "visitFee", "warranty", "reviewer"]; // telefon och prisintervall visas medvetet inte (ägarbeslut 2026-12-05)
 for (const k of need) if (!company[k]) blockers.push(`company.json: ${k} ej bekräftat`);
+if (!company.address) blockers.push("company.json: address saknas – lagen (2002:562) om elektronisk handel 8 § kräver adress i etableringsstaten");
 if (!services.some((s) => s.fm.status === "approved")) blockers.push("ingen tjänst har status approved");
 if (!guides.some((s) => s.fm.status === "approved")) blockers.push("ingen guide har status approved");
 if (!company.verifiedCoverage.length) blockers.push("ingen ort har verifierad täckning (ortssidor publiceras inte)");
-const tsKey = process.env.PUBLIC_TURNSTILE_SITE_KEY ?? "";
+const envProd = existsSync(R + ".env.production") ? readFileSync(R + ".env.production", "utf8") : "";
+const tsKey = process.env.PUBLIC_TURNSTILE_SITE_KEY ?? (envProd.match(/^PUBLIC_TURNSTILE_SITE_KEY=(\S+)/m)?.[1] ?? "");
 if (!tsKey || /^[123]x0{10,}/.test(tsKey)) blockers.push("PUBLIC_TURNSTILE_SITE_KEY saknas eller är Cloudflares testnyckel");
 const wr = readFileSync(R + "wrangler.jsonc", "utf8").split("\n").filter((l) => !l.trim().startsWith("//")).join("\n");
 if (!/"d1_databases"/.test(wr) || /<fylls i>|0{8}-0{4}/.test(wr)) blockers.push("wrangler.jsonc: D1-databas (DB) ej konfigurerad med riktigt database_id");

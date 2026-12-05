@@ -11,9 +11,9 @@ relatedServices: ["fuktskydd", "dagvatten", "markarbeten", "tomtplanering"]
 sources: ["BOV", "PORD", "ISOD", "ROT", "KOV"]
 image: "grundsektion"
 core: true
-reviewer: null
-reviewedAt: null
-status: "draft"
+reviewer: "Markentreprenör, Dränering Helsingborg"
+reviewedAt: "2026-12-05"
+status: "approved"
 ---
 ## Vad är dränering?
 

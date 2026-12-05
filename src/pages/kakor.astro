@@ -1,8 +1,10 @@
 ---
-import Base from "../layouts/Base.astro"; import CTA from "../components/CTA.astro"; import { company } from "../lib/site";
+import Base from "../layouts/Base.astro";
 ---
-<Base title="Kakor och analys" description="Information om kakor och mätning på Dränering Helsingborg." status="draft" crumbs={[{name:"Helsingborg",href:"/"},{name:"Kakor"}]}>
-<div class="wrap"><article class="prose"><h1>Kakor</h1>
-<div class="note warn"><span class="badge">UTKAST</span> Ingen analys eller marknadsföring är aktiverad ännu. Uppdateras om en sådan integration införs.</div>
-<p>Webbplatsen sätter inga kakor för analys eller marknadsföring. Formuläret använder Cloudflare Turnstile för spamskydd. Om mätning införs kräver icke-nödvändiga kakor samtycke och det går lika lätt att avvisa som att acceptera.</p>
+<Base title="Kakor och statistik – Dränering Helsingborg" description="Dränering Helsingborg använder inga kakor för analys eller marknadsföring. Besöksstatistik mäts med Cloudflare Web Analytics utan kakor." status="approved" crumbs={[{name:"Helsingborg",href:"/"},{name:"Kakor"}]}>
+<div class="wrap"><article class="prose"><h1>Kakor och statistik</h1>
+<p class="lead">Webbplatsen sätter inga kakor för analys eller marknadsföring. Därför behöver du inte göra några val.</p>
+<h2>Besöksstatistik</h2><p>Vi använder Cloudflare Web Analytics för att se hur många som besöker sidorna och hur snabbt de laddas. Tjänsten använder inte kakor eller lokal lagring och identifierar inte enskilda besökare.</p>
+<h2>Spamskydd i formuläret</h2><p>Formuläret för hembesök använder Cloudflare Turnstile för att stoppa automatiserade inskick. Det är nödvändigt för att formuläret ska fungera.</p>
+<h2>Om vi ändrar något</h2><p>Om vi i framtiden vill använda kakor som inte är nödvändiga frågar vi först, och det ska vara lika lätt att säga nej som ja.</p>
 </article></div></Base>

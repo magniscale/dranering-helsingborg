@@ -11,9 +11,9 @@ relatedServices: ["dagvatten", "markarbeten", "ledningsarbeten"]
 sources: ["NSVA", "HBV", "LED"]
 image: "dagvatten"
 core: true
-reviewer: null
-reviewedAt: null
-status: "draft"
+reviewer: "Markentreprenör, Dränering Helsingborg"
+reviewedAt: "2026-12-05"
+status: "approved"
 ---
 ## VA och ansvar
 

@@ -26,7 +26,8 @@ const schema = [{ "@context": "https://schema.org", "@type": "Service", name: d.
 <Illustration id={d.image} />
 <h2 id="process">Så går arbetet till</h2><ol>{d.steps.map((x: string) => <li>{x}</li>)}</ol>
 <h2 id="pris">Pris, ROT och tidsplan</h2>
-<p>Offerten specificerar arbete, maskin, material, transport och återställning var för sig, med moms för privatpersoner. {rotRelevant ? "ROT-avdrag kan gälla berättigad arbetskostnad när villkoren uppfylls; maskiner, material och resor räknas inte som arbete." : "Om ROT-avdrag kan gälla beror på vilka moment som utförs; kontrollera hos Skatteverket."} Läs mer under <a href="/pris/">pris och ROT</a> och <a href="/garanti/">garanti</a>. Garantitid och omfattning anges skriftligt i offerten.</p>
+<p>Hembesöket är kostnadsfritt. Därefter får du en skriftlig offert med fast pris, där arbete, maskin, material, transport och återställning framgår, med moms för privatpersoner. {rotRelevant ? "ROT-avdrag kan gälla berättigad arbetskostnad när villkoren uppfylls; maskiner, material och resor räknas inte som arbete." : "Om ROT-avdrag kan gälla beror på vilka moment som utförs; kontrollera hos Skatteverket."} {rotRelevant && " Vi sköter ROT-ansökan åt dig."} Garantin är 10–15 år beroende på arbete och material; exakt garantitid anges i offerten. Läs mer under <a href="/pris/">pris och ROT</a> och <a href="/garanti/">garanti</a>.</p>
+<p>Vi projektleder uppdraget och är din kontakt hela vägen. Arbetet utförs med egna maskiner och av certifierade underentreprenörer.</p>
 {d.faq.length > 0 && <><h2 id="faq">Vanliga frågor</h2><Faq items={d.faq} /></>}
 <p class="meta" style="margin-top:32px">Källor: {d.sources.map((id: string, i: number) => <>{i ? ", " : ""}{srcMap.get(id) ? <a href={srcMap.get(id)!.url} rel="noopener">{srcMap.get(id)!.name}</a> : id}</>)}. Granskare: {d.reviewer ?? "ej granskad"}.</p>
 </article></div></div>

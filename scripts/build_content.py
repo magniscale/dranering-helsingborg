@@ -37,7 +37,7 @@ for g in guides:
            "seoTitle": fm["seoTitle"], "description": fm["description"], "shortAnswer": fm["shortAnswer"],
            "outline": g["outline"], "serviceIds": g["services"], "glossaryIds": g["glossaryIds"], "sources": g["sources"],
            "image": g["image"], "cta": g["cta"], "faq": fm["faq"], "checklist": fm.get("checklist", []),
-           "relatedGuides": related(g), "author": "Redaktionen", "reviewer": reviews.get(g["slug"], {}).get("reviewer"),
+           "relatedGuides": related(g), "author": "Dränering Helsingborg", "reviewer": reviews.get(g["slug"], {}).get("reviewer"),
            "draftedAt": "2026-12-04", "publishedAt": reviews.get(g["slug"], {}).get("publishedAt"),
            "status": reviews.get(g["slug"], {}).get("status", "draft")}
     write("guides", g["slug"], out, body)
@@ -49,6 +49,6 @@ for s in services:
            "intro": s["intro"], "symptoms": s["symptoms"], "steps": s["steps"], "faq": fm["faq"],
            "relatedServices": s["relatedServices"], "sources": s["sources"], "image": s["image"],
            "core": s["slug"] in ("dranering","kallardranering","fuktskydd","tomtdranering","dagvatten","stenkista","oversvamningsskydd","va-arbeten","markarbeten","husgrunder"),
-           "reviewer": None, "reviewedAt": None, "status": reviews.get(s["slug"], {}).get("status", "draft")}
+           "reviewer": reviews.get(s["slug"], {}).get("reviewer"), "reviewedAt": reviews.get(s["slug"], {}).get("reviewedAt"), "status": reviews.get(s["slug"], {}).get("status", "draft")}
     write("services", s["slug"], out, body)
 print("Genererat. Saknar text för:", ", ".join(missing) or "inget")

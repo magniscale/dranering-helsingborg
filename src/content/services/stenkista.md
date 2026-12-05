@@ -11,9 +11,9 @@ relatedServices: ["dagvatten", "tomtdranering", "oversvamningsskydd"]
 sources: ["SGU", "SGUV", "HBD", "NSVAP"]
 image: "magasin"
 core: true
-reviewer: null
-reviewedAt: null
-status: "draft"
+reviewer: "Markentreprenör, Dränering Helsingborg"
+reviewedAt: "2026-12-05"
+status: "approved"
 ---
 ## Infiltration eller fördröjning?
 

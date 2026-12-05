@@ -15,11 +15,11 @@ cta: "Boka hembesök"
 faq: [{"q": "När behövs en pumpbrunn?", "a": "När dräneringsvattnet inte kan rinna till mottagaren med hjälp av tyngdkraften, till exempel när ledningen ligger för högt i förhållande till husets dränering eller när nivån i mottagaren kan stiga över din."}, {"q": "Är självfall alltid bättre?", "a": "Det är oftast mer driftsäkert eftersom det saknar rörliga delar. Men det kräver ett utlopp på rätt nivå, och det finns ibland ingen sådan möjlighet."}, {"q": "Vad händer med en pump vid strömavbrott?", "a": "En vanlig elpump stannar. Om vattnet stiger snabbt kan det då ansamlas i brunnen. Det finns lösningar med reservkraft eller larm, men de kräver planering och kontroll."}, {"q": "Får jag ansluta dräneringsvatten till kommunens ledningar?", "a": "Det beror på vilket ledningsnät som finns och vad VA-huvudmannen tillåter. Kontakta NSVA innan du planerar något."}]
 checklist: []
 relatedGuides: ["backventil-aterstromning", "draneringsror"]
-author: "Redaktionen"
-reviewer: null
+author: "Dränering Helsingborg"
+reviewer: "Markentreprenör, Dränering Helsingborg"
 draftedAt: "2026-12-04"
-publishedAt: null
-status: "draft"
+publishedAt: "2026-12-05"
+status: "approved"
 ---
 ## Utloppets nivå
 

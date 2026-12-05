@@ -15,11 +15,11 @@ cta: "Boka hembesök"
 faq: [{"q": "Kan jag se om dräneringen fungerar utan att gräva?", "a": "Inte säkert. Du kan se indirekta tecken som fukt, vattenstånd i en spolbrunn och hur marken beter sig vid regn. För att veta mer behövs ofta kameraundersökning eller spolning av en fackman."}, {"q": "Vad är en spolbrunn?", "a": "En spolbrunn är en inspektions- och rensningspunkt på dräneringsledningen, ofta i husets hörn. Den gör att man kan titta in, spola och filma ledningen utan att gräva."}, {"q": "Hur gammal är min dränering?", "a": "Det framgår ibland av husets ritningar, besiktningsprotokoll eller gamla bygghandlingar. Om uppgifterna saknas går det inte att gissa säkert, och byggår för huset är bara en fingervisning."}, {"q": "Är en blöt källare alltid ett tecken på trasig dränering?", "a": "Nej. Fukt kan bero på kondens, ytvatten, stopp i stuprör eller läckande rör. Därför är observation av flera tecken bättre än att utgå från en enda förklaring."}]
 checklist: []
 relatedGuides: ["forbered-hembesok", "kontrollera-marklutning"]
-author: "Redaktionen"
-reviewer: null
+author: "Dränering Helsingborg"
+reviewer: "Markentreprenör, Dränering Helsingborg"
 draftedAt: "2026-12-04"
-publishedAt: null
-status: "draft"
+publishedAt: "2026-12-05"
+status: "approved"
 ---
 ## Dokumentera historik
 

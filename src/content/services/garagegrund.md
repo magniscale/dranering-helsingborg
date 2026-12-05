@@ -11,9 +11,9 @@ relatedServices: ["husgrunder", "markarbeten", "dagvatten", "uppfarter"]
 sources: ["HBL", "BOV", "SGI"]
 image: "platta"
 core: false
-reviewer: null
-reviewedAt: null
-status: "draft"
+reviewer: "Markentreprenör, Dränering Helsingborg"
+reviewedAt: "2026-12-05"
+status: "approved"
 ---
 ## Grundtyp
 

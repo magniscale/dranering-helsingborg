@@ -15,11 +15,11 @@ cta: "Boka hembesök"
 faq: [{"q": "Måste jag ha ritningar för att boka hembesök?", "a": "Nej. Ritningar underlättar, men hembesöket går att genomföra utan dem. Saknar du ritningar kan en skiss över tomten och dina observationer vara till stor hjälp."}, {"q": "Behöver jag vara hemma under hembesöket?", "a": "Det är bra om du eller någon som känner huset är på plats, eftersom du kan berätta om symptom och historik, och visa vad som oroar dig."}, {"q": "Vad är ledningsanvisning?", "a": "Det är en anvisning om var ledningar ligger i marken, och beställs via Ledningskollen innan någon gräver. En entreprenör ska göra det inför markarbete."}, {"q": "Hur får jag veta vad det kostar?", "a": "Pris beror på husets förutsättningar, åtkomst, omfattning och återställning. Efter hembesöket kan du få en offert där det framgår vad som ingår. Fråga också vad som är och inte är inkluderat."}]
 checklist: ["Foton av problemet, tagna vid regn och torrt väder", "Symptomlogg med datum", "Ritningar, besiktningsprotokoll och tidigare arbeten", "Uppgifter om kända ledningar, brunnar och stuprör", "Önskemål om återställning av trädgård och ytor", "Frågor om pris, garanti och ROT", "Tillträde till källare, förråd och tomtens alla sidor"]
 relatedGuides: ["inspektera-dranering", "kontrollera-marklutning"]
-author: "Redaktionen"
-reviewer: null
+author: "Dränering Helsingborg"
+reviewer: "Markentreprenör, Dränering Helsingborg"
 draftedAt: "2026-12-04"
-publishedAt: null
-status: "draft"
+publishedAt: "2026-12-05"
+status: "approved"
 ---
 ## Fotografier och symptomlogg
 

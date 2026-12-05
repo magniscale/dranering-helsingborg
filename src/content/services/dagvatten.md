@@ -11,9 +11,9 @@ relatedServices: ["dranering", "tomtdranering", "stenkista", "va-arbeten", "over
 sources: ["NSVA", "NSVAP", "NSVAO", "HBD"]
 image: "dagvatten"
 core: true
-reviewer: null
-reviewedAt: null
-status: "draft"
+reviewer: "Markentreprenör, Dränering Helsingborg"
+reviewedAt: "2026-12-05"
+status: "approved"
 ---
 ## Dagvatten, dräneringsvatten och spillvatten
 

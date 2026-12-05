@@ -15,11 +15,11 @@ cta: "Boka hembesök"
 faq: [{"q": "Hjälper det att dränera gräsmattan?", "a": "Det beror på orsaken. Om vattnet är ytvatten kan marklutning, avledning eller ett magasin passa bättre, och om det är grundvatten kan tomtdränering vara aktuell. Först behövs en bedömning av marken."}, {"q": "Hur vet jag om det är grundvatten?", "a": "Om marken är våt även efter torrperioder och vatten syns i hål eller diken kan grundvattnet ligga högt. Det går inte att avgöra med enstaka observation. SGU:s kartvisare ger allmän information, men fastställer inte läget på din tomt."}, {"q": "Kan stuprör göra gräsmattan blöt?", "a": "Ja, om stupröret släpper vatten nära ytan i en lågpunkt eller om utloppet är igensatt eller trasigt. Kontrollera var vattnet tar vägen vid regn."}, {"q": "Vad gör jag mot en sank gräsmatta utan att gräva?", "a": "Du kan rensa stuprör och brunnar, justera gräsklippning, undvika packning av marken och iaktta var vattnet samlas. Större ingrepp som schakt bör planeras med fackman."}]
 checklist: []
 relatedGuides: ["vatten-mot-husgrund", "stenkista-eller-kassetter"]
-author: "Redaktionen"
-reviewer: null
+author: "Dränering Helsingborg"
+reviewer: "Markentreprenör, Dränering Helsingborg"
 draftedAt: "2026-12-04"
-publishedAt: null
-status: "draft"
+publishedAt: "2026-12-05"
+status: "approved"
 ---
 ## Regn, jordtyp och lågpunkter
 

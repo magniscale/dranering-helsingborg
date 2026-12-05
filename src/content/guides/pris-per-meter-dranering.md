@@ -15,11 +15,11 @@ cta: "Boka hembesök"
 faq: [{"q": "Hur mäter jag husets omkrets?", "a": "Mät längs ytterväggarna på ritning eller på plats, och räkna med att dräneringen följer grundens sträckning. Utbyggnader och förskjutningar ökar längden. Slutligt mått tas vid hembesök."}, {"q": "Är det rimligt att jämföra offerter med meterpris?", "a": "Bara om samma moment ingår i alla. Annars kan en låg meterkostnad dölja att schakt, massor, återställning eller anslutningar ligger utanför."}, {"q": "Varför påverkar hörn och djup priset?", "a": "Hörn kräver mer handpassning och fler skarvar, och djupare schakt ger mer massor och mer säkring. Båda ökar arbetet per meter."}, {"q": "Räknas ROT på hela priset?", "a": "Nej, bara på berättigad arbetskostnad. Material, maskiner och resor ger inte avdrag. Kontrollera aktuella regler hos Skatteverket."}]
 checklist: []
 relatedGuides: ["garanti-dranering", "jamfora-draneringsofferter"]
-author: "Redaktionen"
-reviewer: null
+author: "Dränering Helsingborg"
+reviewer: "Markentreprenör, Dränering Helsingborg"
 draftedAt: "2026-12-04"
-publishedAt: null
-status: "draft"
+publishedAt: "2026-12-05"
+status: "approved"
 ---
 ## Mät husets omkrets
 

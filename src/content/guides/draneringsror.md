@@ -15,11 +15,11 @@ cta: "Boka hembesök"
 faq: [{"q": "Hur vet jag om mitt dräneringsrör är igensatt?", "a": "Tecken kan vara fukt som återkommer, vatten som blir stående vid grunden eller en brunn som inte tömmer. Orsaken måste bekräftas, ofta med kamerainspektion, innan någon åtgärd väljs."}, {"q": "Kan man spola rent ett dräneringsrör?", "a": "Ibland går det att spola, men det beror på rörets skick och om det har skadats eller trasats av rötter och jord. En fackman kan avgöra om spolning är lämpligt eller om röret behöver bytas."}, {"q": "Vad är skillnaden mellan dräneringsrör och dagvattenrör?", "a": "Dräneringsrör tar hand om vatten i marken vid grunden, medan dagvattenrör leder bort regnvatten från tak och ytor. De bör normalt hållas separata, och anslutning till kommunalt nät styrs av NSVA:s regler."}, {"q": "Hur ofta ska ett dräneringssystem kontrolleras?", "a": "Det finns inget universellt intervall. Brunnar och utlopp bör ses över regelbundet och efter kraftigt regn, och en dokumentation av systemet gör uppföljningen enklare."}]
 checklist: []
 relatedGuides: ["pumpbrunn-eller-sjalvfall", "backventil-aterstromning"]
-author: "Redaktionen"
-reviewer: null
+author: "Dränering Helsingborg"
+reviewer: "Markentreprenör, Dränering Helsingborg"
 draftedAt: "2026-12-04"
-publishedAt: null
-status: "draft"
+publishedAt: "2026-12-05"
+status: "approved"
 ---
 ## Perforerat kontra tätt rör
 

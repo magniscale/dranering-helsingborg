@@ -15,11 +15,11 @@ cta: "Boka hembesök"
 faq: [{"q": "Hur ofta bör stuprör och brunnar ses över?", "a": "Det beror på växtlighet runt huset. Många tittar på dem på hösten efter lövfallet och på våren, samt efter kraftigt oväder. Närhet till träd gör att kontrollen oftare behövs."}, {"q": "Får jag lyfta på brunnslocket och titta ner?", "a": "Det beror på brunnen och ska göras med omsorg, aldrig ensam med överkroppen över öppningen. Är du osäker, låt en fackman sköta det. Gå aldrig ner i en brunn, där kan luften vara farlig."}, {"q": "Kan jag spola rent med trädgårdsslang?", "a": "Ett försiktigt vattenflöde i ett åtkomligt, öppet inlopp kan visa om det rinner. Använd inte högtryck i ledningar och led inte vattnet mot huset. Vid stopp längre ned behövs rätt utrustning."}, {"q": "Vems ansvar är brunnen på min tomt?", "a": "Ledningar och brunnar på din tomt är normalt fastighetsägarens ansvar, medan det allmänna nätet ansvarar VA-huvudmannen för. I Helsingborg är det NSVA. Kontakta NSVA om du är osäker på var gränsen går."}]
 checklist: []
 relatedGuides: ["forbered-hembesok", "forbered-skyfall"]
-author: "Redaktionen"
-reviewer: null
+author: "Dränering Helsingborg"
+reviewer: "Markentreprenör, Dränering Helsingborg"
 draftedAt: "2026-12-04"
-publishedAt: null
-status: "draft"
+publishedAt: "2026-12-05"
+status: "approved"
 ---
 ## Visuell kontroll utan höjdarbete
 

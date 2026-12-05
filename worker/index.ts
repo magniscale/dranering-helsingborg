@@ -1,5 +1,7 @@
 import { handleLead, type Env } from "./lead.ts";
+import { purgeOldLeads, RETENTION_MONTHS } from "./retention.ts";
 
+// Obs: exportera bara handlers härifrån (workerd tillåter inga andra namngivna exporter).
 export default {
   async fetch(request: Request, env: Env): Promise<Response> {
     const url = new URL(request.url);
@@ -7,5 +9,8 @@ export default {
     if (url.pathname.startsWith("/api/"))
       return new Response(JSON.stringify({ error: "not_found" }), { status: 404, headers: { "content-type": "application/json", "cache-control": "no-store" } });
     return env.ASSETS.fetch(request);
+  },
+  async scheduled(_c: ScheduledController, env: Env, ctx: ExecutionContext): Promise<void> {
+    if (env.DB) ctx.waitUntil(purgeOldLeads(env.DB).then((n) => console.log(`Gallring: ${n} förfrågningar äldre än ${RETENTION_MONTHS} månader raderade`)));
   },
 };

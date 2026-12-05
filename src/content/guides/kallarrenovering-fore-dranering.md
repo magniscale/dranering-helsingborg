@@ -15,11 +15,11 @@ cta: "Boka hembesök"
 faq: [{"q": "Ska jag dränera före eller efter källarrenoveringen?", "a": "Är fukten mark- eller vattenrelaterad är det oftast klokt att åtgärda orsaken först. Då undviker du att nya ytskikt utsätts för fukt och att du måste riva dem igen."}, {"q": "Hur vet jag att källaren är tillräckligt torr för nya ytskikt?", "a": "Det avgörs av uppföljande fuktmätningar över tid och av vilka krav materialens tillverkare ställer. En enstaka mätning räcker sällan."}, {"q": "Kan jag lägga ett tätt skikt på fuktig vägg?", "a": "Det kan fånga fukt och orsaka skador, men det beror på vägg, skikt och fuktkälla. Fråga fackman och läs tillverkarens anvisning innan du bestämmer dig."}, {"q": "Behöver jag en avfuktare under renoveringen?", "a": "Ibland, för att torka ut byggnaden eller hantera kondens. Avfuktning ersätter dock inte åtgärd mot vatten som kommer in utifrån."}]
 checklist: []
 relatedGuides: ["dranering-eller-avfuktare", "dranera-en-sida"]
-author: "Redaktionen"
-reviewer: null
+author: "Dränering Helsingborg"
+reviewer: "Markentreprenör, Dränering Helsingborg"
 draftedAt: "2026-12-04"
-publishedAt: null
-status: "draft"
+publishedAt: "2026-12-05"
+status: "approved"
 ---
 ## Utred väggar och golv
 Börja inte med färg och golv. Börja med att förstå varför källaren är fuktig. Fukt kan komma utifrån via grundmuren, underifrån via golvet, från läckande rör eller från luft som kondenserar på kalla ytor. Eftersom åtgärderna skiljer sig åt är det viktigt att ta reda på vilken eller vilka orsaker som gäller innan något byggs in.

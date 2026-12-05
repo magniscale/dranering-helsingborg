@@ -11,9 +11,9 @@ relatedServices: ["dagvatten", "dranering", "tomtplanering", "va-arbeten"]
 sources: ["HBG", "NSVA", "NSVAP"]
 image: "skyfall"
 core: true
-reviewer: null
-reviewedAt: null
-status: "draft"
+reviewer: "Markentreprenör, Dränering Helsingborg"
+reviewedAt: "2026-12-05"
+status: "approved"
 ---
 ## Vatten från mark, ledning eller hav?
 

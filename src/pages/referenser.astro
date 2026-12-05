@@ -1,8 +1,9 @@
 ---
-import Base from "../layouts/Base.astro"; import CTA from "../components/CTA.astro"; import { company } from "../lib/site";
+import Base from "../layouts/Base.astro"; import CTA from "../components/CTA.astro";
 ---
-<Base title="Referenser" description="Verifierade referensprojekt visas här när de är dokumenterade och godkända av kund. Illustrativa exempel finns på egen sida." status="draft" crumbs={[{name:"Helsingborg",href:"/"},{name:"Referenser"}]}>
+<Base title="Referenser – Dränering Helsingborg" description="Referensprojekt publiceras när de är dokumenterade och kunden har godkänt det. Se illustrativa räkneexempel eller boka kostnadsfritt hembesök." status="draft" crumbs={[{name:"Helsingborg",href:"/"},{name:"Referenser"}]}>
 <div class="wrap"><article class="prose"><h1>Referenser</h1>
-<div class="note warn"><span class="badge">UTKAST</span> Inga verkliga referensprojekt är dokumenterade ännu.</div>
-<p>Här visas bara verkliga projekt med dokumentation och kundens godkännande. Tills vidare finns endast <a href="/exempel/">fiktiva räkneexempel</a>, som tydligt är märkta som fiktiva.</p>
+<p class="lead">Vi publicerar referensprojekt här när de är dokumenterade och kunden har godkänt det.</p>
+<p>Tills vidare kan du se hur en kalkyl byggs upp i våra <a href="/exempel/">illustrativa räkneexempel</a>, som är fiktiva och tydligt märkta. Du är också välkommen att boka ett kostnadsfritt hembesök.</p>
+<div class="actions"><CTA service="dranering" /><a class="btn sec" href="/exempel/">Se räkneexempel</a></div>
 </article></div></Base>

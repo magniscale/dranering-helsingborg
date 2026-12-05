@@ -15,11 +15,11 @@ cta: "Boka hembesök"
 faq: [{"q": "Vad är skillnaden mellan stenkista och dagvattenkassetter?", "a": "Stenkistan är en schaktad grop fylld med sten där hålrummen lagrar vatten. Kassetter är färdiga moduler med större andel hålrum, vilket ger mer volym per schaktad kubikmeter men ofta ett annat inspektions- och skötselbehov."}, {"q": "Måste marken kunna ta emot vatten?", "a": "För infiltration ja. Om marken är tät kan magasinet i stället fördröja vattnet och leda det vidare med kontrollerat utflöde. Markförhållandena behöver bedömas på plats."}, {"q": "Får jag leda dagvatten till vilken plats som helst?", "a": "Nej. Regler för hur dagvatten får hanteras på fastigheten och avledas styrs av kommunen och VA-huvudmannen. Kontakta NSVA och Helsingborgs stad innan åtgärden planeras."}, {"q": "Behöver ett magasin underhållas?", "a": "Ja, sediment kan på sikt minska kapaciteten. Inspektions- och spolningsmöjligheter, och förbehandling av vattnet, bidrar till att anläggningen fungerar längre."}]
 checklist: []
 relatedGuides: ["blot-grasmatta", "backventil-aterstromning"]
-author: "Redaktionen"
-reviewer: null
+author: "Dränering Helsingborg"
+reviewer: "Markentreprenör, Dränering Helsingborg"
 draftedAt: "2026-12-04"
-publishedAt: null
-status: "draft"
+publishedAt: "2026-12-05"
+status: "approved"
 ---
 ## Fördröjning kontra infiltration
 

@@ -15,11 +15,11 @@ cta: "Boka hembesök"
 faq: [{"q": "Kan en avfuktare ersätta dränering?", "a": "Normalt inte om fukten kommer från vatten i marken. Avfuktaren minskar luftfuktigheten men åtgärdar inte orsaken, och fukt kan fortsätta tränga in i väggar och golv."}, {"q": "Hjälper avfuktare mot kondens?", "a": "Den kan sänka luftfuktigheten och därmed minska kondens, men ventilation och uppvärmning kan också spela roll. Hur mycket som krävs beror på rummet och årstiden."}, {"q": "Kan jag ha båda?", "a": "Ja, ibland. När marken avvattnats och väggarna skyddats kan avfuktning hjälpa byggnaden att torka ut eller hålla en lämplig fuktnivå, men det avgörs efter utredning."}, {"q": "Hur ser jag om min avfuktare gör nytta?", "a": "Mät luftfuktigheten med en hygrometer över tid och notera hur den förändras. Om värdet stiger direkt när avfuktaren stängs av kan orsaken ligga kvar."}]
 checklist: []
 relatedGuides: ["kallarrenovering-fore-dranering", "dranera-en-sida"]
-author: "Redaktionen"
-reviewer: null
+author: "Dränering Helsingborg"
+reviewer: "Markentreprenör, Dränering Helsingborg"
 draftedAt: "2026-12-04"
-publishedAt: null
-status: "draft"
+publishedAt: "2026-12-05"
+status: "approved"
 ---
 ## Fukt i luft kontra vatten i mark
 Det som skiljer lösningarna åt är vilken sorts fukt de hanterar. Luftfukt är vattenånga som finns i inomhusluften. Mängden varierar med temperatur, aktivitet och ventilation. Varm luft kan innehålla mer vattenånga än kall, och när luften möter en yta som är tillräckligt kall övergår ångan till vatten. Det kallas kondens, och det kan ge fuktiga ytor även om ingen vätska tränger in utifrån.

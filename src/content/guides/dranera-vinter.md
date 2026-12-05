@@ -15,11 +15,11 @@ cta: "Boka hembesök"
 faq: [{"q": "Är det dåligt att dränera när det är kallt?", "a": "Inte nödvändigtvis, men det kräver mer planering. Tjäle, snö och temperaturkrav för material kan göra arbetet svårare eller tillfälligt omöjligt, och då är ett uppehåll bättre än en genväg."}, {"q": "Kan marken vara för frusen för att gräva?", "a": "Ja. Tjälad mark kan vara svår att gräva i och behöver hanteras så att frusna klumpar inte används i återfyllnaden. Frostdjup varierar med väder och förhållanden på platsen."}, {"q": "Måste gräsmattan och planteringarna återställas direkt?", "a": "Nej. Ytskiktet kan ofta vänta tills marken är tjälfri och har satt sig, så länge schaktet är säkrat och vatten leds bort. Gör en överenskommelse om när det sker."}, {"q": "Vad bör stå i en vinteroffert?", "a": "Hur tjäle och snö hanteras, vilka avbrott som kan uppstå, vad som händer med återställningen och hur tillkommande arbeten meddelas och prissätts."}]
 checklist: []
 relatedGuides: ["hur-gar-dranering-till", "hur-lang-tid-dranering"]
-author: "Redaktionen"
-reviewer: null
+author: "Dränering Helsingborg"
+reviewer: "Markentreprenör, Dränering Helsingborg"
 draftedAt: "2026-12-04"
-publishedAt: null
-status: "draft"
+publishedAt: "2026-12-05"
+status: "approved"
 ---
 ## Väder och tjälad mark
 Dränering är markarbete, och marken beter sig annorlunda när den är kall. Tjäle uppstår när vatten i jorden fryser. Hur djupt och hur hårt det blir beror på temperatur, hur länge kylan varat, om snö isolerar markytan och på jordarten. Fuktig jord fryser annorlunda än torr, och därför går det inte att säga i förväg exakt hur marken ser ut vid ett visst datum.

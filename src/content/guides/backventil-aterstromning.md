@@ -15,11 +15,11 @@ cta: "Boka hembesök"
 faq: [{"q": "Vad gör en backventil?", "a": "Den tillåter flöde i en riktning och stänger när vattnet försöker vända. Syftet är att hindra att vatten från ledningsnätet tränger in via golvbrunnar eller avlopp i huset."}, {"q": "Skyddar en backventil mot all översvämning?", "a": "Nej. Den skyddar mot återströmning via den ledning där den är installerad. Vatten som kommer in genom fönster, väggar, dörrar eller grundmur påverkas inte."}, {"q": "Vem ansvarar för att backventilen fungerar?", "a": "Normalt fastighetsägaren för installationer på den egna tomten och i huset. Vad som är kommunens respektive din del av ledningarna framgår av VA-huvudmannens regler, så kontakta NSVA."}, {"q": "Kan jag installera en backventil själv?", "a": "Det är olämpligt. Ingrepp i avloppsledningar kräver kunskap om nivåer, rätt ventiltyp och regler. Anlita behörig VVS-firma."}]
 checklist: []
 relatedGuides: ["pumpbrunn-eller-sjalvfall", "draneringsror"]
-author: "Redaktionen"
-reviewer: null
+author: "Dränering Helsingborg"
+reviewer: "Markentreprenör, Dränering Helsingborg"
 draftedAt: "2026-12-04"
-publishedAt: null
-status: "draft"
+publishedAt: "2026-12-05"
+status: "approved"
 ---
 ## Så uppstår baktryck
 

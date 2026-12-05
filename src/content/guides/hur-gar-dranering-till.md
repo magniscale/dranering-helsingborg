@@ -15,11 +15,11 @@ cta: "Boka hembesök"
 faq: [{"q": "Vad händer först när jag vill dränera om?", "a": "Ett hembesök där fuktsymtom, byggnadens uppbyggnad, tomtens avrinning och befintliga handlingar gås igenom. Därefter kan en offert som beskriver omfattning och förutsättningar tas fram."}, {"q": "Måste jag vara hemma under arbetet?", "a": "Inte hela tiden, men du behöver kunna släppa in och fatta beslut om oförutsedda förhållanden, till exempel en ledning som visar sig ligga på ett annat ställe än väntat."}, {"q": "Vem kontrollerar att dräneringen blev rätt?", "a": "Utföraren gör egenkontroller under arbetet, och de bör dokumenteras med foton innan schaktet fylls igen. Du kan be att få se dokumentationen vid överlämningen."}, {"q": "Kan jag få ROT-avdrag?", "a": "Ofta kan en del av arbetskostnaden vara berättigad, men villkoren på person, ägande, arbetsmoment och betalning måste vara uppfyllda. Kontrollera alltid aktuella regler hos Skatteverket."}]
 checklist: []
 relatedGuides: ["dranera-vinter", "dranering-eller-avfuktare"]
-author: "Redaktionen"
-reviewer: null
+author: "Dränering Helsingborg"
+reviewer: "Markentreprenör, Dränering Helsingborg"
 draftedAt: "2026-12-04"
-publishedAt: null
-status: "draft"
+publishedAt: "2026-12-05"
+status: "approved"
 ---
 ## Hembesök och offert
 Allt börjar med att utreda varför fukten eller vattnet uppstår. Vid ett hembesök går vi igenom symtomen, husets grundläggning, takvattnets väg, tomtens lutning och eventuella ritningar eller tidigare besiktningar. Syftet är att avgöra om dränering över huvud taget är rätt åtgärd, eller om orsaken ligger i kondens, läckage eller dåligt omhändertaget dagvatten.

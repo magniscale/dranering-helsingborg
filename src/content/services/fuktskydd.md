@@ -11,9 +11,9 @@ relatedServices: ["dranering", "kallardranering", "husgrunder"]
 sources: ["BOV", "PORD", "ISOD"]
 image: "skivor"
 core: true
-reviewer: null
-reviewedAt: null
-status: "draft"
+reviewer: "Markentreprenör, Dränering Helsingborg"
+reviewedAt: "2026-12-05"
+status: "approved"
 ---
 ## Fuktskydd kontra dränering
 

@@ -15,11 +15,11 @@ cta: "Boka hembesök"
 faq: [{"q": "Behövs marklov för att dränera ett hus?", "a": "Det går inte att svara generellt. Reglerna varierar med åtgärd och plats, så kontrollera med Helsingborgs stad innan du börjar, särskilt om marknivån ska ändras."}, {"q": "Vad är Ledningskollen?", "a": "Ledningskollen är tjänsten för ledningsanvisning. Genom den kan du ta reda på vilka ledningsägare som har ledningar i närheten av där du ska gräva."}, {"q": "Måste jag beställa ledningsanvisning om jag anlitar en entreprenör?", "a": "Ledningar måste vara kända före schakt. Vem som beställer och hur det går till bör ni komma överens om skriftligt, och entreprenören kan ofta hjälpa till."}, {"q": "Vem avgör vad som får kopplas till NSVA:s ledningar?", "a": "Det avgör VA-huvudmannen, NSVA, utifrån hur anläggningen och fastigheten ser ut. Fråga dem innan du planerar en anslutning."}]
 checklist: []
 relatedGuides: ["dagvatten-nsva-helsingborg", "dranering-odakra-paarp"]
-author: "Redaktionen"
-reviewer: null
+author: "Dränering Helsingborg"
+reviewer: "Markentreprenör, Dränering Helsingborg"
 draftedAt: "2026-12-04"
-publishedAt: null
-status: "draft"
+publishedAt: "2026-12-05"
+status: "approved"
 ---
 ## Kontakta kommunen vid nivåändring
 Ett vanligt missförstånd är att all markåtgärd kräver tillstånd, eller att ingen gör det. Sanningen är att det beror på vad som ska göras och var. Marklov är ett begrepp i plan- och bygglagstiftningen som kan bli aktuellt vid vissa ändringar av marknivån. Vad begreppet innebär finns förklarat i [ordboken](/ordbok/).

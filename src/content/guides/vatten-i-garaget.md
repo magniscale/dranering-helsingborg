@@ -15,11 +15,11 @@ cta: "Boka hembesök"
 faq: [{"q": "Varför står det vatten i garagenedfarten?", "a": "Nedfarten är en lågpunkt där vatten samlas. Om spygatt eller ränna är igensatt, ledningen är dämd eller avledningen är för liten blir vattnet stående. Vid kraftigt regn kan avledningen ta slut."}, {"q": "Kan jag rensa spygattet själv?", "a": "Du kan ofta ta bort löv och skräp från galler och ytlig slam när du kan göra det säkert. Misstänker du stopp längre ned i ledningen ska en rörfirma kontrollera, och du ska inte ändra ledningar själv."}, {"q": "Behöver jag pump i garaget?", "a": "Det beror på om vattnet kan ledas bort med självfall till ett utlopp. Om utloppet ligger för högt kan en pumpbrunn behövas, men pumpar kräver underhåll och elförsörjning, och valet bör göras av fackman."}, {"q": "Vem ansvarar när vatten kommer upp ur garagets golvbrunn?", "a": "Om det är återströmning från det allmänna nätet bör du kontakta NSVA. Om problemet ligger i din egen ledning eller brunn ansvarar du som fastighetsägare, och en rörfirma kan hjälpa till."}]
 checklist: []
 relatedGuides: ["vatten-pa-kallargolvet", "blot-grasmatta"]
-author: "Redaktionen"
-reviewer: null
+author: "Dränering Helsingborg"
+reviewer: "Markentreprenör, Dränering Helsingborg"
 draftedAt: "2026-12-04"
-publishedAt: null
-status: "draft"
+publishedAt: "2026-12-05"
+status: "approved"
 ---
 ## Kontrollera tröskel och markfall
 

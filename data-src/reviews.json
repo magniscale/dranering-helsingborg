@@ -1,0 +1,423 @@
+{
+ "_note": "Godkänt av ägaren (markentreprenör) 2026-12-05 i chatten: alla tjänstetexter, guider och ordboksbegrepp är granskade och godkända.",
+ "dranering": {
+  "status": "approved",
+  "reviewer": "Markentreprenör, Dränering Helsingborg",
+  "reviewedAt": "2026-12-05",
+  "publishedAt": "2026-12-05"
+ },
+ "kallardranering": {
+  "status": "approved",
+  "reviewer": "Markentreprenör, Dränering Helsingborg",
+  "reviewedAt": "2026-12-05",
+  "publishedAt": "2026-12-05"
+ },
+ "fuktskydd": {
+  "status": "approved",
+  "reviewer": "Markentreprenör, Dränering Helsingborg",
+  "reviewedAt": "2026-12-05",
+  "publishedAt": "2026-12-05"
+ },
+ "tomtdranering": {
+  "status": "approved",
+  "reviewer": "Markentreprenör, Dränering Helsingborg",
+  "reviewedAt": "2026-12-05",
+  "publishedAt": "2026-12-05"
+ },
+ "dagvatten": {
+  "status": "approved",
+  "reviewer": "Markentreprenör, Dränering Helsingborg",
+  "reviewedAt": "2026-12-05",
+  "publishedAt": "2026-12-05"
+ },
+ "stenkista": {
+  "status": "approved",
+  "reviewer": "Markentreprenör, Dränering Helsingborg",
+  "reviewedAt": "2026-12-05",
+  "publishedAt": "2026-12-05"
+ },
+ "oversvamningsskydd": {
+  "status": "approved",
+  "reviewer": "Markentreprenör, Dränering Helsingborg",
+  "reviewedAt": "2026-12-05",
+  "publishedAt": "2026-12-05"
+ },
+ "va-arbeten": {
+  "status": "approved",
+  "reviewer": "Markentreprenör, Dränering Helsingborg",
+  "reviewedAt": "2026-12-05",
+  "publishedAt": "2026-12-05"
+ },
+ "markarbeten": {
+  "status": "approved",
+  "reviewer": "Markentreprenör, Dränering Helsingborg",
+  "reviewedAt": "2026-12-05",
+  "publishedAt": "2026-12-05"
+ },
+ "husgrunder": {
+  "status": "approved",
+  "reviewer": "Markentreprenör, Dränering Helsingborg",
+  "reviewedAt": "2026-12-05",
+  "publishedAt": "2026-12-05"
+ },
+ "garagegrund": {
+  "status": "approved",
+  "reviewer": "Markentreprenör, Dränering Helsingborg",
+  "reviewedAt": "2026-12-05",
+  "publishedAt": "2026-12-05"
+ },
+ "tomtplanering": {
+  "status": "approved",
+  "reviewer": "Markentreprenör, Dränering Helsingborg",
+  "reviewedAt": "2026-12-05",
+  "publishedAt": "2026-12-05"
+ },
+ "stensattning": {
+  "status": "approved",
+  "reviewer": "Markentreprenör, Dränering Helsingborg",
+  "reviewedAt": "2026-12-05",
+  "publishedAt": "2026-12-05"
+ },
+ "stodmurar": {
+  "status": "approved",
+  "reviewer": "Markentreprenör, Dränering Helsingborg",
+  "reviewedAt": "2026-12-05",
+  "publishedAt": "2026-12-05"
+ },
+ "uppfarter": {
+  "status": "approved",
+  "reviewer": "Markentreprenör, Dränering Helsingborg",
+  "reviewedAt": "2026-12-05",
+  "publishedAt": "2026-12-05"
+ },
+ "tradgardsanlaggning": {
+  "status": "approved",
+  "reviewer": "Markentreprenör, Dränering Helsingborg",
+  "reviewedAt": "2026-12-05",
+  "publishedAt": "2026-12-05"
+ },
+ "poolgravning": {
+  "status": "approved",
+  "reviewer": "Markentreprenör, Dränering Helsingborg",
+  "reviewedAt": "2026-12-05",
+  "publishedAt": "2026-12-05"
+ },
+ "markforstarkning": {
+  "status": "approved",
+  "reviewer": "Markentreprenör, Dränering Helsingborg",
+  "reviewedAt": "2026-12-05",
+  "publishedAt": "2026-12-05"
+ },
+ "ledningsarbeten": {
+  "status": "approved",
+  "reviewer": "Markentreprenör, Dränering Helsingborg",
+  "reviewedAt": "2026-12-05",
+  "publishedAt": "2026-12-05"
+ },
+ "bergarbeten": {
+  "status": "approved",
+  "reviewer": "Markentreprenör, Dränering Helsingborg",
+  "reviewedAt": "2026-12-05",
+  "publishedAt": "2026-12-05"
+ },
+ "unken-lukt-kallare": {
+  "status": "approved",
+  "reviewer": "Markentreprenör, Dränering Helsingborg",
+  "reviewedAt": "2026-12-05",
+  "publishedAt": "2026-12-05"
+ },
+ "fuktiga-kallarvaggar": {
+  "status": "approved",
+  "reviewer": "Markentreprenör, Dränering Helsingborg",
+  "reviewedAt": "2026-12-05",
+  "publishedAt": "2026-12-05"
+ },
+ "saltutfallningar": {
+  "status": "approved",
+  "reviewer": "Markentreprenör, Dränering Helsingborg",
+  "reviewedAt": "2026-12-05",
+  "publishedAt": "2026-12-05"
+ },
+ "mogel-i-kallaren": {
+  "status": "approved",
+  "reviewer": "Markentreprenör, Dränering Helsingborg",
+  "reviewedAt": "2026-12-05",
+  "publishedAt": "2026-12-05"
+ },
+ "vatten-pa-kallargolvet": {
+  "status": "approved",
+  "reviewer": "Markentreprenör, Dränering Helsingborg",
+  "reviewedAt": "2026-12-05",
+  "publishedAt": "2026-12-05"
+ },
+ "fukt-i-kallargolv": {
+  "status": "approved",
+  "reviewer": "Markentreprenör, Dränering Helsingborg",
+  "reviewedAt": "2026-12-05",
+  "publishedAt": "2026-12-05"
+ },
+ "kondens-eller-markfukt": {
+  "status": "approved",
+  "reviewer": "Markentreprenör, Dränering Helsingborg",
+  "reviewedAt": "2026-12-05",
+  "publishedAt": "2026-12-05"
+ },
+ "blot-grasmatta": {
+  "status": "approved",
+  "reviewer": "Markentreprenör, Dränering Helsingborg",
+  "reviewedAt": "2026-12-05",
+  "publishedAt": "2026-12-05"
+ },
+ "vatten-mot-husgrund": {
+  "status": "approved",
+  "reviewer": "Markentreprenör, Dränering Helsingborg",
+  "reviewedAt": "2026-12-05",
+  "publishedAt": "2026-12-05"
+ },
+ "vatten-i-garaget": {
+  "status": "approved",
+  "reviewer": "Markentreprenör, Dränering Helsingborg",
+  "reviewedAt": "2026-12-05",
+  "publishedAt": "2026-12-05"
+ },
+ "sprickor-grund-sattningar": {
+  "status": "approved",
+  "reviewer": "Markentreprenör, Dränering Helsingborg",
+  "reviewedAt": "2026-12-05",
+  "publishedAt": "2026-12-05"
+ },
+ "dranering-fungerar-inte": {
+  "status": "approved",
+  "reviewer": "Markentreprenör, Dränering Helsingborg",
+  "reviewedAt": "2026-12-05",
+  "publishedAt": "2026-12-05"
+ },
+ "nar-dranera-om": {
+  "status": "approved",
+  "reviewer": "Markentreprenör, Dränering Helsingborg",
+  "reviewedAt": "2026-12-05",
+  "publishedAt": "2026-12-05"
+ },
+ "hur-gar-dranering-till": {
+  "status": "approved",
+  "reviewer": "Markentreprenör, Dränering Helsingborg",
+  "reviewedAt": "2026-12-05",
+  "publishedAt": "2026-12-05"
+ },
+ "hur-lang-tid-dranering": {
+  "status": "approved",
+  "reviewer": "Markentreprenör, Dränering Helsingborg",
+  "reviewedAt": "2026-12-05",
+  "publishedAt": "2026-12-05"
+ },
+ "dranera-en-sida": {
+  "status": "approved",
+  "reviewer": "Markentreprenör, Dränering Helsingborg",
+  "reviewedAt": "2026-12-05",
+  "publishedAt": "2026-12-05"
+ },
+ "dranera-vinter": {
+  "status": "approved",
+  "reviewer": "Markentreprenör, Dränering Helsingborg",
+  "reviewedAt": "2026-12-05",
+  "publishedAt": "2026-12-05"
+ },
+ "kallarrenovering-fore-dranering": {
+  "status": "approved",
+  "reviewer": "Markentreprenör, Dränering Helsingborg",
+  "reviewedAt": "2026-12-05",
+  "publishedAt": "2026-12-05"
+ },
+ "hur-lange-haller-dranering": {
+  "status": "approved",
+  "reviewer": "Markentreprenör, Dränering Helsingborg",
+  "reviewedAt": "2026-12-05",
+  "publishedAt": "2026-12-05"
+ },
+ "dranering-eller-avfuktare": {
+  "status": "approved",
+  "reviewer": "Markentreprenör, Dränering Helsingborg",
+  "reviewedAt": "2026-12-05",
+  "publishedAt": "2026-12-05"
+ },
+ "pordran-eller-isodran": {
+  "status": "approved",
+  "reviewer": "Markentreprenör, Dränering Helsingborg",
+  "reviewedAt": "2026-12-05",
+  "publishedAt": "2026-12-05"
+ },
+ "knoppmatta-eller-dranerande-skiva": {
+  "status": "approved",
+  "reviewer": "Markentreprenör, Dränering Helsingborg",
+  "reviewedAt": "2026-12-05",
+  "publishedAt": "2026-12-05"
+ },
+ "draneringsror": {
+  "status": "approved",
+  "reviewer": "Markentreprenör, Dränering Helsingborg",
+  "reviewedAt": "2026-12-05",
+  "publishedAt": "2026-12-05"
+ },
+ "makadam-och-markduk": {
+  "status": "approved",
+  "reviewer": "Markentreprenör, Dränering Helsingborg",
+  "reviewedAt": "2026-12-05",
+  "publishedAt": "2026-12-05"
+ },
+ "grundisolering-kallare": {
+  "status": "approved",
+  "reviewer": "Markentreprenör, Dränering Helsingborg",
+  "reviewedAt": "2026-12-05",
+  "publishedAt": "2026-12-05"
+ },
+ "stenkista-eller-kassetter": {
+  "status": "approved",
+  "reviewer": "Markentreprenör, Dränering Helsingborg",
+  "reviewedAt": "2026-12-05",
+  "publishedAt": "2026-12-05"
+ },
+ "pumpbrunn-eller-sjalvfall": {
+  "status": "approved",
+  "reviewer": "Markentreprenör, Dränering Helsingborg",
+  "reviewedAt": "2026-12-05",
+  "publishedAt": "2026-12-05"
+ },
+ "backventil-aterstromning": {
+  "status": "approved",
+  "reviewer": "Markentreprenör, Dränering Helsingborg",
+  "reviewedAt": "2026-12-05",
+  "publishedAt": "2026-12-05"
+ },
+ "vad-kostar-dranering": {
+  "status": "approved",
+  "reviewer": "Markentreprenör, Dränering Helsingborg",
+  "reviewedAt": "2026-12-05",
+  "publishedAt": "2026-12-05"
+ },
+ "pris-per-meter-dranering": {
+  "status": "approved",
+  "reviewer": "Markentreprenör, Dränering Helsingborg",
+  "reviewedAt": "2026-12-05",
+  "publishedAt": "2026-12-05"
+ },
+ "rotavdrag-dranering": {
+  "status": "approved",
+  "reviewer": "Markentreprenör, Dränering Helsingborg",
+  "reviewedAt": "2026-12-05",
+  "publishedAt": "2026-12-05"
+ },
+ "jamfora-draneringsofferter": {
+  "status": "approved",
+  "reviewer": "Markentreprenör, Dränering Helsingborg",
+  "reviewedAt": "2026-12-05",
+  "publishedAt": "2026-12-05"
+ },
+ "garanti-dranering": {
+  "status": "approved",
+  "reviewer": "Markentreprenör, Dränering Helsingborg",
+  "reviewedAt": "2026-12-05",
+  "publishedAt": "2026-12-05"
+ },
+ "forsakring-fuktskada": {
+  "status": "approved",
+  "reviewer": "Markentreprenör, Dränering Helsingborg",
+  "reviewedAt": "2026-12-05",
+  "publishedAt": "2026-12-05"
+ },
+ "kontrollera-marklutning": {
+  "status": "approved",
+  "reviewer": "Markentreprenör, Dränering Helsingborg",
+  "reviewedAt": "2026-12-05",
+  "publishedAt": "2026-12-05"
+ },
+ "rensa-stupror-och-brunnar": {
+  "status": "approved",
+  "reviewer": "Markentreprenör, Dränering Helsingborg",
+  "reviewedAt": "2026-12-05",
+  "publishedAt": "2026-12-05"
+ },
+ "mata-luftfuktighet": {
+  "status": "approved",
+  "reviewer": "Markentreprenör, Dränering Helsingborg",
+  "reviewedAt": "2026-12-05",
+  "publishedAt": "2026-12-05"
+ },
+ "forbered-skyfall": {
+  "status": "approved",
+  "reviewer": "Markentreprenör, Dränering Helsingborg",
+  "reviewedAt": "2026-12-05",
+  "publishedAt": "2026-12-05"
+ },
+ "inspektera-dranering": {
+  "status": "approved",
+  "reviewer": "Markentreprenör, Dränering Helsingborg",
+  "reviewedAt": "2026-12-05",
+  "publishedAt": "2026-12-05"
+ },
+ "skydda-kallare-forvaring": {
+  "status": "approved",
+  "reviewer": "Markentreprenör, Dränering Helsingborg",
+  "reviewedAt": "2026-12-05",
+  "publishedAt": "2026-12-05"
+ },
+ "underhall-marksten": {
+  "status": "approved",
+  "reviewer": "Markentreprenör, Dränering Helsingborg",
+  "reviewedAt": "2026-12-05",
+  "publishedAt": "2026-12-05"
+ },
+ "kontrollera-stodmur": {
+  "status": "approved",
+  "reviewer": "Markentreprenör, Dränering Helsingborg",
+  "reviewedAt": "2026-12-05",
+  "publishedAt": "2026-12-05"
+ },
+ "forbered-hembesok": {
+  "status": "approved",
+  "reviewer": "Markentreprenör, Dränering Helsingborg",
+  "reviewedAt": "2026-12-05",
+  "publishedAt": "2026-12-05"
+ },
+ "skotsel-efter-dranering": {
+  "status": "approved",
+  "reviewer": "Markentreprenör, Dränering Helsingborg",
+  "reviewedAt": "2026-12-05",
+  "publishedAt": "2026-12-05"
+ },
+ "markforhallanden-helsingborg": {
+  "status": "approved",
+  "reviewer": "Markentreprenör, Dränering Helsingborg",
+  "reviewedAt": "2026-12-05",
+  "publishedAt": "2026-12-05"
+ },
+ "skyfall-helsingborg": {
+  "status": "approved",
+  "reviewer": "Markentreprenör, Dränering Helsingborg",
+  "reviewedAt": "2026-12-05",
+  "publishedAt": "2026-12-05"
+ },
+ "dagvatten-nsva-helsingborg": {
+  "status": "approved",
+  "reviewer": "Markentreprenör, Dränering Helsingborg",
+  "reviewedAt": "2026-12-05",
+  "publishedAt": "2026-12-05"
+ },
+ "dranera-hus-raa-ramlosa": {
+  "status": "approved",
+  "reviewer": "Markentreprenör, Dränering Helsingborg",
+  "reviewedAt": "2026-12-05",
+  "publishedAt": "2026-12-05"
+ },
+ "dranering-odakra-paarp": {
+  "status": "approved",
+  "reviewer": "Markentreprenör, Dränering Helsingborg",
+  "reviewedAt": "2026-12-05",
+  "publishedAt": "2026-12-05"
+ },
+ "marklov-ledningskollen-helsingborg": {
+  "status": "approved",
+  "reviewer": "Markentreprenör, Dränering Helsingborg",
+  "reviewedAt": "2026-12-05",
+  "publishedAt": "2026-12-05"
+ }
+}

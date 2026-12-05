@@ -15,11 +15,11 @@ cta: "Boka hembesök"
 faq: [{"q": "Varför är golvet fuktigt när huset är dränerat?", "a": "Dränering leder bort vatten kring grunden men påverkar inte nödvändigtvis fukt som stiger genom plattan eller kommer från en ledning. Golvet kan också innehålla byggfukt eller sakna kapillärbrytande skikt."}, {"q": "Kan jag lägga ny golvmatta på ett fuktigt källargolv?", "a": "Det är riskabelt. Många golvmaterial och lim har krav på underlagets fuktighet, och fukt som stängs in kan ge skador. Mät och följ tillverkarens anvisning före golvläggning."}, {"q": "Hur mäter man fukt i betongplatta?", "a": "Det finns flera metoder, bland annat mätning av relativ fuktighet i borrhål. Resultatet beror på metod och utförande, så låt en fackman som arbetar efter etablerade branschregler göra mätningen."}, {"q": "Kan ett läckage ge fuktigt golv?", "a": "Ja. En läckande vattenledning, ett avloppsrör eller ett värmesystem kan fukta golvet underifrån eller i plattan. Misstänker du det bör en rörfirma kontrollera innan du agerar vidare."}]
 checklist: []
 relatedGuides: ["fuktiga-kallarvaggar", "kondens-eller-markfukt"]
-author: "Redaktionen"
-reviewer: null
+author: "Dränering Helsingborg"
+reviewer: "Markentreprenör, Dränering Helsingborg"
 draftedAt: "2026-12-04"
-publishedAt: null
-status: "draft"
+publishedAt: "2026-12-05"
+status: "approved"
 ---
 ## Kapillär transport under platta
 

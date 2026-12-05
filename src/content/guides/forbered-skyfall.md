@@ -15,11 +15,11 @@ cta: "Boka hembesök"
 faq: [{"q": "Var hittar jag varningar om skyfall?", "a": "SMHI utfärdar varningar för kraftigt regn och skyfall. Följ dem via SMHI:s tjänster och lokala nyheter, och ta varningen på allvar även om det inte regnat ännu."}, {"q": "Hur vet jag om min tomt kan översvämmas?", "a": "Helsingborg stad har en digital modell för översvämningsrisk som du kan titta på, och NSVA kan svara på frågor om dagvattennätet. Din egen observation av vattnets vägar vid tidigare regn är också värdefull."}, {"q": "Hjälper sandsäckar?", "a": "De kan leda om eller fördröja vatten i vissa lägen men ger inget säkert skydd. Placera dem så att de inte skickar vattnet mot grannens hus eller blockerar en avrinningsväg som andra är beroende av."}, {"q": "Vad gör jag om det står vatten i källaren?", "a": "Gå inte ned om det finns risk för el eller om vattnet når uttag eller utrustning. Bryt strömmen bara om du kan göra det säkert utifrån, annars kontakta elnätsägaren eller räddningstjänsten. Fotografera skadan för försäkringsbolaget."}]
 checklist: []
 relatedGuides: ["kontrollera-marklutning", "forbered-hembesok"]
-author: "Redaktionen"
-reviewer: null
+author: "Dränering Helsingborg"
+reviewer: "Markentreprenör, Dränering Helsingborg"
 draftedAt: "2026-12-04"
-publishedAt: null
-status: "draft"
+publishedAt: "2026-12-05"
+status: "approved"
 ---
 ## Kontrollera prognos och vattenvägar
 

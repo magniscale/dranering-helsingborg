@@ -15,11 +15,11 @@ cta: "Boka hembesök"
 faq: [{"q": "Efter hur många år behöver man dränera om?", "a": "Det finns ingen allmängiltig tidpunkt. Materialet, utförandet, marken och skötseln avgör, så funktionen bör bedömas i stället för att man räknar år."}, {"q": "Kan jag nöja mig med att spola ledningen?", "a": "Ibland. Om ledningen är hel men igensatt kan spolning ge effekt, men det går bara att veta efter inspektion, till exempel med kamera."}, {"q": "Är fukt i källaren alltid ett tecken på dålig dränering?", "a": "Nej. Fukten kan komma från kondens, läckage eller dåligt omhändertaget takvatten. Därför behövs en utredning före beslut."}, {"q": "Bör jag dränera om före en renovering?", "a": "Om orsaken till fukten är mark- eller vattenrelaterad är det ofta klokt att åtgärda den först, så att nya ytskikt inte byggs in i fukt."}]
 checklist: []
 relatedGuides: ["dranera-en-sida", "dranering-eller-avfuktare"]
-author: "Redaktionen"
-reviewer: null
+author: "Dränering Helsingborg"
+reviewer: "Markentreprenör, Dränering Helsingborg"
 draftedAt: "2026-12-04"
-publishedAt: null
-status: "draft"
+publishedAt: "2026-12-05"
+status: "approved"
 ---
 ## Dräneringens ålder och historik
 Ålder säger något, men inte allt. En äldre dränering kan fungera väl om den är rätt utförd, om marken är gynnsam och om vattnet leds bort. En nyare dränering kan fungera dåligt om ledningen sjunkit, satts igen eller saknar utlopp.

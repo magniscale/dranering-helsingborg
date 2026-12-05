@@ -11,9 +11,9 @@ relatedServices: ["tomtdranering", "markarbeten", "stodmurar", "tradgardsanlaggn
 sources: ["HBL", "NSVAP", "SGU"]
 image: "tomtlutning"
 core: false
-reviewer: null
-reviewedAt: null
-status: "draft"
+reviewer: "Markentreprenör, Dränering Helsingborg"
+reviewedAt: "2026-12-05"
+status: "approved"
 ---
 ## Grov- och finplanering
 

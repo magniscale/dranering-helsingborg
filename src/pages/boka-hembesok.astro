@@ -6,7 +6,7 @@ const siteKey = import.meta.env.PUBLIC_TURNSTILE_SITE_KEY ?? "1x0000000000000000
 <Base title="Boka hembesök – dränering i Helsingborg" description="Skicka en förfrågan om hembesök för dränering, fukt eller dagvatten i Helsingborg. Förfrågan är inte en bindande tidsbokning." status="approved" noindex crumbs={[{name:"Helsingborg",href:"/"},{name:"Bokning"}]}>
 <div class="wrap" style="padding-bottom:72px">
 <h1>Boka hembesök</h1>
-<p class="lead">Berätta om fastigheten så kontaktar vi dig för att avtala tid. Förfrågan är inte en bindande tidsbokning; en tid gäller först när vi bekräftat den.</p>
+<p class="lead">Hembesöket är kostnadsfritt. Berätta om fastigheten så svarar vi inom 48 timmar och avtalar tid. Förfrågan är inte en bindande tidsbokning.</p>
 <div class="bookgrid">
 <div class="form-card">
 <ol class="stepnav" id="stepnav"><li data-step="1" aria-current="step">1&nbsp; Fastigheten</li><li data-step="2">2&nbsp; Kontakt</li></ol>
@@ -35,12 +35,12 @@ const siteKey = import.meta.env.PUBLIC_TURNSTILE_SITE_KEY ?? "1x0000000000000000
 <div class="actions"><button class="btn" type="submit" id="send">Skicka förfrågan</button><button class="btn sec" type="button" id="back">Tillbaka</button></div>
 </fieldset>
 </form>
-{company.phone ? <p style="margin-top:24px">Hellre telefon? Ring <a href={`tel:${company.phone}`}>{company.phone}</a>.</p> : <p class="meta" style="margin-top:24px">Telefonnummer publiceras när det är verifierat.</p>}
+<p style="margin-top:24px">Hellre e-post? Skriv till <a href={`mailto:${company.email}`}>{company.email}</a>.</p>
 </div>
 <aside class="aside" aria-label="Så går det till">
   <h2>Steg 1 · Fastigheten</h2><p>Tjänst, ort, fastighetstyp och en kort beskrivning av vad du har märkt.</p>
   <h2>Steg 2 · Kontakt</h2><p>Namn, hur du vill bli kontaktad och, om du vill, önskad tid. Läs <a href="/integritet/">hur vi hanterar dina uppgifter</a>.</p>
-  <h2>När du har skickat</h2><p>Du får en kvittens på skärmen. Vi återkommer för att avtala tid för hembesöket. Läs gärna <a href="/guider/forbered-hembesok/">hur du förbereder hembesöket</a>.</p>
+  <h2>När du har skickat</h2><p>Du får en kvittens på skärmen. Vi svarar inom 48 timmar och avtalar tid för det kostnadsfria hembesöket. Läs gärna <a href="/guider/forbered-hembesok/">hur du förbereder hembesöket</a>.</p>
 </aside>
 </div></div>
 <script src="../scripts/form.ts"></script>

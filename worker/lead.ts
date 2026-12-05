@@ -65,7 +65,7 @@ export async function handleLead(req: Request, env: Env, fetchFn: typeof fetch =
 
   const lead = normalize(raw);
   // Honeypot: ge ett neutralt svar utan att lagra.
-  if (lead.website) return json(422, { error: "rejected", message: "Förfrågan kunde inte skickas. Ring oss eller försök igen." });
+  if (lead.website) return json(422, { error: "rejected", message: "Förfrågan kunde inte skickas. Försök igen eller mejla draneringhelsingborg@magniscale.se." });
 
   const services = (env.ALLOWED_SERVICES ?? "").split(",").map((s) => s.trim()).filter(Boolean);
   const errors = validate(lead, services);
@@ -74,7 +74,7 @@ export async function handleLead(req: Request, env: Env, fetchFn: typeof fetch =
   if (!(await verifyTurnstile(lead.turnstileToken, ip, env, fetchFn)))
     return json(422, { error: "turnstile_failed", message: "Spamskyddet kunde inte verifieras. Ladda om sidan och försök igen." });
 
-  if (!env.DB) return json(503, { error: "storage_unavailable", message: "Vi kan inte ta emot förfrågan just nu. Ring oss eller försök igen senare." });
+  if (!env.DB) return json(503, { error: "storage_unavailable", message: "Vi kan inte ta emot förfrågan just nu. Försök igen senare eller mejla draneringhelsingborg@magniscale.se." });
 
   const id = await sha256(`${env.HASH_SALT ?? ""}|${lead.idempotencyKey}`).then((h) => h.slice(0, 24));
   try {
@@ -95,7 +95,7 @@ export async function handleLead(req: Request, env: Env, fetchFn: typeof fetch =
     }
   } catch {
     console.error(JSON.stringify({ event: "lead_store_failed" })); // ingen PII i loggen
-    return json(503, { error: "storage_failed", message: "Förfrågan sparades inte. Försök igen eller ring oss." });
+    return json(503, { error: "storage_failed", message: "Förfrågan sparades inte. Försök igen eller mejla draneringhelsingborg@magniscale.se." });
   }
   return json(201, { id, status: "received", message: "Vi har tagit emot din förfrågan. Detta är inte en bokad tid; vi återkommer för att avtala tid." });
 }

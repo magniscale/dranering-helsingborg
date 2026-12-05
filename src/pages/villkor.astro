@@ -1,8 +1,12 @@
 ---
-import Base from "../layouts/Base.astro"; import CTA from "../components/CTA.astro"; import { company } from "../lib/site";
+import Base from "../layouts/Base.astro"; import { company } from "../lib/site";
 ---
-<Base title="Användarvillkor" description="Villkor för användning av webbplatsen Dränering Helsingborg." status="draft" crumbs={[{name:"Helsingborg",href:"/"},{name:"Villkor"}]}>
+<Base title="Villkor – Dränering Helsingborg" description="Villkor för webbplatsen och för förfrågningar, offerter, ROT och garanti hos Dränering Helsingborg." status="approved" crumbs={[{name:"Helsingborg",href:"/"},{name:"Villkor"}]}>
 <div class="wrap"><article class="prose"><h1>Villkor</h1>
-<div class="note warn"><span class="badge">UTKAST</span> Juridisk avsändare och villkor är inte bekräftade.</div>
-<p>Informationen på webbplatsen är allmän vägledning och ersätter inte besiktning, projektering eller myndighetsbeslut. Priser och garantivillkor anges i skriftlig offert.</p>
+<h2>Vem står bakom webbplatsen</h2><p>Dränering Helsingborg drivs av {company.legalName}, org.nr {company.orgNumber}. E-post: <a href={`mailto:${company.email}`}>{company.email}</a>.</p>
+<h2>Information på webbplatsen</h2><p>Guiderna och ordboken är allmän vägledning. De ersätter inte besiktning, projektering eller myndighetsbeslut för en enskild fastighet.</p>
+<h2>Förfrågan och hembesök</h2><p>En förfrågan via webbplatsen är inte en bindande beställning och inte en bokad tid. Vi svarar inom {company.responseTime} och avtalar tid för hembesök. Hembesöket är kostnadsfritt.</p>
+<h2>Offert, pris och ROT</h2><p>Efter hembesöket får du en skriftlig offert med fast pris. Offerten anger omfattning, vad som ingår och inte ingår, tidsplan och betalningsvillkor. Vi sköter ansökan om ROT-avdrag åt dig när villkoren är uppfyllda.</p>
+<h2>Utförande</h2><p>Vi projektleder uppdraget och är din kontakt genom hela arbetet. Arbetet utförs med egna maskiner och av certifierade underentreprenörer.</p>
+<h2>Garanti</h2><p>Garanti 10–15 år beroende på arbete och material. Exakt garantitid och omfattning anges i offerten. Läs mer om <a href="/garanti/">garanti</a>.</p>
 </article></div></Base>

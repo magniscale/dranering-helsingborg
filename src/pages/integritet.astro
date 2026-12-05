@@ -1,8 +1,18 @@
 ---
-import Base from "../layouts/Base.astro"; import CTA from "../components/CTA.astro"; import { company } from "../lib/site";
+import Base from "../layouts/Base.astro"; import { company } from "../lib/site";
 ---
-<Base title="Integritetspolicy" description="Hur Dränering Helsingborg behandlar personuppgifter i hembesöksformuläret: ändamål, mottagare, lagringstid och dina rättigheter." status="draft" crumbs={[{name:"Helsingborg",href:"/"},{name:"Integritetspolicy"}]}>
-<div class="wrap"><article class="prose"><h1>Integritetspolicy</h1>
-<div class="note warn"><span class="badge">UTKAST</span> Personuppgiftsansvarig, rättslig grund, lagringstid och biträden är inte bekräftade; policyn måste kompletteras före lansering.</div>
-<h2>Vad vi behandlar</h2><p>Uppgifter du skickar i formuläret: namn, telefon eller e-post, ort, fastighetstyp, beskrivning och önskad tid.</p><h2>Ändamål</h2><p>Att kontakta dig om hembesök och offert.</p><h2>Mottagare och tredjepart</h2><p>Cloudflare (hosting, spamskydd via Turnstile, databas D1). Eventuell e-postleverantör anges när vald.</p><h2>Lagringstid och rättigheter</h2><p>Lagringstid: <em>ej beslutad</em>. Du kan begära tillgång, rättelse och radering. Kontakt: {company.email ?? "ej bekräftad"}. Klagomål kan lämnas till Integritetsskyddsmyndigheten (IMY).</p>
+<Base title="Integritetspolicy – Dränering Helsingborg" description="Hur Dränering Helsingborg behandlar personuppgifter i hembesöksformuläret: ändamål, rättslig grund, mottagare, lagringstid och dina rättigheter." status="approved" crumbs={[{name:"Helsingborg",href:"/"},{name:"Dina personuppgifter"}]}>
+<div class="wrap"><article class="prose"><h1>Dina personuppgifter</h1>
+<p class="lead">Här beskriver vi hur vi behandlar uppgifterna du lämnar när du ber om ett hembesök.</p>
+<h2>Personuppgiftsansvarig</h2><p>{company.legalName}, org.nr {company.orgNumber}, som driver Dränering Helsingborg, är personuppgiftsansvarig. Kontakt: <a href={`mailto:${company.email}`}>{company.email}</a>.</p>
+<h2>Vilka uppgifter vi behandlar</h2><p>Det du skriver i formuläret: namn, telefonnummer och/eller e-postadress, ort eller postnummer, fastighetstyp, tjänst, beskrivning av problemet, önskad tid och hur du vill bli kontaktad. Skriv inte personnummer eller känsliga uppgifter i beskrivningen.</p>
+<h2>Varför och med vilket stöd</h2><p>Vi använder uppgifterna för att besvara din förfrågan, boka hembesök och ta fram en offert. Behandlingen är nödvändig för åtgärder som du har begärt innan ett eventuellt avtal ingås (artikel 6.1 b i dataskyddsförordningen). Blir det ett uppdrag behandlar vi uppgifterna för att fullgöra avtalet, hantera ROT-avdraget och uppfylla bokföringsskyldigheten.</p>
+<h2>Vem som får uppgifterna</h2><ul>
+<li><strong>Våra underentreprenörer.</strong> Vi lämnar de uppgifter som behövs till den underentreprenör som ska göra hembesöket eller utföra arbetet.</li>
+<li><strong>Cloudflare</strong> driftar webbplatsen, databasen och spamskyddet (Turnstile) för vår räkning. Förfrågningarna lagras i en databas inom EU. Cloudflare kan i vissa fall behandla uppgifter utanför EU/EES, och då med stöd av EU-kommissionens beslut eller standardavtalsklausuler.</li>
+<li><strong>Skatteverket</strong> när vi ansöker om ROT-avdrag åt dig.</li></ul>
+<p>Vi säljer aldrig dina uppgifter.</p>
+<h2>Hur länge vi sparar uppgifterna</h2><p>Förfrågningar som inte leder till ett uppdrag raderas automatiskt efter 12 månader. Blir det ett uppdrag sparar vi uppgifterna så länge som behövs för avtalet och garantin, och räkenskapsinformation så länge bokföringslagen kräver.</p>
+<h2>Dina rättigheter</h2><p>Du kan begära att få veta vilka uppgifter vi har om dig, få dem rättade eller raderade, begränsa behandlingen eller invända mot den. Mejla <a href={`mailto:${company.email}`}>{company.email}</a>. Om du är missnöjd kan du klaga hos Integritetsskyddsmyndigheten (IMY).</p>
+<h2>Statistik</h2><p>Vi mäter besök med Cloudflare Web Analytics, som inte använder kakor och inte identifierar dig. Läs mer under <a href="/kakor/">kakor</a>.</p>
 </article></div></Base>

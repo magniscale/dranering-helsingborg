@@ -17,6 +17,7 @@ const tiles = [["Källaren luktar unket", "unken-lukt-kallare"], ["Väggen har f
 const verified = new Set(company.verifiedCoverage);
 const liveAreas = areas.filter((a) => MODE === "preview" || verified.has(a.slug));
 const faq = [
+ { q: "Vad kostar hembesöket?", a: "Ingenting. Hembesöket är kostnadsfritt och förpliktar inte till något." },
  { q: "Vad ingår i ett hembesök?", a: "Vi går igenom husets grund, marknivåer, vattenvägar och vad du har märkt. Därefter föreslår vi vilken omfattning som är lämplig och vad som behöver undersökas vidare." },
  { q: "Vad är skillnaden mellan fuktskydd och dränering?", a: "Dränering avleder vatten. Fuktskydd begränsar fuktbelastningen på konstruktionen. Båda behöver fungera tillsammans." },
  { q: "Vad betyder vit beläggning på en källarvägg?", a: "Salt kan kristallisera när vatten transporteras genom materialet. Det visar inte ensamt var fukten kommer från." },
@@ -29,10 +30,11 @@ const ex = examples[0];
 ---
 <Base title="Dränering Helsingborg – dränering av hus och tomt | Boka hembesök" description="Dränering i Helsingborg: förstå fuktproblemet, jämför lösningar och boka hembesök. Tydlig prisstruktur, ROT när villkoren uppfylls och skriftliga garantivillkor." status="approved"
  crumbs={[{ name: "Helsingborg", href: "/" }, { name: "Startsida" }]}
- schema={[{ "@context": "https://schema.org", "@type": "WebSite", name: "Dränering Helsingborg", url: Astro.site!.origin + "/", inLanguage: "sv-SE" }]}>
+ schema={[{ "@context": "https://schema.org", "@type": "WebSite", name: "Dränering Helsingborg", url: Astro.site!.origin + "/", inLanguage: "sv-SE" },
+  { "@context": "https://schema.org", "@type": "Organization", name: "Dränering Helsingborg", legalName: company.legalName, taxID: company.orgNumber, email: company.email, url: Astro.site!.origin + "/", logo: Astro.site!.origin + "/favicon.svg", areaServed: [{ "@type": "City", name: "Helsingborg" }, ...liveAreas.map((a) => ({ "@type": "Place", name: a.name }))] }]}>
 
 <!-- 01 Intro -->
-<PageHero title="Dränering i Helsingborg" lead="Fukt i källaren eller vatten vid grunden? Ett hembesök ger underlag för att välja rätt åtgärd." service="dranering" image="husgrund" tiles={tiles}>
+<PageHero title="Dränering i Helsingborg" lead="Fukt i källaren eller vatten vid grunden? Ett kostnadsfritt hembesök ger underlag för att välja rätt åtgärd – sedan får du ett fast pris." service="dranering" image="husgrund" tiles={tiles}>
   <a slot="actions" class="btn sec" href="/pris/">Läs om pris</a>
 </PageHero>
 
@@ -55,10 +57,10 @@ const ex = examples[0];
 <section class="band" aria-labelledby="h-arbete"><div class="wrap">
   <p class="eyebrow">Arbetsgång</p><h2 id="h-arbete">Från platsbesök till återställning</h2>
   <ol class="steps-row">
-    <li><strong>Hembesök</strong><span>Vi bedömer fuktbilden, grunden och vattnets väg.</span></li>
-    <li><strong>Offert</strong><span>Skriftlig offert med omfattning, moment och risker.</span></li>
-    <li><strong>Arbete</strong><span>Ledningskontroll, etappvis schakt, installation och kontroll.</span></li>
-    <li><strong>Överlämning</strong><span>Återställning, dokumentation och genomgång med dig.</span></li>
+    <li><strong>Hembesök</strong><span>Kostnadsfritt. Vi bedömer fuktbilden, grunden och vattnets väg.</span></li>
+    <li><strong>Offert</strong><span>Skriftlig offert med fast pris, omfattning och tidsplan.</span></li>
+    <li><strong>Arbete</strong><span>Egna maskiner och certifierade underentreprenörer. Vi projektleder.</span></li>
+    <li><strong>Överlämning</strong><span>Återställning, genomgång, garanti och ROT-avdrag som vi sköter.</span></li>
   </ol>
 </div></section>
 
@@ -66,7 +68,7 @@ const ex = examples[0];
 <section class="band paper" aria-labelledby="h-pris"><div class="wrap">
   <p class="eyebrow">Ekonomi</p><h2 id="h-pris">Vad påverkar priset?</h2>
   <ul class="chips"><li>Arbete</li><li>Åtkomst</li><li>Material</li><li>Återställning</li></ul>
-  <p style="margin-top:16px;max-width:72ch">Djup, omkrets, jord, åtkomst, material, massor och återställning avgör. Offerten skiljer på arbete, maskin, material, transport och återställning, och på vad som kan vara berättigat till ROT. Individuell offert lämnas efter hembesök.</p>
+  <p style="margin-top:16px;max-width:72ch">Djup, omkrets, jord, åtkomst, material, massor och återställning avgör. Offerten skiljer på arbete, maskin, material, transport och återställning, och på vad som kan vara berättigat till ROT. Efter det kostnadsfria hembesöket får du en offert med fast pris, och vi sköter ROT-avdraget åt dig.</p>
   <div class="note warn"><span class="badge">Fiktivt exempel</span> <a href="/exempel/">Räkneexemplet</a> är en konstruerad kalkyl, inte ett utfört arbete och inte ett marknadspris ({ex.label}).</div>
   <div class="actions"><a class="btn sec" href="/pris/">Så räknas priset</a></div>
 </div></section>
@@ -103,7 +105,7 @@ const ex = examples[0];
 <!-- 10 Kontakt -->
 <section class="band ink" aria-labelledby="h-kontakt"><div class="wrap">
   <p class="eyebrow">Kontakt</p><h2 id="h-kontakt">Berätta om din fastighet</h2>
-  <p class="lead">Vid hembesöket går vi igenom husets förutsättningar och vilken omfattning som är lämplig. En förfrågan är inte en bekräftad bokning; vi återkommer om tid.</p>
+  <p class="lead">Vid hembesöket går vi igenom husets förutsättningar och vilken omfattning som är lämplig. Hembesöket är kostnadsfritt och vi svarar inom 48 timmar. En förfrågan är inte en bekräftad bokning.</p>
   <div class="actions"><CTA service="dranering" /></div>
 </div></section>
 </Base>

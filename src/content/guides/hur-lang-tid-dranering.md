@@ -15,11 +15,11 @@ cta: "Boka hembesök"
 faq: [{"q": "Kan någon säga exakt hur lång tid min dränering tar?", "a": "Inte före hembesök. Först när omkrets, djup, åtkomst och eventuella hinder är kända går det att göra en rimlig tidsplan, och även den kan påverkas av väder och fynd i marken."}, {"q": "Kan vi bo kvar i huset under arbetet?", "a": "Ofta ja, men passage till entré, buller, vatten och el samt åtkomst till garage eller uppfart kan påverkas tidvis. Ta upp detta vid hembesöket."}, {"q": "Vad gör regn eller tjäle med tidsplanen?", "a": "Blöt eller frusen mark kan göra schakt och återfyllnad svårare och ibland kräva uppehåll. Utföraren bör förklara hur sådana avbrott hanteras i planen."}, {"q": "Hur får jag veta om tidsplanen ändras?", "a": "Fråga vem som är din kontaktperson och hur ändringar meddelas, till exempel per telefon eller skriftligt, så att du slipper gissa."}]
 checklist: []
 relatedGuides: ["dranera-vinter", "hur-gar-dranering-till"]
-author: "Redaktionen"
-reviewer: null
+author: "Dränering Helsingborg"
+reviewer: "Markentreprenör, Dränering Helsingborg"
 draftedAt: "2026-12-04"
-publishedAt: null
-status: "draft"
+publishedAt: "2026-12-05"
+status: "approved"
 ---
 ## Omkrets och djup
 Den enklaste förklaringen till varför två dräneringar tar olika lång tid är storleken på arbetet. Ett litet hus med grund grävd en bit ner kräver mindre schakt än en stor villa med källare, där man behöver gå djupare längs hela muren. Ju mer jord som ska flyttas, desto fler arbetsmoment blir det, och varje moment kräver sin tid.

@@ -11,9 +11,9 @@ relatedServices: ["dranering", "husgrunder", "tomtplanering", "markforstarkning"
 sources: ["LED", "AV", "NV", "SGI"]
 image: "schakt"
 core: true
-reviewer: null
-reviewedAt: null
-status: "draft"
+reviewer: "Markentreprenör, Dränering Helsingborg"
+reviewedAt: "2026-12-05"
+status: "approved"
 ---
 ## Vad ingår?
 

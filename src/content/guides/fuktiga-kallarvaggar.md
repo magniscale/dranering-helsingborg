@@ -15,11 +15,11 @@ cta: "Boka hembesök"
 faq: [{"q": "Räcker det att måla väggen med fuktspärrande färg?", "a": "Oftast inte. Färgen kan dölja symptomen en tid, men om fukten kommer inifrån väggen kan färgen släppa. Orsaken bör utredas innan ett nytt ytskikt väljs."}, {"q": "Hur ser jag om fukten kommer utifrån?", "a": "Fukt som är tydligast nära golvet, förändras efter regn och följer väggar mot mark pekar ofta utåt. Det är en ledtråd, inte ett bevis, och en mätning ger bättre underlag."}, {"q": "Är en fuktig vägg alltid ett dräneringsproblem?", "a": "Nej. Kondens, ett läckande rör, otäta genomföringar eller ytvatten vid sockeln kan ge liknande fläckar. Dränering är aktuell först när markvatten är den bekräftade orsaken."}, {"q": "Kan jag mäta fukten själv?", "a": "En enkel fuktmätare kan ge en fingervisning, men värdena beror på materialet och mätmetoden. Behöver du ett underlag för beslut är en fackmässig mätning att föredra."}]
 checklist: []
 relatedGuides: ["kondens-eller-markfukt", "mogel-i-kallaren"]
-author: "Redaktionen"
-reviewer: null
+author: "Dränering Helsingborg"
+reviewer: "Markentreprenör, Dränering Helsingborg"
 draftedAt: "2026-12-04"
-publishedAt: null
-status: "draft"
+publishedAt: "2026-12-05"
+status: "approved"
 ---
 ## Var fläckarna sitter
 

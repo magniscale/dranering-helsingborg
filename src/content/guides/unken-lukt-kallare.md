@@ -15,11 +15,11 @@ cta: "Boka hembesök"
 faq: [{"q": "Betyder unken lukt att jag behöver dränera?", "a": "Inte nödvändigtvis. Lukten kan komma från kondens, dålig ventilation, förvarade textilier eller ett läckage. Dränering är aktuellt först om utredningen visar att vatten från marken är orsaken."}, {"q": "Kan jag ta bort lukten med luktdödare eller avfuktare?", "a": "Det kan dämpa upplevelsen en tid, men om fuktkällan finns kvar kommer lukten ofta tillbaka. Avfuktning kan vara en del av lösningen, men den ersätter inte en utredning."}, {"q": "Varför luktar det mer på sommaren?", "a": "Varm och fuktig uteluft som kommer in i en sval källare kan kondensera på kalla ytor. Då kan det lukta mer under sommarhalvåret trots att marken är lika fuktig som vanligt."}, {"q": "Hur vet jag om lukten är farlig?", "a": "Det går inte att avgöra på lukten. Har du hälsobesvär som du kopplar till inomhusmiljön bör du kontakta vården. Lukt av avlopp eller gas ska alltid tas på allvar och kan kräva att du kontaktar en fackman direkt."}]
 checklist: []
 relatedGuides: ["fuktiga-kallarvaggar", "kondens-eller-markfukt"]
-author: "Redaktionen"
-reviewer: null
+author: "Dränering Helsingborg"
+reviewer: "Markentreprenör, Dränering Helsingborg"
 draftedAt: "2026-12-04"
-publishedAt: null
-status: "draft"
+publishedAt: "2026-12-05"
+status: "approved"
 ---
 ## Lukten: jordig, kemisk eller avlopp
 

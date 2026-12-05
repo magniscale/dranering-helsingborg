@@ -15,11 +15,11 @@ cta: "Boka hembesök"
 faq: [{"q": "Vad är ett tecken på att stödmuren är farlig?", "a": "Märkbar lutning framåt, bukter, öppnade sprickor, stenar som lossnat och jord som läcker ut är varningssignaler. Håll avstånd och låt en specialist bedöma muren innan du går nära."}, {"q": "Varför är vatten ett problem för stödmurar?", "a": "Vatten bakom muren ökar belastningen och kan frysa. Därför är avledning av vatten ofta en viktig del av hur en mur ska fungera. Ett igensatt utlopp kan alltså vara en varningssignal."}, {"q": "Behöver jag bygglov för en stödmur?", "a": "Det beror på murens höjd, läge och hur marken används. Reglerna avgörs av kommunen, så kontakta Helsingborgs stad innan du bygger eller ändrar en mur."}, {"q": "Kan jag lasta jord eller material ovanför muren?", "a": "Det ökar belastningen och kan vara farligt. Placera inte tunga saker, snö i högar eller jordmassor nära kanten ovanför en mur utan att veta vad den klarar."}]
 checklist: []
 relatedGuides: ["forbered-hembesok", "forbered-skyfall"]
-author: "Redaktionen"
-reviewer: null
+author: "Dränering Helsingborg"
+reviewer: "Markentreprenör, Dränering Helsingborg"
 draftedAt: "2026-12-04"
-publishedAt: null
-status: "draft"
+publishedAt: "2026-12-05"
+status: "approved"
 ---
 ## Lutning, bukter och sprickor
 
