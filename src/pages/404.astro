@@ -1,4 +1,6 @@
 ---
 import Base from "../layouts/Base.astro";
 ---
-<Base title="Sidan finns inte" description="Sidan kunde inte hittas." noindex><div class="wrap"><article class="prose"><h1>Sidan hittades inte</h1><p>Försök med <a href="/guider/">guiderna</a>, <a href="/ordbok/">ordboken</a> eller <a href="/tjanster/">tjänsterna</a>.</p></article></div></Base>
+<Base title="Sidan kunde inte hittas" description="Sidan kunde inte hittas." noindex crumbs={[{name:"Helsingborg",href:"/"},{name:"Felsida"}]}><div class="wrap"><article class="prose">
+<p class="eyebrow" style="margin-top:16px">404</p><h1>Sidan kunde inte hittas</h1><p class="lead">Adressen kan ha ändrats. Börja från en av sidorna nedan.</p>
+<div class="actions"><a class="btn sec" href="/guider/">Guider</a><a class="btn sec" href="/ordbok/">Ordbok</a><a class="btn sec" href="/tjanster/">Tjänster</a><a class="btn" href="/boka-hembesok/">Boka hembesök</a></div></article></div></Base>

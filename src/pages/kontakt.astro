@@ -1,7 +1,7 @@
 ---
 import Base from "../layouts/Base.astro"; import CTA from "../components/CTA.astro"; import { company } from "../lib/site";
 ---
-<Base title="Kontakt – Dränering Helsingborg" description="Kontakta Dränering Helsingborg om dränering, fukt och dagvatten. Skicka en förfrågan om hembesök." status="draft" crumbs={[{name:"Start",href:"/"},{name:"Kontakt"}]}>
+<Base title="Kontakt – Dränering Helsingborg" description="Kontakta Dränering Helsingborg om dränering, fukt och dagvatten. Skicka en förfrågan om hembesök." status="draft" crumbs={[{name:"Helsingborg",href:"/"},{name:"Kontakt"}]}>
 <div class="wrap"><article class="prose"><h1>Kontakt</h1>
 <div class="note warn"><span class="badge">UTKAST</span> Telefon, e-post och öppettider är inte verifierade.</div>
 <p>Det snabbaste sättet är att <a href="/boka-hembesok/">skicka en förfrågan om hembesök</a>.</p>{company.phone && <p>Telefon: {company.phone}</p>}{company.email && <p>E-post: {company.email}</p>}

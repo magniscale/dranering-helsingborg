@@ -3,25 +3,46 @@ import Base from "../layouts/Base.astro"; import { company } from "../lib/site";
 const core = services.filter((s: any) => ["dranering","kallardranering","fuktskydd","tomtdranering","dagvatten","stenkista","oversvamningsskydd","va-arbeten","markarbeten","husgrunder"].includes(s.slug));
 const siteKey = import.meta.env.PUBLIC_TURNSTILE_SITE_KEY ?? "1x00000000000000000000AA"; // Cloudflares publika testnyckel
 ---
-<Base title="Boka hembesök – dränering i Helsingborg" description="Skicka en förfrågan om hembesök för dränering, fukt eller dagvatten i Helsingborg. Förfrågan är inte en bindande tidsbokning." status="approved" noindex crumbs={[{name:"Start",href:"/"},{name:"Boka hembesök"}]}>
-<div class="wrap"><article class="prose"><h1>Boka hembesök</h1>
-<p class="answer">Skicka en förfrågan så kontaktar vi dig för att avtala tid. Förfrågan är inte en bindande tidsbokning; en tid gäller först när vi bekräftat den.</p>
+<Base title="Boka hembesök – dränering i Helsingborg" description="Skicka en förfrågan om hembesök för dränering, fukt eller dagvatten i Helsingborg. Förfrågan är inte en bindande tidsbokning." status="approved" noindex crumbs={[{name:"Helsingborg",href:"/"},{name:"Bokning"}]}>
+<div class="wrap" style="padding-bottom:72px">
+<h1>Boka hembesök</h1>
+<p class="lead">Berätta om fastigheten så kontaktar vi dig för att avtala tid. Förfrågan är inte en bindande tidsbokning; en tid gäller först när vi bekräftat den.</p>
+<div class="bookgrid">
+<div class="form-card">
+<ol class="stepnav" id="stepnav"><li data-step="1" aria-current="step">1&nbsp; Fastigheten</li><li data-step="2">2&nbsp; Kontakt</li></ol>
+<div class="alert error" id="alert" role="alert" tabindex="-1" hidden><h2>Förfrågan kunde inte skickas.</h2><p id="alert-text">Dina svar finns kvar. Kontrollera anslutningen och försök igen.</p><button class="btn" type="button" id="retry">Försök igen</button></div>
 <form id="lead" method="post" action="/api/lead" novalidate>
-<label for="service">Tjänst</label><select id="service" name="service" required>{core.map((s: any) => <option value={s.slug}>{s.name}</option>)}</select>
-<label for="area">Ort eller postnummer</label><input id="area" name="area" autocomplete="postal-code" required>
-<label for="propertyType">Fastighetstyp</label><select id="propertyType" name="propertyType" required><option value="villa">Villa</option><option value="radhus">Radhus</option><option value="fritidshus">Fritidshus</option><option value="brf">Bostadsrättsförening</option><option value="foretag">Företag</option><option value="annat">Annat</option></select>
-<label for="description">Beskriv problemet</label><textarea id="description" name="description" required maxlength="2000"></textarea><p class="meta">Skriv inte personnummer. Ladda inte upp filer; vi ber om bilder senare vid behov.</p>
-<label for="name">Namn</label><input id="name" name="name" autocomplete="name" required>
-<label for="phone">Telefon</label><input id="phone" name="phone" type="tel" autocomplete="tel"><label for="email">E-post</label><input id="email" name="email" type="email" autocomplete="email"><p class="meta">Ange minst ett av telefon och e-post.</p>
-<label for="contactPref">Önskad kontakt</label><select id="contactPref" name="contactPref"><option value="valfritt">Valfritt</option><option value="telefon">Telefon</option><option value="epost">E-post</option></select>
-<label for="preferredTime">Önskad tid (frivilligt)</label><input id="preferredTime" name="preferredTime" maxlength="200">
-<div class="hp" aria-hidden="true"><label for="website">Lämna tomt</label><input id="website" name="website" tabindex="-1" autocomplete="off"></div>
-<p><label style="display:flex;gap:10px;font-weight:400"><input type="checkbox" name="consent" id="consent" style="width:24px;min-height:24px" required> <span>Jag har läst <a href="/integritet/">hur mina uppgifter används</a> och godkänner att ni kontaktar mig om förfrågan.</span></label></p>
-<div class="cf-turnstile" data-sitekey={siteKey}></div>
-<p id="status" role="alert" tabindex="-1"></p>
-<p><button class="btn" type="submit" id="send">Skicka förfrågan</button></p>
-{company.phone ? <p>Hellre telefon? Ring <a href={`tel:${company.phone}`}>{company.phone}</a>.</p> : <p class="meta">Telefonnummer publiceras när det är verifierat.</p>}
-</form></article></div>
+<fieldset id="step1"><legend>Fastigheten</legend><div class="fgrid">
+  <div><label for="service">Vilken tjänst gäller det?</label><select id="service" name="service" required>{core.map((s: any) => <option value={s.slug}>{s.name}</option>)}</select></div>
+  <div><label for="area">Ort eller postnummer</label><input id="area" name="area" autocomplete="postal-code" required minlength="2" placeholder="Helsingborg"></div>
+  <div class="full"><label for="propertyType">Fastighetstyp</label><select id="propertyType" name="propertyType" required><option value="villa">Villa</option><option value="radhus">Radhus</option><option value="fritidshus">Fritidshus</option><option value="brf">Bostadsrättsförening</option><option value="foretag">Företag</option><option value="annat">Annat</option></select></div>
+  <div class="full"><label for="description">Vad har du märkt?</label><textarea id="description" name="description" required minlength="10" maxlength="2000" aria-describedby="desc-hint" placeholder="Till exempel fuktfläckar vid källartrappan efter regn."></textarea><p class="hint" id="desc-hint">Skriv inte personnummer. Ladda inte upp filer; vi ber om bilder senare vid behov.</p></div>
+</div>
+<div class="actions"><button class="btn" type="button" id="next">Fortsätt till kontaktuppgifter</button></div>
+</fieldset>
+<fieldset id="step2"><legend>Kontakt</legend><div class="fgrid">
+  <div class="full"><label for="name">Namn</label><input id="name" name="name" autocomplete="name" required minlength="2"></div>
+  <div class="full"><label for="contactPref">Hur vill du bli kontaktad?</label><select id="contactPref" name="contactPref"><option value="valfritt">Valfritt</option><option value="telefon">Telefon</option><option value="epost">E-post</option></select></div>
+  <div><label for="phone">Telefon</label><input id="phone" name="phone" type="tel" autocomplete="tel" aria-describedby="contact-hint"></div>
+  <div><label for="email">E-post</label><input id="email" name="email" type="email" autocomplete="email" aria-describedby="contact-hint"></div>
+  <p class="hint full" id="contact-hint" style="margin-top:-8px">Ange minst ett av telefon och e-post.</p>
+  <div class="full"><label for="preferredTime">Önskad tid <span style="font-weight:400">(frivilligt)</span></label><input id="preferredTime" name="preferredTime" maxlength="200"></div>
+  <div class="hp" aria-hidden="true"><label for="website">Lämna tomt</label><input id="website" name="website" tabindex="-1" autocomplete="off"></div>
+  <div class="full"><label class="check" for="consent"><input type="checkbox" name="consent" id="consent" required> <span>Jag har läst <a href="/integritet/">hur mina uppgifter används</a> och godkänner att ni kontaktar mig om förfrågan.</span></label></div>
+  <div class="full"><div class="cf-turnstile" data-sitekey={siteKey}></div></div>
+</div>
+<p id="status" class="status" role="status" aria-live="polite"></p>
+<div class="actions"><button class="btn" type="submit" id="send">Skicka förfrågan</button><button class="btn sec" type="button" id="back">Tillbaka</button></div>
+</fieldset>
+</form>
+{company.phone ? <p style="margin-top:24px">Hellre telefon? Ring <a href={`tel:${company.phone}`}>{company.phone}</a>.</p> : <p class="meta" style="margin-top:24px">Telefonnummer publiceras när det är verifierat.</p>}
+</div>
+<aside class="aside" aria-label="Så går det till">
+  <h2>Steg 1 · Fastigheten</h2><p>Tjänst, ort, fastighetstyp och en kort beskrivning av vad du har märkt.</p>
+  <h2>Steg 2 · Kontakt</h2><p>Namn, hur du vill bli kontaktad och, om du vill, önskad tid. Läs <a href="/integritet/">hur vi hanterar dina uppgifter</a>.</p>
+  <h2>När du har skickat</h2><p>Du får en kvittens på skärmen. Vi återkommer för att avtala tid för hembesöket. Läs gärna <a href="/guider/forbered-hembesok/">hur du förbereder hembesöket</a>.</p>
+</aside>
+</div></div>
 <script src="../scripts/form.ts"></script>
 <script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
 </Base>

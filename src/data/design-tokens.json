@@ -1,27 +1,15 @@
 {
-  "version": "2.0",
-  "layoutReference": "https://vast-bygg-anlaggning.vexxa.chatgpt.site/",
-  "paletteInspiration": "Helsingborgs IF, egna färgkoder; ingen klubbkoppling",
+  "version": "3.0",
+  "source": "Dränering Helsingborg – Designguide utgåva 01 (2026)",
   "colors": {
-    "primary": "#B91C2B",
-    "primaryHover": "#991625",
-    "secondary": "#174A93",
-    "text": "#162A44",
-    "background": "#FFFFFF",
-    "surface": "#F5F7FA",
-    "infoSurface": "#EDF3FA",
-    "border": "#D7DFEB",
-    "onPrimary": "#FFFFFF",
-    "onSecondary": "#FFFFFF",
-    "focus": "#174A93",
-    "warning": "#9A3412"
+    "signalrod": "#E10F21", "signalrodPekare": "#C00D1C", "signalrodNedtryckt": "#9E0A17",
+    "havsbla": "#006BB1", "black": "#132D45", "isbla": "#E6F2F8", "papper": "#F5F7F7", "vit": "#FFFFFF",
+    "dampadText": "#4A6072", "linje": "#C9D6DE", "faltkant": "#6B7F8E", "inaktiv": "#DCE3E8"
   },
-  "usage": {
-    "primary": "Boka hembesök",
-    "secondary": "Länkar och sekundära CTA",
-    "text": "Rubriker, brödtext, footer med vit text"
-  },
-  "motion": "none",
-  "referenceStatus": "not verified in this environment",
-  "overrideReferenceColors": true
+  "usage": { "signalrod": "Primär bokning, sparsamt", "havsbla": "Länkar och fokus", "black": "Text och sidfot", "isbla": "Faktarutor och principbilder", "papper": "Sektionsbakgrund" },
+  "contrast": { "vitPaSignalrod": "4,89:1", "vitPaHavsbla": "5,62:1" },
+  "typography": { "family": "Arial, Liberation Sans", "weights": [400, 700], "h1": "52/56 (mobil 34/38)", "h2": "36/42 (mobil 28/34)", "h3": "24/30 (mobil 22/28)", "body": "18/28 (mobil 17/26)", "ui": "16/20 vikt 700", "caption": "14/20" },
+  "grid": { "desktop": "från 1024 px, 12 kolumner, 24 px mellanrum, maxbredd 1200 px", "tablet": "768–1023 px, menyknapp", "mobile": "under 768 px, 20 px ytterkant", "rhythm": [8, 16, 24, 32, 48, 64], "sections": "64–80 px", "measure": "60–72 tecken" },
+  "button": { "height": 48, "paddingX": 20, "radius": 6 },
+  "motion": "none"
 }

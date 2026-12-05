@@ -1,20 +1,25 @@
 ---
 import { getCollection } from "astro:content"; import Base from "../../layouts/Base.astro"; import { isLive } from "../../lib/site";
+import PageHero from "../../components/PageHero.astro"; import Card from "../../components/Card.astro";
 const guides = (await getCollection("guides")).filter((g) => isLive(g.data.status));
 const cats = ["Problem", "Process", "Produkt", "Pris och ROT", "DIY", "Lokalt"].filter((c) => guides.some((g) => g.data.category === c));
 ---
-<Base title="Guider om dränering, fukt och dagvatten i Helsingborg" description="Kunskapsbank med guider om fukt i källare, dränering, material, pris och ROT samt lokala frågor i Helsingborg. Svar först, därefter fördjupning." crumbs={[{name:"Start",href:"/"},{name:"Guider"}]}>
-<div class="wrap"><h1>Guider om dränering och fukt</h1><p>Svar på vanliga frågor om fuktiga källare, dränering, material, pris och lokala förhållanden.</p>
-<form role="search" id="guide-search" style="max-width:520px"><label for="gq">Sök i guiderna</label><input id="gq" type="search" autocomplete="off" placeholder="t.ex. mögel, pris, Pordrän"><p id="gcount" class="meta" aria-live="polite"></p></form>
-{cats.map((c) => <section data-cat><h2>{c}</h2><div class="grid">{guides.filter((g) => g.data.category === c).map((g) => <div class="card" data-guide><a class="stretch" href={`/guider/${g.data.slug}/`}><h3>{g.data.title}</h3><p>{g.data.description}</p></a></div>)}</div></section>)}
-<p id="gnone" hidden>Inga guider matchar sökningen. Rensa sökningen eller <a href="/ordbok/">sök i ordboken</a>.</p></div>
+<Base title="Guider om dränering, fukt och dagvatten i Helsingborg" description="Kunskapsbank med guider om fukt i källare, dränering, material, pris och ROT samt lokala frågor i Helsingborg. Svar först, därefter fördjupning." crumbs={[{name:"Helsingborg",href:"/"},{name:"Kunskapsbank"}]}>
+<PageHero title="Guider för husägare" lead="Svar på vanliga frågor om fuktiga källare, dränering, material, pris och lokala förhållanden. Svaret först, därefter fördjupning." image="husgrund" cta={false} tiles={cats.slice(0, 3).map((c) => ({ label: c, href: `#kat-${c.toLowerCase().replace(/[^a-zåäö]+/g, "-")}` }))}>
+  <form role="search" id="guide-search" class="search" style="margin-top:24px" onsubmit="return false"><label for="gq">Sök i kunskapsbanken</label><input id="gq" type="search" autocomplete="off" placeholder="Sök på problem eller ämne"><p id="gcount" class="meta" aria-live="polite"></p></form>
+</PageHero>
+<div class="band paper" style="padding-top:48px"><div class="wrap">
+{cats.map((c) => <section data-cat aria-labelledby={`kat-${c.toLowerCase().replace(/[^a-zåäö]+/g, "-")}`}><h2 id={`kat-${c.toLowerCase().replace(/[^a-zåäö]+/g, "-")}`} style="margin-top:40px">{c}</h2><div class="grid">{guides.filter((g) => g.data.category === c).map((g) => <div data-guide style="display:contents"><Card href={`/guider/${g.data.slug}/`} title={g.data.title} text={g.data.description} more="Läs guiden" /></div>)}</div></section>)}
+<div id="gnone" class="empty" hidden><h2>Inga träffar</h2><p>Prova ett annat ord eller <a href="/guider/" id="gall">visa alla guider</a>. Du kan också <a href="/ordbok/">söka i ordboken</a>.</p></div>
+</div></div>
 <script>
 import { norm } from "../../lib/text.ts";
 const q = document.getElementById("gq") as HTMLInputElement, cards = [...document.querySelectorAll<HTMLElement>("[data-guide]")];
 const texts = cards.map((c) => norm(c.textContent ?? ""));
 q.addEventListener("input", () => { const n = norm(q.value); let k = 0;
-  cards.forEach((c, i) => { const hit = !n || texts[i].includes(n); c.hidden = !hit; if (hit) k++; });
+  cards.forEach((c, i) => { const hit = !n || texts[i].includes(n); c.hidden = !hit; (c.firstElementChild as HTMLElement).hidden = !hit; if (hit) k++; });
   document.querySelectorAll<HTMLElement>("[data-cat]").forEach((s) => (s.hidden = ![...s.querySelectorAll<HTMLElement>("[data-guide]")].some((c) => !c.hidden)));
   (document.getElementById("gnone") as HTMLElement).hidden = k > 0; (document.getElementById("gcount") as HTMLElement).textContent = n ? `${k} träffar` : ""; });
+document.getElementById("gall")?.addEventListener("click", (e) => { e.preventDefault(); q.value = ""; q.dispatchEvent(new Event("input")); q.focus(); });
 </script>
 </Base>

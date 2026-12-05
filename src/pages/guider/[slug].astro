@@ -1,7 +1,8 @@
 ---
 import { getCollection, render } from "astro:content";
 import Base from "../../layouts/Base.astro"; import CTA from "../../components/CTA.astro"; import Illustration from "../../components/Illustration.astro";
-import { isLive, srcMap, indexable } from "../../lib/site";
+import Faq from "../../components/Faq.astro"; import Card from "../../components/Card.astro";
+import { isLive, srcMap, indexable, heroFor } from "../../lib/site";
 export async function getStaticPaths() {
   const all = await getCollection("guides"); const services = await getCollection("services");
   return all.filter((g) => isLive(g.data.status)).map((g) => ({ params: { slug: g.data.slug }, props: { g, all, services } }));
@@ -15,15 +16,25 @@ const schema = [
  ...(indexable(d.status) && d.publishedAt ? [{ "@context": "https://schema.org", "@type": "Article", headline: d.title, description: d.description, datePublished: d.publishedAt, author: { "@type": "Organization", name: "Dränering Helsingborg" }, mainEntityOfPage: Astro.site!.origin + url }] : []),
  ...(d.faq.length ? [{ "@context": "https://schema.org", "@type": "FAQPage", mainEntity: d.faq.map((f: any) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })) }] : [])];
 ---
-<Base title={d.seoTitle} description={d.description} status={d.status} path={url} schema={schema} glossary crumbs={[{name:"Start",href:"/"},{name:"Guider",href:"/guider/"},{name:d.title}]}>
-<div class="wrap"><article class="prose"><p class="meta"><a href="/guider/">{d.category}</a> · Redaktör: {d.author} · Fackgranskare: {d.reviewer ?? "ej granskad (utkast)"} · {d.publishedAt ? `Publicerad ${d.publishedAt}` : `Utkast ${d.draftedAt}`}</p>
-<h1>{d.title}</h1><p class="answer">{d.shortAnswer}</p>
-<nav class="toc" aria-label="Innehåll"><strong>Innehåll</strong><ul>{h2.map((h: any) => <li><a href={`#${h.slug}`}>{h.text}</a></li>)}</ul></nav>
-<Illustration id={d.image} eager />
+<Base title={d.seoTitle} description={d.description} status={d.status} path={url} schema={schema} glossary ctaService={main} crumbs={[{name:"Kunskapsbanken",href:"/guider/"},{name:d.category},{name:d.title}]}>
+<div class="wrap ghero">
+  <h1>{d.title}</h1>
+  <p class="kind"><span>Guide</span><span>{d.category}</span></p>
+  <div class="cols">
+    <nav class="toc" aria-labelledby="toc-h"><p class="toc-h" id="toc-h"><strong>I den här guiden</strong></p><ul>{h2.map((h: any) => <li><a href={`#${h.slug}`}>{h.text}</a></li>)}</ul></nav>
+    <Illustration id={heroFor(d.image)} hero eager />
+  </div>
+</div>
+<div class="band paper" style="padding-top:48px"><div class="wrap"><article class="prose">
+<p class="answer"><strong>Kort svar.</strong> {d.shortAnswer}</p>
 <Content />
+<Illustration id={d.image} />
 {d.checklist.length > 0 && <><h2>Checklista</h2><ul>{d.checklist.map((c: string) => <li>{c}</li>)}</ul></>}
-<div class="note"><strong>Nästa steg.</strong> Vill du ha en bedömning på plats? Beskriv vad som behöver undersökas; vi lovar ingen diagnos på distans. <CTA service={main} /></div>
-<h2>Vanliga frågor</h2>{d.faq.map((f: any) => <details><summary><strong>{f.q}</strong></summary><p>{f.a}</p></details>)}
-<h2>Relaterade tjänster och guider</h2><ul>{svc.map((s: any) => <li><a href={`/tjanster/${s.data.slug}/`}>{s.data.title}</a></li>)}{rel.map((r: any) => <li><a href={`/guider/${r.data.slug}/`}>{r.data.title}</a></li>)}</ul>
-<p class="meta">Källor: {d.sources.map((id: string, i: number) => <>{i ? ", " : ""}{srcMap.get(id) ? <a href={srcMap.get(id)!.url} rel="noopener">{srcMap.get(id)!.name}</a> : id}</>)}. Källor är startpunkter och ska kontrolleras mot aktuell version.</p></article></div>
+<div class="note"><strong>Nästa steg.</strong> Vill du ha en bedömning på plats? Beskriv vad som behöver undersökas; vi lovar ingen diagnos på distans.<div class="actions" style="margin-top:16px"><CTA service={main} /></div></div>
+{d.faq.length > 0 && <><h2>Vanliga frågor</h2><Faq items={d.faq} /></>}
+<p class="meta" style="margin-top:32px">Redaktör: {d.author} · Fackgranskare: {d.reviewer ?? "ej granskad (utkast)"} · {d.publishedAt ? `Publicerad ${d.publishedAt}` : `Utkast ${d.draftedAt}`}</p>
+<p class="meta">Källor: {d.sources.map((id: string, i: number) => <>{i ? ", " : ""}{srcMap.get(id) ? <a href={srcMap.get(id)!.url} rel="noopener">{srcMap.get(id)!.name}</a> : id}</>)}. Källor är startpunkter och ska kontrolleras mot aktuell version. Se även <a href="/ordbok/">ordboken</a>.</p>
+</article></div></div>
+{(svc.length > 0 || rel.length > 0) && <section class="band" aria-labelledby="h-vidare"><div class="wrap"><p class="eyebrow">Vidare läsning</p><h2 id="h-vidare" style="margin-top:0">Relaterade tjänster och guider</h2>
+<div class="grid">{svc.map((x: any) => <Card symbol href={`/tjanster/${x.data.slug}/`} title={x.data.title} text={x.data.intro} more="Utforska tjänsten" />)}{rel.map((r: any) => <Card href={`/guider/${r.data.slug}/`} title={r.data.title} text={r.data.description} more="Läs guiden" />)}</div></div></section>}
 </Base>

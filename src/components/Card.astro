@@ -1,0 +1,6 @@
+---
+import Symbol from "./Symbol.astro";
+const { href, title, text = "", more = "", symbol = false, level = 3 } = Astro.props;
+const H = level === 2 ? "h2" : "h3";
+---
+<div class="card">{symbol && <Symbol cls="sym" />}<H><a href={href}>{title}</a></H>{text && <p>{text}</p>}{more && <span class="more" aria-hidden="true">{more}</span>}</div>

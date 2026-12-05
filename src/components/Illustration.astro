@@ -1,6 +1,10 @@
 ---
 import { imgInfo } from "../lib/site";
-const { id, caption = true, eager = false } = Astro.props;
+// hero: principbild i isblå ruta (inledande vy). Annars teknisk illustration med bildtext.
+const { id, caption = true, eager = false, hero = false } = Astro.props;
 const i = imgInfo(id);
+const dims: Record<string, [number, number]> = { husgrund: [294, 219], markyta: [294, 180] };
+const [w, h] = dims[id] ?? [800, 500];
 ---
-{i && <figure style="margin:20px 0"><img src={`/${i.file}`} alt={i.alt} width="800" height="500" loading={eager ? "eager" : "lazy"} decoding="async" fetchpriority={eager ? "high" : "auto"} />{caption && <figcaption class="meta">Principbild, inte byggritning. {i.title}.</figcaption>}</figure>}
+{i && hero && <figure class="pic"><img src={`/${i.file}`} alt={i.alt} width={w} height={h} loading={eager ? "eager" : "lazy"} decoding="async" fetchpriority={eager ? "high" : "auto"} /></figure>}
+{i && !hero && <figure><img src={`/${i.file}`} alt={i.alt} width={w} height={h} loading={eager ? "eager" : "lazy"} decoding="async" />{caption && <figcaption>Principbild, inte byggritning. {i.title}.</figcaption>}</figure>}

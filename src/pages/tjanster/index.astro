@@ -1,10 +1,11 @@
 ---
 import { getCollection } from "astro:content"; import Base from "../../layouts/Base.astro"; import { isLive } from "../../lib/site";
+import PageHero from "../../components/PageHero.astro"; import Card from "../../components/Card.astro";
 const all = (await getCollection("services")).filter((s) => isLive(s.data.status));
 const core = all.filter((s) => s.data.core), more = all.filter((s) => !s.data.core);
 ---
-<Base title="Tjänster – dränering, dagvatten och markarbeten i Helsingborg" description="Översikt över tjänster inom dränering, fuktskydd, dagvatten och markarbeten i Helsingborg. Välj tjänst och boka hembesök." crumbs={[{name:"Start",href:"/"},{name:"Tjänster"}]}>
-<div class="wrap"><h1>Tjänster i Helsingborg</h1><p>Dränering och fukt står i centrum. Dagvatten och markarbeten kompletterar när vattnet behöver ledas bort på rätt sätt.</p>
-<h2>Dränering, fukt och dagvatten</h2><div class="grid">{core.map((s) => <div class="card"><a class="stretch" href={`/tjanster/${s.data.slug}/`}><h3>{s.data.title}</h3><p>{s.data.intro}</p></a></div>)}</div>
-{more.length > 0 && <><h2>Mark och anläggning</h2><div class="grid">{more.map((s) => <div class="card"><a class="stretch" href={`/tjanster/${s.data.slug}/`}><h3>{s.data.title}</h3><p>{s.data.intro}</p></a></div>)}</div></>}</div>
+<Base title="Tjänster – dränering, dagvatten och markarbeten i Helsingborg" description="Översikt över tjänster inom dränering, fuktskydd, dagvatten och markarbeten i Helsingborg. Välj tjänst och boka hembesök." crumbs={[{name:"Helsingborg",href:"/"},{name:"Översikt"}]}>
+<PageHero title="Våra tjänster" lead="Dränering och fukt står i centrum. Dagvatten och markarbeten kompletterar när vattnet behöver ledas bort på rätt sätt." image="husgrund" tiles={[{label:"Dränering, fukt och dagvatten",href:"#karna"},...(more.length ? [{label:"Mark och anläggning",href:"#mark"}] : []),{label:"Boka hembesök",href:"/boka-hembesok/"}]} />
+<section class="band paper" aria-labelledby="karna"><div class="wrap"><h2 id="karna">Dränering, fukt och dagvatten</h2><div class="grid">{core.map((s) => <Card symbol href={`/tjanster/${s.data.slug}/`} title={s.data.title} text={s.data.intro} more="Utforska tjänsten" />)}</div></div></section>
+{more.length > 0 && <section class="band" aria-labelledby="mark"><div class="wrap"><h2 id="mark">Mark och anläggning</h2><div class="grid">{more.map((s) => <Card symbol href={`/tjanster/${s.data.slug}/`} title={s.data.title} text={s.data.intro} more="Utforska tjänsten" />)}</div></div></section>}
 </Base>

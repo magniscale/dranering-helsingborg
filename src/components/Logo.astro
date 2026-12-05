@@ -1,0 +1,5 @@
+---
+import Symbol from "./Symbol.astro";
+const { inverse = false, href = "/" } = Astro.props;
+---
+<a class={inverse ? "brand inv" : "brand"} href={href}><Symbol /><span><span>Dränering</span><span>Helsingborg</span></span></a>

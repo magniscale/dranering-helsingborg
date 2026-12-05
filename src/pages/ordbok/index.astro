@@ -6,18 +6,18 @@ const letterOf = (t: string) => t[0].toLocaleUpperCase("sv");
 const letters = [...new Set(terms.map((t) => letterOf(t.term)))];
 const cats = [...new Set(terms.map((t) => t.category))].sort(sv);
 ---
-<Base title="Dräneringsordbok – 235 begrepp förklarade" description="Sökbar ordbok med 235 begrepp om dränering, fukt, dagvatten, VA, markarbete och ROT. Sök på synonymer, med eller utan å, ä och ö." crumbs={[{name:"Start",href:"/"},{name:"Ordbok"}]}>
-<div class="wrap"><h1>Dräneringsordbok</h1><p>235 begrepp på vanlig svenska. Ordboken är ett redaktionellt underlag och ersätter inte produktanvisningar, myndighetsbeslut eller projektering. Alla poster är utkast tills en fackgranskare godkänt dem.</p>
-<form id="gform" role="search"><label for="gq">Sök begrepp</label><input id="gq" type="search" autocomplete="off" placeholder="t.ex. dränrör, RF, markduk, salpeter, ROT">
-<label for="gcat">Kategori</label><select id="gcat"><option value="">Alla kategorier</option>{cats.map((c) => <option>{c}</option>)}</select>
-<p><button class="btn sec" type="reset" id="greset">Rensa sökning</button></p></form>
-<p id="gcount" class="meta" aria-live="polite">{terms.length} begrepp</p>
-<p id="gnone" hidden>Inga begrepp matchar. Prova en kortare sökning eller rensa filtret.</p>
+<Base title="Dräneringsordbok – 235 begrepp förklarade" description="Sökbar ordbok med 235 begrepp om dränering, fukt, dagvatten, VA, markarbete och ROT. Sök på synonymer, med eller utan å, ä och ö." crumbs={[{name:"Helsingborg",href:"/"},{name:"Ordbok"}]}>
+<div class="wrap" style="padding-bottom:72px"><h1>Ordbok för mark och vatten</h1>
+<p class="lead">Sök bland {terms.length} ord om dränering, fukt och markarbete. Ordboken är ett redaktionellt underlag och ersätter inte produktanvisningar, myndighetsbeslut eller projektering.</p>
+<form id="gform" role="search" class="search" style="margin-top:24px" onsubmit="return false"><label for="gq">Sök på ord</label><input id="gq" type="search" autocomplete="off" placeholder="t.ex. dränrör, RF, markduk, salpeter, ROT">
+<div class="fgrid" style="margin-top:16px;align-items:end"><div><label for="gcat">Kategori</label><select id="gcat"><option value="">Alla kategorier</option>{cats.map((c) => <option>{c}</option>)}</select></div><div><button class="btn sec" type="reset" id="greset">Rensa sökning</button></div></div></form>
+<p id="gcount" class="meta" aria-live="polite" style="margin-top:16px">{terms.length} begrepp{terms.some((t) => t.reviewStatus !== "approved") ? ". Poster märkta utkast är ännu inte fackgranskade." : "."}</p>
+<div id="gnone" class="empty" hidden><h2>Inga träffar</h2><p>Prova ett annat ord, en kortare sökning eller rensa filtret.</p></div>
 <nav aria-label="A till Ö"><ul class="alpha">{letters.map((l) => <li><a href={`#bokstav-${l}`}>{l}</a></li>)}</ul></nav>
-<div id="list">{letters.map((l) => <section data-letter={l} aria-labelledby={`bokstav-${l}`}><h2 id={`bokstav-${l}`} style="margin-bottom:0">{l}</h2><dl class="terms">{terms.filter((t) => letterOf(t.term) === l).map((t) => <div data-id={t.id} data-cat={t.category}>
- <dt id={t.id}><a href={`#${t.id}`} style="color:inherit;text-decoration:none">{t.term}</a> <span class="badge" title="Ej fackgranskad">utkast</span></dt>
+<div id="list">{letters.map((l) => <section data-letter={l} aria-labelledby={`bokstav-${l}`}><h2 id={`bokstav-${l}`}>{l}</h2><dl class="terms">{terms.filter((t) => letterOf(t.term) === l).map((t) => <div data-id={t.id} data-cat={t.category}>
+ <dt id={t.id}><a href={`#${t.id}`} style="color:inherit;text-decoration:none">{t.term}</a>{t.reviewStatus !== "approved" && <> <span class="badge" title="Ej fackgranskad">utkast</span></>}</dt>
  <dd>{t.definition}{t.aliases.length > 0 && <span class="meta"> Även: {t.aliases.join(", ")}.</span>}<br /><span class="meta">{t.category}</span>
- {imgInfo(t.image) && <img src={`/illustrations/${t.image}.svg`} alt={imgInfo(t.image)!.alt} width="100" height="70" loading="lazy" decoding="async" style="display:block;margin-top:4px;border:1px solid var(--line);border-radius:6px" />}</dd></div>)}</dl></section>)}</div>
+ {imgInfo(t.image) && <img src={`/illustrations/${t.image}.svg`} alt={imgInfo(t.image)!.alt} width="100" height="70" loading="lazy" decoding="async" style="display:block;margin-top:8px;background:var(--ice);border-radius:6px" />}</dd></div>)}</dl></section>)}</div>
 <dl class="terms" id="ranked" hidden aria-label="Sökträffar sorterade efter relevans"></dl></div>
 <script>
 import { norm, rank } from "../../lib/text.ts";

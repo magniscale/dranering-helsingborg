@@ -3,30 +3,50 @@ import "../styles.css";
 import { MODE, indexable, company } from "../lib/site";
 import Breadcrumbs from "../components/Breadcrumbs.astro";
 import CTA from "../components/CTA.astro";
-const { title, description, status = "approved", path = Astro.url.pathname, crumbs, schema = [], noindex = false, glossary = false } = Astro.props;
+import Logo from "../components/Logo.astro";
+const { title, description, status = "approved", path = Astro.url.pathname, crumbs, schema = [], noindex = false, glossary = false, ctaService = "" } = Astro.props;
 const canonical = new URL(path, Astro.site).href;
 const robots = noindex || !indexable(status) ? "noindex,nofollow" : "index,follow";
-const nav = [["Tjänster", "/tjanster/"], ["Guider", "/guider/"], ["Ordbok", "/ordbok/"], ["Områden", "/omraden/"], ["Pris", "/pris/"], ["Referenser", "/referenser/"], ["Om oss", "/om-oss/"]];
+// Huvudmeny enligt guiden (s. 6). Pris nås från sidfot, startsida och tjänstesidor.
+const nav = [["Tjänster", "/tjanster/"], ["Guider", "/guider/"], ["Ordbok", "/ordbok/"], ["Områden", "/omraden/"], ["Referenser", "/referenser/"], ["Om oss", "/om-oss/"]];
+const here = Astro.url.pathname;
+const isHere = (h: string) => here === h || (h !== "/" && here.startsWith(h));
 ---
 <!doctype html>
 <html lang="sv"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<script is:inline>document.documentElement.classList.add("js")</script>
 <title>{title}</title><meta name="description" content={description}><link rel="canonical" href={canonical}><meta name="robots" content={robots}>
 <meta property="og:title" content={title}><meta property="og:description" content={description}><meta property="og:type" content="website"><meta property="og:locale" content="sv_SE"><meta property="og:url" content={canonical}>
+<meta name="theme-color" content="#132D45">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 {schema.map((s: object) => <script type="application/ld+json" set:html={JSON.stringify(s)} />)}
 </head><body>
-{MODE === "preview" && <div class="draftbar"><div class="wrap"><strong>Privat förhandsvisning.</strong> Innehållet är utkast som ännu inte fackgranskats. Sidan är inte indexerbar.</div></div>}
-<a href="#main" style="position:absolute;left:-9999px" onfocus="this.style.left='8px'">Hoppa till innehållet</a>
-<header class="site"><div class="wrap"><a class="brand" href="/">Dränering <b>Helsingborg</b></a>
-<nav class="main" aria-label="Huvudmeny"><ul>{nav.map(([n, h]) => <li><a href={h}>{n}</a></li>)}</ul></nav><CTA /></div></header>
+<a class="skip" href="#main">Till innehållet</a>
+{MODE === "preview" && <div class="draftbar"><div class="wrap"><strong>Privat förhandsvisning</strong>Innehållet är utkast som ännu inte fackgranskats. Sidan är inte indexerbar.</div></div>}
+<header class="site"><div class="wrap bar">
+  <Logo />
+  <nav class="main" id="huvudmeny" aria-label="Huvudmeny">
+    <div class="panel-head"><Logo /><button type="button" data-menu-close>Stäng <span aria-hidden="true">×</span></button></div>
+    <ul>{nav.map(([n, h]) => <li><a href={h} aria-current={isHere(h) ? "page" : undefined}>{n}</a></li>)}</ul>
+    <a class="btn panel-cta" href="/boka-hembesok/">Boka hembesök</a>
+  </nav>
+  <button type="button" class="menu-btn" aria-expanded="false" aria-controls="huvudmeny" data-menu-open>Meny <svg viewBox="0 0 18 18" aria-hidden="true"><path d="M2 4h14M2 9h14M2 14h14" stroke="currentColor" stroke-width="2"/></svg></button>
+  <CTA service={ctaService} cls="keep" />
+</div></header>
+<main id="main">
 {crumbs && <Breadcrumbs items={crumbs} />}
-<main id="main"><slot /></main>
-<footer class="site"><div class="wrap"><div class="cols">
-<div><strong>Dränering Helsingborg</strong><p>Dränering, dagvatten och markarbeten. Uppgifter om företag, kontakt, garanti och pris publiceras när de är bekräftade.</p>{company.phone && <p>Telefon: {company.phone}</p>}</div>
-<div><strong>Tjänster</strong><ul><li><a href="/tjanster/dranering/">Dränering av husgrund</a></li><li><a href="/tjanster/kallardranering/">Källardränering</a></li><li><a href="/tjanster/fuktskydd/">Fuktskydd</a></li><li><a href="/tjanster/dagvatten/">Dagvatten</a></li></ul></div>
-<div><strong>Kunskap</strong><ul><li><a href="/guider/">Guider</a></li><li><a href="/ordbok/">Ordbok</a></li><li><a href="/pris/">Pris och ROT</a></li><li><a href="/garanti/">Garanti</a></li></ul></div>
-<div><strong>Företaget</strong><ul><li><a href="/om-oss/">Om oss</a></li><li><a href="/kontakt/">Kontakt</a></li><li><a href="/foretag-och-brf/">Företag och BRF</a></li><li><a href="/integritet/">Integritet</a></li><li><a href="/kakor/">Kakor</a></li><li><a href="/villkor/">Villkor</a></li></ul></div>
-</div></div></footer>
+<slot />
+</main>
+<footer class="site"><div class="wrap">
+  <div class="cols">
+    <div><Logo inverse /><p>Dränering, dagvatten och markarbeten i Helsingborg. Uppgifter om företag, kontakt, garanti och pris publiceras när de är bekräftade.</p>{company.phone && <p>Telefon: <a href={`tel:${company.phone}`}>{company.phone}</a></p>}</div>
+    <div><h2>Tjänster</h2><ul><li><a href="/tjanster/dranering/">Dränering av husgrund</a></li><li><a href="/tjanster/kallardranering/">Källardränering</a></li><li><a href="/tjanster/fuktskydd/">Fuktskydd</a></li><li><a href="/tjanster/dagvatten/">Dagvatten</a></li><li><a href="/tjanster/">Alla tjänster</a></li></ul></div>
+    <div><h2>Kunskap</h2><ul><li><a href="/guider/">Guider</a></li><li><a href="/ordbok/">Ordbok</a></li><li><a href="/pris/">Pris och ROT</a></li><li><a href="/garanti/">Garanti</a></li><li><a href="/exempel/">Illustrativa exempel</a></li></ul></div>
+    <div><h2>Kontakt och besök</h2><ul><li><a href="/boka-hembesok/">Boka hembesök</a></li><li><a href="/kontakt/">Kontakta oss</a></li><li><a href="/foretag-och-brf/">Företag och BRF</a></li><li><a href="/om-oss/">Om oss</a></li><li><a href="/omraden/">Områden</a></li></ul></div>
+  </div>
+  <div class="legal"><a href="/integritet/">Integritet</a><a href="/kakor/">Kakor</a><a href="/villkor/">Villkor</a></div>
+</div></footer>
 {glossary && <div id="term-panel" role="dialog" aria-label="Termförklaring" hidden></div>}
 {glossary && <script src="../scripts/popover.ts"></script>}
+<script src="../scripts/menu.ts"></script>
 </body></html>

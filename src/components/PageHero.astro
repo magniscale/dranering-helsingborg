@@ -1,0 +1,12 @@
+---
+import Illustration from "./Illustration.astro";
+import CTA from "./CTA.astro";
+// Inledande vy enligt guiden: rubrik, ingress, primärknapp och principbild; därunder "På den här sidan".
+const { title, lead, service = "", area = "", image = "husgrund", tiles = [], cta = true, ctaLabel = "Boka hembesök" } = Astro.props as {
+  title: string; lead?: string; service?: string; area?: string; image?: string | null; tiles?: { label: string; href: string }[]; cta?: boolean; ctaLabel?: string };
+---
+<div class="wrap">
+  <div class="hero"><div><h1>{title}</h1>{lead && <p class="lead">{lead}</p>}<slot />{cta && <div class="actions"><CTA service={service} area={area} label={ctaLabel} /><slot name="actions" /></div>}</div>
+  {image && <Illustration id={image} hero eager />}</div>
+  {tiles.length > 0 && <nav class="onpage" aria-labelledby="onpage-h"><p class="eyebrow" id="onpage-h">På den här sidan</p><ul class="tiles">{tiles.slice(0, 3).map((t) => <li><a href={t.href}>{t.label}</a></li>)}</ul></nav>}
+</div>

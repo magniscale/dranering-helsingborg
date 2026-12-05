@@ -2,42 +2,108 @@
 import { getCollection } from "astro:content";
 import Base from "../layouts/Base.astro";
 import CTA from "../components/CTA.astro";
+import PageHero from "../components/PageHero.astro";
 import Illustration from "../components/Illustration.astro";
-import { isLive } from "../lib/site";
+import Card from "../components/Card.astro";
+import Faq from "../components/Faq.astro";
+import { isLive, MODE, company } from "../lib/site";
 import examples from "../data/examples.json";
+import areas from "../data/areas.json";
 const services = (await getCollection("services")).filter((s) => isLive(s.data.status) && s.data.core);
 const guides = (await getCollection("guides")).filter((g) => isLive(g.data.status) && g.data.category === "Problem");
+const bySlug = (s: string) => guides.find((g) => g.data.slug === s);
+const tiles = [["Källaren luktar unket", "unken-lukt-kallare"], ["Väggen har fuktfläckar", "fuktiga-kallarvaggar"], ["Vatten efter regn", "vatten-mot-husgrund"]]
+  .map(([label, slug]) => ({ label, href: bySlug(slug) ? `/guider/${slug}/` : "#symtom" }));
+const verified = new Set(company.verifiedCoverage);
+const liveAreas = areas.filter((a) => MODE === "preview" || verified.has(a.slug));
 const faq = [
- ["Vad är skillnaden mellan fuktskydd och dränering?", "Dränering avleder vatten. Fuktskydd begränsar fuktbelastningen på konstruktionen. Båda behöver fungera tillsammans."],
- ["Vad betyder vit beläggning på en källarvägg?", "Salt kan kristallisera när vatten transporteras genom materialet. Det visar inte ensamt var fukten kommer från."],
- ["Behöver jag ny dränering om golvet är fuktigt?", "Inte nödvändigtvis. Fukt från under plattan, installationer och kondens behöver undersökas."],
- ["Går det att dränera på vintern?", "Det beror på väder, tjäle, säkra arbetsförhållanden och systemets anvisningar."],
- ["Kan jag göra det själv?", "Schakt nära grund kan orsaka ras, skador och ledningsavbrott. Låt sakkunnig bedöma och planera arbetet."],
- ["Hur ofta ska dränering bytas?", "Funktion och skick är avgörande. Ålder kan vara en anledning till undersökning, inte ett automatiskt bytesintervall."],
+ { q: "Vad ingår i ett hembesök?", a: "Vi går igenom husets grund, marknivåer, vattenvägar och vad du har märkt. Därefter föreslår vi vilken omfattning som är lämplig och vad som behöver undersökas vidare." },
+ { q: "Vad är skillnaden mellan fuktskydd och dränering?", a: "Dränering avleder vatten. Fuktskydd begränsar fuktbelastningen på konstruktionen. Båda behöver fungera tillsammans." },
+ { q: "Vad betyder vit beläggning på en källarvägg?", a: "Salt kan kristallisera när vatten transporteras genom materialet. Det visar inte ensamt var fukten kommer från." },
+ { q: "Behöver jag ny dränering om golvet är fuktigt?", a: "Inte nödvändigtvis. Fukt från under plattan, installationer och kondens behöver undersökas." },
+ { q: "Går det att dränera på vintern?", a: "Det beror på väder, tjäle, säkra arbetsförhållanden och systemets anvisningar." },
+ { q: "Kan jag göra det själv?", a: "Schakt nära grund kan orsaka ras, skador och ledningsavbrott. Låt sakkunnig bedöma och planera arbetet." },
+ { q: "Hur ofta ska dränering bytas?", a: "Funktion och skick är avgörande. Ålder kan vara en anledning till undersökning, inte ett automatiskt bytesintervall." },
 ];
 const ex = examples[0];
 ---
 <Base title="Dränering Helsingborg – dränering av hus och tomt | Boka hembesök" description="Dränering i Helsingborg: förstå fuktproblemet, jämför lösningar och boka hembesök. Tydlig prisstruktur, ROT när villkoren uppfylls och skriftliga garantivillkor." status="approved"
+ crumbs={[{ name: "Helsingborg", href: "/" }, { name: "Startsida" }]}
  schema={[{ "@context": "https://schema.org", "@type": "WebSite", name: "Dränering Helsingborg", url: Astro.site!.origin + "/", inLanguage: "sv-SE" }]}>
-<div class="wrap hero"><div><h1>Dränering i Helsingborg</h1>
-<p style="font-size:19px">Vi hjälper dig att förstå fuktproblemen och planera rätt dräneringslösning för ditt hus. Tydlig prisbild, garanti enligt villkor och hjälp hela vägen från hembesök till återställning och ROT.</p>
-<p><CTA service="dranering" /> <a class="btn sec" href="/pris/">Pris och ROT</a></p>
-<p class="meta">Förfrågan är inte en bindande tidsbokning. Tid avtalas separat.</p></div><Illustration id="grundsektion" eager caption={false} /></div>
-<section class="band info"><div class="wrap"><h2 style="margin-top:0">Känner du igen något av detta?</h2>
-<p>Unken lukt, färg som släpper, fuktiga källarväggar, saltutfällningar eller vatten efter regn? Det kan bero på dränering, dagvatten, kondens eller andra fuktkällor.</p>
-<div class="grid">{guides.map((g) => <div class="card"><a class="stretch" href={`/guider/${g.data.slug}/`}><h3>{g.data.title}</h3><p>{g.data.intent}</p></a></div>)}</div></div></section>
-<section class="band"><div class="wrap"><h2 style="margin-top:0">Så fungerar en dränering</h2>
-<p>En dränering leder bort vatten från marken längs grundmuren till ett projekterat utlopp, så att väggen belastas mindre av vatten. Utvändigt fuktskydd, dränerande material och ett perforerat rör arbetar ihop. Läs mer om <a href="/tjanster/dranering/">metod och kontroll vid dränering av husgrund</a>.</p><Illustration id="process" /></div></section>
-<section class="band info"><div class="wrap"><h2 style="margin-top:0">Vad kostar dränering i Helsingborg?</h2>
-<p>Djup, omkrets, jord, åtkomst, material, massor och återställning avgör. Vi skiljer på arbete, maskin, material, transport och återställning, och på vad som kan vara berättigat till ROT. Individuell offert lämnas efter hembesök.</p>
-<p><a class="btn sec" href="/pris/">Så räknas priset</a> <a href="/exempel/">Se fiktivt räkneexempel</a></p>
-<div class="note warn"><span class="badge">FIKTIVT EXEMPEL</span> <a href="/exempel/">Räkneexemplet</a> är en konstruerad kalkyl, inte ett utfört arbete och inte ett marknadspris ({ex.label}).</div></div></section>
-<section class="band"><div class="wrap"><h2 style="margin-top:0">Dränering, dagvatten och markarbeten</h2>
-<div class="grid">{services.map((s) => <div class="card"><a class="stretch" href={`/tjanster/${s.data.slug}/`}><h3>{s.data.title}</h3><p>{s.data.intro}</p></a></div>)}</div></div></section>
-<section class="band info"><div class="wrap"><h2 style="margin-top:0">Vatten och markförhållanden i Helsingborg</h2>
-<p>Marken varierar från fastighet till fastighet. Helsingborgs stad har en digital modell för översvämningsrisk och SGU har kartor över jordarter och grundvatten. Kartorna är underlag, inte en diagnos för din tomt. Läs <a href="/guider/markforhallanden-helsingborg/">markförhållanden i Helsingborg</a> och <a href="/omraden/">se orter</a>.</p></div></section>
-<section class="band"><div class="wrap"><h2 style="margin-top:0">Referenser och exempel</h2>
-<p>Verifierade referensprojekt visas på <a href="/referenser/">referenser</a> först när vi har dokumentation och kundens godkännande. Illustrativa exempel märks alltid som fiktiva.</p></div></section>
-<section class="band info"><div class="wrap"><h2 style="margin-top:0">Vanliga frågor om dränering</h2>{faq.map(([q, a]) => <details><summary><strong>{q}</strong></summary><p>{a}</p></details>)}</div></section>
-<section class="band"><div class="wrap"><h2 style="margin-top:0">Boka hembesök</h2><p>Vid hembesöket går vi igenom husets förutsättningar och vilken omfattning som är lämplig. Du får svar från oss om tid; en förfrågan är inte en bekräftad bokning.</p><CTA /></div></section>
+
+<!-- 01 Intro -->
+<PageHero title="Dränering i Helsingborg" lead="Fukt i källaren eller vatten vid grunden? Ett hembesök ger underlag för att välja rätt åtgärd." service="dranering" image="husgrund" tiles={tiles}>
+  <a slot="actions" class="btn sec" href="/pris/">Läs om pris</a>
+</PageHero>
+
+<!-- 02 Symtom -->
+<section class="band paper" id="symtom" aria-labelledby="h-symtom"><div class="wrap">
+  <p class="eyebrow">Symtom</p><h2 id="h-symtom">Vad har du märkt?</h2>
+  <p class="lead">Unken lukt, fuktfläckar, saltutfällningar eller vatten efter regn kan bero på dränering, dagvatten, kondens eller andra fuktkällor. Börja med orsaken.</p>
+  <div class="grid">{guides.map((g) => <Card href={`/guider/${g.data.slug}/`} title={g.data.title} text={g.data.intent} more="Läs guiden" />)}</div>
+</div></section>
+
+<!-- 03 Metod -->
+<section class="band ice" aria-labelledby="h-metod"><div class="wrap split">
+  <div><p class="eyebrow">Metod</p><h2 id="h-metod">Vattnets väg vid grunden</h2>
+  <p>En dränering leder bort vatten från marken längs grundmuren till ett projekterat utlopp, så att väggen belastas mindre av vatten. Utvändigt fuktskydd, dränerande material och ett perforerat rör arbetar ihop.</p>
+  <p><a class="more" href="/tjanster/dranering/">Metod och kontroll vid dränering av husgrund</a></p></div>
+  <Illustration id="grundsektion" />
+</div></section>
+
+<!-- 04 Arbetsgång -->
+<section class="band" aria-labelledby="h-arbete"><div class="wrap">
+  <p class="eyebrow">Arbetsgång</p><h2 id="h-arbete">Från platsbesök till återställning</h2>
+  <ol class="steps-row">
+    <li><strong>Hembesök</strong><span>Vi bedömer fuktbilden, grunden och vattnets väg.</span></li>
+    <li><strong>Offert</strong><span>Skriftlig offert med omfattning, moment och risker.</span></li>
+    <li><strong>Arbete</strong><span>Ledningskontroll, etappvis schakt, installation och kontroll.</span></li>
+    <li><strong>Överlämning</strong><span>Återställning, dokumentation och genomgång med dig.</span></li>
+  </ol>
+</div></section>
+
+<!-- 05 Ekonomi -->
+<section class="band paper" aria-labelledby="h-pris"><div class="wrap">
+  <p class="eyebrow">Ekonomi</p><h2 id="h-pris">Vad påverkar priset?</h2>
+  <ul class="chips"><li>Arbete</li><li>Åtkomst</li><li>Material</li><li>Återställning</li></ul>
+  <p style="margin-top:16px;max-width:72ch">Djup, omkrets, jord, åtkomst, material, massor och återställning avgör. Offerten skiljer på arbete, maskin, material, transport och återställning, och på vad som kan vara berättigat till ROT. Individuell offert lämnas efter hembesök.</p>
+  <div class="note warn"><span class="badge">Fiktivt exempel</span> <a href="/exempel/">Räkneexemplet</a> är en konstruerad kalkyl, inte ett utfört arbete och inte ett marknadspris ({ex.label}).</div>
+  <div class="actions"><a class="btn sec" href="/pris/">Så räknas priset</a></div>
+</div></section>
+
+<!-- 06 Tjänster -->
+<section class="band" aria-labelledby="h-tjanster"><div class="wrap">
+  <p class="eyebrow">Tjänster</p><h2 id="h-tjanster">Vilket arbete behöver göras?</h2>
+  <ul class="chips"><li>Dränering</li><li>Dagvatten</li><li>Markarbeten</li></ul>
+  <div class="grid">{services.map((s) => <Card symbol href={`/tjanster/${s.data.slug}/`} title={s.data.title} text={s.data.intro} more="Utforska tjänsten" />)}</div>
+  <p style="margin-top:24px"><a class="more" href="/tjanster/">Alla tjänster</a></p>
+</div></section>
+
+<!-- 07 Lokalt -->
+<section class="band ice" aria-labelledby="h-lokalt"><div class="wrap">
+  <p class="eyebrow">Lokalt</p><h2 id="h-lokalt">Hitta din ort</h2>
+  <p style="max-width:72ch">Marken varierar från fastighet till fastighet. Helsingborgs stad har en digital modell för översvämningsrisk och SGU har kartor över jordarter och grundvatten. Kartorna är underlag, inte en diagnos för din tomt. Läs <a href="/guider/markforhallanden-helsingborg/">markförhållanden i Helsingborg</a>.</p>
+  {liveAreas.length > 0 ? <ul class="chips" style="margin-top:16px">{liveAreas.map((a) => <li><a href={`/omraden/${a.slug}/`}>{a.name}</a></li>)}</ul> : <p class="meta">Orter visas när täckningen är bekräftad.</p>}
+  <p style="margin-top:16px"><a class="more" href="/omraden/">Alla områden</a></p>
+</div></section>
+
+<!-- 08 Referenser -->
+<section class="band" aria-labelledby="h-ref"><div class="wrap">
+  <p class="eyebrow">Referenser</p><h2 id="h-ref">Se ett jämförbart uppdrag</h2>
+  <p style="max-width:72ch">Verifierade referensprojekt visas på <a href="/referenser/">referenser</a> först när vi har dokumentation och kundens godkännande. Illustrativa exempel märks alltid som fiktiva.</p>
+  <div class="actions"><a class="btn sec" href="/exempel/">Se illustrativa exempel</a></div>
+</div></section>
+
+<!-- 09 Frågor -->
+<section class="band paper" aria-labelledby="h-faq"><div class="wrap">
+  <p class="eyebrow">Frågor</p><h2 id="h-faq">Vanliga frågor om dränering</h2>
+  <Faq items={faq} />
+</div></section>
+
+<!-- 10 Kontakt -->
+<section class="band ink" aria-labelledby="h-kontakt"><div class="wrap">
+  <p class="eyebrow">Kontakt</p><h2 id="h-kontakt">Berätta om din fastighet</h2>
+  <p class="lead">Vid hembesöket går vi igenom husets förutsättningar och vilken omfattning som är lämplig. En förfrågan är inte en bekräftad bokning; vi återkommer om tid.</p>
+  <div class="actions"><CTA service="dranering" /></div>
+</div></section>
 </Base>

@@ -1,12 +1,15 @@
 ---
 import { getCollection, render } from "astro:content";
 import Base from "../../layouts/Base.astro"; import CTA from "../../components/CTA.astro"; import Illustration from "../../components/Illustration.astro";
-import { isLive, srcMap } from "../../lib/site";
+import PageHero from "../../components/PageHero.astro"; import Faq from "../../components/Faq.astro"; import Card from "../../components/Card.astro";
+import { isLive, srcMap, heroFor } from "../../lib/site";
 export async function getStaticPaths() {
   const all = await getCollection("services"); const guides = await getCollection("guides");
   return all.filter((s) => isLive(s.data.status)).map((s) => ({ params: { slug: s.data.slug }, props: { s, all, guides } }));
 }
-const { s, all, guides } = Astro.props; const d = s.data; const { Content } = await render(s);
+const { s, all, guides } = Astro.props; const d = s.data; const { Content, headings } = await render(s);
+const tiles = headings.filter((h: any) => h.depth === 2).slice(0, 3).map((h: any) => ({ label: h.text, href: `#${h.slug}` }));
+const group = d.core ? "Mark och grund" : "Mark och anläggning";
 const related = all.filter((x: any) => d.relatedServices.includes(x.data.slug) && isLive(x.data.status));
 const relGuides = guides.filter((g: any) => g.data.serviceIds.includes(d.slug) && isLive(g.data.status)).slice(0, 6);
 const rotRelevant = ["dranering", "kallardranering", "fuktskydd", "va-arbeten", "tomtdranering", "dagvatten", "husgrunder"].includes(d.slug);
@@ -14,17 +17,20 @@ const url = `/tjanster/${d.slug}/`;
 const schema = [{ "@context": "https://schema.org", "@type": "Service", name: d.title, description: d.description, areaServed: { "@type": "City", name: "Helsingborg" }, url: Astro.site!.origin + url },
   ...(d.faq.length ? [{ "@context": "https://schema.org", "@type": "FAQPage", mainEntity: d.faq.map((f: any) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })) }] : [])];
 ---
-<Base title={d.seoTitle} description={d.description} status={d.status} path={url} schema={schema} glossary crumbs={[{name:"Start",href:"/"},{name:"Tjänster",href:"/tjanster/"},{name:d.title}]}>
-<div class="wrap"><div class="hero"><div><h1>{d.title} i Helsingborg</h1><p style="font-size:19px">{d.intro} Vid ett hembesök går vi igenom förutsättningarna och vilken omfattning som är lämplig.</p>
-<p><CTA service={d.slug} /></p><p class="meta"><strong>Vanliga tecken:</strong> {d.symptoms}</p></div><Illustration id={d.image} eager /></div>
-<div class="toc"><strong>På den här sidan</strong> – <a href="#innehall">Genomgång</a> · <a href="#process">Så går arbetet till</a> · <a href="#pris">Pris och ROT</a> · <a href="#faq">Vanliga frågor</a></div>
-<article class="prose" id="innehall"><Content />
+<Base title={d.seoTitle} description={d.description} status={d.status} path={url} schema={schema} glossary ctaService={d.slug} crumbs={[{name:"Tjänster",href:"/tjanster/"},{name:group},{name:d.title}]}>
+<PageHero title={d.title} lead={d.intro} service={d.slug} image={heroFor(d.image)} tiles={tiles}>
+  <p class="meta" style="margin-top:16px"><strong>Vanliga tecken:</strong> {d.symptoms}</p>
+</PageHero>
+<div class="band paper" style="padding-top:56px"><div class="wrap"><article class="prose" id="innehall">
+<Content />
+<Illustration id={d.image} />
 <h2 id="process">Så går arbetet till</h2><ol>{d.steps.map((x: string) => <li>{x}</li>)}</ol>
-<h2 id="pris">Pris, ROT och garanti</h2>
+<h2 id="pris">Pris, ROT och tidsplan</h2>
 <p>Offerten specificerar arbete, maskin, material, transport och återställning var för sig, med moms för privatpersoner. {rotRelevant ? "ROT-avdrag kan gälla berättigad arbetskostnad när villkoren uppfylls; maskiner, material och resor räknas inte som arbete." : "Om ROT-avdrag kan gälla beror på vilka moment som utförs; kontrollera hos Skatteverket."} Läs mer under <a href="/pris/">pris och ROT</a> och <a href="/garanti/">garanti</a>. Garantitid och omfattning anges skriftligt i offerten.</p>
-<h2 id="faq">Vanliga frågor</h2>{d.faq.map((f: any) => <details><summary><strong>{f.q}</strong></summary><p>{f.a}</p></details>)}
-{relGuides.length > 0 && <><h2>Relaterade guider</h2><ul>{relGuides.map((g: any) => <li><a href={`/guider/${g.data.slug}/`}>{g.data.title}</a></li>)}</ul></>}
-{related.length > 0 && <><h2>Relaterade tjänster</h2><ul>{related.map((r: any) => <li><a href={`/tjanster/${r.data.slug}/`}>{r.data.title}</a></li>)}</ul></>}
-<h2>Boka hembesök</h2><p>Berätta kort om fastigheten. Tjänsten förifylls. Förfrågan är inte en bokad tid.</p><p><CTA service={d.slug} /></p>
-<p class="meta">Källor: {d.sources.map((id: string, i: number) => <>{i ? ", " : ""}{srcMap.get(id) ? <a href={srcMap.get(id)!.url} rel="noopener">{srcMap.get(id)!.name}</a> : id}</>)}. Granskare: {d.reviewer ?? "ej granskad"}.</p></article></div>
+{d.faq.length > 0 && <><h2 id="faq">Vanliga frågor</h2><Faq items={d.faq} /></>}
+<p class="meta" style="margin-top:32px">Källor: {d.sources.map((id: string, i: number) => <>{i ? ", " : ""}{srcMap.get(id) ? <a href={srcMap.get(id)!.url} rel="noopener">{srcMap.get(id)!.name}</a> : id}</>)}. Granskare: {d.reviewer ?? "ej granskad"}.</p>
+</article></div></div>
+{(relGuides.length > 0 || related.length > 0) && <section class="band" aria-labelledby="h-vidare"><div class="wrap"><p class="eyebrow">Vidare läsning</p><h2 id="h-vidare" style="margin-top:0">Guider och närliggande tjänster</h2>
+<div class="grid">{relGuides.map((g: any) => <Card href={`/guider/${g.data.slug}/`} title={g.data.title} text={g.data.description} more="Läs guiden" />)}{related.map((r: any) => <Card symbol href={`/tjanster/${r.data.slug}/`} title={r.data.title} text={r.data.intro} more="Utforska tjänsten" />)}</div></div></section>}
+<section class="band ink" aria-labelledby="h-boka"><div class="wrap"><p class="eyebrow">Kontakt</p><h2 id="h-boka">Boka hembesök</h2><p class="lead">Berätta kort om fastigheten. Tjänsten är förvald. Förfrågan är inte en bokad tid.</p><div class="actions"><CTA service={d.slug} /></div></div></section>
 </Base>

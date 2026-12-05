@@ -2,7 +2,7 @@
 import Base from "../layouts/Base.astro"; import CTA from "../components/CTA.astro"; import examples from "../data/examples.json"; import { fmtKr, company } from "../lib/site";
 const c = examples[0].costSEKInclVAT as any;
 ---
-<Base title="Pris och ROT vid dränering i Helsingborg" description="Så sätts priset vid dränering: arbete, maskin, material, transport och återställning. Förklaring av ROT-avdrag och ett tydligt märkt fiktivt räkneexempel." status="draft" crumbs={[{name:"Start",href:"/"},{name:"Pris"}]}>
+<Base title="Pris och ROT vid dränering i Helsingborg" description="Så sätts priset vid dränering: arbete, maskin, material, transport och återställning. Förklaring av ROT-avdrag och ett tydligt märkt fiktivt räkneexempel." status="draft" crumbs={[{name:"Helsingborg",href:"/"},{name:"Pris"}]}>
 <div class="wrap"><article class="prose"><h1>Pris och ROT vid dränering</h1>
 <p class="answer">Priset beror på husets omkrets, grunddjup, jord, åtkomst, material, massor och återställning. Du får en individuell skriftlig offert efter hembesök, med moms och uppdelning på moment.</p>
 {!company.priceRanges && <div class="note warn"><span class="badge">UTKAST</span> Verkliga prisintervall, besöksavgift och offertprocess är inte bekräftade av ägaren och anges därför inte.</div>}

@@ -42,6 +42,22 @@ SEO-poängen är 66–69 på alla sidor. Det enda underkända SEO-testet är `is
 9. **Prestanda:** CSS:en (5 KB) ligger nu direkt i HTML:en och blockerar inte renderingen. Illustrationerna cachas i 30 dagar.
 10. **Tryckytor:** innehållsförteckningens länkar och termrubrikerna i ordboken är nu minst 24 px höga. Länktexten "/exempel/" byttes mot en beskrivande text.
 
+## Design enligt Designguide utgåva 01 (5 dec 2026)
+- **Identitet:** ordmärke med L-symbol (exakta former ur guiden s. 3) i sidhuvud, sidfot (vit variant) och som favicon.
+- **Färger och typografi:** signalröd, havsblå, bläck, isblå och papper. Arial/Liberation Sans i två vikter, med rubrikgrader och radavstånd enligt s. 5. Inga webbtypsnitt laddas.
+- **Rutnät och meny:** maxbredd 1200 px. Menyknappen tar över under 1024 px. Mobilpanelen har "Stäng ×", fokus låses i panelen, och Escape eller Stäng återför fokus till menyknappen. Sidfoten är mörk och har kontakt-, företags- och policylänkar.
+- **Komponenter:** knappar 48 px med tillstånd för pekare, nedtryckt, fokus och inaktiv. Det finns sekundärknapp med blå kontur, kort med klickbar rubrik, frågor som fälls ut med +/−, sökfält med tom-läge, felruta med "Försök igen" och fältfel med både text och röd ram.
+- **Principbilder:** husgrund och markyta är vektorbilder som tagits ur guiden (s. 9), 4 och 9 KB stora. De 16 tekniska illustrationerna har färgats om efter paletten.
+- **Mallar:** inledande vy med "På den här sidan", startsidans tio sektioner (s. 10), tjänst, guide ("I den här guiden"), ordbok, ort, översikter, tack och 404.
+- **Bokningen** har två steg: Fastigheten och Kontakt. Utan JS visas båda stegen. Ifyllda värden behålls, och backenden är oförändrad.
+- **Oförändrat:** innehållets status (allt är `draft`), webbplatsens 11 orter (guiden visar 39 kandidater) och all copy, utom guidens egna rubriker för ordboken och startsidans sektioner.
+
+### Tester efter designbytet (lokalt, `wrangler dev`)
+- `npm run check`: 0 fel och 0 varningar. `npm test`: 20/20. Bygget ger 98 sidor, 0 trasiga länkar och 0 H1-fel.
+- Webbläsartester: **44/44**, inklusive mobilmenyn (öppna, fokus, Escape, Stäng) och tvåstegsformuläret (stegfel, fortsätt, tillbaka, e-postfel, inskickning, tack).
+- 320 px: 0 av 98 sidor har horisontell scroll.
+- Lighthouse 13.7 på startsida, tjänst, guide, ordbok och bokning: **prestanda, tillgänglighet och best practices 100** på mobil och desktop, CLS 0. SEO-avdraget gäller bara avsiktlig noindex.
+
 ## Kvarstående blockerare före produktion (14, `node scripts/validate.ts --launch`)
 - `company.json`: juridiskt namn, org.nr, telefon, e-post, besöksavgift, garanti, prisintervall och fackgranskare saknas, eftersom ägaren inte har bekräftat dem.
 - Ingen tjänst, guide eller ort är `approved` (kräver fackgranskning och bekräftad täckning).

@@ -1,7 +1,10 @@
 ---
+// Synligt: som i guiden (t.ex. "Tjänster / Mark och grund / …"). Strukturerad data: startsidan först, endast länkade led + sidan själv.
 const { items } = Astro.props as { items: { name: string; href?: string }[] };
 const site = Astro.site!.origin;
-const ld = { "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: items.map((it, i) => ({ "@type": "ListItem", position: i + 1, name: it.name, ...(it.href ? { item: site + it.href } : {}) })) };
+const last = items.length - 1;
+const chain = [...(items[0]?.href === "/" ? [] : [{ name: "Dränering Helsingborg", href: "/" }]), ...items.filter((it, i) => it.href || i === last)];
+const ld = { "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: chain.map((it, i) => ({ "@type": "ListItem", position: i + 1, name: it.href === "/" ? "Dränering Helsingborg" : it.name, ...(it.href ? { item: site + it.href } : {}) })) };
 ---
-<nav class="crumbs wrap" aria-label="Brödsmulor"><ol>{items.map((it) => <li>{it.href ? <a href={it.href}>{it.name}</a> : <span aria-current="page">{it.name}</span>}</li>)}</ol></nav>
+<nav class="crumbs wrap" aria-label="Brödsmulor"><ol>{items.map((it, i) => <li>{it.href ? <a href={it.href}>{it.name}</a> : <span aria-current={i === last ? "page" : undefined}>{it.name}</span>}</li>)}</ol></nav>
 <script type="application/ld+json" set:html={JSON.stringify(ld)} />

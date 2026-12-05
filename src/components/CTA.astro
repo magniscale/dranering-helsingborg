@@ -1,5 +1,5 @@
 ---
-const { service = "", area = "", label = "Boka hembesök", sec = false } = Astro.props;
+const { service = "", area = "", label = "Boka hembesök", sec = false, cls = "" } = Astro.props;
 const q = new URLSearchParams(); if (service) q.set("tjanst", service); if (area) q.set("ort", area);
 ---
-<a class={sec ? "btn sec" : "btn"} href={`/boka-hembesok/${q.toString() ? "?" + q : ""}`}>{label}</a>
+<a class={["btn", sec && "sec", cls].filter(Boolean).join(" ")} href={`/boka-hembesok/${q.toString() ? "?" + q : ""}`}>{label}</a>
