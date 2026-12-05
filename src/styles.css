@@ -191,7 +191,6 @@ dl.terms{margin:0}
 dl.terms>div{border-top:1px solid var(--line);padding:14px 0}
 dl.terms dt{position:relative;padding-left:20px;font-weight:700;scroll-margin-top:16px}
 dl.terms dt::before{content:"";position:absolute;left:2px;top:10px;width:8px;height:8px;border-radius:50%;background:var(--blue)}
-dl.terms dt a{display:inline-block;min-height:24px}
 dl.terms dd{margin:4px 0 0 20px;font-size:17px;line-height:26px}
 
 /* Termförklaring */

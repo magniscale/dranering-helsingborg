@@ -1,9 +1,9 @@
 ---
-title: "Hur vet jag när huset behöver dräneras om?"
+title: "Hur vet jag när huset i Helsingborg behöver dräneras om?"
 slug: "nar-dranera-om"
 category: "Process"
 intent: "Förklara funktion före ålder."
-seoTitle: "När behöver huset dräneras om? Tecken och kontroller"
+seoTitle: "När behöver huset dräneras om? Tecken i Helsingborg"
 description: "Dräneringens ålder avgör inte allt. Se symtom, hur brunnar inspekteras och vad en fuktutredning visar, så vet du om och när det är dags att dränera om."
 shortAnswer: "Det är dräneringens funktion, inte bara åldern, som avgör. Återkommande fukt i källare eller grund, vatten som står i brunnar och försämrad avrinning är tecken att utreda. Låt en fackman inspektera brunnar och mäta fukt innan du bestämmer dig för att dränera om."
 outline: ["Dräneringens ålder och historik", "Symptomcheck", "Inspektion av brunnar", "Fuktutredning", "Prioritering före renovering"]
@@ -12,7 +12,7 @@ glossaryIds: ["draneringssystem", "spolbrunn", "fuktskada"]
 sources: ["BOV"]
 image: "grundsektion"
 cta: "Boka hembesök"
-faq: [{"q": "Efter hur många år behöver man dränera om?", "a": "Det finns ingen allmängiltig tidpunkt. Materialet, utförandet, marken och skötseln avgör, så funktionen bör bedömas i stället för att man räknar år."}, {"q": "Kan jag nöja mig med att spola ledningen?", "a": "Ibland. Om ledningen är hel men igensatt kan spolning ge effekt, men det går bara att veta efter inspektion, till exempel med kamera."}, {"q": "Är fukt i källaren alltid ett tecken på dålig dränering?", "a": "Nej. Fukten kan komma från kondens, läckage eller dåligt omhändertaget takvatten. Därför behövs en utredning före beslut."}, {"q": "Bör jag dränera om före en renovering?", "a": "Om orsaken till fukten är mark- eller vattenrelaterad är det ofta klokt att åtgärda den först, så att nya ytskikt inte byggs in i fukt."}]
+faq: [{"q": "Efter hur många år behöver man dränera om ett hus i Helsingborg?", "a": "Det finns ingen allmängiltig tidpunkt. Materialet, utförandet, marken och skötseln avgör, så funktionen bör bedömas i stället för att man räknar år."}, {"q": "Kan jag nöja mig med att spola ledningen?", "a": "Ibland. Om ledningen är hel men igensatt kan spolning ge effekt, men det går bara att veta efter inspektion, till exempel med kamera."}, {"q": "Är fukt i källaren alltid ett tecken på dålig dränering?", "a": "Nej. Fukten kan komma från kondens, läckage eller dåligt omhändertaget takvatten. Därför behövs en utredning före beslut."}, {"q": "Bör jag dränera om före en renovering?", "a": "Om orsaken till fukten är mark- eller vattenrelaterad är det ofta klokt att åtgärda den först, så att nya ytskikt inte byggs in i fukt."}]
 checklist: []
 relatedGuides: ["dranera-en-sida", "dranering-eller-avfuktare"]
 author: "Dränering Helsingborg"

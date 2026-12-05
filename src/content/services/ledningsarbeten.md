@@ -2,11 +2,11 @@
 title: "Kabel- och ledningsarbeten"
 slug: "ledningsarbeten"
 seoTitle: "Kabel- och ledningsarbeten i Helsingborg: schakt"
-description: "Markarbete för el, fiber, belysning och laddpunkt: ledningsanvisning, schakt och skyddsrör, samordning med installatör, återfyllning och dokumentation."
+description: "Markarbete för el, fiber, belysning och laddpunkt: ledningsanvisning, schakt och skyddsrör, samordning med installatör, återfyllning och dokumentation i Helsingborg."
 intro: "Utför markförberedelser för ledningar med samordnad fackkompetens."
 symptoms: "Ny el, fiber, belysning eller laddpunkt."
 steps: ["Kontakta ledningsägare", "Planera sträckning", "Schakta säkert", "Förlägg enligt ansvarig installatör", "Dokumentera"]
-faq: [{"q": "Får en markentreprenör koppla el?", "a": "Nej, inte av sig själv. Elinstallation ska utföras av ett behörigt registrerat elinstallationsföretag där krav gäller. Markarbetet förbereder, men installationen är en annan sak."}, {"q": "Kan flera ledningar läggas i samma schakt?", "a": "Ibland, men avstånd och krav måste samordnas med ledningsägare och ansvarig installatör. Olika ledningar har olika regler, så det går inte att avgöra generellt."}, {"q": "Måste jag kontrollera ledningar innan schakt?", "a": "Ja. Ledningsanvisning via Ledningskollen ska göras före grävning, så att du vet var befintliga ledningar ligger."}, {"q": "Vem bestämmer var ledningen ska ligga?", "a": "Det beror på ledningstyp. Ansvarig installatör eller ledningsägare anger krav på sträckning och skydd, och markarbetet utförs därefter."}]
+faq: [{"q": "Vad kostar kabel- och ledningsarbeten i Helsingborg?", "a": "Priset för kabel- och ledningsarbeten i Helsingborg beror på omfattning, åtkomst, markförhållanden, material och återställning. Efter ett kostnadsfritt hembesök får du en skriftlig offert med fast pris."}, {"q": "Får en markentreprenör koppla el?", "a": "Nej, inte av sig själv. Elinstallation ska utföras av ett behörigt registrerat elinstallationsföretag där krav gäller. Markarbetet förbereder, men installationen är en annan sak."}, {"q": "Kan flera ledningar läggas i samma schakt?", "a": "Ibland, men avstånd och krav måste samordnas med ledningsägare och ansvarig installatör. Olika ledningar har olika regler, så det går inte att avgöra generellt."}, {"q": "Måste jag kontrollera ledningar innan schakt i Helsingborg?", "a": "Ja. Ledningsanvisning via Ledningskollen ska göras före grävning, så att du vet var befintliga ledningar ligger."}, {"q": "Vem bestämmer var ledningen ska ligga?", "a": "Det beror på ledningstyp. Ansvarig installatör eller ledningsägare anger krav på sträckning och skydd, och markarbetet utförs därefter."}]
 relatedServices: ["markarbeten", "va-arbeten"]
 sources: ["LED", "AV"]
 image: "schakt"

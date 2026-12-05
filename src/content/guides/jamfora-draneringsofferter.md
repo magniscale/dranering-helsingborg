@@ -1,9 +1,9 @@
 ---
-title: "Så jämför du offerter för dränering"
+title: "Så jämför du offerter för dränering i Helsingborg"
 slug: "jamfora-draneringsofferter"
 category: "Pris och ROT"
 intent: "Gör kunden trygg inför avtal."
-seoTitle: "Jämföra offerter för dränering: checklista inför avtal"
+seoTitle: "Jämföra offerter för dränering i Helsingborg"
 description: "Så jämför du offerter för dränering på lika villkor: omfattning, system, maskin och massor, prisform, ändringar, garanti och kontrollplan i en tydlig genomgång."
 shortAnswer: "Offerter för dränering går bara att jämföra när de omfattar samma sak. Kontrollera sträcka, system och material, maskin och massor, återställning, prisform, hantering av ändringar samt garanti och kontroll. Det lägsta totalbeloppet är sällan rätt jämförelse om innehållet skiljer sig."
 outline: ["Samma omfattning i offerterna", "System och material", "Maskin, massor och återställning", "Prisform och ändringar", "Garanti och kontrollplan"]
@@ -12,7 +12,7 @@ glossaryIds: ["offert", "fast-pris", "ata-arbete"]
 sources: ["KOV", "ROT"]
 image: "process"
 cta: "Boka hembesök"
-faq: [{"q": "Varför skiljer sig offerter för dränering så mycket?", "a": "Ofta beror det på att omfattningen skiljer sig, till exempel hur mycket som grävs, vilket system som väljs och om återställning ingår. Be alla att räkna på samma underlag."}, {"q": "Är fast pris alltid tryggast?", "a": "Fast pris ger förutsägbarhet, men bara för det som står i offerten. Fråga vad som händer vid oförutsedda förhållanden i marken, och hur tillägg prissätts."}, {"q": "Vad ska finnas med i en offert för dränering?", "a": "Omfattning och sträcka, system och material, maskin och transporter, återställning, prisform, tidplan, garanti, försäkring och hur ändringar hanteras. Saknas något, fråga efter det skriftligt."}, {"q": "Hur många offerter bör jag begära?", "a": "Det finns inget rätt antal. Två eller tre offerter på samma underlag ger oftast tillräcklig jämförelse, förutsatt att alla har sett platsen vid ett besök."}]
+faq: [{"q": "Varför skiljer sig offerter för dränering i Helsingborg så mycket?", "a": "Ofta beror det på att omfattningen skiljer sig, till exempel hur mycket som grävs, vilket system som väljs och om återställning ingår. Be alla att räkna på samma underlag."}, {"q": "Är fast pris alltid tryggast?", "a": "Fast pris ger förutsägbarhet, men bara för det som står i offerten. Fråga vad som händer vid oförutsedda förhållanden i marken, och hur tillägg prissätts."}, {"q": "Vad ska finnas med i en offert för dränering?", "a": "Omfattning och sträcka, system och material, maskin och transporter, återställning, prisform, tidplan, garanti, försäkring och hur ändringar hanteras. Saknas något, fråga efter det skriftligt."}, {"q": "Hur många offerter bör jag begära?", "a": "Det finns inget rätt antal. Två eller tre offerter på samma underlag ger oftast tillräcklig jämförelse, förutsatt att alla har sett platsen vid ett besök."}]
 checklist: []
 relatedGuides: ["forsakring-fuktskada", "garanti-dranering"]
 author: "Dränering Helsingborg"

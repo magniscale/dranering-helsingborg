@@ -1,9 +1,9 @@
 ---
-title: "Garanti på dränering: vad ska ingå?"
+title: "Garanti på dränering i Helsingborg: vad ska ingå?"
 slug: "garanti-dranering"
 category: "Pris och ROT"
 intent: "Skilj avtalad garanti från lagstadgade rättigheter."
-seoTitle: "Garanti på dränering: vad ska ingå och gälla?"
+seoTitle: "Garanti på dränering i Helsingborg: vad ska ingå?"
 description: "Skillnaden mellan avtalad garanti och lagstadgade rättigheter vid dränering, vad som brukar undantas och vilka villkor och dokument du bör kontrollera före start."
 shortAnswer: "En garanti är ett frivilligt åtagande med villkor, och den ligger vid sidan av dina lagstadgade rättigheter som konsument. Läs vad garantin omfattar, vilka undantag och underhållskrav som finns, och om den gäller material eller utförande. Be om villkoren skriftligt innan arbetet börjar."
 outline: ["Vad garantin gäller", "Undantag och underhåll", "Produktgaranti kontra utförande", "Dokumentation och reklamation", "Kontrollera villkor innan start"]

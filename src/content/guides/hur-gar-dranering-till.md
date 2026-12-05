@@ -1,9 +1,9 @@
 ---
-title: "Så går en dränering till från hembesök till återställning"
+title: "Så går en dränering till i Helsingborg – från hembesök till återställning"
 slug: "hur-gar-dranering-till"
 category: "Process"
 intent: "Visa hela leveransen."
-seoTitle: "Så går en dränering till – steg för steg"
+seoTitle: "Så går en dränering till i Helsingborg – steg för steg"
 description: "Från hembesök och offert till ledningsanvisning, schakt, dräneringssystem, kontroll och återställning. Se vad som händer i varje steg och vad du kan fråga om."
 shortAnswer: "En dränering börjar med hembesök och offert, följs av ledningsanvisning och schakt, nytt skydd på grundmuren och ett dräneringssystem med utlopp, och avslutas med kontroll, återfyllnad, återställning och dokumentation. Ordningen är viktig eftersom varje steg bygger på det förra."
 outline: ["Hembesök och offert", "Ledningsanvisning och schakt", "Grundmur och dräneringssystem", "Kontroll före återfyllnad", "Återställning, dokumentation och ROT"]
@@ -12,7 +12,7 @@ glossaryIds: ["schakt", "aterfyllning", "egenkontroll"]
 sources: ["PORD", "ISOD", "LED"]
 image: "process"
 cta: "Boka hembesök"
-faq: [{"q": "Vad händer först när jag vill dränera om?", "a": "Ett hembesök där fuktsymtom, byggnadens uppbyggnad, tomtens avrinning och befintliga handlingar gås igenom. Därefter kan en offert som beskriver omfattning och förutsättningar tas fram."}, {"q": "Måste jag vara hemma under arbetet?", "a": "Inte hela tiden, men du behöver kunna släppa in och fatta beslut om oförutsedda förhållanden, till exempel en ledning som visar sig ligga på ett annat ställe än väntat."}, {"q": "Vem kontrollerar att dräneringen blev rätt?", "a": "Utföraren gör egenkontroller under arbetet, och de bör dokumenteras med foton innan schaktet fylls igen. Du kan be att få se dokumentationen vid överlämningen."}, {"q": "Kan jag få ROT-avdrag?", "a": "Ofta kan en del av arbetskostnaden vara berättigad, men villkoren på person, ägande, arbetsmoment och betalning måste vara uppfyllda. Kontrollera alltid aktuella regler hos Skatteverket."}]
+faq: [{"q": "Vad händer först när jag vill dränera om huset i Helsingborg?", "a": "Ett hembesök där fuktsymtom, byggnadens uppbyggnad, tomtens avrinning och befintliga handlingar gås igenom. Därefter kan en offert som beskriver omfattning och förutsättningar tas fram."}, {"q": "Måste jag vara hemma under arbetet?", "a": "Inte hela tiden, men du behöver kunna släppa in och fatta beslut om oförutsedda förhållanden, till exempel en ledning som visar sig ligga på ett annat ställe än väntat."}, {"q": "Vem kontrollerar att dräneringen blev rätt?", "a": "Utföraren gör egenkontroller under arbetet, och de bör dokumenteras med foton innan schaktet fylls igen. Du kan be att få se dokumentationen vid överlämningen."}, {"q": "Kan jag få ROT-avdrag?", "a": "Ofta kan en del av arbetskostnaden vara berättigad, men villkoren på person, ägande, arbetsmoment och betalning måste vara uppfyllda. Kontrollera alltid aktuella regler hos Skatteverket."}]
 checklist: []
 relatedGuides: ["dranera-vinter", "dranering-eller-avfuktare"]
 author: "Dränering Helsingborg"

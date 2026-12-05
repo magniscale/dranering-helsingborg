@@ -17,6 +17,7 @@ const tiles = [["Källaren luktar unket", "unken-lukt-kallare"], ["Väggen har f
 const verified = new Set(company.verifiedCoverage);
 const liveAreas = areas.filter((a) => MODE === "preview" || verified.has(a.slug));
 const faq = [
+ { q: "Vad kostar en dränering i Helsingborg?", a: "Det beror på husets omkrets, grunddjup, jordart, åtkomst, material och återställning. Efter ett kostnadsfritt hembesök får du en skriftlig offert med fast pris, och vi sköter ROT-avdraget åt dig. Läs mer om vad som påverkar priset." },
  { q: "Vad kostar hembesöket?", a: "Ingenting. Hembesöket är kostnadsfritt och förpliktar inte till något." },
  { q: "Vad ingår i ett hembesök?", a: "Vi går igenom husets grund, marknivåer, vattenvägar och vad du har märkt. Därefter föreslår vi vilken omfattning som är lämplig och vad som behöver undersökas vidare." },
  { q: "Vad är skillnaden mellan fuktskydd och dränering?", a: "Dränering avleder vatten. Fuktskydd begränsar fuktbelastningen på konstruktionen. Båda behöver fungera tillsammans." },
@@ -55,7 +56,7 @@ const ex = examples[0];
 
 <!-- 04 Arbetsgång -->
 <section class="band" aria-labelledby="h-arbete"><div class="wrap">
-  <p class="eyebrow">Arbetsgång</p><h2 id="h-arbete">Från platsbesök till återställning</h2>
+  <p class="eyebrow">Arbetsgång</p><h2 id="h-arbete">Så går en dränering i Helsingborg till</h2>
   <ol class="steps-row">
     <li><strong>Hembesök</strong><span>Kostnadsfritt. Vi bedömer fuktbilden, grunden och vattnets väg.</span></li>
     <li><strong>Offert</strong><span>Skriftlig offert med fast pris, omfattning och tidsplan.</span></li>
@@ -66,7 +67,7 @@ const ex = examples[0];
 
 <!-- 05 Ekonomi -->
 <section class="band paper" aria-labelledby="h-pris"><div class="wrap">
-  <p class="eyebrow">Ekonomi</p><h2 id="h-pris">Vad påverkar priset?</h2>
+  <p class="eyebrow">Ekonomi</p><h2 id="h-pris">Vad kostar dränering i Helsingborg?</h2>
   <ul class="chips"><li>Arbete</li><li>Åtkomst</li><li>Material</li><li>Återställning</li></ul>
   <p style="margin-top:16px;max-width:72ch">Djup, omkrets, jord, åtkomst, material, massor och återställning avgör. Offerten skiljer på arbete, maskin, material, transport och återställning, och på vad som kan vara berättigat till ROT. Efter det kostnadsfria hembesöket får du en offert med fast pris, och vi sköter ROT-avdraget åt dig.</p>
   <div class="note warn"><span class="badge">Fiktivt exempel</span> <a href="/exempel/">Räkneexemplet</a> är en konstruerad kalkyl, inte ett utfört arbete och inte ett marknadspris ({ex.label}).</div>
@@ -75,7 +76,7 @@ const ex = examples[0];
 
 <!-- 06 Tjänster -->
 <section class="band" aria-labelledby="h-tjanster"><div class="wrap">
-  <p class="eyebrow">Tjänster</p><h2 id="h-tjanster">Vilket arbete behöver göras?</h2>
+  <p class="eyebrow">Tjänster</p><h2 id="h-tjanster">Markarbete och dränering i Helsingborg</h2>
   <ul class="chips"><li>Dränering</li><li>Dagvatten</li><li>Markarbeten</li></ul>
   <div class="grid">{services.map((s) => <Card symbol href={`/tjanster/${s.data.slug}/`} title={s.data.title} text={s.data.intro} more="Utforska tjänsten" />)}</div>
   <p style="margin-top:24px"><a class="more" href="/tjanster/">Alla tjänster</a></p>
@@ -98,7 +99,7 @@ const ex = examples[0];
 
 <!-- 09 Frågor -->
 <section class="band paper" aria-labelledby="h-faq"><div class="wrap">
-  <p class="eyebrow">Frågor</p><h2 id="h-faq">Vanliga frågor om dränering</h2>
+  <p class="eyebrow">Frågor</p><h2 id="h-faq">Vanliga frågor om dränering i Helsingborg</h2>
   <Faq items={faq} />
 </div></section>
 

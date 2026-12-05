@@ -14,24 +14,24 @@ const related = all.filter((x: any) => d.relatedServices.includes(x.data.slug) &
 const relGuides = guides.filter((g: any) => g.data.serviceIds.includes(d.slug) && isLive(g.data.status)).slice(0, 6);
 const rotRelevant = ["dranering", "kallardranering", "fuktskydd", "va-arbeten", "tomtdranering", "dagvatten", "husgrunder"].includes(d.slug);
 const url = `/tjanster/${d.slug}/`;
-const schema = [{ "@context": "https://schema.org", "@type": "Service", name: d.title, description: d.description, areaServed: { "@type": "City", name: "Helsingborg" }, url: Astro.site!.origin + url },
+const schema = [{ "@context": "https://schema.org", "@type": "Service", name: `${d.title} i Helsingborg`, description: d.description, areaServed: { "@type": "City", name: "Helsingborg" }, url: Astro.site!.origin + url },
   ...(d.faq.length ? [{ "@context": "https://schema.org", "@type": "FAQPage", mainEntity: d.faq.map((f: any) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })) }] : [])];
 ---
-<Base title={d.seoTitle} description={d.description} status={d.status} path={url} schema={schema} glossary ctaService={d.slug} crumbs={[{name:"Tjänster",href:"/tjanster/"},{name:group},{name:d.title}]}>
-<PageHero title={d.title} lead={d.intro} service={d.slug} image={heroFor(d.image)} tiles={tiles}>
+<Base title={d.seoTitle} description={d.description} status={d.status} path={url} schema={schema} glossary ctaService={d.slug} crumbs={[{name:"Tjänster",href:"/tjanster/"},{name:group},{name:`${d.title} i Helsingborg`}]}>
+<PageHero title={`${d.title} i Helsingborg`} lead={d.intro} service={d.slug} image={heroFor(d.image)} tiles={tiles}>
   <p class="meta" style="margin-top:16px"><strong>Vanliga tecken:</strong> {d.symptoms}</p>
 </PageHero>
 <div class="band paper" style="padding-top:56px"><div class="wrap"><article class="prose" id="innehall">
 <Content />
 <Illustration id={d.image} />
-<h2 id="process">Så går arbetet till</h2><ol>{d.steps.map((x: string) => <li>{x}</li>)}</ol>
-<h2 id="pris">Pris, ROT och tidsplan</h2>
+<h2 id="process">Så går arbetet till i Helsingborg</h2><ol>{d.steps.map((x: string) => <li>{x}</li>)}</ol>
+<h2 id="pris">Pris, ROT och tidsplan i Helsingborg</h2>
 <p>Hembesöket är kostnadsfritt. Därefter får du en skriftlig offert med fast pris, där arbete, maskin, material, transport och återställning framgår, med moms för privatpersoner. {rotRelevant ? "ROT-avdrag kan gälla berättigad arbetskostnad när villkoren uppfylls; maskiner, material och resor räknas inte som arbete." : "Om ROT-avdrag kan gälla beror på vilka moment som utförs; kontrollera hos Skatteverket."} {rotRelevant && " Vi sköter ROT-ansökan åt dig."} Garantin är 10–15 år beroende på arbete och material; exakt garantitid anges i offerten. Läs mer under <a href="/pris/">pris och ROT</a> och <a href="/garanti/">garanti</a>.</p>
 <p>Vi projektleder uppdraget och är din kontakt hela vägen. Arbetet utförs med egna maskiner och av certifierade underentreprenörer.</p>
-{d.faq.length > 0 && <><h2 id="faq">Vanliga frågor</h2><Faq items={d.faq} /></>}
+{d.faq.length > 0 && <><h2 id="faq">Vanliga frågor om {d.title.charAt(0).toLowerCase() + d.title.slice(1)} i Helsingborg</h2><Faq items={d.faq} /></>}
 <p class="meta" style="margin-top:32px">Källor: {d.sources.map((id: string, i: number) => <>{i ? ", " : ""}{srcMap.get(id) ? <a href={srcMap.get(id)!.url} rel="noopener">{srcMap.get(id)!.name}</a> : id}</>)}. Granskare: {d.reviewer ?? "ej granskad"}.</p>
 </article></div></div>
 {(relGuides.length > 0 || related.length > 0) && <section class="band" aria-labelledby="h-vidare"><div class="wrap"><p class="eyebrow">Vidare läsning</p><h2 id="h-vidare" style="margin-top:0">Guider och närliggande tjänster</h2>
 <div class="grid">{relGuides.map((g: any) => <Card href={`/guider/${g.data.slug}/`} title={g.data.title} text={g.data.description} more="Läs guiden" />)}{related.map((r: any) => <Card symbol href={`/tjanster/${r.data.slug}/`} title={r.data.title} text={r.data.intro} more="Utforska tjänsten" />)}</div></div></section>}
-<section class="band ink" aria-labelledby="h-boka"><div class="wrap"><p class="eyebrow">Kontakt</p><h2 id="h-boka">Boka hembesök</h2><p class="lead">Berätta kort om fastigheten. Tjänsten är förvald. Förfrågan är inte en bokad tid.</p><div class="actions"><CTA service={d.slug} /></div></div></section>
+<section class="band ink" aria-labelledby="h-boka"><div class="wrap"><p class="eyebrow">Kontakt</p><h2 id="h-boka">Boka hembesök i Helsingborg</h2><p class="lead">Berätta kort om fastigheten. Tjänsten är förvald. Förfrågan är inte en bokad tid.</p><div class="actions"><CTA service={d.slug} /></div></div></section>
 </Base>

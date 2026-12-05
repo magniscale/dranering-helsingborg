@@ -1,9 +1,9 @@
 ---
-title: "Går det att dränera på vintern?"
+title: "Går det att dränera på vintern i Helsingborg?"
 slug: "dranera-vinter"
 category: "Process"
 intent: "Bedöm tjäle, säkerhet och material."
-seoTitle: "Dränera på vintern? Tjäle, material och risker"
+seoTitle: "Dränera på vintern i Helsingborg? Tjäle och risker"
 description: "Går det att dränera på vintern? Det beror på tjäle, vattenhantering och materialens temperaturkrav. Se vad som kan vänta och vad du bör fråga i en vinteroffert."
 shortAnswer: "Ibland går det, men vinter ställer högre krav. Tjälad mark, snö och kyla försvårar schakt, vattenhantering och återfyllnad, och material har egna temperaturkrav enligt tillverkaren. Slutlig återställning kan ofta vänta till våren. Be om en tydlig plan för just vinterförhållanden."
 outline: ["Väder och tjälad mark", "Schakt- och vattenhantering", "Materialens temperaturkrav", "Återställning som kan vänta", "Frågor inför vinteroffert"]
@@ -12,7 +12,7 @@ glossaryIds: ["tjale", "aterfyllning", "schakt"]
 sources: ["AV", "PORD", "ISOD"]
 image: "process"
 cta: "Boka hembesök"
-faq: [{"q": "Är det dåligt att dränera när det är kallt?", "a": "Inte nödvändigtvis, men det kräver mer planering. Tjäle, snö och temperaturkrav för material kan göra arbetet svårare eller tillfälligt omöjligt, och då är ett uppehåll bättre än en genväg."}, {"q": "Kan marken vara för frusen för att gräva?", "a": "Ja. Tjälad mark kan vara svår att gräva i och behöver hanteras så att frusna klumpar inte används i återfyllnaden. Frostdjup varierar med väder och förhållanden på platsen."}, {"q": "Måste gräsmattan och planteringarna återställas direkt?", "a": "Nej. Ytskiktet kan ofta vänta tills marken är tjälfri och har satt sig, så länge schaktet är säkrat och vatten leds bort. Gör en överenskommelse om när det sker."}, {"q": "Vad bör stå i en vinteroffert?", "a": "Hur tjäle och snö hanteras, vilka avbrott som kan uppstå, vad som händer med återställningen och hur tillkommande arbeten meddelas och prissätts."}]
+faq: [{"q": "Är det dåligt att dränera när det är kallt?", "a": "Inte nödvändigtvis, men det kräver mer planering. Tjäle, snö och temperaturkrav för material kan göra arbetet svårare eller tillfälligt omöjligt, och då är ett uppehåll bättre än en genväg."}, {"q": "Kan marken i Helsingborg vara för frusen för att gräva?", "a": "Ja. Tjälad mark kan vara svår att gräva i och behöver hanteras så att frusna klumpar inte används i återfyllnaden. Frostdjup varierar med väder och förhållanden på platsen."}, {"q": "Måste gräsmattan och planteringarna återställas direkt?", "a": "Nej. Ytskiktet kan ofta vänta tills marken är tjälfri och har satt sig, så länge schaktet är säkrat och vatten leds bort. Gör en överenskommelse om när det sker."}, {"q": "Vad bör stå i en vinteroffert?", "a": "Hur tjäle och snö hanteras, vilka avbrott som kan uppstå, vad som händer med återställningen och hur tillkommande arbeten meddelas och prissätts."}]
 checklist: []
 relatedGuides: ["hur-gar-dranering-till", "hur-lang-tid-dranering"]
 author: "Dränering Helsingborg"

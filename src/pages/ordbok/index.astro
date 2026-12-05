@@ -15,7 +15,7 @@ const cats = [...new Set(terms.map((t) => t.category))].sort(sv);
 <div id="gnone" class="empty" hidden><h2>Inga träffar</h2><p>Prova ett annat ord, en kortare sökning eller rensa filtret.</p></div>
 <nav aria-label="A till Ö"><ul class="alpha">{letters.map((l) => <li><a href={`#bokstav-${l}`}>{l}</a></li>)}</ul></nav>
 <div id="list">{letters.map((l) => <section data-letter={l} aria-labelledby={`bokstav-${l}`}><h2 id={`bokstav-${l}`}>{l}</h2><dl class="terms">{terms.filter((t) => letterOf(t.term) === l).map((t) => <div data-id={t.id} data-cat={t.category}>
- <dt id={t.id}><a href={`#${t.id}`} style="color:inherit;text-decoration:none">{t.term}</a>{t.reviewStatus !== "approved" && <> <span class="badge" title="Ej fackgranskad">utkast</span></>}</dt>
+ <dt id={t.id}>{t.term}{t.reviewStatus !== "approved" && <> <span class="badge" title="Ej fackgranskad">utkast</span></>}</dt>
  <dd>{t.definition}{t.aliases.length > 0 && <span class="meta"> Även: {t.aliases.join(", ")}.</span>}<br /><span class="meta">{t.category}</span>
  {imgInfo(t.image) && <img src={`/illustrations/${t.image}.svg`} alt={imgInfo(t.image)!.alt} width="100" height="70" loading="lazy" decoding="async" style="display:block;margin-top:8px;background:var(--ice);border-radius:6px" />}</dd></div>)}</dl></section>)}</div>
 <dl class="terms" id="ranked" hidden aria-label="Sökträffar sorterade efter relevans"></dl></div>

@@ -1,9 +1,9 @@
 ---
-title: "Hur länge håller en dränering?"
+title: "Hur länge håller en dränering i Helsingborg?"
 slug: "hur-lange-haller-dranering"
 category: "Process"
 intent: "Undvik garanterad livslängd."
-seoTitle: "Hur länge håller en dränering? Livslängd och skötsel"
+seoTitle: "Hur länge håller en dränering? Livslängd i Helsingborg"
 description: "Ingen kan utlova en exakt livslängd för dränering. Se vad som påverkar teknisk livslängd, hur utlopp och brunnar sköts och hur garanti skiljer sig från hållbarhet."
 shortAnswer: "Det går inte att ange en säker livslängd. Material, utförande, jordart, utlopp och skötsel avgör hur länge en dränering fungerar. Följ upp funktionen genom inspektion av brunnar och var uppmärksam på symtom, och skilj teknisk livslängd från garanti."
 outline: ["Material, utförande och mark", "Utlopp och skötsel", "Tecken på nedsatt funktion", "Inspektion och dokument", "Garanti kontra teknisk livslängd"]

@@ -1,9 +1,9 @@
 ---
-title: "Dränering per löpmeter: vad ingår i priset?"
+title: "Dränering per löpmeter i Helsingborg: vad ingår i priset?"
 slug: "pris-per-meter-dranering"
 category: "Pris och ROT"
 intent: "Visa varför meterpris inte räcker."
-seoTitle: "Dränering per löpmeter: vad ingår i priset?"
+seoTitle: "Dränering per löpmeter i Helsingborg: vad ingår?"
 description: "Pris per löpmeter vid dränering säger lite utan ramar. Så mäter du husets omkrets, vad djup, hörn och grundmur påverkar och vilka frågor du ska ställa."
 shortAnswer: "Ett pris per löpmeter kan vara en enkel jämförelse men säger lite om vad som ingår. Djup, hörn, åtkomst, grundmurens skick och återställning påverkar totalen. Jämför därför pris per moment och fråga vad som ingår, hur tillägg hanteras och vad som gäller för moms och ROT."
 outline: ["Mät husets omkrets", "Djup och hörn", "Grundmur och tillägg", "Jämför pris per moment", "Frågor att ställa om moms och ROT"]

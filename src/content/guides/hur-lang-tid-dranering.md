@@ -1,9 +1,9 @@
 ---
-title: "Hur lång tid tar det att dränera ett hus?"
+title: "Hur lång tid tar det att dränera ett hus i Helsingborg?"
 slug: "hur-lang-tid-dranering"
 category: "Process"
 intent: "Sätt realistiska förväntningar."
-seoTitle: "Hur lång tid tar en dränering? Det som påverkar"
+seoTitle: "Hur lång tid tar en dränering i Helsingborg?"
 description: "Tiden för en dränering beror på husets omkrets, djup, åtkomst, väder och jordart. Se vad som styr tidsplanen och hur du kan bo kvar under arbetet."
 shortAnswer: "Det finns ingen allmän tid som gäller alla hus. Husets omkrets och djup, åtkomst, väder, jordart, antal etapper och leveranser avgör. Be om en skriftlig tidsplan efter hembesök och fråga hur ändringar meddelas."
 outline: ["Omkrets och djup", "Åtkomst, väder och jord", "Etapper och leveranser", "Bo kvar och passage", "Hur ändringar i tidsplan kommuniceras"]
@@ -12,7 +12,7 @@ glossaryIds: ["etapp", "schakt", "tidsplan"]
 sources: ["KOV", "AV"]
 image: "process"
 cta: "Boka hembesök"
-faq: [{"q": "Kan någon säga exakt hur lång tid min dränering tar?", "a": "Inte före hembesök. Först när omkrets, djup, åtkomst och eventuella hinder är kända går det att göra en rimlig tidsplan, och även den kan påverkas av väder och fynd i marken."}, {"q": "Kan vi bo kvar i huset under arbetet?", "a": "Ofta ja, men passage till entré, buller, vatten och el samt åtkomst till garage eller uppfart kan påverkas tidvis. Ta upp detta vid hembesöket."}, {"q": "Vad gör regn eller tjäle med tidsplanen?", "a": "Blöt eller frusen mark kan göra schakt och återfyllnad svårare och ibland kräva uppehåll. Utföraren bör förklara hur sådana avbrott hanteras i planen."}, {"q": "Hur får jag veta om tidsplanen ändras?", "a": "Fråga vem som är din kontaktperson och hur ändringar meddelas, till exempel per telefon eller skriftligt, så att du slipper gissa."}]
+faq: [{"q": "Kan någon säga exakt hur lång tid min dränering i Helsingborg tar?", "a": "Inte före hembesök. Först när omkrets, djup, åtkomst och eventuella hinder är kända går det att göra en rimlig tidsplan, och även den kan påverkas av väder och fynd i marken."}, {"q": "Kan vi bo kvar i huset under arbetet?", "a": "Ofta ja, men passage till entré, buller, vatten och el samt åtkomst till garage eller uppfart kan påverkas tidvis. Ta upp detta vid hembesöket."}, {"q": "Vad gör regn eller tjäle med tidsplanen?", "a": "Blöt eller frusen mark kan göra schakt och återfyllnad svårare och ibland kräva uppehåll. Utföraren bör förklara hur sådana avbrott hanteras i planen."}, {"q": "Hur får jag veta om tidsplanen ändras?", "a": "Fråga vem som är din kontaktperson och hur ändringar meddelas, till exempel per telefon eller skriftligt, så att du slipper gissa."}]
 checklist: []
 relatedGuides: ["dranera-vinter", "hur-gar-dranering-till"]
 author: "Dränering Helsingborg"

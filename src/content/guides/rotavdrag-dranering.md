@@ -1,9 +1,9 @@
 ---
-title: "ROT-avdrag vid dränering: villkor och räkneexempel"
+title: "ROT-avdrag vid dränering i Helsingborg: villkor och räkneexempel"
 slug: "rotavdrag-dranering"
 category: "Pris och ROT"
 intent: "Redovisa årtal och behörighet korrekt."
-seoTitle: "ROT-avdrag vid dränering: villkor och regler 2026"
+seoTitle: "ROT-avdrag vid dränering i Helsingborg: regler 2026"
 description: "Så fungerar ROT-avdrag vid dränering: 30 procent av arbetskostnaden, tak på 50 000 kr per person och år, vilka villkor som gäller och hur ansökan går till."
 shortAnswer: "Dränering av bostad kan i många fall vara ROT-berättigat. Enligt Skatteverkets regler för 2026 får du avdrag med 30 procent av den berättigade arbetskostnaden, högst 50 000 kr per person och beskattningsår. Material, maskiner och resor räknas inte som arbete, och företaget ansöker först efter att du har betalat."
 outline: ["Vilka arbeten kan omfattas?", "Ägande och bostad", "Arbetskostnad kontra maskin/material", "Räkneexempel 2026", "Ansökan och ansvar om avdrag nekas"]
@@ -12,7 +12,7 @@ glossaryIds: ["rot-avdrag", "f-skatt", "arbetskostnad"]
 sources: ["ROT", "ROT2"]
 image: "process"
 cta: "Boka hembesök"
-faq: [{"q": "Hur stort är ROT-avdraget för dränering?", "a": "Avdraget är 30 procent av den berättigade arbetskostnaden och högst 50 000 kr per person och beskattningsår enligt Skatteverkets regler för 2026. Material, maskiner och resor ingår inte i underlaget."}, {"q": "Får jag ROT-avdrag på hela offertbeloppet?", "a": "Nej. Bara arbetskostnaden kan ge avdrag. Det som är material, maskinhyra eller resor ska redovisas separat och räknas inte med."}, {"q": "Vem ansöker om ROT-avdraget?", "a": "Företaget som utför arbetet ansöker hos Skatteverket efter att du har betalat. Du betalar alltså arbetskostnaden minus avdraget, och resten regleras via Skatteverket."}, {"q": "Kan ROT-avdraget nekas efteråt?", "a": "Ja, om något villkor inte är uppfyllt, till exempel ägande, betalning eller att arbetsmomentet inte räknas som ROT-arbete. Fråga hur ansvaret fördelas i avtalet innan arbetet börjar."}]
+faq: [{"q": "Hur stort är ROT-avdraget för dränering i Helsingborg?", "a": "Avdraget är 30 procent av den berättigade arbetskostnaden och högst 50 000 kr per person och beskattningsår enligt Skatteverkets regler för 2026. Material, maskiner och resor ingår inte i underlaget."}, {"q": "Får jag ROT-avdrag på hela offertbeloppet?", "a": "Nej. Bara arbetskostnaden kan ge avdrag. Det som är material, maskinhyra eller resor ska redovisas separat och räknas inte med."}, {"q": "Vem ansöker om ROT-avdraget?", "a": "Företaget som utför arbetet ansöker hos Skatteverket efter att du har betalat. Du betalar alltså arbetskostnaden minus avdraget, och resten regleras via Skatteverket."}, {"q": "Kan ROT-avdraget nekas efteråt?", "a": "Ja, om något villkor inte är uppfyllt, till exempel ägande, betalning eller att arbetsmomentet inte räknas som ROT-arbete. Fråga hur ansvaret fördelas i avtalet innan arbetet börjar."}]
 checklist: []
 relatedGuides: ["forsakring-fuktskada", "garanti-dranering"]
 author: "Dränering Helsingborg"
