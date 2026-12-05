@@ -19,13 +19,13 @@ const guides = (await getCollection("guides")).filter((g: any) => g.data.service
 const related = all.filter((x: any) => d.relatedServices.includes(x.data.slug) && isLive(x.data.status) && (malmo as any).services[x.data.slug]);
 const rotRelevant = ["dranering", "kallardranering", "fuktskydd", "va-arbeten", "tomtdranering", "dagvatten", "husgrunder"].includes(d.slug);
 const name = `${d.title} i Malmö`; const url = `/malmo/${d.slug}/`;
-const title = `${name} | Dränering Helsingborg`.length <= 60 ? `${name} | Dränering Helsingborg` : name.length <= 60 ? name : d.title;
+const title = `${name} | Dränering Malmö`.length <= 60 ? `${name} | Dränering Malmö` : name.length <= 60 ? name : d.title;
 const description = (() => { let t = `${d.title} i Malmö: ${m.intro.split(". ")[0].replace(/\.$/, "")}.`; if (t.length < 115) t += " Kostnadsfritt hembesök, fast pris och garanti."; return t.length <= 158 ? t : t.slice(0, 155).replace(/\s+\S*$/, "") + " …"; })();
 const faq = [m.faq,
   { q: `Vad kostar ${d.title.toLowerCase()} i Malmö?`, a: "Priset beror på husets storlek, åtkomst, jordart, djup och hur mycket som ska återställas. Efter ett kostnadsfritt hembesök får du en skriftlig offert med fast pris där arbete, maskiner, material, transport och återställning framgår." },
   { q: "Hur snabbt kan ni komma ut i Malmö?", a: `Vi svarar på förfrågningar inom ${company.responseTime} och bokar sedan ett hembesök på en tid som passar dig. Hembesöket är kostnadsfritt.` },
   { q: "Vilka garantier får jag?", a: "Garantin är 10–15 år beroende på arbete och material, och exakt garantitid står i offerten. Arbetet utförs med egna maskiner och av certifierade underentreprenörer som har ID06 och Säker Vatten." }];
-const schema = [{ "@context": "https://schema.org", "@type": "Service", name, description, serviceType: d.title, areaServed: { "@type": "City", name: "Malmö" }, provider: { "@type": "Organization", name: "Dränering Helsingborg" }, url: Astro.site!.origin + url },
+const schema = [{ "@context": "https://schema.org", "@type": "Service", name, description, serviceType: d.title, areaServed: { "@type": "City", name: "Malmö" }, provider: { "@type": "Organization", name: "Dränering Malmö", legalName: company.legalName }, url: Astro.site!.origin + url },
   { "@context": "https://schema.org", "@type": "FAQPage", mainEntity: faq.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })) }];
 const live = MODE === "preview" || company.verifiedCoverage.includes("malmo");
 ---

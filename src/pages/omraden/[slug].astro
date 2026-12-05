@@ -47,7 +47,7 @@ const steps = [
   ["Återställning, garanti och ROT", "Trädgård, gräsmatta och plattor återställs enligt offerten. Du får en genomgång, garanti 10–15 år och vi sköter ROT-avdraget."],
 ];
 ---
-<Base title={`Dränering i ${n} | Dränering Helsingborg`} description={`Dränering i ${n}: kostnadsfritt hembesök, fast pris, garanti 10–15 år och vi sköter ROT. Så går arbetet till, från hembesök till återställd tomt.`} status={status} path={url} schema={schema} ctaService="dranering" crumbs={[{name:"Områden",href:"/omraden/"},{name:n}]}>
+<Base title={`Dränering i ${n} | ${a.slug === "malmo" ? "Dränering Malmö" : "Dränering Helsingborg"}`} description={`Dränering i ${n}: kostnadsfritt hembesök, fast pris, garanti 10–15 år och vi sköter ROT. Så går arbetet till, från hembesök till återställd tomt.`} status={status} path={url} schema={schema} ctaService="dranering" crumbs={[{name:"Områden",href:"/omraden/"},{name:n}]}>
 <PageHero title={`Dränering i ${n}`} lead={c.lead} service="dranering" area={n} image="husgrund"
   tiles={[{label:`Tecken på att huset i ${n} behöver dräneras`,href:"#tecken"},{label:"Så går dräneringen till",href:"#process"},{label:`Räkneexempel för ${n}`,href:"#rakneexempel"},{label:`Översvämning på offentlig plats i ${n}`,href:"#felanmalan"}]}>
   {status === "draft" && <div class="note warn"><span class="badge">Utkast</span> Täckning och lokala fakta är ännu inte bekräftade. Sidan är inte indexerbar.</div>}

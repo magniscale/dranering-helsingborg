@@ -146,3 +146,4 @@ node scripts/qa/e2e.mjs && node scripts/qa/scan320.mjs
 - Kommunpolygoner för Malmö med grannar har lagts till från samma källa. Kartorna ritar bara kommuner inom bilden. Sitemap, områdessidan och sidfotskartan har uppdaterats.
 - **Tester:** 28/28 enhetstester, 43/44 webbläsartester (samma lokala beacon-fel som tidigare), 0 sidor med horisontell scroll, Lighthouse /malmo/dranering/ och /omraden/malmo/ 100/100/96/100. 127 sidor, 0 trasiga länkar.
 - **Att bekräfta:** VA SYD:s jour- och felanmälningsnummer kunde inte kontrolleras (vasyd.se svarade inte), så bara växeln visas. Bekräfta också att ni vill köra Malmö under varumärket "Dränering Helsingborg".
+- 2026-12-06: Malmösidornas titlar och Service-schema använder varumärket "Dränering Malmö" (ägarbeslut).
