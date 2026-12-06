@@ -1,11 +1,42 @@
 ---
-import { getCollection } from "astro:content"; import Base from "../../layouts/Base.astro"; import { isLive } from "../../lib/site";
-import PageHero from "../../components/PageHero.astro"; import Card from "../../components/Card.astro";
+import { getCollection } from "astro:content"; import Base from "../../layouts/Base.astro"; import { isLive, company } from "../../lib/site";
+import PageHero from "../../components/PageHero.astro"; import Card from "../../components/Card.astro"; import InlineCta from "../../components/InlineCta.astro"; import CTA from "../../components/CTA.astro";
 const all = (await getCollection("services")).filter((s) => isLive(s.data.status));
 const core = all.filter((s) => s.data.core), more = all.filter((s) => !s.data.core);
+const link = (slug: string, text: string) => all.some((s) => s.data.slug === slug) ? `<a href="/tjanster/${slug}/">${text}</a>` : text;
 ---
-<Base title="Markarbete och dränering i Helsingborg – alla tjänster" description="Markarbete och dränering i Helsingborg: dränering av husgrund, källardränering, fuktskydd, dagvatten och markarbeten. Kostnadsfritt hembesök och fast pris." crumbs={[{name:"Helsingborg",href:"/"},{name:"Översikt"}]}>
-<PageHero title="Markarbete och dränering i Helsingborg" lead="Dränering och fukt står i centrum. Dagvatten och markarbeten kompletterar när vattnet behöver ledas bort på rätt sätt. Kostnadsfritt hembesök och fast pris." image="husgrund" tiles={[{label:"Dränering, fukt och dagvatten",href:"#karna"},...(more.length ? [{label:"Markarbeten och anläggning",href:"#mark"}] : []),{label:"Boka hembesök",href:"/boka-hembesok/"}]} />
+<Base title="Markarbete och dränering i Helsingborg – alla tjänster" description="Dränering, källardränering, fuktskydd, dagvatten och markarbeten i Helsingborg. Kostnadsfritt hembesök, fast pris, ROT och 10–15 års garanti." crumbs={[{name:"Helsingborg",href:"/"},{name:"Tjänster"}]}>
+<PageHero title="Markarbete och dränering i Helsingborg" lead="Vi löser fukt- och vattenproblem från grunden. Vi dränerar husgrunder, skyddar källare mot fukt, leder bort dagvatten och utför alla markarbeten som hör till – från första hembesöket till återställd trädgård. Kostnadsfritt hembesök, fast pris och vi sköter ROT-avdraget." image="husgrund" tiles={[{label:"Det här gör vi",href:"#vi-gor"},{label:"Därför väljer du oss",href:"#varfor"},{label:"Alla tjänster",href:"#karna"}]} />
+
+<section class="band paper" aria-labelledby="vi-gor"><div class="wrap"><div class="prose">
+<h2 id="vi-gor">Det här gör vi</h2>
+<p>Vi är specialister på dränering och markarbeten i Helsingborg. Vi tar hela uppdraget – vi undersöker orsaken, föreslår rätt lösning, gräver, bygger och återställer – så att du har en enda kontakt från start till mål. Vi hjälper villaägare, bostadsrättsföreningar och företag.</p>
+<h3>Dränering och fuktskydd</h3>
+<p>Fuktig källare, unken lukt, saltutfällningar eller vatten mot grunden? Vi lägger ny <Fragment set:html={link("dranering", "dränering av husgrund")} />, utför <Fragment set:html={link("kallardranering", "källardränering")} /> och sätter utvändigt <Fragment set:html={link("fuktskydd", "fuktskydd och isolering")} />, så att muren hålls torr i många år. Står vattnet kvar på tomten åtgärdar vi det med <Fragment set:html={link("tomtdranering", "tomtdränering")} />.</p>
+<h3>Dagvatten och skydd mot skyfall</h3>
+<p>Vi leder bort takvatten och ytvatten med nya <Fragment set:html={link("dagvatten", "dagvattenledningar")} />, <Fragment set:html={link("stenkista", "stenkistor och magasin")} /> och <Fragment set:html={link("oversvamningsskydd", "översvämningsskydd")} /> med backventil, pumpbrunn och rätt marklutning – så att huset klarar även de kraftiga regnen.</p>
+<h3>Grund, ledningar och markarbeten</h3>
+<p>Vi bygger <Fragment set:html={link("husgrunder", "husgrunder")} /> och <Fragment set:html={link("garagegrund", "garagegrunder")} />, byter <Fragment set:html={link("va-arbeten", "VA-ledningar")} /> på tomten, gräver för kabel och laddbox och utför <Fragment set:html={link("markarbeten", "schakt och markarbeten")} /> av alla storlekar.</p>
+<h3>Tomt, sten och trädgård</h3>
+<p>När marken är klar gör vi tomten färdig: <Fragment set:html={link("stodmurar", "stödmurar")} />, <Fragment set:html={link("uppfarter", "uppfarter")} />, <Fragment set:html={link("stensattning", "stensättning")} />, <Fragment set:html={link("tomtplanering", "tomtplanering")} /> och <Fragment set:html={link("tradgardsanlaggning", "trädgårdsanläggning")} />. Du får en tomt som både fungerar och är snygg.</p>
+</div></div></section>
+
+<section class="band ice" aria-labelledby="varfor"><div class="wrap"><div class="prose">
+<h2 id="varfor">Därför väljer du oss</h2>
+<ul>
+<li><strong>Kostnadsfritt hembesök.</strong> Vi kommer ut, undersöker orsaken på plats och förklarar vad som behöver göras – helt utan kostnad.</li>
+<li><strong>Fast pris i en skriftlig offert.</strong> Arbete, maskiner, material, transporter och återställning står var för sig. Inga överraskningar på fakturan.</li>
+<li><strong>Vi sköter ROT-avdraget.</strong> Du betalar direkt det belopp som återstår efter avdraget, och vi sköter ansökan hos Skatteverket.</li>
+<li><strong>10–15 års garanti.</strong> Garantitiden beror på arbete och material och står alltid i offerten.</li>
+<li><strong>Egna maskiner och erfarna lag.</strong> Vi samarbetar med lokala mark- och anläggningsföretag som har över 20 års erfarenhet. Alla har ID06 och Säker Vatten-behörighet.</li>
+<li><strong>Snabbt svar.</strong> Du får svar på din förfrågan inom {company.responseTime}.</li>
+<li><strong>Lokal kännedom.</strong> Vi känner markförhållandena från Hittarp till Rydebäck och tar uppdrag i hela Helsingborgs kommun, i grannkommunerna och i Malmö. <a href="/omraden/">Se alla områden</a>.</li>
+</ul>
+</div>
+<InlineCta variant="hembesok" />
+</div></section>
+
 <section class="band paper" aria-labelledby="karna"><div class="wrap"><h2 id="karna">Dränering, fukt och dagvatten i Helsingborg</h2><div class="grid">{core.map((s) => <Card symbol href={`/tjanster/${s.data.slug}/`} title={`${s.data.title} i Helsingborg`} text={s.data.intro} more="Utforska tjänsten" />)}</div></div></section>
 {more.length > 0 && <section class="band" aria-labelledby="mark"><div class="wrap"><h2 id="mark">Markarbeten och anläggning i Helsingborg</h2><div class="grid">{more.map((s) => <Card symbol href={`/tjanster/${s.data.slug}/`} title={`${s.data.title} i Helsingborg`} text={s.data.intro} more="Utforska tjänsten" />)}</div></div></section>}
+<section class="band ink" aria-labelledby="h-boka"><div class="wrap"><p class="eyebrow">Kontakt</p><h2 id="h-boka">Osäker på vilken tjänst du behöver?</h2><p class="lead">Beskriv problemet så hjälper vi dig. Hembesöket och offerten är kostnadsfria.</p><div class="actions"><CTA /></div></div></section>
 </Base>
