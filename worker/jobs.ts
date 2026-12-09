@@ -29,12 +29,12 @@ export async function handleJobs(req: Request, ctx?: ExecutionContext): Promise<
   const hit = await cache?.match(key); if (hit) return hit;
   try {
     const r = await fetch(jobsUrl(scope, field), { headers: { accept: "application/json", "user-agent": "draneringhelsingborg.se" } });
-    if (!r.ok) throw new Error(`JobSearch ${r.status}`);
+    if (!r.ok) throw new Error(`JobSearch ${r.status}: ${(await r.text()).slice(0, 120)}`);
     const res = new Response(JSON.stringify({ scope, field, fetched: new Date().toISOString(), ...trimJobs(await r.json()) }), { headers: { ...h, "cache-control": "public, max-age=1800" } });
     if (cache) { const p = cache.put(key, res.clone()); ctx?.waitUntil(p); }
     return res;
   } catch (e) {
     console.log("Jobb:", (e as Error).message);
-    return new Response(JSON.stringify({ error: "unavailable" }), { status: 502, headers: { ...h, "cache-control": "no-store" } });
+    return new Response(JSON.stringify({ error: "unavailable", detail: (e as Error).message.slice(0, 160) }), { status: 502, headers: { ...h, "cache-control": "no-store" } });
   }
 }
