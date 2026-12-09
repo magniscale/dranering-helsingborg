@@ -1,4 +1,5 @@
-// Lediga jobb från Arbetsförmedlingens öppna JobSearch-API (JobTech). Svaret cachas i 30 minuter.
+// Lediga jobb från Arbetsförmedlingens öppna JobSearch-API (JobTech). Hämtas vid bygget och direkt i webbläsaren
+// (API:t tillåter CORS). Workern kan inte hämta härifrån: JobTechs server ger TLS-fel (525) mot Cloudflare.
 export const LOC = { helsingborg: "municipality=qj3q_oXH_MGR", skane: "region=CaRE_1nn_cSU" } as const;
 export const FIELD_BYGG = "j7Cq_ZJe_GkT"; // yrkesområde Bygg och anläggning
 export type Job = { id: string; title: string; employer: string; place: string; occupation: string; type: string; hours: string; published: string; deadline: string | null; url: string; excerpt: string };
@@ -20,21 +21,4 @@ export function trimJobs(json: { total?: { value?: number }; hits?: Hit[] }): { 
 
 export function jobsUrl(scope: keyof typeof LOC, field: "bygg" | "alla", limit = 50) {
   return `https://jobsearch.api.jobtechdev.se/search?${LOC[scope]}${field === "bygg" ? `&occupation-field=${FIELD_BYGG}` : ""}&sort=pubdate-desc&limit=${limit}`;
-}
-
-export async function handleJobs(req: Request, ctx?: ExecutionContext): Promise<Response> {
-  const u = new URL(req.url); const scope = u.searchParams.get("scope") === "skane" ? "skane" : "helsingborg"; const field = u.searchParams.get("field") === "alla" ? "alla" : "bygg";
-  const h = { "content-type": "application/json; charset=utf-8" };
-  const cache = (globalThis as unknown as { caches?: { default: Cache } }).caches?.default; const key = new Request(`https://jobs.cache/v1/${scope}/${field}`);
-  const hit = await cache?.match(key); if (hit) return hit;
-  try {
-    const r = await fetch(jobsUrl(scope, field), { headers: { accept: "application/json", "user-agent": "draneringhelsingborg.se" } });
-    if (!r.ok) throw new Error(`JobSearch ${r.status}: ${(await r.text()).slice(0, 120)}`);
-    const res = new Response(JSON.stringify({ scope, field, fetched: new Date().toISOString(), ...trimJobs(await r.json()) }), { headers: { ...h, "cache-control": "public, max-age=1800" } });
-    if (cache) { const p = cache.put(key, res.clone()); ctx?.waitUntil(p); }
-    return res;
-  } catch (e) {
-    console.log("Jobb:", (e as Error).message);
-    return new Response(JSON.stringify({ error: "unavailable", detail: (e as Error).message.slice(0, 160) }), { status: 502, headers: { ...h, "cache-control": "no-store" } });
-  }
 }

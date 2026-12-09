@@ -1,6 +1,6 @@
 ---
 import Base from "../layouts/Base.astro"; import Faq from "../components/Faq.astro";
-import { jobsUrl, trimJobs, type Job } from "../../worker/jobs.ts";
+import { jobsUrl, trimJobs, type Job } from "../lib/jobs.ts";
 // Första listan hämtas vid bygget så att sidan har innehåll utan JavaScript; webbläsaren uppdaterar sedan via /api/jobs/.
 let initial: { total: number; jobs: Job[] } = { total: 0, jobs: [] };
 try { const r = await fetch(jobsUrl("helsingborg", "bygg", 20)); if (r.ok) initial = trimJobs(await r.json()); } catch { /* visas tomt, JS fyller på */ }
@@ -17,7 +17,7 @@ const schema = [{ "@context": "https://schema.org", "@type": "FAQPage", mainEnti
 <div class="band paper" style="padding-top:32px"><div class="wrap"><article class="prose">
 <h1>Lediga jobb i Helsingborg och Skåne</h1>
 <p class="lead">Här ser du aktuella lediga jobb inom bygg och anläggning – markarbetare, anläggare, maskinförare och fler – i Helsingborg och i hela Skåne län. Annonserna kommer från Arbetsförmedlingens Platsbanken och uppdateras automatiskt.</p>
-<p class="meta">Vi förmedlar inte jobben. Klicka på en annons för att läsa mer och söka hos arbetsgivaren via Platsbanken. Se även <a href="/lon-markarbetare-helsingborg/">lön för markarbetare i Helsingborg</a>.</p>
+<p class="meta">Vi förmedlar inte jobben. Annonserna hämtas direkt från Arbetsförmedlingen när du öppnar sidan. Klicka på en annons för att läsa mer och söka hos arbetsgivaren via Platsbanken. Se även <a href="/lon-markarbetare-helsingborg/">lön för markarbetare i Helsingborg</a>.</p>
 </article>
 <div class="jobs" id="jobs" aria-labelledby="h-jobb">
 <h2 id="h-jobb">Aktuella annonser</h2>
@@ -31,6 +31,7 @@ const schema = [{ "@context": "https://schema.org", "@type": "FAQPage", mainEnti
 <article class="prose"><h2 id="faq">Vanliga frågor</h2><Faq items={faq} /></article>
 </div></div>
 <script>
+import { jobsUrl, trimJobs } from "../lib/jobs.ts";
 const list = document.getElementById("jlist")!, count = document.getElementById("jcount")!; let scope = "helsingborg", field = "bygg", seq = 0;
 const esc = (s: string) => s.replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]!));
 const d = (s: string) => s ? new Date(s).toLocaleDateString("sv-SE", { day: "numeric", month: "short", year: "numeric", timeZone: "Europe/Stockholm" }) : "";
@@ -38,8 +39,8 @@ type J = { title: string; employer: string; place: string; occupation: string; t
 async function load() {
   const my = ++seq; count.textContent = "Hämtar annonser …";
   try {
-    const r = await fetch(`/api/jobs/?scope=${scope}&field=${field}`); if (!r.ok) throw new Error();
-    const data = await r.json() as { total: number; jobs: J[] }; if (my !== seq) return;
+    const r = await fetch(jobsUrl(scope as "helsingborg" | "skane", field as "bygg" | "alla"), { headers: { accept: "application/json" } }); if (!r.ok) throw new Error();
+    const data = trimJobs(await r.json()) as { total: number; jobs: J[] }; if (my !== seq) return;
     list.innerHTML = data.jobs.map((j) => `<li class="job"><h3><a href="${esc(j.url)}" rel="nofollow noopener" target="_blank">${esc(j.title)}</a></h3><p class="jmeta"><strong>${esc(j.employer)}</strong>${j.place ? " · " + esc(j.place) : ""}</p><p class="jmeta meta">${esc([j.occupation, j.type, j.hours].filter(Boolean).join(" · "))}</p>${j.excerpt ? `<p class="jex">${esc(j.excerpt)}</p>` : ""}<p class="jmeta meta">Publicerad ${d(j.published)}${j.deadline ? " · Sista ansökningsdag " + d(j.deadline) : ""}</p></li>`).join("");
     document.getElementById("jempty")?.remove();
     const where = scope === "skane" ? "Skåne län" : "Helsingborg", what = field === "bygg" ? " inom bygg och anläggning" : "";
