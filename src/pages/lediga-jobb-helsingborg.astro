@@ -1,0 +1,56 @@
+---
+import Base from "../layouts/Base.astro"; import Faq from "../components/Faq.astro";
+import { jobsUrl, trimJobs, type Job } from "../../worker/jobs.ts";
+// Första listan hämtas vid bygget så att sidan har innehåll utan JavaScript; webbläsaren uppdaterar sedan via /api/jobs/.
+let initial: { total: number; jobs: Job[] } = { total: 0, jobs: [] };
+try { const r = await fetch(jobsUrl("helsingborg", "bygg", 20)); if (r.ok) initial = trimJobs(await r.json()); } catch { /* visas tomt, JS fyller på */ }
+const d = (s: string) => s ? new Date(s).toLocaleDateString("sv-SE", { day: "numeric", month: "short", year: "numeric", timeZone: "Europe/Stockholm" }) : "";
+const faq = [
+  { q: "Var kommer annonserna ifrån?", a: "Annonserna hämtas från Arbetsförmedlingens öppna API JobSearch (JobTech Dev), som innehåller annonserna i Platsbanken. Listan uppdateras automatiskt och visar de senast publicerade annonserna först." },
+  { q: "Hur söker jag ett jobb?", a: "Klicka på annonsen. Den öppnas i Platsbanken, där du ser hela annonsen, kontaktuppgifter och hur du ansöker. Vi förmedlar inte jobben och tar inte emot ansökningar." },
+  { q: "Vad tjänar man inom bygg och anläggning i Helsingborg?", a: "Enligt SCB hade anläggningsarbetare i Sydsverige en genomsnittlig månadslön på cirka 40 000 kr år 2025. Se vår sida om lön för markarbetare, där du också kan räkna på lönen efter erfarenhet." },
+  { q: "Varför syns jobb utanför Helsingborg?", a: "Arbetsförmedlingen kopplar en annons till en kommun eller ett län utifrån arbetsgivarens uppgifter. Vissa annonser gäller uppdrag på flera orter, och då kan arbetsplatsen ligga någon annanstans. Ort visas på varje annons." },
+];
+const schema = [{ "@context": "https://schema.org", "@type": "FAQPage", mainEntity: faq.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })) }];
+---
+<Base title="Lediga jobb bygg och anläggning i Helsingborg och Skåne" description="Lediga jobb inom bygg, anläggning och markarbete i Helsingborg och Skåne län. Annonserna hämtas från Arbetsförmedlingens Platsbanken och uppdateras automatiskt." status="approved" schema={schema} crumbs={[{name:"Helsingborg",href:"/"},{name:"Lediga jobb"}]}>
+<div class="band paper" style="padding-top:32px"><div class="wrap"><article class="prose">
+<h1>Lediga jobb i Helsingborg och Skåne</h1>
+<p class="lead">Här ser du aktuella lediga jobb inom bygg och anläggning – markarbetare, anläggare, maskinförare och fler – i Helsingborg och i hela Skåne län. Annonserna kommer från Arbetsförmedlingens Platsbanken och uppdateras automatiskt.</p>
+<p class="meta">Vi förmedlar inte jobben. Klicka på en annons för att läsa mer och söka hos arbetsgivaren via Platsbanken. Se även <a href="/lon-markarbetare-helsingborg/">lön för markarbetare i Helsingborg</a>.</p>
+</article>
+<div class="jobs" id="jobs" aria-labelledby="h-jobb">
+<h2 id="h-jobb">Aktuella annonser</h2>
+<div class="pf-row" role="group" aria-label="Område"><span class="meta">Område:</span> <button type="button" class="chip on" data-scope="helsingborg">Helsingborg</button><button type="button" class="chip" data-scope="skane">Skåne län</button></div>
+<div class="pf-row" role="group" aria-label="Yrkesområde" style="margin-top:8px"><span class="meta">Yrken:</span> <button type="button" class="chip on" data-field="bygg">Bygg och anläggning</button><button type="button" class="chip" data-field="alla">Alla yrken</button></div>
+<p class="meta" id="jcount" aria-live="polite">{initial.total} annonser inom bygg och anläggning i Helsingborg{initial.jobs.length < initial.total ? `, de ${initial.jobs.length} senaste visas` : ""}.</p>
+<ol class="joblist" id="jlist">{initial.jobs.map((j) => <li class="job"><h3><a href={j.url} rel="nofollow noopener" target="_blank">{j.title}</a></h3><p class="jmeta"><strong>{j.employer}</strong>{j.place && ` · ${j.place}`}</p><p class="jmeta meta">{[j.occupation, j.type, j.hours].filter(Boolean).join(" · ")}</p>{j.excerpt && <p class="jex">{j.excerpt}</p>}<p class="jmeta meta">Publicerad {d(j.published)}{j.deadline && ` · Sista ansökningsdag ${d(j.deadline)}`}</p></li>)}</ol>
+{initial.jobs.length === 0 && <p class="meta" id="jempty">Annonserna laddas …</p>}
+<p class="meta">Källa: Arbetsförmedlingen, <a href="https://jobsearch.api.jobtechdev.se/" rel="noopener">JobSearch API (JobTech Dev)</a>. Annonstexterna tillhör respektive arbetsgivare.</p>
+</div>
+<article class="prose"><h2 id="faq">Vanliga frågor</h2><Faq items={faq} /></article>
+</div></div>
+<script>
+const list = document.getElementById("jlist")!, count = document.getElementById("jcount")!; let scope = "helsingborg", field = "bygg", seq = 0;
+const esc = (s: string) => s.replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]!));
+const d = (s: string) => s ? new Date(s).toLocaleDateString("sv-SE", { day: "numeric", month: "short", year: "numeric", timeZone: "Europe/Stockholm" }) : "";
+type J = { title: string; employer: string; place: string; occupation: string; type: string; hours: string; published: string; deadline: string | null; url: string; excerpt: string };
+async function load() {
+  const my = ++seq; count.textContent = "Hämtar annonser …";
+  try {
+    const r = await fetch(`/api/jobs/?scope=${scope}&field=${field}`); if (!r.ok) throw new Error();
+    const data = await r.json() as { total: number; jobs: J[] }; if (my !== seq) return;
+    list.innerHTML = data.jobs.map((j) => `<li class="job"><h3><a href="${esc(j.url)}" rel="nofollow noopener" target="_blank">${esc(j.title)}</a></h3><p class="jmeta"><strong>${esc(j.employer)}</strong>${j.place ? " · " + esc(j.place) : ""}</p><p class="jmeta meta">${esc([j.occupation, j.type, j.hours].filter(Boolean).join(" · "))}</p>${j.excerpt ? `<p class="jex">${esc(j.excerpt)}</p>` : ""}<p class="jmeta meta">Publicerad ${d(j.published)}${j.deadline ? " · Sista ansökningsdag " + d(j.deadline) : ""}</p></li>`).join("");
+    document.getElementById("jempty")?.remove();
+    const where = scope === "skane" ? "Skåne län" : "Helsingborg", what = field === "bygg" ? " inom bygg och anläggning" : "";
+    count.textContent = `${data.total} annonser${what} i ${where}${data.jobs.length < data.total ? `, de ${data.jobs.length} senaste visas` : ""}.`;
+  } catch { count.textContent = "Annonserna kunde inte hämtas just nu. Sök direkt i Arbetsförmedlingens Platsbanken."; }
+}
+document.querySelectorAll<HTMLButtonElement>("[data-scope],[data-field]").forEach((b) => b.addEventListener("click", () => {
+  if (b.dataset.scope) { scope = b.dataset.scope; document.querySelectorAll("[data-scope]").forEach((x) => x.classList.toggle("on", x === b)); }
+  else { field = b.dataset.field!; document.querySelectorAll("[data-field]").forEach((x) => x.classList.toggle("on", x === b)); }
+  load();
+}));
+load();
+</script>
+</Base>

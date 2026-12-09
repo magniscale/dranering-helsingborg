@@ -147,3 +147,9 @@ node scripts/qa/e2e.mjs && node scripts/qa/scan320.mjs
 - **Tester:** 28/28 enhetstester, 43/44 webbläsartester (samma lokala beacon-fel som tidigare), 0 sidor med horisontell scroll, Lighthouse /malmo/dranering/ och /omraden/malmo/ 100/100/96/100. 127 sidor, 0 trasiga länkar.
 - **Att bekräfta:** VA SYD:s jour- och felanmälningsnummer kunde inte kontrolleras (vasyd.se svarade inte), så bara växeln visas. Bekräfta också att ni vill köra Malmö under varumärket "Dränering Helsingborg".
 - 2026-12-06: Malmösidornas titlar och Service-schema använder varumärket "Dränering Malmö" (ägarbeslut).
+
+## 2026-12-09: Lön för markarbetare och lediga jobb
+
+- **/lon-markarbetare-helsingborg/:** SCB:s lönestrukturstatistik 2025 för anläggningsarbetare (7114), anläggningsmaskinförare (8342) och grovarbetare (9310): Sydsverige och riket med konfidensintervall, median, percentilstaplar (P10–P90), lön efter ålder och utveckling 2023–2025. Lönekalkylatorn placerar erfarenhet längs SCB:s spridning (0 år ≈ P10 … 20 år ≈ P90), justerat för Sydsverige; metoden beskrivs på sidan. Rådata ligger i `data-src/scb/`, sidans data i `src/data/scb-lon.json`. SCB redovisar inte kommuner; Helsingborg ingår i Sydsverige (Skåne och Blekinge).
+- **/lediga-jobb-helsingborg/:** annonser från JobTech JobSearch (Platsbanken) för Helsingborg och Skåne län, filtrerade på bygg och anläggning eller alla yrken. `GET /api/jobs/?scope=helsingborg|skane&field=bygg|alla` i Workern med 30 minuters cache. De första 20 annonserna hämtas också vid bygget, så att sidan har innehåll utan JavaScript. Annonslänkarna är nofollow. Enhetstester i `test/jobs.test.ts`.
+- Länkar i sidfoten och sitemap. **Tester:** 30/30 enhetstester, 43/44 webbläsartester (samma lokala beacon-fel), 0 sidor med horisontell scroll, Lighthouse 100/100/96/100 på båda sidorna.

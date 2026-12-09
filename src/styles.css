@@ -321,3 +321,10 @@ footer.site .footnote{color:#D5E2EA;font-size:14px;line-height:22px;max-width:10
 .wxh-t{color:var(--muted)}.wxh-c{font-weight:700;font-size:16px}.wxh-p{color:var(--blue);font-size:13px}
 .wxstate{border-left:4px solid var(--line)}.wxstate.is-rain{border-left-color:var(--blue);background:var(--ice)}.wxstate-h{font-weight:700;font-size:20px;line-height:26px;margin:0 0 6px}.wxstate p:last-child{margin:0}
 .wxh-list{min-height:130px}
+.tablewrap{overflow-x:auto}
+.lonbars{display:grid;gap:18px;margin:16px 0 8px}.lb-n{margin:0 0 6px;font-weight:700}.lb-track{position:relative;height:22px;background:var(--ice);border-radius:6px}
+.lb-w{position:absolute;top:6px;height:10px;background:#9FB3C2;border-radius:5px}.lb-i{position:absolute;top:3px;height:16px;background:var(--blue);border-radius:4px}.lb-m{position:absolute;top:0;width:3px;height:22px;background:var(--ink);transform:translateX(-1px)}
+.lb-v{margin:6px 0 0}.lk-res{font-size:20px;margin:16px 0 4px}.calc-tool select,.calc-tool input[type=range]{width:100%}
+.jobs{margin:32px 0 40px}.joblist{list-style:none;padding:0;margin:16px 0;display:grid;gap:12px;max-width:860px}
+.job{border:1px solid var(--line);border-radius:12px;background:var(--white);padding:16px 20px}.job h3{margin:0 0 6px;font-size:19px;line-height:25px}.job h3 a{text-decoration:none}.job h3 a:hover{text-decoration:underline}
+.jmeta{margin:2px 0;font-size:15px}.jex{margin:8px 0;font-size:15px;line-height:23px}

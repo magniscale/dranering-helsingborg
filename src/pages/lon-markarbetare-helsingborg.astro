@@ -1,0 +1,85 @@
+---
+import Base from "../layouts/Base.astro"; import Faq from "../components/Faq.astro"; import CTA from "../components/CTA.astro";
+import data from "../data/scb-lon.json";
+type S = { mean: number; median: number; p10: number; p25: number; p75: number; p90: number };
+type Y = { code: string; name: string; trend: Record<string, { riket: { mean: number; ci: number }; syd: { mean: number; ci: number } }>; spread: S; age: Record<string, number> };
+const Ys = Object.values(data.yrken) as Y[]; const yr = data.year;
+const kr = (n: number) => n.toLocaleString("sv-SE") + " kr";
+const a = Ys.find((y) => y.code === "7114")!;
+const calc = Object.fromEntries(Ys.map((y) => [y.code, { name: y.name, s: y.spread, syd: y.trend[yr].syd.mean / y.trend[yr].riket.mean }]));
+const SCB = "https://www.statistikdatabasen.scb.se/pxweb/sv/ssd/START__AM__AM0110__AM0110A/";
+const faq = [
+  { q: "Vad tjänar en markarbetare i Helsingborg?", a: `SCB redovisar inte löner per kommun, men för Sydsverige (Skåne och Blekinge) var den genomsnittliga månadslönen för anläggningsarbetare ${kr(a.trend[yr].syd.mean)} år ${yr}. I hela landet var medelvärdet ${kr(a.spread.mean)} och medianen ${kr(a.spread.median)}. Lönen i Helsingborg ligger troligen i samma nivå, men den beror på arbetsgivare, erfarenhet, behörigheter och ackord.` },
+  { q: "Vad är skillnaden mellan anläggningsarbetare, maskinförare och grovarbetare?", a: "I SCB:s yrkesindelning (SSYK 2012) är anläggningsarbetare (7114) de som bygger vägar, ledningar, dränering och markanläggningar. Anläggningsmaskinförare (8342) kör grävmaskin, hjullastare och andra anläggningsmaskiner. Grovarbetare inom bygg och anläggning (9310) utför enklare arbetsuppgifter som rivning, städning och materialhantering på byggarbetsplatser." },
+  { q: "Vad ingår i SCB:s månadslön?", a: "Grundlön, rörliga tillägg och förmåner, omräknat till heltid. Övertidsersättning ingår inte. För arbetare räknar SCB om timlönen till månadslön. Lönen är före skatt." },
+  { q: "Hur exakt är kalkylatorn?", a: "Kalkylatorn är en uppskattning. SCB mäter inte antal år i yrket, så vi placerar erfarenheten längs SCB:s lönespridning: nybörjare nära den 10:e percentilen, cirka 5 år nära medianen och 20 år eller mer nära den 90:e percentilen. Den faktiska lönen beror på kollektivavtal, ackord, behörigheter och arbetsgivare." },
+  { q: "Varför är siffrorna för Sydsverige osäkrare?", a: `SCB:s lönestrukturstatistik är en urvalsundersökning. För Sydsverige är urvalet mindre än för hela landet, och därför är felmarginalen större. För anläggningsarbetare ${yr} var den ±${kr(a.trend[yr].syd.ci)} för Sydsverige och ±${kr(a.trend[yr].riket.ci)} för riket.` },
+];
+const schema = [{ "@context": "https://schema.org", "@type": "FAQPage", mainEntity: faq.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })) },
+  { "@context": "https://schema.org", "@type": "Dataset", name: `Månadslön för markarbetare ${yr}`, description: "Genomsnittlig månadslön, median och percentiler för anläggningsarbetare, anläggningsmaskinförare och grovarbetare enligt SCB:s lönestrukturstatistik.", creator: { "@type": "Organization", name: "Statistiska centralbyrån (SCB)" }, license: "https://creativecommons.org/licenses/by/4.0/", temporalCoverage: `2023/${yr}`, spatialCoverage: "Sverige, Sydsverige" }];
+---
+<Base title={`Lön markarbetare Helsingborg ${yr} – SCB och lönekalkylator`} description={`Vad tjänar en markarbetare i Helsingborg? Anläggningsarbetare i Sydsverige hade ${kr(a.trend[yr].syd.mean)} i månadslön ${yr} enligt SCB. Räkna på din lön efter erfarenhet.`} status="approved" schema={schema} crumbs={[{name:"Helsingborg",href:"/"},{name:"Lön för markarbetare"}]}>
+<div class="band paper" style="padding-top:32px"><div class="wrap"><article class="prose">
+<h1>Lön för markarbetare i Helsingborg</h1>
+<p class="lead">Anläggningsarbetare i Sydsverige hade i genomsnitt <strong>{kr(a.trend[yr].syd.mean)}</strong> i månadslön år {yr}, enligt SCB. I hela landet var medianlönen {kr(a.spread.median)}. Hälften av anläggningsarbetarna tjänade mellan {kr(a.spread.p25)} och {kr(a.spread.p75)}.</p>
+<p class="meta">Källa: SCB, lönestrukturstatistik {yr}. SCB redovisar inte löner per kommun. Helsingborg ingår i Sydsverige, det vill säga Skåne och Blekinge. Hämtat {data.fetched}.</p>
+<p>Letar du jobb? Se <a href="/lediga-jobb-helsingborg/">lediga jobb inom bygg och anläggning i Helsingborg och Skåne</a>.</p>
+
+<h2 id="loner">Månadslön för markarbetare {yr}</h2>
+<div class="tablewrap"><table><caption>Genomsnittlig månadslön före skatt, alla sektorer, kvinnor och män</caption>
+<thead><tr><th scope="col">Yrke (SSYK 2012)</th><th scope="col" class="n">Sydsverige</th><th scope="col" class="n">Riket</th><th scope="col" class="n">Median, riket</th></tr></thead>
+<tbody>{Ys.map((y) => <tr><th scope="row">{y.name} <span class="meta">({y.code})</span></th><td class="n">{kr(y.trend[yr].syd.mean)}<br /><span class="meta">±{kr(y.trend[yr].syd.ci)}</span></td><td class="n">{kr(y.trend[yr].riket.mean)}</td><td class="n">{kr(y.spread.median)}</td></tr>)}</tbody></table></div>
+<p class="meta">± anger SCB:s 95-procentiga konfidensintervall.</p>
+
+<h2 id="spridning">Så stor är lönespridningen</h2>
+<p>Lönerna skiljer sig mycket mellan personer i samma yrke. Staplarna visar spannet från den 10:e till den 90:e percentilen i hela landet, där den mörka delen är de mittersta 50 procenten och strecket är medianen.</p>
+<div class="lonbars" role="img" aria-label={Ys.map((y) => `${y.name}: 10:e percentilen ${kr(y.spread.p10)}, median ${kr(y.spread.median)}, 90:e percentilen ${kr(y.spread.p90)}`).join(". ")}>
+{Ys.map((y) => { const lo = 28000, hi = 52000, pc = (v: number) => ((v - lo) / (hi - lo)) * 100; return <div class="lb"><p class="lb-n">{y.name}</p><div class="lb-track"><span class="lb-w" style={`left:${pc(y.spread.p10)}%;width:${pc(y.spread.p90) - pc(y.spread.p10)}%`}></span><span class="lb-i" style={`left:${pc(y.spread.p25)}%;width:${pc(y.spread.p75) - pc(y.spread.p25)}%`}></span><span class="lb-m" style={`left:${pc(y.spread.median)}%`}></span></div><p class="lb-v meta">{kr(y.spread.p10)} – <strong>{kr(y.spread.median)}</strong> – {kr(y.spread.p90)}</p></div>; })}
+</div>
+
+<h2 id="kalkylator">Lönekalkylator för markarbetare</h2>
+<section class="calc-tool" aria-labelledby="h-lk"><h3 id="h-lk">Räkna ut en ungefärlig månadslön</h3>
+<form id="lk" class="fgrid" onsubmit="return false">
+<div><label for="lkY">Yrke</label><select id="lkY">{Ys.map((y) => <option value={y.code}>{y.name}</option>)}</select></div>
+<div><label for="lkE">Erfarenhet i yrket: <output id="lkEo">5</output> år</label><input id="lkE" type="range" min="0" max="30" step="1" value="5" /></div>
+<div><label for="lkR">Region</label><select id="lkR"><option value="syd">Sydsverige (Helsingborg)</option><option value="riket">Hela Sverige</option></select></div>
+</form>
+<p class="lk-res">Ungefärlig månadslön: <strong id="lkOut">–</strong></p>
+<p class="meta" id="lkRange"></p>
+<p class="meta">Uppskattning baserad på SCB:s lönespridning {yr}. SCB mäter inte erfarenhet, så antalet år placeras längs spridningen: 0 år ≈ 10:e percentilen, 2 år ≈ 25:e, 5 år ≈ median, 10 år ≈ 75:e och 20 år eller mer ≈ 90:e percentilen. För Sydsverige justeras nivån med skillnaden mellan regionens och rikets medellön. Lön före skatt, exklusive övertid.</p>
+</section>
+
+<h2 id="alder">Lön efter ålder</h2>
+<p>SCB redovisar lön efter ålder, inte efter antal år i yrket. Tabellen visar hela landet {yr}.</p>
+<div class="tablewrap"><table><caption>Genomsnittlig månadslön efter ålder, riket {yr}</caption><thead><tr><th scope="col">Ålder</th>{Ys.map((y) => <th scope="col" class="n">{y.name}</th>)}</tr></thead>
+<tbody>{[["18-24","18–24 år"],["25-34","25–34 år"],["35-44","35–44 år"],["45-54","45–54 år"],["55-64","55–64 år"]].map(([k, l]) => <tr><th scope="row">{l}</th>{Ys.map((y) => <td class="n">{y.age[k] ? kr(y.age[k]) : "–"}</td>)}</tr>)}</tbody></table></div>
+
+<h2 id="utveckling">Löneutveckling 2023–{yr}</h2>
+<div class="tablewrap"><table><caption>Genomsnittlig månadslön, Sydsverige och riket</caption><thead><tr><th scope="col">Yrke</th>{Object.keys(a.trend).map((t) => <th scope="col" class="n">{t}</th>)}</tr></thead>
+<tbody>{Ys.map((y) => <><tr><th scope="row">{y.name}, Sydsverige</th>{Object.values(y.trend).map((t) => <td class="n">{kr(t.syd.mean)}</td>)}</tr><tr><th scope="row">{y.name}, riket</th>{Object.values(y.trend).map((t) => <td class="n">{kr(t.riket.mean)}</td>)}</tr></>)}</tbody></table></div>
+
+<h2 id="faq">Vanliga frågor om lön för markarbetare</h2>
+<Faq items={faq} />
+
+<h2>Källor</h2>
+<ul><li><a href={`${SCB}LonYrkeRegion4AN/`} rel="noopener">SCB: Genomsnittlig månadslön efter region, sektor och yrke (SSYK 2012)</a></li><li><a href={`${SCB}LoneSpridSektYrk4AN/`} rel="noopener">SCB: Månadslön och lönespridning efter sektor och yrke (SSYK 2012)</a></li><li><a href={`${SCB}LonYrkeAlder4AN/`} rel="noopener">SCB: Månadslön efter sektor, yrke och ålder (SSYK 2012)</a></li></ul>
+<p class="meta">SCB:s statistik får användas fritt med angivande av källa (CC BY 4.0).</p>
+<div class="actions" style="margin-top:32px"><CTA service="markarbeten" label="Boka hembesök" /></div>
+</article></div></div>
+<script define:vars={{ calc }}>
+const anchors = [[0, "p10"], [2, "p25"], [5, "median"], [10, "p75"], [20, "p90"]];
+const fmt = (n) => (Math.round(n / 100) * 100).toLocaleString("sv-SE") + " kr";
+function est(s, yrs) {
+  if (yrs >= 20) return s.p90;
+  for (let i = 0; i < anchors.length - 1; i++) { const [a0, k0] = anchors[i], [a1, k1] = anchors[i + 1]; if (yrs <= a1) return s[k0] + (s[k1] - s[k0]) * (yrs - a0) / (a1 - a0); }
+}
+function run() {
+  const c = calc[document.getElementById("lkY").value], yrs = +document.getElementById("lkE").value, f = document.getElementById("lkR").value === "syd" ? c.syd : 1;
+  document.getElementById("lkEo").textContent = yrs;
+  const v = est(c.s, yrs) * f;
+  document.getElementById("lkOut").textContent = fmt(v) + " i månaden";
+  document.getElementById("lkRange").textContent = `Hälften av alla ${c.name.toLowerCase()} i ${f === 1 ? "Sverige" : "Sydsverige"} tjänar ungefär mellan ${fmt(c.s.p25 * f)} och ${fmt(c.s.p75 * f)}.`;
+}
+document.getElementById("lk").addEventListener("input", run); run();
+</script>
+</Base>
